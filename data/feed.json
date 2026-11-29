@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T09:02:42.750679+00:00",
+ "generated_at": "2026-11-29T18:01:29.802417+00:00",
  "podcasts_fetched_at": "2026-11-29T01:28:41.037853+00:00",
  "markets": [
   {
@@ -36,11 +36,10 @@
    "key": "gold",
    "label": "GOLD",
    "unit": "₹/10g",
-   "value": 116498.0,
-   "change": -4290.0,
-   "changePct": -3.55,
-   "decimals": 0,
-   "stale": true
+   "value": 102612.0,
+   "change": 478.0,
+   "changePct": 0.47,
+   "decimals": 0
   },
   {
    "key": "silver",
@@ -84,16 +83,16 @@
   }
  ],
  "topics": [
-  "Will Place",
-  "They",
+  "Year Paralysed",
+  "Bangladeshi With",
   "Jazeera English",
   "News",
   "Oregon",
-  "Jabalpur",
-  "Former Vice",
-  "Delimitation Bill",
-  "Qatar Russell",
-  "Spain"
+  "Telangana State",
+  "Modi Congress",
+  "Lanka Pakistan",
+  "Rescuers Greece",
+  "They Duterte"
  ],
  "sections": [
   {
@@ -103,15 +102,29 @@
    "upsc": false,
    "items": [
     {
-     "title": "'Will Place My Head At Sharad Pawar's Feet And Apologise If...': Congress MLA On 'Backstabber' Remark",
-     "url": "https://www.ndtv.com/india-news/delimitation-bill-after-backstabber-dig-at-sharad-pawar-congress-mla-vijay-wadettiwar-to-apologise-if-12391944#publisher=newsstand",
-     "summary": "Maharashtra Congress leader Vijay Wadettiwar had called senior politician Sharad Pawar a \"backstabber\" for backing the Centre's proposed delimitation legislation.",
-     "published": "2026-11-29T08:22:26+00:00",
+     "title": "75-Year-Old Paralysed Man Found Lying On Floor In Locked Delhi Home, Rescued By Police",
+     "url": "https://www.ndtv.com/india-news/71-year-old-paralysis-man-lying-on-floor-in-locked-delhi-home-rescued-by-police-12393377#publisher=newsstand",
+     "summary": "Sharing the incident on X, DCP Shahdara Delhi highlighted how the officer's quick response and presence of mind helped save a life.",
+     "published": "2026-11-29T17:52:25+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/1dznmrdyi_vijay-wadettiwar-sharad-pawar_625x300_29_November_26.jpeg",
+     "image": "https://c.ndtvimg.com/2026-11/xolwozfj7_71yearold-paralysis-patient-lying-on-floor-in-locked-delhi-home-rescued-by-police_625x300_29_November_26.jpeg",
      "licence": "linkout",
-     "id": "46867c1f6d25",
+     "id": "138d985394bc",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "National News"
+    },
+    {
+     "title": "Bangladeshi Man With Links To Terror Group Arrested In Assam",
+     "url": "https://www.ndtv.com/india-news/bangladeshi-man-with-links-to-terror-group-arrested-in-assam-12393404#publisher=newsstand",
+     "summary": "The accused, identified as Sajid alias Syed Mia, was arrested during a joint operation by Cachar Police and Assam Rifles at Jirighat on Friday night.",
+     "published": "2026-11-29T16:05:37+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/3kmoj5awl_bangladesh-man-arrested_625x300_29_November_26.jpeg",
+     "licence": "linkout",
+     "id": "b6118b0e166c",
      "category": "crime",
      "category_label": "Crime",
      "from_section": "National News"
@@ -131,18 +144,21 @@
      "from_section": "Global News"
     },
     {
-     "title": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
-     "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-     "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-     "published": "2026-11-28T23:14:55+00:00",
+     "title": "Switzerland votes to ease strict arms export rules",
+     "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+     "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+     "published": "2026-11-29T14:09:46+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
      "licence": "linkout",
-     "id": "7186a651a466",
-     "category": "crime",
-     "category_label": "Crime",
-     "from_section": "Global Hotline"
+     "id": "6dead00c43de",
+     "category": "conflict",
+     "category_label": "War & conflict",
+     "from_section": "Global News",
+     "figures": [
+      "36 Western countries even if they"
+     ]
     },
     {
      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
@@ -159,24 +175,10 @@
      "from_section": "Business"
     },
     {
-     "title": "Pakistani Man Crosses Line Of Control, Enters J&K's Poonch, Gets Arrested",
-     "url": "https://www.ndtv.com/india-news/pakistani-man-crosses-line-of-control-enters-j-ks-poonch-gets-arrested-12391954#publisher=newsstand",
-     "summary": "Security officials say it is a common tactic of the Pakistani Army to send civilians towards the LoC to test the alertness of Indian troops and identify gaps to push in terrorists.",
-     "published": "2026-11-29T08:21:45+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/ishmgbh29_pakistani-man-arrested-in-jks-poonch_625x300_29_November_26.jpeg",
-     "licence": "linkout",
-     "id": "9b564287d9c8",
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "from_section": "National News"
-    },
-    {
-     "title": "Delimitation Bill Live: Stalin rejects Rahul’s overture as INDIA bloc delegation heads to Chennai; Shiv Sena UBT MPs to discuss Bill in Delhi",
+     "title": "Delimitation Bill Live: INDIA bloc leaders meet Sharad Pawar in Mumbai",
      "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-     "summary": "DMK’s Kanimozhi to meet Kharge to convey that the party is committed to support the delimitation Bill, ruling out the need for an INDIA bloc delegation to meet Stalin",
-     "published": "2026-11-29T08:37:38+00:00",
+     "summary": "After talks with DMK over the Delimitation Bill failed, INDIA bloc leaders have have now met with NCP (SP) President Sharad Pawar, who is currently hospitalised. Sonia Gandhi was notably missing from the delegation",
+     "published": "2026-11-29T17:20:36+00:00",
      "source": "The Hindu",
      "byline": "",
      "image": "https://th-i.thgim.com/public/incoming/k6so60/article71756747.ece/alternates/LANDSCAPE_1200/2026-11-28T134551Z_1659978996_RC20XOA0I3D0_RTRMADP_3_INDIA-POLITICS.JPG",
@@ -185,15 +187,9 @@
      "also": [
       {
        "source": "NDTV",
-       "title": "Delimitation Bill Live Updates: Mallikarjun Kharge To Meet MK Stalin, Sharad Pawar Ahead Of Parliament Session",
+       "title": "Delimitation Bill Live Updates: After Failing To Convince DMK, Rahul Gandhi And Team In Mumbai To Meet Sharad Pawar",
        "url": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
        "summary": "Delimitation Bill LIVE Updates: Rahul Gandhi, the leader of Opposition in the Lok Sabha and Sonia Gandhi are also likely to join Congress president Kharge in Chennai and Mumbai for a meeting with DMK chief MK Stalin and…"
-      },
-      {
-       "source": "NDTV Sports",
-       "title": "Sri Lanka A vs Pakistan A, Asia Cup Rising Stars 2026 Final, Live Score Updates: After Knocking India Out, SL Aim For Title vs Pakistan",
-       "url": "https://sports.ndtv.com/cricket/sri-lanka-a-vs-pakistan-a-asia-cup-rising-stars-2026-final-live-score-updates-12392052#publisher=newsstand",
-       "summary": "Sri Lanka A vs Pakistan A, Asia Cup Rising Stars 2026 Final, Live Updates: The final showdown is here as Pakistan A is set to take on Sri Lanka A in the summit clash of Asia Cup Rising Stars 2026 on Sunday at the West…"
       }
      ],
      "category": "politics",
@@ -201,224 +197,196 @@
      "from_section": "National News"
     },
     {
-     "title": "Former Vice-President Dhankhar to move to Tilak Marg apartment from Dec. 1 pending official accommodation",
-     "url": "https://www.thehindu.com/news/national/former-vice-president-dhankhar-to-move-to-tilak-marg-apartment-from-dec-1-pending-official-accommodation/article71757237.ece",
-     "summary": "The move comes more than a year after Mr. Dhankhar resigned as Vice President on July 21, 2025, citing health reasons and the need to follow medical advice",
-     "published": "2026-11-29T08:37:44+00:00",
-     "source": "The Hindu",
+     "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+     "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+     "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+     "published": "2026-11-29T17:36:28+00:00",
+     "source": "BBC News",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/limgla/article71757248.ece/alternates/LANDSCAPE_1200/20250211073L.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
      "licence": "linkout",
-     "id": "cf98b97ae74a",
+     "id": "b817c72d072e",
      "category": "politics",
      "category_label": "Political controversy",
-     "from_section": "National News",
+     "from_section": "Global News",
      "figures": [
-      "1 pending official accommodation"
+      "2,000 migrants arrive in Crete"
      ]
     },
     {
-     "title": "The Hindu Huddle LIVE: Uttam Kumar Reddy alleges delimitation Bill threatens social justice, questions use of 2011 Census",
-     "url": "https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece",
-     "summary": "Congress leader N. Uttam Kumar Reddy has raised concerns over the proposed delimitation Bill, alleging that using 2011 Census data instead of updated figures would deny adequate representation to SCs, STs, OBCs and minorities",
-     "published": "2026-11-29T08:36:28+00:00",
+     "title": "Apprehensive about BJP's intentions, people opposing delimitation, says Prashant Kishor",
+     "url": "https://www.thehindu.com/news/national/apprehensive-about-bjps-intentions-people-opposing-delimitation-says-prashant-kishor/article71758499.ece",
+     "summary": "Prashant Kishor claimed that a large section of society did not trust the BJP-led Government and even constitutional institutions like the Election Commission of India",
+     "published": "2026-11-29T17:30:45+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/28u1zf/article71757085.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-29%20at%2011.50.39.jpeg",
+     "image": "https://th-i.thgim.com/public/incoming/9cc02n/article71758523.ece/alternates/LANDSCAPE_1200/TH09-Varghese-PGKJGPBRNU.3.jpg.jpg",
      "licence": "linkout",
-     "id": "9493860bee85",
+     "id": "e04567eccb0a",
      "category": "politics",
      "category_label": "Political controversy",
      "from_section": "National News"
     },
     {
-     "title": "Gold prices today, 29 November: Compare 24K, 22K, 18K rates across jewellers—Check Tanishq, Malabar, Kalyan, Joyalukkas",
-     "url": "https://www.livemint.com/money/gold-prices-today-29-november-compare-24k-22k-18k-rates-across-jewellers-check-tanishq-malabar-kalyan-joyalukkas-11795940120164.html",
-     "summary": "Gold prices today, on 29 November: Bullion was trading at ₹1,27,510 per 10 grams, while Silver was at ₹1,56,160 per kg, as per the official site. Check and compare 24K, 22K, 18K rates across top jewellers.&nbsp;",
-     "published": "2026-11-29T08:55:24+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/vaibhav-nagare-G3Hrl6WzQYQ-unsplash_1795578371935__1795942273309_q2Tz_1795942273679_NIg5_10b378a7-cafe-4d8f-8de3-93d2e6c4c61a_mGQH.jpg",
-     "licence": "linkout",
-     "id": "ed960b82b96f",
-     "category": "money",
-     "category_label": "Money & scams",
-     "from_section": "Business",
-     "figures": [
-      "₹1,27,510  per 10 grams",
-      "10 grams , while Silver was",
-      "₹1,56,160  per kg, as per"
-     ]
-    },
-    {
-     "title": "CAG signs 249 audit reports in 2025-26; recoveries at ₹4,251 crore",
-     "url": "https://www.thehindu.com/news/national/cag-signs-249-audit-reports-in-2025-26-recoveries-at-4251-crore/article71757110.ece",
-     "summary": "The Comptroller and Auditor General of India says its audit interventions led to recoveries of ₹4,251.34 crore, and that data-led audit, including remote and hybrid audit, is now part of its standard approach",
-     "published": "2026-11-29T07:55:02+00:00",
+     "title": "Is crushing inflation Modi government’s way of honouring women?: Congress",
+     "url": "https://www.thehindu.com/news/national/is-crushing-inflation-modi-governments-way-of-honouring-women-congress/article71758043.ece",
+     "summary": "Citing price data, Jairam Ramesh claimed that onion prices had risen by 98.36% over the past year, sugar had become 30% costlier, arhar dal 17.55%, sunflower oil 15.7% and rice 12.05%",
+     "published": "2026-11-29T17:35:18+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/news/national/i7y0kp/article71757145.ece/alternates/LANDSCAPE_1200/CAG%20INDIA%20DELHI%202025%20INDEX_06_05_5.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/6k86wa/article71758537.ece/alternates/LANDSCAPE_1200/TH20-Phukan-ConG7NGQUFP8.3.jpg.jpg",
      "licence": "linkout",
-     "id": "6f59e823ede2",
+     "id": "6e2ff1d32d63",
      "category": "money",
      "category_label": "Money & scams",
-     "from_section": "National Hotlines",
-     "figures": [
-      "249 audit reports in 2025-26; recoveries",
-      "₹4,251 crore",
-      "₹4,251.34 crore , and that data-led"
-     ]
+     "from_section": "National News"
     },
     {
-     "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels",
-     "url": "https://www.livemint.com/money/gold-prices-gain-short-term-what-experts-feel-about-move-towards-4500-levels-silver-rates-fed-rate-hike-oil-cost-markets-11795934019483.html",
-     "summary": "Gold price outlook: Bullion remained on track for its first weekly gain of nearly 3% after posting losses in the previous two weeks. However, investors remained cautious. Here's what experts feel about sustained upside for the precious metal…&nbsp;",
-     "published": "2026-11-29T07:47:49+00:00",
+     "title": "Gold price prediction: Will it fall below ₹1 lakh per 10 grams in the next six months? Here's what experts say",
+     "url": "https://www.livemint.com/money/gold-price-prediction-will-it-fall-below-1-lakh-per-10-grams-in-the-next-six-months-heres-what-experts-say-11795961630032.html",
+     "summary": "While the recent recovery has eased some concerns, volatility could continue as markets assess the global economic outlook.",
+     "published": "2026-11-29T15:04:53+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/c016497b-2f73-4c4c-a0e1-5ab04fbf7605_1793590204866_1795938247852_kBZD_1795938248055_3hh8_f037e467-fb5f-4186-84dc-03951b195c32_Mo6F.png",
+     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/gold_1795964643925_9IR7_1795964647791_Pb3U_f787fcd3-6e1c-4765-9e1b-1126892a9b50_p5xY.jpg",
      "licence": "linkout",
-     "id": "ea3cabb28e17",
+     "id": "72235f63f222",
      "category": "money",
      "category_label": "Money & scams",
      "from_section": "Business",
      "figures": [
-      "$4,500  levels"
+      "₹1 lakh per 10 grams",
+      "10 grams in the next six"
      ]
     },
     {
-     "title": "Actor and comedian PJ Gallagher dies aged 51",
-     "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
-     "summary": "PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders.",
-     "published": "2026-11-28T13:34:39+00:00",
-     "source": "BBC News",
+     "title": "Bank of India raises two MCLR rates from December 1: Will your loan EMI increase? What borrowers should know",
+     "url": "https://www.livemint.com/money/bank-of-india-raises-two-mclr-rates-from-december-1-will-your-loan-emi-increase-what-borrowers-should-know-11795962398737.html",
+     "summary": "Bank of India has raised its overnight and one-month MCLR rates from 1 December, 2026. Borrowers with loans linked to these rates may face higher interest costs when their loans are reset. Other MCLR rates remain unchanged.",
+     "published": "2026-11-29T14:41:05+00:00",
+     "source": "Mint",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99b7/live/11b79e90-eb0b-11f1-a094-5fdc692f3e33.jpg",
+     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/Bank_of_India_Rising_Rates_Graphic_1795963182871_tjtV_1795963200755_jnsN_bb64cdb3-6d84-4a1e-a0c6-0cf029a1a526_Z72H.png",
      "licence": "linkout",
-     "id": "cc47067e679c",
-     "category": "celebrity",
-     "category_label": "Celebrity",
-     "from_section": "Culture"
+     "id": "bc25120b7be4",
+     "category": "money",
+     "category_label": "Money & scams",
+     "from_section": "Business"
     },
     {
-     "title": "Take That say 10th number one album feels as special as first",
-     "url": "https://www.bbc.co.uk/news/articles/cvlyj7wy7j5go?at_medium=RSS&at_campaign=rss",
-     "summary": "The Manchester group has topped the UK album chart with Dreamers.",
-     "published": "2026-11-28T12:45:19+00:00",
-     "source": "BBC News",
+     "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+     "url": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
+     "summary": "Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.",
+     "published": "2026-11-29T17:35:01+00:00",
+     "source": "Al Jazeera",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6c6/live/c2850930-eb22-11f1-bf04-65a057babcf8.jpg",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T162411Z_1681176072_RC2QXOAOV4ZO_RTRMADP_3_MIGRATION-GREECE-1795970242.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "d839162f8af4",
-     "category": "celebrity",
-     "category_label": "Celebrity",
-     "from_section": "Culture"
-    },
-    {
-     "title": "Babydoll singer lands longest-running UK number one by Welsh artist in 56 years",
-     "url": "https://www.bbc.co.uk/news/articles/c920x6071g10o?at_medium=RSS&at_campaign=rss",
-     "summary": "Jamie Miller, originally from Cardiff, claims the top spot in the UK singles chart for the sixth week.",
-     "published": "2026-11-28T12:30:41+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e3/live/f5c1e470-ceea-11f1-bdca-23c64447299f.jpg",
-     "licence": "linkout",
-     "id": "2a240ad0b3d0",
-     "category": "celebrity",
-     "category_label": "Celebrity",
-     "from_section": "Culture",
+     "id": "1d57d035ac9b",
+     "category": "human",
+     "category_label": "Human interest",
+     "from_section": "Global News",
      "figures": [
-      "56 years"
+      "1,000 refugees and migrants off Greece’s"
      ]
     },
     {
-     "title": "MBZUAI trains Emirati engineers to use AI in satellite technology and oil production",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnBKVjVoQmxQNDdWU19iMHVmS1F1cDIwNzZpWW5keWpUZ1BsWUxBa3pTNzVHdFljUWFEbWREd0NHaThtVnZvdmtTVkpWY1VXTTdKb1oyVXlEMHJsSjM2Zi1lbDRHVWJUU09sUjlDRHVBUGF5eWtFOHN5eXkxRzh5dGU1VEpjR3I5RGtqazZ6NUthcGpNNmdMVVNETFh6TnJFcEM1UzhqYVRhQldBeE9LbWszSHNNMm5CZE83eENRZ1g1MGVFSEl6U2NWTmxYUGhnc1BV?oc=5",
-     "summary": "MBZUAI trains Emirati engineers to use AI in satellite technology and oil production The National",
-     "published": "2026-11-29T05:54:50+00:00",
-     "source": "The National",
+     "title": "503B FDA Inspection Surge Driven by Artificial Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUTRsYUM3dmVIOW5TWjA0em53dzNLcUlFSHNkek4yWTlZQXRHWTlZbUpCWDR4Q1ZvQ2FMLU4zTUlwQVFtdDFncHFhc3c2TEh6eWd4aEh2c2R1cWh2dXJZZE4tZElHcTBNS0d0TmY0ODg5aTVyYzdqTEtqRGcyenlkUnVkdW5NeUc2eHN0dEdQRno0bXhjUFBadlNQbnVVQjlMUktsOHRPQVRrODlubmtZNEVteEJUdlNwcld5X1NxRk8?oc=5",
+     "summary": "503B FDA Inspection Surge Driven by Artificial Intelligence Pharmacy Practice News",
+     "published": "2026-11-29T16:57:21+00:00",
+     "source": "Pharmacy Practice News",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "70de08b11ece",
+     "id": "740c9994ef58",
      "category": "tech",
      "category_label": "AI & technology",
      "from_section": "Technology"
     },
     {
-     "title": "Teachers' human values shine brighter in the age of artificial intelligence",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1lGQnNjVzZFaW02akV2MWdETWFtdEhGME1yZ3ZicjFTb0RHc0pMNXpPaS1qMnIwQTJYNkVfOUloRkd4eWNXZHFTX1ItcGJpdkhfSXpqUlltSE1kZnY2SHUwNjNqS3hEOVAzY213NmhPcGpqTTAweHJyQk5aUzJISjY2VTgyNmltbmNfOXljck0zWnNzZ1Fyc2liSmFGQ2VSSFphQng4ZURoc1ZFV1BIYk9B?oc=5",
-     "summary": "Teachers' human values shine brighter in the age of artificial intelligence Nhan Dan Online",
-     "published": "2026-11-29T05:38:32+00:00",
-     "source": "Nhan Dan Online",
+     "title": "Google halts construction of artificial intelligence data center in Belgium - Dukagjini",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYldfR1JKWXowdjBCSnpSN0pMS0FaaU90QURNbkt4Q1VuOVdYYzYyNzMxRThTb21kSHA1bm9ZR0YtTUdQU1BfSWxVYUVCS0NsVU9QcFZCWVdlNm5aeGpsVFlYRkxnWUtFMXMtc1VLWU5vT0Y5dl9RakJNWHR3czU2bkJaOXg2bXBDNGZ4R183SDBLNllaTnk1QnVrRUd0TTNjVTB3cXlBZjZ2Rjg?oc=5",
+     "summary": "Google halts construction of artificial intelligence data center in Belgium Dukagjini - Lajmet e fundit",
+     "published": "2026-11-29T11:10:16+00:00",
+     "source": "Lajmet e fundit",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "9851642bc199",
+     "id": "4a1a8484fbe3",
      "category": "tech",
      "category_label": "AI & technology",
      "from_section": "Technology"
     },
     {
-     "title": "Google halts 'illegal construction' of Belgian AI data centre",
-     "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-     "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-     "published": "2026-11-29T02:28:05+00:00",
-     "source": "BBC News",
+     "title": "SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yYjh5UDhaeWhpZ1pQbDJ6aVA0QmVQbXBKV2dPVXRqN1dqNkRUaThnckUxallNVmFpbGRBNWQxVFMtWEJZdmkyeGZqeE1ZWTNpNmRIcjVoSW45SU1zVTBQbEFxU3hja1I0NFVJZUhJblBralZGbi12OQ?oc=5",
+     "summary": "SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry EU Today",
+     "published": "2026-11-29T08:06:34+00:00",
+     "source": "EU Today",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+     "image": null,
      "licence": "linkout",
-     "id": "ba3dbc585720",
+     "id": "66223db8383d",
      "category": "tech",
      "category_label": "AI & technology",
+     "from_section": "Technology",
+     "figures": [
+      "10,000 Job Cuts as Artificial Intelligence"
+     ]
+    },
+    {
+     "title": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup",
+     "url": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss",
+     "summary": "Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.",
+     "published": "2026-11-29T17:49:25+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/PXL_20261129_154617166.NIGHT-1795967293.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "0aa2ce551dc2",
+     "also": [
+      {
+       "source": "NDTV Sports",
+       "title": "Pakistan vs Sri Lanka LIVE Score, Asia Cup Rising Stars 2026 Final Updates: SL Go 6 Down In 233-Run Chase, Pak Fight Back",
+       "url": "https://sports.ndtv.com/cricket/sri-lanka-a-vs-pakistan-a-asia-cup-rising-stars-2026-final-live-score-updates-12392052#publisher=newsstand",
+       "summary": "Pakistan A vs Sri Lanka A, Asia Cup Rising Stars 2026 Final, Live Updates: Pakistan have set a target of 217 for Sri Lanka in the Asia Cup Rising Stars final in Doha."
+      }
+     ],
+     "category": "sports",
+     "category_label": "Sports",
      "from_section": "Global News"
     },
     {
-     "title": "'Painful To Be Away': Suryakumar Yadav's Honest Confession On Indian Cricket Team Snub",
-     "url": "https://sports.ndtv.com/cricket/painful-to-be-away-suryakumar-yadavs-honest-confession-on-indian-cricket-team-snub-12391731#publisher=newsstand",
-     "summary": "It is painful to be away from the Indian team but there is always light at the end of the tunnel, said T20 World Cup winning captain Suryakumar Yadav.",
-     "published": "2026-11-29T08:57:45+00:00",
+     "title": "D Gukesh vs Javokhir Sindarov LIVE Updates, World Chess Championship Game 5: Gukesh Battles Clock Pressure, Reduces Gap vs Sindarov",
+     "url": "https://sports.ndtv.com/chess/d-gukesh-vs-javokhir-sindarov-live-updates-world-chess-championship-game-5-live-12392792#publisher=newsstand",
+     "summary": "D Gukesh vs Javokhir Sindarov LIVE Score, World Chess Championship Game 5: It has been a neck-and-neck battle between the two grandmasters, with all four completed games ending in draws.",
+     "published": "2026-11-29T16:37:40+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/sie9he1_suryakumar-yadav_625x300_16_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/v5wgpveov_d-gukesh-javokhir-sindarov-fide_625x300_29_November_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "0a38af78c814",
+     "id": "e3593953d642",
      "category": "sports",
      "category_label": "Sports",
      "from_section": "Sports"
     },
     {
-     "title": "Sri Lanka A vs Pakistan A, Asia Cup Rising Stars 2026 Final, Live Score Updates: After Knocking India Out, SL Aim For Title vs Pakistan",
-     "url": "https://sports.ndtv.com/cricket/sri-lanka-a-vs-pakistan-a-asia-cup-rising-stars-2026-final-live-score-updates-12392052#publisher=newsstand",
-     "summary": "Sri Lanka A vs Pakistan A, Asia Cup Rising Stars 2026 Final, Live Updates: The final showdown is here as Pakistan A is set to take on Sri Lanka A in the summit clash of Asia Cup Rising Stars 2026 on Sunday at the West End Park International Cricket Stadium, Doha.",
-     "published": "2026-11-29T08:57:21+00:00",
-     "source": "NDTV Sports",
+     "title": "Myanmar air raids kill at least 70 civilians, including children",
+     "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+     "summary": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
+     "published": "2026-11-29T17:32:53+00:00",
+     "source": "Al Jazeera",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/w9qsx4msl_pakistan_625x300_29_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0c4d2df1b2-1795968302.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "eef96161dace",
-     "category": "sports",
-     "category_label": "Sports",
-     "from_section": "Sports",
+     "id": "cc903cae5edf",
+     "category": "mystery",
+     "category_label": "Mystery & investigation",
+     "from_section": "Global News",
      "figures": [
-      "rs 2026  Final, Live Score Updates",
-      "rs 2026  Final, Live Updates",
-      "rs 2026  on Sunday"
+      "70 civilians , including children"
      ]
-    },
-    {
-     "title": "'Wouldn't Get Too Carried Away': Ex-India Star's Stunning Verdict On Jasprit Bumrah's Form",
-     "url": "https://sports.ndtv.com/new-zealand-vs-india-2026-27/wouldnt-get-too-carried-away-ex-india-stars-stunning-verdict-on-jasprit-bumrahs-form-12391975#publisher=newsstand",
-     "summary": "Former Indian cricket team star Dinesh Karthik believes that star pacer Jasprit Bumrah's dip in form remains a major concern despite his good show in the ongoing second Test match against New Zealand.",
-     "published": "2026-11-29T08:48:42+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/roinkmfyx_jasprit-bumrah_625x300_29_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "a3cd08998869",
-     "category": "sports",
-     "category_label": "Sports",
-     "from_section": "Sports"
     },
     {
      "title": "Investigation under way into E.coli outbreak linked to nursery",
@@ -448,7 +416,7 @@
      "url": "https://www.aljazeera.com/live/",
      "note": "24/7 world news",
      "summary": "24/7 world news",
-     "published": "2026-11-29T09:02:28.180700+00:00",
+     "published": "2026-11-29T18:01:18.007996+00:00",
      "image": "https://www.aljazeera.com/wp-content/uploads/2025/06/live-poster-aje-1750250701.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -459,7 +427,7 @@
      "url": "https://www.dw.com/en/live-tv/channel-english",
      "note": "Europe desk",
      "summary": "Europe desk",
-     "published": "2026-11-29T09:02:28.180714+00:00",
+     "published": "2026-11-29T18:01:18.008006+00:00",
      "image": "https://static.dw.com/image/71501457_6.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -470,7 +438,7 @@
      "url": "https://www.france24.com/en/live",
      "note": "World, from Paris",
      "summary": "World, from Paris",
-     "published": "2026-11-29T09:02:28.180719+00:00",
+     "published": "2026-11-29T18:01:18.008010+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -481,7 +449,7 @@
      "url": "https://www.ndtv.com/video/live/channel/ndtv24x7",
      "note": "India",
      "summary": "India",
-     "published": "2026-11-29T09:02:28.180723+00:00",
+     "published": "2026-11-29T18:01:18.008014+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -492,7 +460,7 @@
      "url": "https://sansadtv.nic.in/live-tv/",
      "note": "Lok Sabha & Rajya Sabha",
      "summary": "Lok Sabha & Rajya Sabha",
-     "published": "2026-11-29T09:02:28.180727+00:00",
+     "published": "2026-11-29T18:01:18.008017+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -503,19 +471,19 @@
      "url": "https://www.ddnews.gov.in/en/live-tv/",
      "note": "Public broadcaster",
      "summary": "Public broadcaster",
-     "published": "2026-11-29T09:02:28.180731+00:00",
+     "published": "2026-11-29T18:01:18.008020+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
     },
     {
-     "title": "Delimitation Bill Live Updates: Mallikarjun Kharge To Meet MK Stalin, Sharad Pawar Ahead Of Parliament Session",
+     "title": "Delimitation Bill Live Updates: After Failing To Convince DMK, Rahul Gandhi And Team In Mumbai To Meet Sharad Pawar",
      "url": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
      "summary": "Delimitation Bill LIVE Updates: Rahul Gandhi, the leader of Opposition in the Lok Sabha and Sonia Gandhi are also likely to join Congress president Kharge in Chennai and Mumbai for a meeting with DMK chief MK Stalin and NCP-SCP chief Sharad Pawar.",
-     "published": "2026-11-29T08:17:57+00:00",
+     "published": "2026-11-29T16:23:33+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/k2u7ujbg_lok-sabha-delimitation-bill_625x300_27_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/7cpmahd0h_rahul-gandhi_625x300_29_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
      "id": "84c4576dcb3c",
      "kind": "liveblog",
@@ -523,24 +491,10 @@
      "category_label": "Political controversy"
     },
     {
-     "title": "Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final",
-     "url": "https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss",
-     "summary": "Follow our live build-up, team news, score, photos and text commentary stream from the final in Doha.",
-     "published": "2026-11-29T07:58:03+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26291390936595-1795938079.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "9a15ce3189ab",
-     "kind": "liveblog",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
      "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
      "summary": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News NDTV",
-     "published": "2026-11-28T19:50:00+00:00",
+     "published": "2026-11-29T07:22:00+00:00",
      "source": "NDTV",
      "byline": "",
      "image": null,
@@ -549,6 +503,25 @@
      "kind": "liveblog",
      "category": "general",
      "category_label": "General"
+    },
+    {
+     "title": "Pakistan vs Sri Lanka LIVE Score, Asia Cup Rising Stars 2026 Final Updates: SL Go 6 Down In 233-Run Chase, Pak Fight Back",
+     "url": "https://sports.ndtv.com/cricket/sri-lanka-a-vs-pakistan-a-asia-cup-rising-stars-2026-final-live-score-updates-12392052#publisher=newsstand",
+     "summary": "Pakistan A vs Sri Lanka A, Asia Cup Rising Stars 2026 Final, Live Updates: Pakistan have set a target of 217 for Sri Lanka in the Asia Cup Rising Stars final in Doha.",
+     "published": "2026-11-29T16:12:50+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/b8l8534j9_nishan-madushka-getty_625x300_29_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "eef96161dace",
+     "kind": "liveblog",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "rs 2026  Final Updates: SL Go",
+      "6 Down In 233-Run Chase, Pak",
+      "rs 2026  Final, Live Updates: Pakistan"
+     ]
     }
    ]
   },
@@ -573,23 +546,6 @@
      "figures": [
       "$707,000  to a dating-site match"
      ]
-    },
-    {
-     "title": "8 cases registered in Rs 8.68 crore GST fraud in MP's Jabalpur, probe on",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON2dCTmM3eElrTEhQUVExUXJGNGltc09pZktwY1g1T0RxN1I0MnA0SzYwa01xU3pIRkdwaXlOWU4wZnA0TWRtSnFzS3FwQnVHdEg1TmE5Z2xWcERfTk5LbXVtdG5CRUhHbXBaUTdZUXNzaG1KMjJqcFV3SlBFNnprZ0NpR1loUEtrSXN6OXg5bVZUc2xxY2hSemxnUU5pdkJOTWtCNkwwdjg1ZEs4bnh3MjBURHY4TllsVUs5WTV3VnZ6SDQ2cUE?oc=5",
-     "summary": "8 cases registered in Rs 8.68 crore GST fraud in MP's Jabalpur, probe on The Hawk",
-     "published": "2026-11-28T16:53:29+00:00",
-     "source": "The Hawk",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "81ba93cf8a73",
-     "category": "money",
-     "category_label": "Money & scams",
-     "figures": [
-      "8 cases registered in Rs 8",
-      "Rs 8.68 crore GST fraud in MP's"
-     ]
     }
    ]
   },
@@ -600,114 +556,86 @@
    "upsc": false,
    "items": [
     {
-     "title": "Former Vice-President Dhankhar to move to Tilak Marg apartment from Dec. 1 pending official accommodation",
-     "url": "https://www.thehindu.com/news/national/former-vice-president-dhankhar-to-move-to-tilak-marg-apartment-from-dec-1-pending-official-accommodation/article71757237.ece",
-     "summary": "The move comes more than a year after Mr. Dhankhar resigned as Vice President on July 21, 2025, citing health reasons and the need to follow medical advice",
-     "published": "2026-11-29T08:37:44+00:00",
+     "title": "Telangana should strive to become country’s first drug-free State, says Governor Shiv Pratap Shukla",
+     "url": "https://www.thehindu.com/news/national/telangana/telangana-should-strive-to-become-countrys-first-drug-free-state-says-governor-shiv-pratap-shukla/article71757954.ece",
+     "summary": "",
+     "published": "2026-11-29T17:44:31+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/limgla/article71757248.ece/alternates/LANDSCAPE_1200/20250211073L.jpg",
+     "image": "https://www.thehindu.com/theme/images/og-image.png",
      "licence": "linkout",
-     "id": "cf98b97ae74a",
+     "id": "4caf5e2e636c",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Is crushing inflation Modi government’s way of honouring women?: Congress",
+     "url": "https://www.thehindu.com/news/national/is-crushing-inflation-modi-governments-way-of-honouring-women-congress/article71758043.ece",
+     "summary": "Citing price data, Jairam Ramesh claimed that onion prices had risen by 98.36% over the past year, sugar had become 30% costlier, arhar dal 17.55%, sunflower oil 15.7% and rice 12.05%",
+     "published": "2026-11-29T17:35:18+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/6k86wa/article71758537.ece/alternates/LANDSCAPE_1200/TH20-Phukan-ConG7NGQUFP8.3.jpg.jpg",
+     "licence": "linkout",
+     "id": "6e2ff1d32d63",
+     "category": "money",
+     "category_label": "Money & scams"
+    },
+    {
+     "title": "Apprehensive about BJP's intentions, people opposing delimitation, says Prashant Kishor",
+     "url": "https://www.thehindu.com/news/national/apprehensive-about-bjps-intentions-people-opposing-delimitation-says-prashant-kishor/article71758499.ece",
+     "summary": "Prashant Kishor claimed that a large section of society did not trust the BJP-led Government and even constitutional institutions like the Election Commission of India",
+     "published": "2026-11-29T17:30:45+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/9cc02n/article71758523.ece/alternates/LANDSCAPE_1200/TH09-Varghese-PGKJGPBRNU.3.jpg.jpg",
+     "licence": "linkout",
+     "id": "e04567eccb0a",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "₹7.5-crore fund for new Thrissur KSRTC bus station to be released within a month",
+     "url": "https://www.thehindu.com/news/national/kerala/75-crore-fund-for-new-thrissur-ksrtc-bus-station-to-be-released-within-a-month/article71758028.ece",
+     "summary": "Transport Minister C.P. John reviews construction plans; calls for passenger-friendly facilities, including lifts, air-conditioned waiting rooms and women-friendly toilets",
+     "published": "2026-11-29T17:27:20+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/news/national/kerala/f4nffa/article71758159.ece/alternates/LANDSCAPE_1200/C%20P%20JOHN_KKN%202.JPG",
+     "licence": "linkout",
+     "id": "44710ac38964",
      "category": "politics",
      "category_label": "Political controversy",
      "figures": [
-      "1 pending official accommodation"
+      "₹7.5 -crore fund for new"
      ]
     },
     {
-     "title": "Delimitation Bill Live: Stalin rejects Rahul’s overture as INDIA bloc delegation heads to Chennai; Shiv Sena UBT MPs to discuss Bill in Delhi",
-     "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-     "summary": "DMK’s Kanimozhi to meet Kharge to convey that the party is committed to support the delimitation Bill, ruling out the need for an INDIA bloc delegation to meet Stalin",
-     "published": "2026-11-29T08:37:38+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/k6so60/article71756747.ece/alternates/LANDSCAPE_1200/2026-11-28T134551Z_1659978996_RC20XOA0I3D0_RTRMADP_3_INDIA-POLITICS.JPG",
-     "licence": "linkout",
-     "id": "b059cd713d1b",
-     "also": [
-      {
-       "source": "NDTV",
-       "title": "Delimitation Bill Live Updates: Mallikarjun Kharge To Meet MK Stalin, Sharad Pawar Ahead Of Parliament Session",
-       "url": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
-       "summary": "Delimitation Bill LIVE Updates: Rahul Gandhi, the leader of Opposition in the Lok Sabha and Sonia Gandhi are also likely to join Congress president Kharge in Chennai and Mumbai for a meeting with DMK chief MK Stalin and…"
-      },
-      {
-       "source": "NDTV Sports",
-       "title": "Sri Lanka A vs Pakistan A, Asia Cup Rising Stars 2026 Final, Live Score Updates: After Knocking India Out, SL Aim For Title vs Pakistan",
-       "url": "https://sports.ndtv.com/cricket/sri-lanka-a-vs-pakistan-a-asia-cup-rising-stars-2026-final-live-score-updates-12392052#publisher=newsstand",
-       "summary": "Sri Lanka A vs Pakistan A, Asia Cup Rising Stars 2026 Final, Live Updates: The final showdown is here as Pakistan A is set to take on Sri Lanka A in the summit clash of Asia Cup Rising Stars 2026 on Sunday at the West…"
-      }
-     ],
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "The Hindu Huddle LIVE: Uttam Kumar Reddy alleges delimitation Bill threatens social justice, questions use of 2011 Census",
-     "url": "https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece",
-     "summary": "Congress leader N. Uttam Kumar Reddy has raised concerns over the proposed delimitation Bill, alleging that using 2011 Census data instead of updated figures would deny adequate representation to SCs, STs, OBCs and minorities",
-     "published": "2026-11-29T08:36:28+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/28u1zf/article71757085.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-29%20at%2011.50.39.jpeg",
-     "licence": "linkout",
-     "id": "9493860bee85",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "Delimitation Bill: INDIA bloc leaders head to Chennai and Mumbai in last minute effort to convince DMK, NCP",
-     "url": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece",
-     "summary": "Congress Parliamentary Party chief Sonia Gandhi will be part of the group travelling to Chennai and Mumbai, along with Trinamool Congress chief Mamata Banerjee and Samajwadi Party chief Akhilesh Yadav",
-     "published": "2026-11-29T08:34:53+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/2kh6ql/article71757137.ece/alternates/LANDSCAPE_1200/PTI08_27_2025_000145B.jpg",
-     "licence": "linkout",
-     "id": "86398462d4e2",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "Delimitation Bill: Stalin firm on party’s stand as Congress leaders approach DMK",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/delimitation-bill-stalin-rejects-rahuls-overture-as-india-bloc-delegation-heads-to-chennai/article71757127.ece",
-     "summary": "It was stated that top leaders of INDIA bloc will be making a last minute effort to persuade DMK to vote agaisnt the Delimitation Bill",
-     "published": "2026-11-29T08:29:24+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/jwh0ta/article71757138.ece/alternates/LANDSCAPE_1200/2085_4_11_2026_21_17_6_5_DSC_0764.JPG",
-     "licence": "linkout",
-     "id": "e6e5bbdd2194",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "UGC NET 2026: Paper 1, Paper 2 Strategy From Previous Years' Qualifiers, Last-Minute Tips",
-     "url": "https://www.ndtv.com/education/ugc-net-2026-paper-1-paper-2-strategy-from-previous-years-qualifiers-last-minute-tips-12391924#publisher=newsstand",
-     "summary": "UGC NET 2026: As the NET exam is around the corner, Gulhare has shared some of the non-negotiables for the exam.",
-     "published": "2026-11-29T08:10:39+00:00",
+     "title": "Watch: 2 Elephants Fight Along India-Bhutan Border, Stun Villagers",
+     "url": "https://www.ndtv.com/india-news/watch-2-elephants-fight-along-india-bhutan-border-stun-villagers-12393647#publisher=newsstand",
+     "summary": "The incident occurred in the Chamurchi area of Banarhat block in the Dooars region, close to the India-Bhutan border. The sight of two giant tuskers engaging in a fierce battle at daybreak attracted the attention of residents in the surrounding tea garden areas.",
+     "published": "2026-11-29T17:39:42+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/rkvewbjs4_ugc-net-2026_625x300_29_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/pp0f4tvze_elephant_625x300_29_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "ada2e0104dfc",
+     "id": "950079f2823e",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "1, Paper 2 Strategy From Previous",
-      "2 Strategy From Previous Years' Qualifiers"
+      "2 Elephants Fight Along India-Bhutan Border"
      ]
     },
     {
-     "title": "Bangladesh Cadet Named Best Foreign Trainee At Indian Naval Academy",
-     "url": "https://www.ndtv.com/india-news/bangladesh-cadet-named-best-foreign-trainee-at-indian-naval-academy-12391878#publisher=newsstand",
-     "summary": "The Parade was reviewed by the President of India, Droupadi Murmu, as the Chief Guest. The presence of the Supreme Commander of the Indian Armed Forces added a special significance to this ceremonial occasion.",
-     "published": "2026-11-29T07:52:47+00:00",
+     "title": "PM Modi Meets Top BJP Ministers Ahead Of Parliament Session On Delimitation",
+     "url": "https://www.ndtv.com/india-news/pm-modi-meets-top-bjp-ministers-ahead-of-parliament-session-on-delimitation-12393424#publisher=newsstand",
+     "summary": "The meeting assumes significance as the government appears confident of having the requisite numbers for the passage of bills to enable the roll out one-third reservation for women through delimitation.",
+     "published": "2026-11-29T16:10:29+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/unfm0d8pz_parade_625x300_29_November_26.jpeg",
+     "image": "https://c.ndtvimg.com/2026-11/g9vplqwcf_pm-modi_625x300_29_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "31916ad4b7ef",
+     "id": "5b5e0c90c568",
      "category": "politics",
      "category_label": "Political controversy"
     }
@@ -720,99 +648,94 @@
    "upsc": false,
    "items": [
     {
-     "title": "Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli",
-     "url": "https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss",
-     "summary": "McLaren's 2025 world champion, Lando Norris, is third fastest before Sunday's race at the Lusail International Circuit.",
-     "published": "2026-11-29T08:24:37+00:00",
+     "title": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup",
+     "url": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss",
+     "summary": "Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.",
+     "published": "2026-11-29T17:49:25+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0bbcc731-1795931335.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/PXL_20261129_154617166.NIGHT-1795967293.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "ee32b316eefa",
+     "id": "0aa2ce551dc2",
+     "also": [
+      {
+       "source": "NDTV Sports",
+       "title": "Pakistan vs Sri Lanka LIVE Score, Asia Cup Rising Stars 2026 Final Updates: SL Go 6 Down In 233-Run Chase, Pak Fight Back",
+       "url": "https://sports.ndtv.com/cricket/sri-lanka-a-vs-pakistan-a-asia-cup-rising-stars-2026-final-live-score-updates-12392052#publisher=newsstand",
+       "summary": "Pakistan A vs Sri Lanka A, Asia Cup Rising Stars 2026 Final, Live Updates: Pakistan have set a target of 217 for Sri Lanka in the Asia Cup Rising Stars final in Doha."
+      }
+     ],
+     "category": "sports",
+     "category_label": "Sports"
+    },
+    {
+     "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+     "url": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
+     "summary": "Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.",
+     "published": "2026-11-29T17:35:01+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T162411Z_1681176072_RC2QXOAOV4ZO_RTRMADP_3_MIGRATION-GREECE-1795970242.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "1d57d035ac9b",
+     "category": "human",
+     "category_label": "Human interest",
+     "figures": [
+      "1,000 refugees and migrants off Greece’s"
+     ]
+    },
+    {
+     "title": "Myanmar air raids kill at least 70 civilians, including children",
+     "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+     "summary": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
+     "published": "2026-11-29T17:32:53+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0c4d2df1b2-1795968302.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "cc903cae5edf",
+     "category": "mystery",
+     "category_label": "Mystery & investigation",
+     "figures": [
+      "70 civilians , including children"
+     ]
+    },
+    {
+     "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
+     "summary": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
+     "published": "2026-11-29T17:20:51+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795972789.jpg?resize=1920%2C1080&quality=80",
+     "licence": "linkout",
+     "id": "a655c3bd5e68",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Spain votes in snap election dominated by housing and immigration issues",
-     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
-     "summary": "Polls open in high-stakes general election that could bring the far right into the national government.",
-     "published": "2026-11-29T08:01:46+00:00",
+     "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
+     "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
+     "published": "2026-11-29T17:10:25+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T081016Z_2141965864_RC2KXOABTGT8_RTRMADP_3_SPAIN-ELECTION-1795939941.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795972188.jpg?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "879b99c6b6a3",
+     "id": "0742996d31d0",
      "category": "politics",
      "category_label": "Political controversy"
     },
     {
-     "title": "Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final",
-     "url": "https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss",
-     "summary": "Follow our live build-up, team news, score, photos and text commentary stream from the final in Doha.",
-     "published": "2026-11-29T07:58:03+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26291390936595-1795938079.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "9a15ce3189ab",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
-     "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
-     "summary": "Mohamed Yusuf, 51, had been in a coma since the November 14 attack.",
-     "published": "2026-11-29T07:13:32+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26322007271577-1795932396.jpg?resize=1920%2C1306",
-     "licence": "linkout",
-     "id": "15b2b8366b7c",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "14 attack"
-     ]
-    },
-    {
-     "title": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
-     "url": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
-     "summary": "Real Madrid drop to third on 33 points, one behind Atletico Madrid and three adrift of La Liga leaders Barcelona.",
-     "published": "2026-11-29T07:13:27+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0bc7983e8d8-1795934104.jpg?resize=1920%2C1339",
-     "licence": "linkout",
-     "id": "53a053ca4c2f",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "33 points , one behind Atletico"
-     ]
-    },
-    {
-     "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-     "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-     "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-     "published": "2026-11-29T07:19:21+00:00",
+     "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+     "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+     "published": "2026-11-29T14:47:03+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
      "licence": "linkout",
-     "id": "975f27525cfa",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "Spaniards vote in general election with PM Sanchez in tight race",
-     "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-     "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-     "published": "2026-11-29T08:04:28+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
-     "licence": "linkout",
-     "id": "7ec6bd702430",
+     "id": "ed7d5a599c7f",
      "category": "politics",
      "category_label": "Political controversy"
     },
@@ -862,19 +785,6 @@
      "id": "f873d13ab8c1",
      "category": "politics",
      "category_label": "Political controversy"
-    },
-    {
-     "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-     "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-     "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-     "published": "2026-11-28T16:53:20+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
-     "licence": "linkout",
-     "id": "2156ceea8d77",
-     "category": "crime",
-     "category_label": "Crime"
     }
    ]
   },
@@ -885,72 +795,95 @@
    "upsc": false,
    "items": [
     {
-     "title": "Former Vice-President Dhankhar to move to Tilak Marg apartment from Dec. 1 pending official accommodation",
-     "url": "https://www.thehindu.com/news/national/former-vice-president-dhankhar-to-move-to-tilak-marg-apartment-from-dec-1-pending-official-accommodation/article71757237.ece",
-     "summary": "The move comes more than a year after Mr. Dhankhar resigned as Vice President on July 21, 2025, citing health reasons and the need to follow medical advice",
-     "published": "2026-11-29T08:37:44+00:00",
+     "title": "Telangana should strive to become country’s first drug-free State, says Governor Shiv Pratap Shukla",
+     "url": "https://www.thehindu.com/news/national/telangana/telangana-should-strive-to-become-countrys-first-drug-free-state-says-governor-shiv-pratap-shukla/article71757954.ece",
+     "summary": "",
+     "published": "2026-11-29T17:44:31+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/limgla/article71757248.ece/alternates/LANDSCAPE_1200/20250211073L.jpg",
+     "image": "https://www.thehindu.com/theme/images/og-image.png",
      "licence": "linkout",
-     "id": "cf98b97ae74a",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "figures": [
-      "1 pending official accommodation"
-     ]
-    },
-    {
-     "title": "Delimitation Bill Live: Stalin rejects Rahul’s overture as INDIA bloc delegation heads to Chennai; Shiv Sena UBT MPs to discuss Bill in Delhi",
-     "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-     "summary": "DMK’s Kanimozhi to meet Kharge to convey that the party is committed to support the delimitation Bill, ruling out the need for an INDIA bloc delegation to meet Stalin",
-     "published": "2026-11-29T08:37:38+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/k6so60/article71756747.ece/alternates/LANDSCAPE_1200/2026-11-28T134551Z_1659978996_RC20XOA0I3D0_RTRMADP_3_INDIA-POLITICS.JPG",
-     "licence": "linkout",
-     "id": "b059cd713d1b",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "The Hindu Huddle LIVE: Uttam Kumar Reddy alleges delimitation Bill threatens social justice, questions use of 2011 Census",
-     "url": "https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece",
-     "summary": "Congress leader N. Uttam Kumar Reddy has raised concerns over the proposed delimitation Bill, alleging that using 2011 Census data instead of updated figures would deny adequate representation to SCs, STs, OBCs and minorities",
-     "published": "2026-11-29T08:36:28+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/28u1zf/article71757085.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-29%20at%2011.50.39.jpeg",
-     "licence": "linkout",
-     "id": "9493860bee85",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "The changing scents of a warming world",
-     "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece",
-     "summary": "Be it in a forest or among the flowers in a garden, the air is enriched in volatile organic compounds, whose profiles climate change is beginning to alter",
-     "published": "2026-11-29T08:11:16+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/sci-tech/science/25h7ch/article71741951.ece/alternates/LANDSCAPE_1200/1xInsect__flower_-_1.jpg",
-     "licence": "linkout",
-     "id": "751ed0838f9b",
+     "id": "4caf5e2e636c",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Every Indian part of one ‘kutumb’, our youth wants India to lead world: Bhagwat",
-     "url": "https://www.thehindu.com/news/national/rashtriya-swayamsevak-sangh-congregation-in-rohini-on-november-29-2026-mohan-bhagwat/article71757190.ece",
-     "summary": "Speaking at an event 'Rashtra Vandanam' in New Delhi, the RSS chief also said the country's youth want India to become the top-most country in the world, and they believe in the philosophy of nation-first",
-     "published": "2026-11-29T08:01:21+00:00",
+     "title": "Is crushing inflation Modi government’s way of honouring women?: Congress",
+     "url": "https://www.thehindu.com/news/national/is-crushing-inflation-modi-governments-way-of-honouring-women-congress/article71758043.ece",
+     "summary": "Citing price data, Jairam Ramesh claimed that onion prices had risen by 98.36% over the past year, sugar had become 30% costlier, arhar dal 17.55%, sunflower oil 15.7% and rice 12.05%",
+     "published": "2026-11-29T17:35:18+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/iq3qy3/article71757198.ece/alternates/LANDSCAPE_1200/RSS.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/6k86wa/article71758537.ece/alternates/LANDSCAPE_1200/TH20-Phukan-ConG7NGQUFP8.3.jpg.jpg",
      "licence": "linkout",
-     "id": "f302ac55f085",
+     "id": "6e2ff1d32d63",
+     "category": "money",
+     "category_label": "Money & scams"
+    },
+    {
+     "title": "Apprehensive about BJP's intentions, people opposing delimitation, says Prashant Kishor",
+     "url": "https://www.thehindu.com/news/national/apprehensive-about-bjps-intentions-people-opposing-delimitation-says-prashant-kishor/article71758499.ece",
+     "summary": "Prashant Kishor claimed that a large section of society did not trust the BJP-led Government and even constitutional institutions like the Election Commission of India",
+     "published": "2026-11-29T17:30:45+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/9cc02n/article71758523.ece/alternates/LANDSCAPE_1200/TH09-Varghese-PGKJGPBRNU.3.jpg.jpg",
+     "licence": "linkout",
+     "id": "e04567eccb0a",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "Amid rising use of cosmetics, protein powder, govt. plans student awareness drive",
+     "url": "https://www.thehindu.com/news/national/kerala/amid-rising-use-of-cosmetics-protein-powders-govt-plans-student-awareness-drive/article71757952.ece",
+     "summary": "The programmes will explain the chemicals used in cosmetic products and the health problems associated with their excessive or improper use, including skin disorders and allergies",
+     "published": "2026-11-29T17:20:29+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/news/national/kerala/b9skbb/article71757959.ece/alternates/LANDSCAPE_1200/Shamsu%202.jpeg",
+     "licence": "linkout",
+     "id": "f5cff4ce8d32",
      "category": "general",
      "category_label": "General"
+    },
+    {
+     "title": "Eluru Collector reviews security at strong room",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/eluru-collector-reviews-security-at-strong-room/article71758102.ece",
+     "summary": "",
+     "published": "2026-11-29T17:19:04+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://www.thehindu.com/theme/images/og-image.png",
+     "licence": "linkout",
+     "id": "1095dcb9b0b9",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "The Hindu Huddle explores Telangana’s growth ambitions, AI readiness and global aspirations",
+     "url": "https://www.thehindu.com/news/national/telangana/the-hindu-huddle-explores-telanganas-growth-ambitions-ai-readiness-and-global-aspirations/article71758371.ece",
+     "summary": "The discussions brought together Ministers, senior bureaucrats, industry representatives, urban experts and successful filmmakers to examine the opportunities and challenges as Telangana prepares for its next phase of growth",
+     "published": "2026-11-29T17:18:48+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/zg7owa/article71758495.ece/alternates/LANDSCAPE_1200/NGP_8429.jpg",
+     "licence": "linkout",
+     "id": "20dd2569a029",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "Today News Headlines for School Assembly, November 30, 2026: Opposition meets DMK’s Stalin, will move to see Pawar next",
+     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPTVVBOGNackJLQVpLeEwwcGtwaHhmdEg1SVZQRWcwUmNsRHR2WnNvRktZV0t3QUZHbWZDaTlzaWo0T0hhNV9QWWdCekdFMlZIOTFoek9DOTk3dTR2azN6dWJxNDZmY081R3Y1YnhBMUl0ak9zbnRuUE90RTdPaGUyRE1mODNaVEQ4VVNjanJlOXkzcDhSY2pkZzJqaFFTS3B2c1AzODhlaVNYOWJBa0xnZERUSjBvS2hINWU3WVYwRktYYWNDS1hSQXVBd1psN1FtT3hhaFV0T2ZnbzBPenBqT2VmNk15UGh4bW53aUJKOWxWSHNlUzFxUnNlQ1FMSGpyVW4wMVVHZjkyaUVJRlhBTkJZa25uYlFzRGNOUE9GNjRBbFN6dmNzRDdyQVNFa0E2RVRScWp30gG8AkFVX3lxTE9iWGU2dFd1WDFNQmpRb29ZVUNBVzBSRmlEczBHWjBkdWQ3cmVFZFVqME5fZ1RlYVVnVG43bUlkSGxzLVdFTnlxU2RFYkt1SE1EMWhhd3RQRWUxNU5OeUF0WE9CWmpBVVdOQ2k1Vkl1UmNWTEpRVVZKclFKd3pFSUVmdURjLURnZEpaV0J0UUJVdUh2QmNiNFR2b3RHcEdlZlhvY2FzQ0RZRXduTzl6RmZqd3FhWGs5cjZJTTBuUkZmbUlWYjdpRUlTeDcxSFI1SU5PVkRLUTRfVzdhUnczZTc5My1OdDNsZG41Y1dHX2Z1TWs0dVJsclBvU0VhbnFhenlpZnF5MVdUaHNLSFBVYlpfbDRHM01sZk1LOXM0b01lTzZfSGJfdVNNMURaVkFlaHVBS3d4VlJEeWtTeXc?oc=5",
+     "summary": "Today News Headlines for School Assembly, November 30, 2026: Opposition meets DMK’s Stalin, will move to see Pawar next The Indian Express",
+     "published": "2026-11-29T13:17:06+00:00",
+     "source": "The Indian Express",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "89ed7df43135",
+     "category": "politics",
+     "category_label": "Political controversy"
     }
    ]
   },
@@ -1429,6 +1362,19 @@
      "category_label": "War & conflict"
     },
     {
+     "title": "Why solo dining is a rising self-care trend",
+     "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+     "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+     "published": "2026-11-29T14:37:52+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f61/live/b46e53f0-ea3d-11f1-99a1-253766e7ad8b.png",
+     "licence": "linkout",
+     "id": "224ca0e3af2b",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
      "title": "Independent shops pin hopes on Christmas events",
      "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
      "summary": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
@@ -1455,81 +1401,54 @@
      "category_label": "General"
     },
     {
-     "title": "What do people think of Translink's off-peak discount ending?",
-     "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
-     "summary": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says.",
-     "published": "2026-11-29T06:50:21+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b4e/live/1cd3fdb0-ea7e-11f1-99b6-a35a62fa4264.jpg",
-     "licence": "linkout",
-     "id": "fa13264356db",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Being scammed is 'such a challenge to overcome'",
-     "url": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
-     "summary": "Ollie Griggs says he was scammed two years ago when someone phoned him pretending to be from a bank.",
-     "published": "2026-11-28T15:05:00+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/186f/live/a1072c40-e8e6-11f1-8808-1d4222955d7e.jpg",
-     "licence": "linkout",
-     "id": "617dcea84d86",
-     "category": "money",
-     "category_label": "Money & scams"
-    },
-    {
-     "title": "December 2026: 6 money changes to track, from credit card charges and digital KYC to RBI policy and pensions",
-     "url": "https://www.livemint.com/money/personal-finance/december-2026-6-money-changes-to-track-from-credit-card-charges-and-digital-kyc-to-rbi-policy-and-pensions-11795940785993.html",
-     "summary": "December 2026 brings six important financial updates covering SBI credit card charges, SEBI commodity margins, overseas investor KYC, Aadhaar fee waivers, pension deadlines and the RBI monetary policy decision.",
-     "published": "2026-11-29T09:00:15+00:00",
+     "title": "How Bengaluru senior citizen won case against Royaloak over faulty recliner; consumer court orders ₹95,000 payout",
+     "url": "https://www.livemint.com/money/how-bengaluru-senior-citizen-won-case-against-royaloak-over-faulty-recliner-consumer-court-orders-95-000-payout-11795974345559.html",
+     "summary": "Vijayanand Krishnan, a senior citizen living in Kodichikkanahalli, purchased a twin-seater Luke Fabric Recliner from Royaloak Incorporation Pvt Ltd on April 20, 2025, for ₹55,000.",
+     "published": "2026-11-29T17:57:15+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/af1095f4-6aa3-42d4-a373-fa3434839260_1795940994094_j0zh_1795941004318_UOtI_610cad93-5c68-4a69-ad47-f60ca7a42e53_0BQQ.png",
+     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/Untitled_design_-_2026-11-29T232402.984_1795974852434_GRKF_1795974860445_7rSY_67280870-1e84-4069-8bb6-2e0c61895941_wNhF.png",
      "licence": "linkout",
-     "id": "bdd77d7e6b95",
+     "id": "9b75960a4ca6",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "6 money changes to track"
+      "₹95,000  payout",
+      "₹55,000."
      ]
     },
     {
-     "title": "Axis Bank told to pay ₹15,000 compensation after mistakenly linking another person's credit card to customer's account",
-     "url": "https://www.livemint.com/money/personal-finance/axis-bank-told-to-pay-15-000-compensation-after-mistakenly-linking-another-persons-credit-card-to-customers-account-11795936937317.html",
-     "summary": "Axis Bank has been directed to pay ₹15,000 to a Ghaziabad customer for freezing his savings account after mistakenly linking another person's credit card. The consumer commission termed the bank's action negligence and deficiency in service.",
-     "published": "2026-11-29T07:35:20+00:00",
+     "title": "Gold and silver's spectacular rally turned into a nightmare — 7 lessons for investors from an expert",
+     "url": "https://www.livemint.com/money/personal-finance/gold-and-silvers-spectacular-rally-turned-into-a-nightmare-7-lessons-for-investors-from-an-expert-11795970945265.html",
+     "summary": "Rushabh Desai outlined several lessons investors should learn from the precious metals rout, ranging from managing volatility and avoiding excessive exposure to understanding macroeconomic triggers and having a defined investment strategy.",
+     "published": "2026-11-29T17:27:22+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/pexels-photo-5668473_1728923510659_1795937189656_XCv6_543767db-7f77-40e4-9ad3-2d29bffed485_fxyV.jpeg",
+     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/gold_silver_prices_1795973106718_VsHQ_1795973114009_w26R_238c210d-6513-4895-a3af-3e4d737787dc_kE06.jpg",
      "licence": "linkout",
-     "id": "6518a5a39672",
-     "category": "money",
-     "category_label": "Money & scams",
+     "id": "9dfd41fe4d23",
+     "category": "general",
+     "category_label": "General",
      "figures": [
-      "₹15,000  compensation after mistakenly linking",
-      "₹15,000  to a Ghaziabad customer"
+      "7 lessons for investors"
      ]
     },
     {
-     "title": "8th Pay Commission: ₹2.4-3 lakh crore expenditure — Here's how much 8th CPC could cost the Indian government",
-     "url": "https://www.livemint.com/money/8th-pay-commission-rs-2-4-trillion-3-lakh-crore-additional-expenditure-how-much-8th-cpc-could-cost-the-indian-government-11795925019719.html",
-     "summary": "8th Pay Commission: Implementation of the 8th CPC could add between ₹2.4 lakh crore to 3 lakh crore to the Indian government's additional expenditure burden in FY28, according to research reports.",
-     "published": "2026-11-29T06:29:30+00:00",
+     "title": "Gold prices in Chandigarh today: 24K gold at ₹12,801 per gram, 22K at ₹11,734; check 18k price",
+     "url": "https://www.livemint.com/money/gold-prices-in-chandigarh-today-24k-gold-at-12-801-per-gram-22k-at-11-734-check-18k-price-11795961178820.html",
+     "summary": "Gold prices in Chandigarh remain unchanged on November 29 compared with the previous day, as the bullion market was closed for its weekly holiday.",
+     "published": "2026-11-29T14:34:46+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/189a4093-234a-412f-8d89-dcb5fbbd4756_1795827682986_1795933349835_13T5_1795933349955_qPea_850a78eb-f874-4465-b010-535b5e16135f_cscQ.png",
+     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/pexels-photo-8442326_1795961656664_m9x4_1795961668175_MFts_13b7ae8c-8711-4bf4-bb8a-34fc95a59906_PpLt.jpeg",
      "licence": "linkout",
-     "id": "d67bd01ea5ee",
+     "id": "228f1cbab165",
      "category": "money",
      "category_label": "Money & scams",
      "figures": [
-      "₹2.4 -3 lakh crore expenditure",
-      "3 lakh crore expenditure — Here's",
-      "₹2.4 lakh crore to 3 lakh",
-      "3 lakh crore to the Indian"
+      "₹12,801  per gram, 22K",
+      "₹11,734 ; check 18k price",
+      "29 compared with the previous day"
      ]
     }
    ]
@@ -1541,28 +1460,15 @@
    "upsc": false,
    "items": [
     {
-     "title": "Pensions and benefits services still down after 'cyber incident'",
-     "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-     "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-     "published": "2026-11-28T16:01:09+00:00",
-     "source": "BBC News",
+     "title": "503B FDA Inspection Surge Driven by Artificial Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUTRsYUM3dmVIOW5TWjA0em53dzNLcUlFSHNkek4yWTlZQXRHWTlZbUpCWDR4Q1ZvQ2FMLU4zTUlwQVFtdDFncHFhc3c2TEh6eWd4aEh2c2R1cWh2dXJZZE4tZElHcTBNS0d0TmY0ODg5aTVyYzdqTEtqRGcyenlkUnVkdW5NeUc2eHN0dEdQRno0bXhjUFBadlNQbnVVQjlMUktsOHRPQVRrODlubmtZNEVteEJUdlNwcld5X1NxRk8?oc=5",
+     "summary": "503B FDA Inspection Surge Driven by Artificial Intelligence Pharmacy Practice News",
+     "published": "2026-11-29T16:57:21+00:00",
+     "source": "Pharmacy Practice News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8250/live/ce59c850-eb44-11f1-867f-2ba50c8646d5.jpg",
+     "image": null,
      "licence": "linkout",
-     "id": "12e93693f2c3",
-     "category": "tech",
-     "category_label": "AI & technology"
-    },
-    {
-     "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-     "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-     "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-     "published": "2026-11-28T11:35:34+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
-     "licence": "linkout",
-     "id": "83723fd30aef",
+     "id": "740c9994ef58",
      "category": "tech",
      "category_label": "AI & technology"
     },
@@ -1580,6 +1486,19 @@
      "category_label": "General"
     },
     {
+     "title": "Google halts construction of artificial intelligence data center in Belgium - Dukagjini",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYldfR1JKWXowdjBCSnpSN0pMS0FaaU90QURNbkt4Q1VuOVdYYzYyNzMxRThTb21kSHA1bm9ZR0YtTUdQU1BfSWxVYUVCS0NsVU9QcFZCWVdlNm5aeGpsVFlYRkxnWUtFMXMtc1VLWU5vT0Y5dl9RakJNWHR3czU2bkJaOXg2bXBDNGZ4R183SDBLNllaTnk1QnVrRUd0TTNjVTB3cXlBZjZ2Rjg?oc=5",
+     "summary": "Google halts construction of artificial intelligence data center in Belgium Dukagjini - Lajmet e fundit",
+     "published": "2026-11-29T11:10:16+00:00",
+     "source": "Lajmet e fundit",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "4a1a8484fbe3",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
      "title": "Stop the apocalypse! But how?",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmNReUU5cjVqUVVTdm9FLWh4VFZmd0xQUXRvTzg2X08tcWRoRlJSMEx5dHVDVmZSSnk5TUVnZW9PQ3JjVkNiYXZIYks4Q0t2RTdGMlFBT0d2VGdIaWNuM0ZCTlY4WVhWWV9yTUlJSlg3Vm1lM2JDTTZ5TmRDb2RFV3B4QXNGcG1lcVBzS2dqT09tcUJ6RXNuVzVma0JJM3hX?oc=5",
      "summary": "Stop the apocalypse! But how? Deccan Herald",
@@ -1591,19 +1510,6 @@
      "id": "533529973fa8",
      "category": "general",
      "category_label": "General"
-    },
-    {
-     "title": "Artificial intelligence and the impending crisis of global cryptography",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTFVZVBwUHpVeUNzYnFXODUxRUd5c2loVTRvSTV5TE1mZlZRMWs0WTM3b3R5clFWZDE1UWZ5VXNEMzk0M3NTTVpsTERzTWRJbGJXa3ZpbWZmU25TT1Fkdl9kXzNyQ0xwVlMtMWtaMDlYVE9aNEZMdHA0czRfcWxSRVNHY3Y0R3YtWDZSSzdMVjF1MXBySEVCTzNtZmRKVUVBOFBlZW93?oc=5",
-     "summary": "Artificial intelligence and the impending crisis of global cryptography www.lvivherald.com",
-     "published": "2026-11-28T15:45:13+00:00",
-     "source": "www.lvivherald.com",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "b4295709c662",
-     "category": "tech",
-     "category_label": "AI & technology"
     }
    ]
   },
@@ -1614,88 +1520,94 @@
    "upsc": false,
    "items": [
     {
-     "title": "'Painful To Be Away': Suryakumar Yadav's Honest Confession On Indian Cricket Team Snub",
-     "url": "https://sports.ndtv.com/cricket/painful-to-be-away-suryakumar-yadavs-honest-confession-on-indian-cricket-team-snub-12391731#publisher=newsstand",
-     "summary": "It is painful to be away from the Indian team but there is always light at the end of the tunnel, said T20 World Cup winning captain Suryakumar Yadav.",
-     "published": "2026-11-29T08:57:45+00:00",
+     "title": "D Gukesh vs Javokhir Sindarov LIVE Updates, World Chess Championship Game 5: Gukesh Battles Clock Pressure, Reduces Gap vs Sindarov",
+     "url": "https://sports.ndtv.com/chess/d-gukesh-vs-javokhir-sindarov-live-updates-world-chess-championship-game-5-live-12392792#publisher=newsstand",
+     "summary": "D Gukesh vs Javokhir Sindarov LIVE Score, World Chess Championship Game 5: It has been a neck-and-neck battle between the two grandmasters, with all four completed games ending in draws.",
+     "published": "2026-11-29T16:37:40+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/sie9he1_suryakumar-yadav_625x300_16_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/v5wgpveov_d-gukesh-javokhir-sindarov-fide_625x300_29_November_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "0a38af78c814",
+     "id": "e3593953d642",
      "category": "sports",
      "category_label": "Sports"
     },
     {
-     "title": "Sri Lanka A vs Pakistan A, Asia Cup Rising Stars 2026 Final, Live Score Updates: After Knocking India Out, SL Aim For Title vs Pakistan",
-     "url": "https://sports.ndtv.com/cricket/sri-lanka-a-vs-pakistan-a-asia-cup-rising-stars-2026-final-live-score-updates-12392052#publisher=newsstand",
-     "summary": "Sri Lanka A vs Pakistan A, Asia Cup Rising Stars 2026 Final, Live Updates: The final showdown is here as Pakistan A is set to take on Sri Lanka A in the summit clash of Asia Cup Rising Stars 2026 on Sunday at the West End Park International Cricket Stadium, Doha.",
-     "published": "2026-11-29T08:57:21+00:00",
+     "title": "Indian Racing Festival Wraps Up Thrilling BIC Weekend With Ruhaan Alva's IRL Victory And Krishay Gutte's Maiden F4 Win",
+     "url": "https://sports.ndtv.com/formula-1/indian-racing-festival-wraps-up-thrilling-bic-weekend-with-ruhaan-alvas-irl-victory-and-krishay-guttes-maiden-f4-win-12393430#publisher=newsstand",
+     "summary": "The Indian Racing Festival, powered by JK Tyre, witnessed a blockbuster weekend at the Buddh International Circuit (BIC), with Sunday's races attracting over 20,000 spectators as the festival continued to build its presence in Indian motorsport.",
+     "published": "2026-11-29T16:13:51+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/w9qsx4msl_pakistan_625x300_29_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/nb7qtyrl6_f4_625x300_29_November_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "eef96161dace",
-     "category": "sports",
-     "category_label": "Sports",
-     "figures": [
-      "rs 2026  Final, Live Score Updates",
-      "rs 2026  Final, Live Updates",
-      "rs 2026  on Sunday"
-     ]
-    },
-    {
-     "title": "'Wouldn't Get Too Carried Away': Ex-India Star's Stunning Verdict On Jasprit Bumrah's Form",
-     "url": "https://sports.ndtv.com/new-zealand-vs-india-2026-27/wouldnt-get-too-carried-away-ex-india-stars-stunning-verdict-on-jasprit-bumrahs-form-12391975#publisher=newsstand",
-     "summary": "Former Indian cricket team star Dinesh Karthik believes that star pacer Jasprit Bumrah's dip in form remains a major concern despite his good show in the ongoing second Test match against New Zealand.",
-     "published": "2026-11-29T08:48:42+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/roinkmfyx_jasprit-bumrah_625x300_29_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "a3cd08998869",
-     "category": "sports",
-     "category_label": "Sports"
-    },
-    {
-     "title": "Tyrese Maxey Reveals Why NBA Cup Could Be A 'Game-Changer' For Philadelphia 76ers Before Hawks Clash",
-     "url": "https://sports.ndtv.com/us/nba/tyrese-maxey-reveals-why-nba-cup-could-be-a-game-changer-for-philadelphia-76ers-before-hawks-clash-12391976#publisher=newsstand",
-     "summary": "Tyrese Maxey explains how the NBA Cup could help the Philadelphia 76ers gain valuable experience before their quarterfinal against Atlanta.",
-     "published": "2026-11-29T08:41:18+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/s1awwtvs3_tyrese-maxey_625x300_29_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "df926c50edf5",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Adam \"Edge\" Copeland Net Worth In 2026: WWE, AEW And Acting Career Earnings",
-     "url": "https://sports.ndtv.com/us/wwe/adam-edge-copeland-net-worth-in-2026-wwe-aew-and-acting-career-earnings-12391942#publisher=newsstand",
-     "summary": "Adam Copeland holds an estimated net worth of $8 million in 2026, built across nearly three decades in WWE, a late-career AEW signing, and acting roles including Ares in Percy Jackson and the Olympians.",
-     "published": "2026-11-29T08:41:00+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/ddtu2qofu_adam-edge-copeland-net-worth-in-2026-wwe-and-aew-earnings_625x300_29_November_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "a35d38be5494",
+     "id": "840224011efb",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "$8 million in 2026, built across"
+      "20,000 spectators as the festival continued"
      ]
     },
     {
-     "title": "\"It Will Be Like Wellington\": Dhruv Jurel Drops Big Hint On Christchurch Test",
-     "url": "https://sports.ndtv.com/new-zealand-vs-india-2026-27/it-will-be-like-wellington-dhruv-jurel-drops-big-hint-on-christchurch-test-12391684#publisher=newsstand",
-     "summary": "India batter Dhruv Jurel believes the Hagley Oval pitch has eased considerably for batting and expects little assistance for the bowlers on the fifth day of the second Test.",
-     "published": "2026-11-29T08:36:19+00:00",
+     "title": "Pakistan vs Sri Lanka LIVE Score, Asia Cup Rising Stars 2026 Final Updates: SL Go 6 Down In 233-Run Chase, Pak Fight Back",
+     "url": "https://sports.ndtv.com/cricket/sri-lanka-a-vs-pakistan-a-asia-cup-rising-stars-2026-final-live-score-updates-12392052#publisher=newsstand",
+     "summary": "Pakistan A vs Sri Lanka A, Asia Cup Rising Stars 2026 Final, Live Updates: Pakistan have set a target of 217 for Sri Lanka in the Asia Cup Rising Stars final in Doha.",
+     "published": "2026-11-29T16:12:50+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/fv9o6h1ez_dhruv-jurel_625x300_29_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/b8l8534j9_nishan-madushka-getty_625x300_29_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "09aaadccfe65",
+     "id": "eef96161dace",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "rs 2026  Final Updates: SL Go",
+      "6 Down In 233-Run Chase, Pak",
+      "rs 2026  Final, Live Updates: Pakistan"
+     ]
+    },
+    {
+     "title": "East Bengal vs Mohun Bagan Highlights, ISL 2026-27: Jamie Maclaren Scores As Mohun Bagan Beat East Bengal",
+     "url": "https://sports.ndtv.com/football/east-bengal-vs-mohun-bagan-live-score-isl-2026-27-live-updates-scorecard-eb-vs-mb-ebfc-vs-mbsg-football-match-result-12392706#publisher=newsstand",
+     "summary": "East Bengal vs Mohun Bagan Highlights, ISL: Mohun Bagan beat East Bengal 1-0 in their ISL 2026-27 clash at the iconic Salt Lake Stadium on Sunday.",
+     "published": "2026-11-29T16:10:18+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/dxmuzrd9k_cs_625x300_29_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "2224a65fcc6e",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "27 clash at the iconic Salt"
+     ]
+    },
+    {
+     "title": "R Ashwin Points To Concerning Rishabh Pant Stat After Costly Dismissal: \"How Would You Feel?\"",
+     "url": "https://sports.ndtv.com/new-zealand-vs-india-2026-27/r-ashwin-points-to-concerning-rishabh-pant-stat-after-costly-dismissal-how-would-you-feel-12390841#publisher=newsstand",
+     "summary": "Rishabh Pant was looking solid on 23 when he suddenly decided to charge down Jacob Duffy, but ended up getting a top edge that led to his dismissal, reducing India to 96/4 in response to New Zealand's 356.",
+     "published": "2026-11-29T15:21:08+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/ayzutd3r6_ashwin-pant_625x300_29_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "9c59ba09f975",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "23 when he suddenly decided"
+     ]
+    },
+    {
+     "title": "Marc Marquez Finishes 2nd In Final MotoGP Race In Valencia",
+     "url": "https://sports.ndtv.com/othersports/marc-marquez-finishes-2nd-in-final-motogp-race-in-valencia-12393022#publisher=newsstand",
+     "summary": "MotoGP champion Marc Marquez brought the curtain down on his glittering career with a second-place finish at the season finale Valencia Grand Prix on Sunday, won by Raul Fernandez.",
+     "published": "2026-11-29T14:19:47+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/8tcxlsovz_marc-marquez_625x300_29_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "9bb16d2f7b41",
      "category": "general",
      "category_label": "General"
     }
@@ -1711,10 +1623,10 @@
      "title": "The Beach Boys co-founder Mike Love dies aged 85",
      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-     "published": "2026-11-29T08:19:37+00:00",
+     "published": "2026-11-29T10:50:34+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acde/live/52d23ab0-ebc5-11f1-8b7e-09979670a972.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg",
      "licence": "linkout",
      "id": "4ec9418b8c20",
      "category": "general",
@@ -1724,7 +1636,7 @@
      "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
      "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
      "summary": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
-     "published": "2026-11-29T02:37:22+00:00",
+     "published": "2026-11-29T11:00:22+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee7a/live/0b4bb910-eba1-11f1-b583-3144d5b440d1.jpg",
@@ -1754,6 +1666,32 @@
    "title": "Health & Science",
    "upsc": false,
    "items": [
+    {
+     "title": "Why solo dining is a rising self-care trend",
+     "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+     "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+     "published": "2026-11-29T14:37:52+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f61/live/b46e53f0-ea3d-11f1-99a1-253766e7ad8b.png",
+     "licence": "linkout",
+     "id": "224ca0e3af2b",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Wales' largest health board won't be broken up, minister says",
+     "url": "https://www.bbc.co.uk/news/articles/cm752q26pdw2o?at_medium=RSS&at_campaign=rss",
+     "summary": "Mabon ap Gwynfor says Betsi Cadwaladr health board needs \"stability\" following another damning report.",
+     "published": "2026-11-29T17:25:43+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29bf/live/eb854e80-7494-11f1-836e-590d2e88ca8d.jpg",
+     "licence": "linkout",
+     "id": "ac84c579b1d5",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
     {
      "title": "Investigation under way into E.coli outbreak linked to nursery",
      "url": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss",
@@ -1790,32 +1728,6 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f9c/live/e8884040-ea76-11f1-99b6-a35a62fa4264.jpg",
      "licence": "linkout",
      "id": "67b30e97cb90",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "New project to provide free mental health courses",
-     "url": "https://www.bbc.co.uk/news/articles/c8vg2ndz0d1zo?at_medium=RSS&at_campaign=rss",
-     "summary": "There will be free courses on mental health, wellbeing, recovery, personal growth and creativity.",
-     "published": "2026-11-28T09:45:27+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/473f/live/878692a0-e9d7-11f1-a652-278841d9ecc5.jpg",
-     "licence": "linkout",
-     "id": "34333fd06aef",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "New Swedish clinic offers autism and ADHD reassessments",
-     "url": "https://www.bbc.co.uk/news/videos/c54gnv8gvg47o?at_medium=RSS&at_campaign=rss",
-     "summary": "The BBC speaks to Vilda, who says she ''didn't recognise herself'' as autistic and is happy the diagnosis has been removed.",
-     "published": "2026-11-28T16:12:29+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3284/live/be4ba240-eb43-11f1-a094-5fdc692f3e33.jpg",
-     "licence": "linkout",
-     "id": "7d8d6249b4ce",
      "category": "general",
      "category_label": "General"
     }
