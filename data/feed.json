@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T23:46:17.010674+00:00",
+ "generated_at": "2026-11-30T04:46:39.590117+00:00",
  "podcasts_fetched_at": "2026-11-29T01:28:41.037853+00:00",
  "markets": [
   {
@@ -39,7 +39,8 @@
    "value": 104181.0,
    "change": 2047.0,
    "changePct": 2.0,
-   "decimals": 0
+   "decimals": 0,
+   "stale": true
   },
   {
    "key": "silver",
@@ -83,16 +84,16 @@
   }
  ],
  "topics": [
-  "North Korean",
-  "Switzerland",
+  "Indonesians",
+  "Himalayan Bears",
   "Jazeera English",
   "News",
   "Oregon",
   "Congress",
-  "India Modi",
-  "Bengal Biennale",
-  "Spain People",
-  "Formula"
+  "Major OPEC",
+  "Special Parliamentary",
+  "Iran Strait",
+  "Jong China"
  ],
  "sections": [
   {
@@ -102,34 +103,51 @@
    "upsc": false,
    "items": [
     {
-     "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-     "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-     "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-     "published": "2026-11-29T23:19:35+00:00",
-     "source": "BBC News",
+     "title": "Indonesians demand justice after teen dies in alleged bullying attack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
+     "summary": "Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls.",
+     "published": "2026-11-30T03:56:57+00:00",
+     "source": "Al Jazeera",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-03.48.03-1796010908.png?resize=1200%2C675",
      "licence": "linkout",
-     "id": "024667471f20",
+     "id": "aaaa11738072",
      "category": "crime",
      "category_label": "Crime",
-     "from_section": "Global Hotline"
+     "from_section": "Global News"
     },
     {
-     "title": "Switzerland votes to ease strict arms export rules",
-     "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-     "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-     "published": "2026-11-29T14:09:46+00:00",
+     "title": "4 Himalayan Bears Kill Zookeeper In Mizoram, Escape. Shot Dead",
+     "url": "https://www.ndtv.com/india-news/4-himalayan-bears-kill-zookeeper-in-mizoram-escape-shot-dead-12394641#publisher=newsstand",
+     "summary": "According to Mizoram police sources, the bears attacked and killed a zookeeper following their escape from the enclosure.",
+     "published": "2026-11-30T03:42:43+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/jexzyae6r_aizawl-zoological-park-bear-attack_625x300_30_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "ea7fa9df5235",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "National News",
+     "figures": [
+      "4 Himalayan Bears Kill Zookeeper"
+     ]
+    },
+    {
+     "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
+     "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
+     "summary": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
+     "published": "2026-11-30T03:06:39+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b0f/live/114caca0-ec5c-11f1-88ac-e9681e9cbba0.jpg",
      "licence": "linkout",
-     "id": "6dead00c43de",
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "from_section": "Global News",
+     "id": "6384dc8c475b",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "Global Hotline",
      "figures": [
-      "36 Western countries even if they"
+      "168 people"
      ]
     },
     {
@@ -147,157 +165,199 @@
      "from_section": "Business"
     },
     {
-     "title": "Delimitation Bill Highlights: INDIA Bloc Fails To Convince DMK, Sharad Pawar On Delimitation",
-     "url": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
-     "summary": "Delimitation Bill Highlights: Rahul Gandhi, the leader of Opposition in the Lok Sabha and Sonia Gandhi are also likely to join Congress president Kharge in Chennai and Mumbai for a meeting with DMK chief MK Stalin and NCP-SCP chief Sharad Pawar.",
-     "published": "2026-11-29T19:00:42+00:00",
-     "source": "NDTV",
+     "title": "Special Parliamentary session on Delimitation LIVE: Parliament now has another opportunity to take this mission forward, says PM Modi on women's reservation",
+     "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
+     "summary": "Constitutional Amendment Bill likely to be tabled today, Government sources stated that the NDA is confident of securing 371 votes in favour of the Bill",
+     "published": "2026-11-30T04:32:19+00:00",
+     "source": "The Hindu",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/nq2i0783x_dmk-rahul-gandhi_625x300_30_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "image": "https://th-i.thgim.com/public/incoming/jb0m9j/article71759550.ece/alternates/LANDSCAPE_1200/20261129334L.jpg",
      "licence": "linkout",
-     "id": "84c4576dcb3c",
+     "id": "db507fd1fa1a",
      "also": [
       {
-       "source": "The Hindu",
-       "title": "INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills",
-       "url": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
-       "summary": "Sharad Pawar makes no commitment; Rahul Gandhi, in a cryptic comment after the meeting, says “It’s all good”"
+       "source": "NDTV",
+       "title": "Delimitation Bill LIVE Updates: 'Empowered Nari Shakti': PM Modi Pushes For Women's Reservation",
+       "url": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-today-parliament-special-session-discussion-pm-modi-rahul-gandhi-bjp-congress-reactions-delimitation-latest-news-12394349#publisher=newsstand",
+       "summary": "Delimitation Bill LIVE Updates: The Constitution Amendment Bill and the related delimitation legislation were approved by the Union Cabinet on Friday, clearing the way for their introduction during the special session."
       }
      ],
+     "category": "politics",
+     "category_label": "Political controversy",
+     "from_section": "National News",
+     "figures": [
+      "371 votes in favour"
+     ]
+    },
+    {
+     "title": "Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail",
+     "url": "https://www.thehindu.com/news/national/delimitation-will-be-death-of-democracy-in-india-says-rahul-gandhi-as-talks-with-mk-stalin-fail/article71757869.ece",
+     "summary": "Congress leaders Sonia Gandhi, Mallikarjun Kharge, Rahul Gandhi, and others arrived at DMK leader M.K. Stalin’s residence in Chennai on November 29 to seek support against the Delimitation Bill",
+     "published": "2026-11-30T04:05:38+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/x4rjvx/article71757913.ece/alternates/LANDSCAPE_1200/20261129411L.jpg",
+     "licence": "linkout",
+     "id": "98c76dc46d35",
      "category": "politics",
      "category_label": "Political controversy",
      "from_section": "National News"
     },
     {
-     "title": "Today News Headlines for School Assembly, November 30, 2026: Opposition meets DMK’s Stalin, will move to see Pawar next",
-     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPTVVBOGNackJLQVpLeEwwcGtwaHhmdEg1SVZQRWcwUmNsRHR2WnNvRktZV0t3QUZHbWZDaTlzaWo0T0hhNV9QWWdCekdFMlZIOTFoek9DOTk3dTR2azN6dWJxNDZmY081R3Y1YnhBMUl0ak9zbnRuUE90RTdPaGUyRE1mODNaVEQ4VVNjanJlOXkzcDhSY2pkZzJqaFFTS3B2c1AzODhlaVNYOWJBa0xnZERUSjBvS2hINWU3WVYwRktYYWNDS1hSQXVBd1psN1FtT3hhaFV0T2ZnbzBPenBqT2VmNk15UGh4bW53aUJKOWxWSHNlUzFxUnNlQ1FMSGpyVW4wMVVHZjkyaUVJRlhBTkJZa25uYlFzRGNOUE9GNjRBbFN6dmNzRDdyQVNFa0E2RVRScWp30gG8AkFVX3lxTE9iWGU2dFd1WDFNQmpRb29ZVUNBVzBSRmlEczBHWjBkdWQ3cmVFZFVqME5fZ1RlYVVnVG43bUlkSGxzLVdFTnlxU2RFYkt1SE1EMWhhd3RQRWUxNU5OeUF0WE9CWmpBVVdOQ2k1Vkl1UmNWTEpRVVZKclFKd3pFSUVmdURjLURnZEpaV0J0UUJVdUh2QmNiNFR2b3RHcEdlZlhvY2FzQ0RZRXduTzl6RmZqd3FhWGs5cjZJTTBuUkZmbUlWYjdpRUlTeDcxSFI1SU5PVkRLUTRfVzdhUnczZTc5My1OdDNsZG41Y1dHX2Z1TWs0dVJsclBvU0VhbnFhenlpZnF5MVdUaHNLSFBVYlpfbDRHM01sZk1LOXM0b01lTzZfSGJfdVNNMURaVkFlaHVBS3d4VlJEeWtTeXc?oc=5",
-     "summary": "Today News Headlines for School Assembly, November 30, 2026: Opposition meets DMK’s Stalin, will move to see Pawar next The Indian Express",
-     "published": "2026-11-29T13:17:06+00:00",
-     "source": "The Indian Express",
+     "title": "Will support 50% reservation for women if there is sub-quota for vulnerable sections: Tejashwi",
+     "url": "https://www.thehindu.com/news/national/will-support-50-reservation-for-women-if-there-is-sub-quota-for-vulnerable-sections-tejashwi/article71758709.ece",
+     "summary": "\"Those who are criticising us on the issue of women's reservation must first remember that the bill was passed in 2023 itself,\" said the RJD leader, referring to the Nari Shakti Vandan Adhiniyam",
+     "published": "2026-11-30T04:02:19+00:00",
+     "source": "The Hindu",
      "byline": "",
-     "image": null,
+     "image": "https://th-i.thgim.com/public/incoming/clxyvu/article71758713.ece/alternates/LANDSCAPE_1200/_DSC7275.JPG",
      "licence": "linkout",
-     "id": "89ed7df43135",
-     "also": [
-      {
-       "source": "Education Times",
-       "title": "School assembly news headlines for November 30, 2026: Top India, International, Sports and Business news",
-       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRVdMakpvX1MwR0VralNrZW5WdXMwejh3b1ZsRE9nWllXcXZNa3FiWlBLSTVpUm14Uk1DcVEtUWVqcVdmR3VweUpTMk82amVOUDZCdE1nOTJXazVQM2dZQnlFZ1JINkVaSXl4MDNkN1F3dFFqMS1uY2F3YjI0YmJGUjZ5SG5HMWpOUmI5S1Y3bGN0NWV6X0RuVTBsdV9LRE1WWmVHckxsTjhfZmJ1LWVFZ3ZaNjdNbndCR1AyYXExTnNKeElMWE10NktWdDExQkwxTDk3VThMd044MVVTd1NuWjluY3Nsczg0NUp5NEEtZ044R0tz?oc=5",
-       "summary": "School assembly news headlines for November 30, 2026: Top India, International, Sports and Business news Education Times"
-      }
-     ],
+     "id": "c18509a96a1c",
      "category": "politics",
      "category_label": "Political controversy",
      "from_section": "National Hotlines"
     },
     {
-     "title": "Spain’s conservative People’s Party celebrates election victory",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
-     "summary": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.",
-     "published": "2026-11-29T23:19:13+00:00",
-     "source": "Al Jazeera",
+     "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+     "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+     "published": "2026-11-30T04:09:56+00:00",
+     "source": "BBC News",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795994301.jpg?resize=1620%2C1080&quality=80",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
      "licence": "linkout",
-     "id": "5932ac1c3515",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "from_section": "Global News"
-    },
-    {
-     "title": "India’s economy is good; I'm a big Modi fan: Trump",
-     "url": "https://www.thehindu.com/news/national/indias-economy-is-good-im-a-big-modi-fan-trump/article71758897.ece",
-     "summary": "His remarks come weeks ahead of PM Modi's likely visit to the U.S. for the G20 Summit, on the sidelines of which he and Mr. Trump may meet to review the broader trajectory of bilateral ties and progress on the trade pact",
-     "published": "2026-11-29T23:30:30+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/as45hi/article71758899.ece/alternates/LANDSCAPE_1200/2026-11-17T113925Z_146504484_RC2NPOA6LQ3H_RTRMADP_3_ASEAN-SUMMIT-TRUMP.JPG",
-     "licence": "linkout",
-     "id": "b4c522cd697d",
-     "category": "money",
-     "category_label": "Money & scams",
-     "from_section": "National News"
-    },
-    {
-     "title": "Gold price prediction: Will it fall below ₹1 lakh per 10 grams in the next six months? Here's what experts say",
-     "url": "https://www.livemint.com/money/gold-price-prediction-will-it-fall-below-1-lakh-per-10-grams-in-the-next-six-months-heres-what-experts-say-11795961630032.html",
-     "summary": "While the recent recovery has eased some concerns, volatility could continue as markets assess the global economic outlook.",
-     "published": "2026-11-29T15:04:53+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/gold_1795964643925_9IR7_1795964647791_Pb3U_f787fcd3-6e1c-4765-9e1b-1126892a9b50_p5xY.jpg",
-     "licence": "linkout",
-     "id": "72235f63f222",
-     "category": "money",
-     "category_label": "Money & scams",
-     "from_section": "Business",
-     "figures": [
-      "₹1 lakh per 10 grams",
-      "10 grams in the next six"
-     ]
-    },
-    {
-     "title": "Bank of India raises two MCLR rates from December 1: Will your loan EMI increase? What borrowers should know",
-     "url": "https://www.livemint.com/money/bank-of-india-raises-two-mclr-rates-from-december-1-will-your-loan-emi-increase-what-borrowers-should-know-11795962398737.html",
-     "summary": "Bank of India has raised its overnight and one-month MCLR rates from 1 December, 2026. Borrowers with loans linked to these rates may face higher interest costs when their loans are reset. Other MCLR rates remain unchanged.",
-     "published": "2026-11-29T14:41:05+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/Bank_of_India_Rising_Rates_Graphic_1795963182871_tjtV_1795963200755_jnsN_bb64cdb3-6d84-4a1e-a0c6-0cf029a1a526_Z72H.png",
-     "licence": "linkout",
-     "id": "bc25120b7be4",
+     "id": "349066f1f77e",
      "category": "money",
      "category_label": "Money & scams",
      "from_section": "Business"
     },
     {
-     "title": "Mandaviya launches film to mark India’s Olympic campaign",
-     "url": "https://www.thehindu.com/sport/mandaviya-launches-film-to-mark-indias-olympic-campaign/article71758867.ece",
-     "summary": "The edition was celebrated across 100 iconic locations and in every district in the country, with more than 1.5 lakh MY Bharat volunteers participating in cycling rallies across over 600 districts",
-     "published": "2026-11-29T22:03:38+00:00",
-     "source": "The Hindu",
+     "title": "Gold, silver prices today, 30 November: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+     "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-30-november-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11796008186940.html",
+     "summary": "Gold and silver prices today, 30 November: Check latest 24K, 22K gold and 999 silver retail rates across Delhi, Mumbai, Kolkata and other major Indian cities, along with MCX market updates.",
+     "published": "2026-11-30T03:52:35+00:00",
+     "source": "Mint",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/q20bd5/article71758868.ece/alternates/LANDSCAPE_1200/20261129036L.jpg",
+     "image": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/gold_1796008561618_zxfY_1796008561758_YWSO_6935113f-be9a-4514-80a1-b2692c9d3cc2_sPiL.png",
      "licence": "linkout",
-     "id": "05377c984e6a",
-     "category": "celebrity",
-     "category_label": "Celebrity",
-     "from_section": "National News",
+     "id": "7debe05aad31",
+     "category": "money",
+     "category_label": "Money & scams",
+     "from_section": "Business",
      "figures": [
-      "100 iconic locations and in every",
-      "1.5 lakh MY Bharat volunteers participating",
-      "600 districts"
+      "999 silver in Delhi, Mumbai",
+      "999 silver retail rates across Delhi"
      ]
     },
     {
-     "title": "India vs New Zealand LIVE Score, 2nd Test Day 4: Sunil Gavaskar Left Fuming Amid India's Struggles vs New Zealand",
-     "url": "https://sports.ndtv.com/new-zealand-vs-india-2026-27/india-vs-new-zealand-live-score-2nd-test-day-4-ind-vs-nz-live-updates-cricket-scorecard-shubman-gill-jasprit-bumrah-gautam-gambhir-12393812#publisher=newsstand",
-     "summary": "India vs New Zealand 2nd Test LIVE Score Updates: India are in desperate need of wickets, with New Zealand stretching their lead past the 250-run mark on Day 4 of the 2nd Test in Christchurch.",
-     "published": "2026-11-29T22:18:29+00:00",
+     "title": "Binance to expand into mainstream financial markets — Over 1,000 Hong Kong-listed equities, ETFs on offer; check details",
+     "url": "https://www.livemint.com/money/binance-to-expand-crypto-mainstream-financial-markets-1000-hong-kong-equities-etfs-trade-investors-buy-direct-1-december-11796007647615.html",
+     "summary": "Crypto exchange Binance plans to expand beyond digital assets into the mainstream financial markets by offering Hong Kong-listed stocks and ETFs, co-CEO Yi He said. Here's what is on offer for investors…",
+     "published": "2026-11-30T03:47:12+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/SKOREA-BINANCE-12_1796010333697_WeNm_1796010341014_AeI0_5dfcf90b-c225-4733-bc17-a731d0f3ce20_RoXe.jpg",
+     "licence": "linkout",
+     "id": "26079d140c58",
+     "category": "money",
+     "category_label": "Money & scams",
+     "from_section": "Business",
+     "figures": [
+      "1,000 Hong Kong-listed equities, ETFs"
+     ]
+    },
+    {
+     "title": "8th Pay Commission: How much arrears could you get for 12 months at a 1.83 fitment factor? Check out the calculations",
+     "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-how-much-arrears-could-you-get-for-12-months-at-a-1-83-fitment-factor-check-out-the-calculations-11796003210857.html",
+     "summary": "An illustrative 8th Pay Commission arrears calculation suggests that a Level 6 central government employee could receive ₹1.16 lakh for 12 months at a 1.83 fitment factor, assuming retrospective implementation from 1 January 2026. The estimate excludes deductions.",
+     "published": "2026-11-30T02:10:46+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/8th_pay_1796003448828_vzdw_1796003449067_znpq_02b4eccd-daf0-43a0-a9ea-1a0a08a97e0d_YocI.jpg",
+     "licence": "linkout",
+     "id": "786d67c57b27",
+     "category": "celebrity",
+     "category_label": "Celebrity",
+     "from_section": "Business",
+     "figures": [
+      "12 months at a 1",
+      "1.83 fitment factor? Check out",
+      "6 central government employee could receive",
+      "₹1.16 lakh for 12 months",
+      "1.83 fitment factor, assuming retrospective implementa"
+     ]
+    },
+    {
+     "title": "Roman Reigns Confirms His Next WWE Appearance After Survivor Series WarGames",
+     "url": "https://sports.ndtv.com/us/wwe/roman-reigns-confirms-his-next-wwe-appearance-after-survivor-series-wargames-12394560#publisher=newsstand",
+     "summary": "Roman Reigns has confirmed his next WWE appearance after leading The Bloodline to victory at Survivor Series 2026. The Tribal Chief is heading to RAW, while reports suggest his showdown with Royce Keys could happen at Royal Rumble 2027.",
+     "published": "2026-11-30T03:14:26+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/egqdv44kg_team-india_625x300_30_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/hvvb2q9s_roman-reigns_625x300_26_November_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "9bb4072333ce",
+     "id": "74f0fb0fd969",
      "category": "human",
      "category_label": "Human interest",
      "from_section": "Sports"
     },
     {
-     "title": "Arsenal Survive VAR Controversy To Rescue Stormy Draw With Manchester City",
-     "url": "https://sports.ndtv.com/english-premier-league/arsenal-survive-var-controversy-to-rescue-stormy-draw-with-manchester-city-12393797#publisher=newsstand",
-     "summary": "Arsenal rescued a contentious 2-2 draw against Manchester City as Jurrien Timber scored a late equaliser before the visitors were controversially denied a penalty in Sunday's stormy title showdown at the Emirates Stadium.",
-     "published": "2026-11-29T18:56:36+00:00",
+     "title": "WWE Survivor Series: John Cena Reunites With The Fan Behind His Famous 'We Hate Cena' Shirt",
+     "url": "https://sports.ndtv.com/us/wwe/wwe-survivor-series-john-cena-reunites-with-the-fan-behind-his-famous-we-hate-cena-shirt-12394530#publisher=newsstand",
+     "summary": "John Cena reunited with the famous 'We Hate Cena' fan at WWE Survivor Series 2026 in Houston. The two shared a hug after more than a decade, while The Rock received credit for helping the longtime fan secure front-row seats.",
+     "published": "2026-11-30T03:14:12+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/3tqt1eazr_arsenal-manchester-city-afp_625x300_30_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/pb73t2do_-john-cena-_625x300_26_November_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "21db0fe05055",
+     "id": "18762c652eb7",
      "category": "human",
      "category_label": "Human interest",
-     "from_section": "Sports",
+     "from_section": "Sports"
+    },
+    {
+     "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+     "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+     "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+     "published": "2026-11-30T00:20:52+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b550/live/e15f3410-ea42-11f1-9fc4-ef897a334b75.jpg",
+     "licence": "linkout",
+     "id": "ccabe31084ea",
+     "category": "human",
+     "category_label": "Human interest",
+     "from_section": "Global Hotline"
+    },
+    {
+     "title": "Robot dogs join the fight against Haitian gangs",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss",
+     "summary": "A robot dog was seen taking part in a raid by El Salvador’s forces in Haiti.",
+     "published": "2026-11-30T03:42:48+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796010122.jpg?resize=1920%2C1080&quality=80",
+     "licence": "linkout",
+     "id": "8612831ed834",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "Global News"
+    },
+    {
+     "title": "From floppy disks to artificial intelligence: What 25 years of teaching IT has taught me",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGc4Q1N5RHBFdFVpNkFTeVZjRnNORTNGUkNZZHVvaEh2aHBHWHRWUkxMTzA5TDNnT1I2Ul95Zk9obnhJZFl6N3BtNDVwT0hTWEZCb3NhN3JSNHNPb0tpZWFadkZkQlZxNkVzZm9zRS1FZkVqQWRHV29PZy11UmVidTgwbGhEMjAyQllfVDEwUUh0QnU1TE5fV1BwT21vUTBWSWJNYjZvUlBHSUlEZ3IzbE1raUplZlNpbnlN?oc=5",
+     "summary": "From floppy disks to artificial intelligence: What 25 years of teaching IT has taught me ChannelLife New Zealand",
+     "published": "2026-11-29T20:00:00+00:00",
+     "source": "ChannelLife New Zealand",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "c612aca6e5d7",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "Technology",
      "figures": [
-      "2 draw against Manchester City"
+      "25 years of teaching IT has"
      ]
     },
     {
@@ -315,45 +375,31 @@
      "from_section": "Technology"
     },
     {
-     "title": "Artificial intelligence in EU firms: Eurobarometer",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbEhXZWdyMUtkSG1FRUdaeS1ZZ0FJQXdHOWN5SnBkOG9Jc0VVdjEzUDVlekpUR0RXTDg3QkY0Nnp4NlhuNmlhMXZBQkE1TVdkSnBOcjZLSHBqVVJPcTRFM01WNl9pSUFTbl9UdUlMb1ZVdml3M1JZbHRiUnVlbjRtOU82SkgtckJIa19DX2VCNTJMLWJxYTZXNkdHcmJIZlR0UmlveUxJeV82bEMtbVJ1ZTFWeVlhTGpiMjFYT1pn?oc=5",
-     "summary": "Artificial intelligence in EU firms: Eurobarometer KarloBag.eu",
-     "published": "2026-11-29T13:35:26+00:00",
-     "source": "KarloBag.eu",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "1200216cff47",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Technology"
-    },
-    {
-     "title": "Google halts construction of artificial intelligence data center in Belgium - Dukagjini",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYldfR1JKWXowdjBCSnpSN0pMS0FaaU90QURNbkt4Q1VuOVdYYzYyNzMxRThTb21kSHA1bm9ZR0YtTUdQU1BfSWxVYUVCS0NsVU9QcFZCWVdlNm5aeGpsVFlYRkxnWUtFMXMtc1VLWU5vT0Y5dl9RakJNWHR3czU2bkJaOXg2bXBDNGZ4R183SDBLNllaTnk1QnVrRUd0TTNjVTB3cXlBZjZ2Rjg?oc=5",
-     "summary": "Google halts construction of artificial intelligence data center in Belgium Dukagjini - Lajmet e fundit",
-     "published": "2026-11-29T11:10:16+00:00",
-     "source": "Lajmet e fundit",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "4a1a8484fbe3",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Technology"
-    },
-    {
-     "title": "World Chess Championship: Javokhir Sindarov Draws First Blood As D Gukesh Blunders",
-     "url": "https://sports.ndtv.com/chess/world-chess-championship-javokhir-sindarov-draws-first-blood-as-d-gukesh-blunders-12393799#publisher=newsstand",
-     "summary": "Uzbek challenger Javokhir Sindarov drew first blood in the World Chess Championship, defeating defending champion D Gukesh in the fifth game after the Indian faltered with a queen move in Geneva on Sunday.",
-     "published": "2026-11-29T18:49:06+00:00",
+     "title": "Pakistan Star Breaks Down After Dramatic Asia Cup Rising Stars Final Defeat To Sri Lanka",
+     "url": "https://sports.ndtv.com/cricket/pakistan-star-breaks-down-after-dramatic-asia-cup-rising-stars-final-defeat-to-sri-lanka-12394576#publisher=newsstand",
+     "summary": "Pakistan Shaheens star Ahmed Daniyal broke down in tears after his side's narrow defeat to Sri Lanka A in the final of the Asia Cup Rising Stars at the West End Park International Cricket Stadium in Doha.",
+     "published": "2026-11-30T03:20:55+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/v5wgpveov_d-gukesh-javokhir-sindarov-fide_625x300_29_November_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/5kivyuq9f_ahmed-daniyal_625x300_30_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "8b639fb60ef4",
+     "id": "d9f1b3896fb2",
      "category": "sports",
      "category_label": "Sports",
+     "from_section": "Sports"
+    },
+    {
+     "title": "Christian McCaffrey, Olivia Culpo And Their Daughter Turn San Francisco 49ers-Seattle Seahawks Clash Into A Picture-Perfect Family Moment",
+     "url": "https://sports.ndtv.com/us/nfl/christian-mccaffrey-olivia-culpo-and-their-daughter-turn-san-francisco-49ers-seattle-seahawks-clash-into-a-picture-perfect-family-moment-12394509#publisher=newsstand",
+     "summary": "Christian McCaffrey shared a pregame moment with his wife, Olivia Culpo, and daughter Colette before the 49ers faced the Seahawks. Reporter Kayla Anderson filmed it, and only newborn son Roman was missing.",
+     "published": "2026-11-30T03:13:49+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/pwl5yx3s0_christian-mccaffrey-olivia-culpo_625x300_30_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "3c33705021b0",
+     "category": "mystery",
+     "category_label": "Mystery & investigation",
      "from_section": "Sports"
     }
    ]
@@ -370,7 +416,7 @@
      "url": "https://www.aljazeera.com/live/",
      "note": "24/7 world news",
      "summary": "24/7 world news",
-     "published": "2026-11-29T23:46:05.586843+00:00",
+     "published": "2026-11-30T04:46:25.560544+00:00",
      "image": "https://www.aljazeera.com/wp-content/uploads/2025/06/live-poster-aje-1750250701.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -381,7 +427,7 @@
      "url": "https://www.dw.com/en/live-tv/channel-english",
      "note": "Europe desk",
      "summary": "Europe desk",
-     "published": "2026-11-29T23:46:05.586854+00:00",
+     "published": "2026-11-30T04:46:25.560552+00:00",
      "image": "https://static.dw.com/image/71501457_6.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -392,7 +438,7 @@
      "url": "https://www.france24.com/en/live",
      "note": "World, from Paris",
      "summary": "World, from Paris",
-     "published": "2026-11-29T23:46:05.586864+00:00",
+     "published": "2026-11-30T04:46:25.560556+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -403,7 +449,7 @@
      "url": "https://www.ndtv.com/video/live/channel/ndtv24x7",
      "note": "India",
      "summary": "India",
-     "published": "2026-11-29T23:46:05.586871+00:00",
+     "published": "2026-11-30T04:46:25.560558+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -414,7 +460,7 @@
      "url": "https://sansadtv.nic.in/live-tv/",
      "note": "Lok Sabha & Rajya Sabha",
      "summary": "Lok Sabha & Rajya Sabha",
-     "published": "2026-11-29T23:46:05.586877+00:00",
+     "published": "2026-11-30T04:46:25.560563+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -425,10 +471,55 @@
      "url": "https://www.ddnews.gov.in/en/live-tv/",
      "note": "Public broadcaster",
      "summary": "Public broadcaster",
-     "published": "2026-11-29T23:46:05.586883+00:00",
+     "published": "2026-11-30T04:46:25.560566+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
+    },
+    {
+     "title": "Delimitation Bill LIVE Updates: 'Empowered Nari Shakti': PM Modi Pushes For Women's Reservation",
+     "url": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-today-parliament-special-session-discussion-pm-modi-rahul-gandhi-bjp-congress-reactions-delimitation-latest-news-12394349#publisher=newsstand",
+     "summary": "Delimitation Bill LIVE Updates: The Constitution Amendment Bill and the related delimitation legislation were approved by the Union Cabinet on Friday, clearing the way for their introduction during the special session.",
+     "published": "2026-11-30T03:46:04+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2024-06/78c91mcc_lok-sabha-generic-ians_625x300_06_June_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "7891ba748fb0",
+     "kind": "liveblog",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
+     "summary": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News NDTV",
+     "published": "2026-11-30T00:51:59+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "94b7155dc077",
+     "kind": "liveblog",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "India vs New Zealand LIVE Score, 2nd Test Day 4: KL Rahul, Devdutt Padikkal Hold Firm As NZ Make 2 Huge DRS Blunders",
+     "url": "https://sports.ndtv.com/new-zealand-vs-india-2026-27/india-vs-new-zealand-live-score-2nd-test-day-4-ind-vs-nz-live-updates-cricket-scorecard-shubman-gill-jasprit-bumrah-gautam-gambhir-12393812#publisher=newsstand",
+     "summary": "India vs New Zealand 2nd Test LIVE Score Updates: The third session on Day 4 of the second Test between India and New Zealand is underway.",
+     "published": "2026-11-30T03:23:51+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/k6xkv1ans_kl-rahul-bcci_625x300_30_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "9bb4072333ce",
+     "kind": "liveblog",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "2 Huge DRS Blunders"
+     ]
     }
    ]
   },
@@ -467,7 +558,8 @@
      "category": "general",
      "category_label": "General"
     }
-   ]
+   ],
+   "stale": true
   },
   {
    "id": "national-news",
@@ -476,106 +568,129 @@
    "upsc": false,
    "items": [
     {
-     "title": "India’s economy is good; I'm a big Modi fan: Trump",
-     "url": "https://www.thehindu.com/news/national/indias-economy-is-good-im-a-big-modi-fan-trump/article71758897.ece",
-     "summary": "His remarks come weeks ahead of PM Modi's likely visit to the U.S. for the G20 Summit, on the sidelines of which he and Mr. Trump may meet to review the broader trajectory of bilateral ties and progress on the trade pact",
-     "published": "2026-11-29T23:30:30+00:00",
+     "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+     "url": "https://www.thehindu.com/news/national/major-opec-members-end-meeting-without-disclosing-2027-production-targets/article71759665.ece",
+     "summary": "The conflict in West Asia upended oil shipments by slowing tanker traffic through the Strait of Hormuz; Western sanctions against Russia and recent strikes on its refineries have constrained diesel exports and worsened a global supply gap",
+     "published": "2026-11-30T04:29:48+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/as45hi/article71758899.ece/alternates/LANDSCAPE_1200/2026-11-17T113925Z_146504484_RC2NPOA6LQ3H_RTRMADP_3_ASEAN-SUMMIT-TRUMP.JPG",
+     "image": "https://th-i.thgim.com/public/incoming/kvr4x7/article71759729.ece/alternates/LANDSCAPE_1200/2026-11-01T093923Z_537503402_RC201MAX03H6_RTRMADP_3_OIL-OPEC.JPG",
      "licence": "linkout",
-     "id": "b4c522cd697d",
-     "category": "money",
-     "category_label": "Money & scams"
-    },
-    {
-     "title": "Bengal Biennale holds its second edition across Kolkata and Shantiniketan",
-     "url": "https://www.thehindu.com/news/national/west-bengal/bengal-biennale-holds-its-second-edition-across-kolkata-and-shantiniketan/article71757690.ece",
-     "summary": "The art festival will bring together national and international artists across generations and showcase their art in galleries, heritage venues, and alternative spaces",
-     "published": "2026-11-29T22:27:16+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/v9bdws/article71758877.ece/alternates/LANDSCAPE_1200/Screenshot%202026-11-02%20132917.png",
-     "licence": "linkout",
-     "id": "c78803d6f01e",
+     "id": "262ebd570560",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Delimitation Bill: Kakoli Ghosh issues whip to Abhishek Banerjee in name of TMC Parliamentary Party",
-     "url": "https://www.thehindu.com/news/national/west-bengal/delimitation-bill-kakoli-ghosh-issues-whip-to-abhishek-banerjee-in-name-of-tmc-parliamentary-party/article71758871.ece",
-     "summary": "In the communication, she directed Mr. Banerjee to be present in the House from 11 a.m. on November 30 and December 1 and remain there until voting on the delimitation bill concludes. It also specifically asked him to vote in favour of the motions for consideration and passage of the bill",
-     "published": "2026-11-29T22:14:12+00:00",
+     "title": "Special Parliamentary session on Delimitation LIVE: Parliament now has another opportunity to take this mission forward, says PM Modi on women's reservation",
+     "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
+     "summary": "Constitutional Amendment Bill likely to be tabled today, Government sources stated that the NDA is confident of securing 371 votes in favour of the Bill",
+     "published": "2026-11-30T04:32:19+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/hand4m/article71758873.ece/alternates/LANDSCAPE_1200/PTI04_16_2026_000272B.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/jb0m9j/article71759550.ece/alternates/LANDSCAPE_1200/20261129334L.jpg",
      "licence": "linkout",
-     "id": "4b79969d071f",
+     "id": "db507fd1fa1a",
+     "also": [
+      {
+       "source": "NDTV",
+       "title": "Delimitation Bill LIVE Updates: 'Empowered Nari Shakti': PM Modi Pushes For Women's Reservation",
+       "url": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-today-parliament-special-session-discussion-pm-modi-rahul-gandhi-bjp-congress-reactions-delimitation-latest-news-12394349#publisher=newsstand",
+       "summary": "Delimitation Bill LIVE Updates: The Constitution Amendment Bill and the related delimitation legislation were approved by the Union Cabinet on Friday, clearing the way for their introduction during the special session."
+      }
+     ],
      "category": "politics",
-     "category_label": "Political controversy"
+     "category_label": "Political controversy",
+     "figures": [
+      "371 votes in favour"
+     ]
     },
     {
-     "title": "BJP must be defeated in U.P.: Raja says after meeting Akhilesh",
-     "url": "https://www.thehindu.com/news/national/uttar-pradesh/cpi-general-secretary-d-raja-meets-samajwadi-party-chief-akhilesh-yadav/article71757734.ece",
-     "summary": "The two parties are learnt to have agreed to work closely ahead of the Uttar Pradesh Assembly elections, though there was no concrete discussion on seat sharing",
-     "published": "2026-11-29T21:17:57+00:00",
+     "title": "Naidu urges political parties to support women’s reservation, delimitation Bills",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-urges-political-parties-to-support-womens-reservation-delimitation-bills/article71759622.ece",
+     "summary": "Calling upon political parties to rise above differences, Naidu said opposing the Bills would amount to blocking greater representation for women",
+     "published": "2026-11-30T04:20:59+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/vrgyw5/article71757853.ece/alternates/LANDSCAPE_1200/20261126375L.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/dlsrng/article71759723.ece/alternates/LANDSCAPE_1200/20261127423L.jpg",
      "licence": "linkout",
-     "id": "f6cebc25671a",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "After Decades Of Defiance, The South Finds A New Path Through Delimitation",
-     "url": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-south-was-a-hurdle-south-is-now-solution-how-needle-moved-on-delimitation-12390412#publisher=newsstand",
-     "summary": "Southern parties that had long resisted population-based redistribution are no longer united in opposing the Centre's delimitation proposal.",
-     "published": "2026-11-29T19:04:52+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/mozut3xyf_pm-modi-mk-stalin_625x300_28_November_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "26c6429ee60c",
+     "id": "9dcc19dffd68",
+     "also": [
+      {
+       "source": "NDTV",
+       "title": "On Delimitation Bill D-Day, PM Modi Calls For Women Participation For Viksit Bharat",
+       "url": "https://www.ndtv.com/india-news/on-delimitation-bill-d-day-pm-modi-calls-for-women-participation-for-viksit-bharat-12394549#publisher=newsstand",
+       "summary": "Acknowledging that women have made invaluable contributions to \"every aspect of our national life,\" Prime Minister Narendra Modi said \"now is the time to ensure their greater participation in political leadership and…"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Today News Headlines for School Assembly, November 30, 2026: PM Modi urges MPs to ‘back women’s representation’",
+       "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPTVVBOGNackJLQVpLeEwwcGtwaHhmdEg1SVZQRWcwUmNsRHR2WnNvRktZV0t3QUZHbWZDaTlzaWo0T0hhNV9QWWdCekdFMlZIOTFoek9DOTk3dTR2azN6dWJxNDZmY081R3Y1YnhBMUl0ak9zbnRuUE90RTdPaGUyRE1mODNaVEQ4VVNjanJlOXkzcDhSY2pkZzJqaFFTS3B2c1AzODhlaVNYOWJBa0xnZERUSjBvS2hINWU3WVYwRktYYWNDS1hSQXVBd1psN1FtT3hhaFV0T2ZnbzBPenBqT2VmNk15UGh4bW53aUJKOWxWSHNlUzFxUnNlQ1FMSGpyVW4wMVVHZjkyaUVJRlhBTkJZa25uYlFzRGNOUE9GNjRBbFN6dmNzRDdyQVNFa0E2RVRScWp30gG8AkFVX3lxTE9iWGU2dFd1WDFNQmpRb29ZVUNBVzBSRmlEczBHWjBkdWQ3cmVFZFVqME5fZ1RlYVVnVG43bUlkSGxzLVdFTnlxU2RFYkt1SE1EMWhhd3RQRWUxNU5OeUF0WE9CWmpBVVdOQ2k1Vkl1UmNWTEpRVVZKclFKd3pFSUVmdURjLURnZEpaV0J0UUJVdUh2QmNiNFR2b3RHcEdlZlhvY2FzQ0RZRXduTzl6RmZqd3FhWGs5cjZJTTBuUkZmbUlWYjdpRUlTeDcxSFI1SU5PVkRLUTRfVzdhUnczZTc5My1OdDNsZG41Y1dHX2Z1TWs0dVJsclBvU0VhbnFhenlpZnF5MVdUaHNLSFBVYlpfbDRHM01sZk1LOXM0b01lTzZfSGJfdVNNMURaVkFlaHVBS3d4VlJEeWtTeXc?oc=5",
+       "summary": "Today News Headlines for School Assembly, November 30, 2026: PM Modi urges MPs to ‘back women’s representation’ The Indian Express"
+      }
+     ],
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Congress' Last-Ditch Efforts Fail: MK Stalin, Sharad Pawar Stay Pro-Delimitation",
-     "url": "https://www.ndtv.com/india-news/after-mk-stalin-sharad-pawar-rejects-congress-delimitation-appeal-sources-12393732#publisher=newsstand",
-     "summary": "Sharad Pawar's NCP(SP), so far part of the Congress-led INDIA bloc, is now certain to vote with the BJP-led NDA when the bills come up in the Lok Sabha, the sources said. On the same day, the DMK's MK Stalin turned down an appeal from the Congress.",
-     "published": "2026-11-29T18:51:18+00:00",
-     "source": "NDTV",
+     "title": "Uttar Pradesh’s imploding household budgets are a crisis in the making",
+     "url": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradeshs-imploding-household-budgets-are-a-crisis-in-the-making/article71757693.ece",
+     "summary": "Food, groceries, and housing costs take ever larger chunks out of the State budget, but the “real non-negotiable” is education, Lucknow residents say; daily wage workers and salaried employees alike are feeling the pinch",
+     "published": "2026-11-30T04:15:18+00:00",
+     "source": "The Hindu",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/sm8uhs6bm_sharad-pawar-rahul-gandhi_625x300_28_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://th-i.thgim.com/public/incoming/933s18/article71758724.ece/alternates/LANDSCAPE_1200/20261106411L.jpg",
      "licence": "linkout",
-     "id": "83114ea9bd54",
+     "id": "5b09696cab86",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Hectic Politics In Bengal, Delhi Over 20 MPs' Role In Delimitation Bill",
-     "url": "https://www.ndtv.com/india-news/hectic-politics-in-bengal-delhi-over-20-mps-role-in-delimitation-bill-12393796#publisher=newsstand",
-     "summary": "Following the Trinamool Congress's massive defeat, the party had fragmented. The support of 20 of its MPs - who joined NCPI - has provided a significant boost to the BJP.",
-     "published": "2026-11-29T18:45:46+00:00",
+     "title": "On Delimitation Bill D-Day, PM Modi Calls For Women Participation For Viksit Bharat",
+     "url": "https://www.ndtv.com/india-news/on-delimitation-bill-d-day-pm-modi-calls-for-women-participation-for-viksit-bharat-12394549#publisher=newsstand",
+     "summary": "Acknowledging that women have made invaluable contributions to \"every aspect of our national life,\" Prime Minister Narendra Modi said \"now is the time to ensure their greater participation in political leadership and legislative decision-making\"",
+     "published": "2026-11-30T03:38:31+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-06/estknugk_trinamool-rebels-_625x300_14_June_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2024-06/2c4h1tuo_pm-modi_625x300_01_June_24.jpg",
      "licence": "linkout",
-     "id": "a2d9856c3fcf",
+     "id": "b22858758922",
      "category": "politics",
      "category_label": "Political controversy"
     },
     {
-     "title": "Lok Sabha May Get Bigger But Rajya Sabha Won't. What This Means",
-     "url": "https://www.ndtv.com/india-news/delimitation-lok-sabha-may-get-bigger-but-rajya-sabha-wont-what-this-means-12393745#publisher=newsstand",
-     "summary": "The two Houses perform different constitutional functions, and their composition determines not only how legislation is scrutinised and passed but also how states are represented.",
-     "published": "2026-11-29T18:44:39+00:00",
+     "title": "Quick Facts: What Is Delimitation And How Is It Linked To Women's Reservation",
+     "url": "https://www.ndtv.com/education/quick-facts-what-is-delimitation-and-how-is-it-linked-to-womens-reservation-12394605#publisher=newsstand",
+     "summary": "Every state and Union Territory will get a 50 per cent increase in its existing allocation of Lok Sabha seats.",
+     "published": "2026-11-30T03:29:35+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-07/9e3vlt1k_rajya-sabha-election_625x300_06_July_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/cju2mspyj_delimitation-bill_625x300_30_November_26.jpeg",
      "licence": "linkout",
-     "id": "6d7d5f6d7b5e",
+     "id": "c190ef882f0a",
+     "also": [
+      {
+       "source": "The Hindu",
+       "title": "Special Parliamentary session on Delimitation LIVE: Parliament now has another opportunity to take this mission forward, says PM Modi on women's reservation",
+       "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
+       "summary": "Constitutional Amendment Bill likely to be tabled today, Government sources stated that the NDA is confident of securing 371 votes in favour of the Bill"
+      }
+     ],
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "50 per cent increase in its existing"
+     ]
+    },
+    {
+     "title": "Delimitation And Rohit Pawar's Rebellion On Table As Supriya Sule Meets MPs",
+     "url": "https://www.ndtv.com/india-news/parliament-session-delimitation-and-rohit-pawars-rebellion-on-table-as-supriya-sule-meets-mps-12394603#publisher=newsstand",
+     "summary": "Sources told NDTV that at least one NCP (SP) MP at the meeting said that Rohit Pawar shouldn't have made his \"dissent\" letter public",
+     "published": "2026-11-30T03:29:04+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/4moemj4yq_supriya-sule-rohit-pawar_625x300_30_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "1871a5a1167c",
      "category": "general",
      "category_label": "General"
     }
@@ -588,99 +703,124 @@
    "upsc": false,
    "items": [
     {
-     "title": "Spain’s conservative People’s Party celebrates election victory",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
-     "summary": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.",
-     "published": "2026-11-29T23:19:13+00:00",
+     "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+     "summary": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
+     "published": "2026-11-30T03:57:40+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795994301.jpg?resize=1620%2C1080&quality=80",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0ce611ecb4-1796007441.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "5932ac1c3515",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
-     "summary": "Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.",
-     "published": "2026-11-29T23:08:20+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795993692.jpg?resize=1920%2C1080&quality=80",
-     "licence": "linkout",
-     "id": "f0d183eb14c2",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "1 fans say it’s ‘worthwhile spending",
-      "1 fans told Al Jazeera"
-     ]
-    },
-    {
-     "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
-     "summary": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.",
-     "published": "2026-11-29T22:59:53+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-22.56.52-1795993118.png?resize=1200%2C675",
-     "licence": "linkout",
-     "id": "b239dd0496d6",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "Bukele threatens Haitian gang members if they do not surrender",
-     "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
-     "summary": "The Salvadoran president warns gangs to disarm and return missing technicians, or 'what comes next won't be pretty'.",
-     "published": "2026-11-29T22:18:21+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0c8927e929d-1795983655.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "c3d945b9a67d",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-     "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-     "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
-     "published": "2026-11-29T21:14:23+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0bf17d29dc2-1795944829.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "901b9101d9dc",
+     "id": "c6cadb6d5776",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-     "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-     "published": "2026-11-29T14:47:03+00:00",
-     "source": "BBC News",
+     "title": "Indonesians demand justice after teen dies in alleged bullying attack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
+     "summary": "Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls.",
+     "published": "2026-11-30T03:56:57+00:00",
+     "source": "Al Jazeera",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-03.48.03-1796010908.png?resize=1200%2C675",
      "licence": "linkout",
-     "id": "ed7d5a599c7f",
-     "category": "politics",
-     "category_label": "Political controversy"
+     "id": "aaaa11738072",
+     "category": "crime",
+     "category_label": "Crime"
     },
     {
-     "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-     "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-     "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-     "published": "2026-11-29T02:17:31+00:00",
+     "title": "Robot dogs join the fight against Haitian gangs",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss",
+     "summary": "A robot dog was seen taking part in a raid by El Salvador’s forces in Haiti.",
+     "published": "2026-11-30T03:42:48+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796010122.jpg?resize=1920%2C1080&quality=80",
+     "licence": "linkout",
+     "id": "8612831ed834",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
+     "title": "Israel to seek death penalty for Palestinian in first case under new law",
+     "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+     "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+     "published": "2026-11-30T02:04:11+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0cc4c1ba-1795998913.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "5e9aea3a7ed3",
+     "category": "crime",
+     "category_label": "Crime"
+    },
+    {
+     "title": "ICE agent drags man out of shop, sprays people trying to intervene",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss",
+     "summary": "A federal immigration agent was filmed violently dragging a man out of a grocery store in Lamont, California.",
+     "published": "2026-11-30T01:55:24+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796003700.jpg?resize=1920%2C1080&quality=80",
+     "licence": "linkout",
+     "id": "01031565a335",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
+     "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+     "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+     "published": "2026-11-30T02:40:09+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9287/live/879a8670-ec61-11f1-99b6-a35a62fa4264.jpg",
      "licence": "linkout",
-     "id": "f873d13ab8c1",
-     "category": "politics",
-     "category_label": "Political controversy"
+     "id": "66b501c132fd",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "51 years"
+     ]
+    },
+    {
+     "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+     "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+     "published": "2026-11-29T23:19:35+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+     "licence": "linkout",
+     "id": "024667471f20",
+     "category": "crime",
+     "category_label": "Crime"
+    },
+    {
+     "title": "Kim Jong Un to visit China, says state media",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+     "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+     "published": "2026-11-30T03:37:32+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+     "licence": "linkout",
+     "id": "8a4c94fa0a9e",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+     "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+     "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+     "published": "2026-11-30T02:00:50+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6120/live/2bd554a0-ec61-11f1-a094-5fdc692f3e33.jpg",
+     "licence": "linkout",
+     "id": "6622dde81b54",
+     "category": "crime",
+     "category_label": "Crime"
     },
     {
      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
@@ -697,19 +837,6 @@
      "figures": [
       "2,000 migrants arrive in Crete"
      ]
-    },
-    {
-     "title": "Harry Styles fan injured after falling from balcony at concert",
-     "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-     "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-     "published": "2026-11-29T21:00:57+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg",
-     "licence": "linkout",
-     "id": "7978368930d6",
-     "category": "general",
-     "category_label": "General"
     }
    ]
   },
@@ -720,17 +847,43 @@
    "upsc": false,
    "items": [
     {
-     "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-     "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-     "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-     "published": "2026-11-29T23:19:35+00:00",
+     "title": "Kim Jong Un to visit China, says state media",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+     "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+     "published": "2026-11-30T03:37:32+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
      "licence": "linkout",
-     "id": "024667471f20",
+     "id": "8a4c94fa0a9e",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+     "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+     "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+     "published": "2026-11-30T02:00:50+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6120/live/2bd554a0-ec61-11f1-a094-5fdc692f3e33.jpg",
+     "licence": "linkout",
+     "id": "6622dde81b54",
      "category": "crime",
      "category_label": "Crime"
+    },
+    {
+     "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+     "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+     "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+     "published": "2026-11-30T00:20:52+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b550/live/e15f3410-ea42-11f1-9fc4-ef897a334b75.jpg",
+     "licence": "linkout",
+     "id": "ccabe31084ea",
+     "category": "human",
+     "category_label": "Human interest"
     },
     {
      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
@@ -744,19 +897,6 @@
      "id": "502b17e14001",
      "category": "general",
      "category_label": "General"
-    },
-    {
-     "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-     "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-     "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-     "published": "2026-11-29T02:17:31+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
-     "licence": "linkout",
-     "id": "f873d13ab8c1",
-     "category": "politics",
-     "category_label": "Political controversy"
     }
    ]
   },
@@ -767,96 +907,94 @@
    "upsc": false,
    "items": [
     {
-     "title": "India’s economy is good; I'm a big Modi fan: Trump",
-     "url": "https://www.thehindu.com/news/national/indias-economy-is-good-im-a-big-modi-fan-trump/article71758897.ece",
-     "summary": "His remarks come weeks ahead of PM Modi's likely visit to the U.S. for the G20 Summit, on the sidelines of which he and Mr. Trump may meet to review the broader trajectory of bilateral ties and progress on the trade pact",
-     "published": "2026-11-29T23:30:30+00:00",
+     "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+     "url": "https://www.thehindu.com/news/national/major-opec-members-end-meeting-without-disclosing-2027-production-targets/article71759665.ece",
+     "summary": "The conflict in West Asia upended oil shipments by slowing tanker traffic through the Strait of Hormuz; Western sanctions against Russia and recent strikes on its refineries have constrained diesel exports and worsened a global supply gap",
+     "published": "2026-11-30T04:29:48+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/as45hi/article71758899.ece/alternates/LANDSCAPE_1200/2026-11-17T113925Z_146504484_RC2NPOA6LQ3H_RTRMADP_3_ASEAN-SUMMIT-TRUMP.JPG",
+     "image": "https://th-i.thgim.com/public/incoming/kvr4x7/article71759729.ece/alternates/LANDSCAPE_1200/2026-11-01T093923Z_537503402_RC201MAX03H6_RTRMADP_3_OIL-OPEC.JPG",
      "licence": "linkout",
-     "id": "b4c522cd697d",
-     "category": "money",
-     "category_label": "Money & scams"
-    },
-    {
-     "title": "Bengal Biennale holds its second edition across Kolkata and Shantiniketan",
-     "url": "https://www.thehindu.com/news/national/west-bengal/bengal-biennale-holds-its-second-edition-across-kolkata-and-shantiniketan/article71757690.ece",
-     "summary": "The art festival will bring together national and international artists across generations and showcase their art in galleries, heritage venues, and alternative spaces",
-     "published": "2026-11-29T22:27:16+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/v9bdws/article71758877.ece/alternates/LANDSCAPE_1200/Screenshot%202026-11-02%20132917.png",
-     "licence": "linkout",
-     "id": "c78803d6f01e",
+     "id": "262ebd570560",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Delimitation Bill: Kakoli Ghosh issues whip to Abhishek Banerjee in name of TMC Parliamentary Party",
-     "url": "https://www.thehindu.com/news/national/west-bengal/delimitation-bill-kakoli-ghosh-issues-whip-to-abhishek-banerjee-in-name-of-tmc-parliamentary-party/article71758871.ece",
-     "summary": "In the communication, she directed Mr. Banerjee to be present in the House from 11 a.m. on November 30 and December 1 and remain there until voting on the delimitation bill concludes. It also specifically asked him to vote in favour of the motions for consideration and passage of the bill",
-     "published": "2026-11-29T22:14:12+00:00",
+     "title": "Special Parliamentary session on Delimitation LIVE: Parliament now has another opportunity to take this mission forward, says PM Modi on women's reservation",
+     "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
+     "summary": "Constitutional Amendment Bill likely to be tabled today, Government sources stated that the NDA is confident of securing 371 votes in favour of the Bill",
+     "published": "2026-11-30T04:32:19+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/hand4m/article71758873.ece/alternates/LANDSCAPE_1200/PTI04_16_2026_000272B.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/jb0m9j/article71759550.ece/alternates/LANDSCAPE_1200/20261129334L.jpg",
      "licence": "linkout",
-     "id": "4b79969d071f",
+     "id": "db507fd1fa1a",
+     "also": [
+      {
+       "source": "NDTV",
+       "title": "Quick Facts: What Is Delimitation And How Is It Linked To Women's Reservation",
+       "url": "https://www.ndtv.com/education/quick-facts-what-is-delimitation-and-how-is-it-linked-to-womens-reservation-12394605#publisher=newsstand",
+       "summary": "Every state and Union Territory will get a 50 per cent increase in its existing allocation of Lok Sabha seats."
+      }
+     ],
      "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "Comedian Bhuvan Bam booked over 'obscene' conduct at Vadodara college event",
-     "url": "https://www.thehindu.com/news/national/gujarat/comedian-bhuvan-bam-booked-over-obscene-conduct-at-vadodara-college-event/article71758722.ece",
-     "summary": "According to the complaint, the incident occurred on November 25 during a comedy show titled 'Lavari', organised by a private university on its campus in Limda village of Waghodia taluka",
-     "published": "2026-11-29T21:14:50+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/eltf5p/article71758734.ece/alternates/LANDSCAPE_1200/bhuvan%20bam.jpg",
-     "licence": "linkout",
-     "id": "8c06b88ff2e7",
-     "category": "general",
-     "category_label": "General",
+     "category_label": "Political controversy",
      "figures": [
-      "25 during a comedy show titled"
+      "371 votes in favour"
      ]
     },
     {
-     "title": "Baramulla man found dead in PoK after ‘bid to meet deported wife, children’",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/baramulla-man-found-dead-in-pok-after-bid-to-meet-deported-wife-children/article71758145.ece",
-     "summary": "Shah is believed to have died in an attempt to meet his Pakistani wife and children, who had been deported after the Pahalgam attacks",
-     "published": "2026-11-29T21:00:02+00:00",
+     "title": "Naidu urges political parties to support women’s reservation, delimitation Bills",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-urges-political-parties-to-support-womens-reservation-delimitation-bills/article71759622.ece",
+     "summary": "Calling upon political parties to rise above differences, Naidu said opposing the Bills would amount to blocking greater representation for women",
+     "published": "2026-11-30T04:20:59+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://www.thehindu.com/theme/images/og-image.png",
+     "image": "https://th-i.thgim.com/public/incoming/dlsrng/article71759723.ece/alternates/LANDSCAPE_1200/20261127423L.jpg",
      "licence": "linkout",
-     "id": "046061aa1986",
+     "id": "9dcc19dffd68",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills",
-     "url": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
-     "summary": "Sharad Pawar makes no commitment; Rahul Gandhi, in a cryptic comment after the meeting, says “It’s all good”",
-     "published": "2026-11-29T20:34:06+00:00",
+     "title": "Delimitation in India’s strategic periphery: a national security blind spot",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-in-indias-strategic-periphery-a-national-security-blind-spot/article71754170.ece",
+     "summary": "The old Jammu-Poonch constituency was never the preserve of a single political formation",
+     "published": "2026-11-30T04:05:03+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/hhlghr/article71758681.ece/alternates/LANDSCAPE_1200/20261129533L.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/80xve1/article71754304.ece/alternates/LANDSCAPE_1200/IMG_Weather__Snowfall_in_2_1_34DMMM4L.jpg",
      "licence": "linkout",
-     "id": "f12dd59d32a4",
+     "id": "c16562e5cd28",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "School assembly news headlines for November 30, 2026: Top India, International, Sports and Business news",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRVdMakpvX1MwR0VralNrZW5WdXMwejh3b1ZsRE9nWllXcXZNa3FiWlBLSTVpUm14Uk1DcVEtUWVqcVdmR3VweUpTMk82amVOUDZCdE1nOTJXazVQM2dZQnlFZ1JINkVaSXl4MDNkN1F3dFFqMS1uY2F3YjI0YmJGUjZ5SG5HMWpOUmI5S1Y3bGN0NWV6X0RuVTBsdV9LRE1WWmVHckxsTjhfZmJ1LWVFZ3ZaNjdNbndCR1AyYXExTnNKeElMWE10NktWdDExQkwxTDk3VThMd044MVVTd1NuWjluY3Nsczg0NUp5NEEtZ044R0tz?oc=5",
-     "summary": "School assembly news headlines for November 30, 2026: Top India, International, Sports and Business news Education Times",
-     "published": "2026-11-29T11:41:00+00:00",
-     "source": "Education Times",
+     "title": "Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill",
+     "url": "https://www.thehindu.com/news/national/top-union-ministers-bjp-mps-from-lok-sabha-rajya-sabha-meet-pm-modi/article71757704.ece",
+     "summary": "Government sources say they have an assurance of at least 371 votes in favour of the bill and are confident of its passage",
+     "published": "2026-11-30T04:01:02+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/agg9n3/article71757935.ece/alternates/LANDSCAPE_1200/HYSrEOQboAEViRe.jpeg",
+     "licence": "linkout",
+     "id": "bf345b5c60cb",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "figures": [
+      "371 votes in favour"
+     ]
+    },
+    {
+     "title": "Today News Headlines for School Assembly, November 30, 2026: PM Modi urges MPs to ‘back women’s representation’",
+     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPTVVBOGNackJLQVpLeEwwcGtwaHhmdEg1SVZQRWcwUmNsRHR2WnNvRktZV0t3QUZHbWZDaTlzaWo0T0hhNV9QWWdCekdFMlZIOTFoek9DOTk3dTR2azN6dWJxNDZmY081R3Y1YnhBMUl0ak9zbnRuUE90RTdPaGUyRE1mODNaVEQ4VVNjanJlOXkzcDhSY2pkZzJqaFFTS3B2c1AzODhlaVNYOWJBa0xnZERUSjBvS2hINWU3WVYwRktYYWNDS1hSQXVBd1psN1FtT3hhaFV0T2ZnbzBPenBqT2VmNk15UGh4bW53aUJKOWxWSHNlUzFxUnNlQ1FMSGpyVW4wMVVHZjkyaUVJRlhBTkJZa25uYlFzRGNOUE9GNjRBbFN6dmNzRDdyQVNFa0E2RVRScWp30gG8AkFVX3lxTE9iWGU2dFd1WDFNQmpRb29ZVUNBVzBSRmlEczBHWjBkdWQ3cmVFZFVqME5fZ1RlYVVnVG43bUlkSGxzLVdFTnlxU2RFYkt1SE1EMWhhd3RQRWUxNU5OeUF0WE9CWmpBVVdOQ2k1Vkl1UmNWTEpRVVZKclFKd3pFSUVmdURjLURnZEpaV0J0UUJVdUh2QmNiNFR2b3RHcEdlZlhvY2FzQ0RZRXduTzl6RmZqd3FhWGs5cjZJTTBuUkZmbUlWYjdpRUlTeDcxSFI1SU5PVkRLUTRfVzdhUnczZTc5My1OdDNsZG41Y1dHX2Z1TWs0dVJsclBvU0VhbnFhenlpZnF5MVdUaHNLSFBVYlpfbDRHM01sZk1LOXM0b01lTzZfSGJfdVNNMURaVkFlaHVBS3d4VlJEeWtTeXc?oc=5",
+     "summary": "Today News Headlines for School Assembly, November 30, 2026: PM Modi urges MPs to ‘back women’s representation’ The Indian Express",
+     "published": "2026-11-30T03:56:30+00:00",
+     "source": "The Indian Express",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "e3283ee6d95c",
+     "id": "89ed7df43135",
      "category": "politics",
      "category_label": "Political controversy"
     }
@@ -869,10 +1007,29 @@
    "upsc": true,
    "items": [
     {
+     "title": "Money Market Operations as on November 27, 2026",
+     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64063",
+     "summary": "",
+     "published": "2026-11-30T00:00:00+00:00",
+     "source": "Reserve Bank of India",
+     "image": "https://rbi.org.in/images/Twitter_New.png",
+     "licence": "linkout",
+     "id": "f35f38cb1897",
+     "upsc": {
+      "papers": [
+       "GS-II — Governance"
+      ],
+      "terms": [],
+      "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
+     },
+     "category": "money",
+     "category_label": "Money & scams"
+    },
+    {
      "title": "RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’",
      "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64062",
      "summary": "",
-     "published": "2026-11-28T00:00:00+00:00",
+     "published": "2026-11-30T00:00:00+00:00",
      "source": "Reserve Bank of India",
      "image": "https://rbi.org.in/images/Twitter_New.png",
      "licence": "linkout",
@@ -895,7 +1052,7 @@
      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on November 30, 2026",
      "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64061",
      "summary": "",
-     "published": "2026-11-28T00:00:00+00:00",
+     "published": "2026-11-30T00:00:00+00:00",
      "source": "Reserve Bank of India",
      "image": "https://rbi.org.in/images/Twitter_New.png",
      "licence": "linkout",
@@ -918,7 +1075,7 @@
      "title": "Auction of State Government Securities",
      "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64060",
      "summary": "",
-     "published": "2026-11-28T00:00:00+00:00",
+     "published": "2026-11-30T00:00:00+00:00",
      "source": "Reserve Bank of India",
      "image": "https://rbi.org.in/images/Twitter_New.png",
      "licence": "linkout",
@@ -937,7 +1094,7 @@
      "title": "Thirty First Meeting of the Standing Advisory Committee (SAC) to Review the Flow of Credit to the MSME Sector in Kolkata on November 27, 2026",
      "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64059",
      "summary": "",
-     "published": "2026-11-28T00:00:00+00:00",
+     "published": "2026-11-30T00:00:00+00:00",
      "source": "Reserve Bank of India",
      "image": "https://rbi.org.in/images/Twitter_New.png",
      "licence": "linkout",
@@ -955,28 +1112,8 @@
      },
      "category": "general",
      "category_label": "General"
-    },
-    {
-     "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64058",
-     "summary": "",
-     "published": "2026-11-28T00:00:00+00:00",
-     "source": "Reserve Bank of India",
-     "image": "https://rbi.org.in/images/Twitter_New.png",
-     "licence": "linkout",
-     "id": "5ea296c9dfbf",
-     "upsc": {
-      "papers": [
-       "GS-II — Polity & Governance"
-      ],
-      "terms": [],
-      "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
-     },
-     "category": "general",
-     "category_label": "General"
     }
-   ],
-   "stale": true
+   ]
   },
   {
    "id": "editorial",
@@ -1324,6 +1461,32 @@
    "upsc": false,
    "items": [
     {
+     "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+     "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+     "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+     "published": "2026-11-30T00:02:13+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fb1/live/85706b60-ec1d-11f1-b11d-3991e70125bb.jpg",
+     "licence": "linkout",
+     "id": "85d050654355",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "What's a tax code? And why you should check yours",
+     "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+     "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+     "published": "2026-11-30T00:01:31+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a274/live/2ad6c660-ea5e-11f1-89b9-f318b11567ea.jpg",
+     "licence": "linkout",
+     "id": "7c217d3a7896",
+     "category": "money",
+     "category_label": "Money & scams"
+    },
+    {
      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
@@ -1350,82 +1513,33 @@
      "category_label": "General"
     },
     {
-     "title": "Independent shops pin hopes on Christmas events",
-     "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
-     "summary": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
-     "published": "2026-11-29T07:36:49+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fe5/live/1d3a8e10-ea86-11f1-a739-457c2295eaba.jpg",
-     "licence": "linkout",
-     "id": "447fec2d018b",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "How to cut the cost of Christmas, from dinners to days out",
-     "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
-     "summary": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
-     "published": "2026-11-29T07:08:06+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16ec/live/300faf20-e991-11f1-9d1c-4dcc8fcde666.jpg",
-     "licence": "linkout",
-     "id": "68d1821653db",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Health insurance premiums: What ICICI Lombard, Tata AIG, Star Health, Niva Bupa charge for ₹10 lakh cover",
-     "url": "https://www.livemint.com/money/health-insurance-premiums-what-icici-lombard-tata-aig-star-health-niva-bupa-charge-for-10-lakh-cover-11795975816912.html",
-     "summary": "Health insurance premiums for ₹10 lakh cover range from ₹7,182 to ₹14,290. Compare costs and benefits across seven major insurers.",
-     "published": "2026-11-29T18:30:11+00:00",
+     "title": "EPFO pensioners alert! Life certificate expired? Submit Jeevan Pramaan from home in 5 easy steps",
+     "url": "https://www.livemint.com/money/personal-finance/epfo-pensioners-alert-life-certificate-expired-submit-jeevan-pramaan-from-home-in-5-easy-steps-11796007089880.html",
+     "summary": "EPFO pensioners can submit their Jeevan Pramaan digital life certificate from home using Aadhaar-based face authentication. Check the five steps, required mobile applications, Pramaan ID generation and how to verify certificate acceptance to avoid pension payment delays.",
+     "published": "2026-11-30T03:02:07+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/health_insurance_1795976071517_kcS3_1795976071697_K41z_f03c5674-ca3f-4f80-b9fb-1c11e4b713cb_TPMB.png",
+     "image": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/pensioners_1796007376961_uQN0_1796007377118_yzLN_b1db3bab-5549-42a6-979a-7b9b76c8148d_xFsa.png",
      "licence": "linkout",
-     "id": "61c86f2c3807",
+     "id": "698a95a2f15d",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "₹10 lakh cover",
-      "₹10 lakh cover range from ₹7,182",
-      "₹7,182  to ₹14,290",
-      "₹14,290.  Compare costs and benefits"
+      "5 easy steps"
      ]
     },
     {
-     "title": "How Bengaluru senior citizen won case against Royaloak over faulty recliner; consumer court orders ₹95,000 payout",
-     "url": "https://www.livemint.com/money/how-bengaluru-senior-citizen-won-case-against-royaloak-over-faulty-recliner-consumer-court-orders-95-000-payout-11795974345559.html",
-     "summary": "Vijayanand Krishnan, a senior citizen living in Kodichikkanahalli, purchased a twin-seater Luke Fabric Recliner from Royaloak Incorporation Pvt Ltd on April 20, 2025, for ₹55,000.",
-     "published": "2026-11-29T17:57:15+00:00",
+     "title": "Meta, Micron, Microsoft, Nvidia: AI companies comprise 40% of global stocks held by Indian investors, finds report",
+     "url": "https://www.livemint.com/money/meta-micron-microsoft-nvidia-ai-companies-comprise-40-pc-global-stocks-held-indian-investors-us-tech-etfs-finds-report-11796003251616.html",
+     "summary": "Overseas investing by Indians increased, with AI stocks drawing strong interest: 40% of global-market investors bought them. The report also found growing use of ETFs and a preference for self-managed portfolios.",
+     "published": "2026-11-30T02:36:31+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/Untitled_design_-_2026-11-29T232402.984_1795974852434_GRKF_1795974860445_7rSY_67280870-1e84-4069-8bb6-2e0c61895941_wNhF.png",
+     "image": "https://www.livemint.com/lm-img/img/2026/11/30/600x338/im-58693074_1763036261054_1796005913231_mUer_0fbef924-f5af-4b30-9112-66cc52149bbe_cC4G.jpg",
      "licence": "linkout",
-     "id": "9b75960a4ca6",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "₹95,000  payout",
-      "₹55,000."
-     ]
-    },
-    {
-     "title": "Gold and silver's spectacular rally turned into a nightmare — 7 lessons for investors from an expert",
-     "url": "https://www.livemint.com/money/personal-finance/gold-and-silvers-spectacular-rally-turned-into-a-nightmare-7-lessons-for-investors-from-an-expert-11795970945265.html",
-     "summary": "Rushabh Desai outlined several lessons investors should learn from the precious metals rout, ranging from managing volatility and avoiding excessive exposure to understanding macroeconomic triggers and having a defined investment strategy.",
-     "published": "2026-11-29T17:27:22+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/29/600x338/gold_silver_prices_1795973106718_VsHQ_1795973114009_w26R_238c210d-6513-4895-a3af-3e4d737787dc_kE06.jpg",
-     "licence": "linkout",
-     "id": "9dfd41fe4d23",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "7 lessons for investors"
-     ]
+     "id": "3c690bbf2825",
+     "category": "money",
+     "category_label": "Money & scams"
     }
    ]
   },
@@ -1449,19 +1563,6 @@
      "category_label": "AI & technology"
     },
     {
-     "title": "Google halts construction of artificial intelligence data center in Belgium - Dukagjini",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYldfR1JKWXowdjBCSnpSN0pMS0FaaU90QURNbkt4Q1VuOVdYYzYyNzMxRThTb21kSHA1bm9ZR0YtTUdQU1BfSWxVYUVCS0NsVU9QcFZCWVdlNm5aeGpsVFlYRkxnWUtFMXMtc1VLWU5vT0Y5dl9RakJNWHR3czU2bkJaOXg2bXBDNGZ4R183SDBLNllaTnk1QnVrRUd0TTNjVTB3cXlBZjZ2Rjg?oc=5",
-     "summary": "Google halts construction of artificial intelligence data center in Belgium Dukagjini - Lajmet e fundit",
-     "published": "2026-11-29T11:10:16+00:00",
-     "source": "Lajmet e fundit",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "4a1a8484fbe3",
-     "category": "tech",
-     "category_label": "AI & technology"
-    },
-    {
      "title": "SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yYjh5UDhaeWhpZ1pQbDJ6aVA0QmVQbXBKV2dPVXRqN1dqNkRUaThnckUxallNVmFpbGRBNWQxVFMtWEJZdmkyeGZqeE1ZWTNpNmRIcjVoSW45SU1zVTBQbEFxU3hja1I0NFVJZUhJblBralZGbi12OQ?oc=5",
      "summary": "SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry EU Today",
@@ -1476,6 +1577,19 @@
      "figures": [
       "10,000 Job Cuts as Artificial Intelligence"
      ]
+    },
+    {
+     "title": "Artificial intelligence in EU firms: Eurobarometer",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbEhXZWdyMUtkSG1FRUdaeS1ZZ0FJQXdHOWN5SnBkOG9Jc0VVdjEzUDVlekpUR0RXTDg3QkY0Nnp4NlhuNmlhMXZBQkE1TVdkSnBOcjZLSHBqVVJPcTRFM01WNl9pSUFTbl9UdUlMb1ZVdml3M1JZbHRiUnVlbjRtOU82SkgtckJIa19DX2VCNTJMLWJxYTZXNkdHcmJIZlR0UmlveUxJeV82bEMtbVJ1ZTFWeVlhTGpiMjFYT1pn?oc=5",
+     "summary": "Artificial intelligence in EU firms: Eurobarometer KarloBag.eu",
+     "published": "2026-11-29T13:35:26+00:00",
+     "source": "KarloBag.eu",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "1200216cff47",
+     "category": "tech",
+     "category_label": "AI & technology"
     },
     {
      "title": "Anthropic rejects users’ claims that Claude is ‘trained to sabotage work’",
@@ -1499,56 +1613,62 @@
    "upsc": false,
    "items": [
     {
-     "title": "India vs New Zealand LIVE Score, 2nd Test Day 4: Sunil Gavaskar Left Fuming Amid India's Struggles vs New Zealand",
+     "title": "India vs New Zealand LIVE Score, 2nd Test Day 4: KL Rahul, Devdutt Padikkal Hold Firm As NZ Make 2 Huge DRS Blunders",
      "url": "https://sports.ndtv.com/new-zealand-vs-india-2026-27/india-vs-new-zealand-live-score-2nd-test-day-4-ind-vs-nz-live-updates-cricket-scorecard-shubman-gill-jasprit-bumrah-gautam-gambhir-12393812#publisher=newsstand",
-     "summary": "India vs New Zealand 2nd Test LIVE Score Updates: India are in desperate need of wickets, with New Zealand stretching their lead past the 250-run mark on Day 4 of the 2nd Test in Christchurch.",
-     "published": "2026-11-29T22:18:29+00:00",
+     "summary": "India vs New Zealand 2nd Test LIVE Score Updates: The third session on Day 4 of the second Test between India and New Zealand is underway.",
+     "published": "2026-11-30T03:23:51+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/egqdv44kg_team-india_625x300_30_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/k6xkv1ans_kl-rahul-bcci_625x300_30_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
      "id": "9bb4072333ce",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "2 Huge DRS Blunders"
+     ]
+    },
+    {
+     "title": "Pakistan Star Breaks Down After Dramatic Asia Cup Rising Stars Final Defeat To Sri Lanka",
+     "url": "https://sports.ndtv.com/cricket/pakistan-star-breaks-down-after-dramatic-asia-cup-rising-stars-final-defeat-to-sri-lanka-12394576#publisher=newsstand",
+     "summary": "Pakistan Shaheens star Ahmed Daniyal broke down in tears after his side's narrow defeat to Sri Lanka A in the final of the Asia Cup Rising Stars at the West End Park International Cricket Stadium in Doha.",
+     "published": "2026-11-30T03:20:55+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/5kivyuq9f_ahmed-daniyal_625x300_30_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "d9f1b3896fb2",
+     "category": "sports",
+     "category_label": "Sports"
+    },
+    {
+     "title": "Roman Reigns Confirms His Next WWE Appearance After Survivor Series WarGames",
+     "url": "https://sports.ndtv.com/us/wwe/roman-reigns-confirms-his-next-wwe-appearance-after-survivor-series-wargames-12394560#publisher=newsstand",
+     "summary": "Roman Reigns has confirmed his next WWE appearance after leading The Bloodline to victory at Survivor Series 2026. The Tribal Chief is heading to RAW, while reports suggest his showdown with Royce Keys could happen at Royal Rumble 2027.",
+     "published": "2026-11-30T03:14:26+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/hvvb2q9s_roman-reigns_625x300_26_November_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "74f0fb0fd969",
      "category": "human",
      "category_label": "Human interest"
     },
     {
-     "title": "Michael Porter Jr. And Grant Williams Go Down, Trae Young Goes Up: Two Wild Moments From One NBA Night",
-     "url": "https://sports.ndtv.com/us/nba/michael-porter-jr-and-grant-williams-clash-as-nba-game-turns-heated-12393889#publisher=newsstand",
-     "summary": "Porter Jr. And Grant Williams Clash In NBA Games",
-     "published": "2026-11-29T19:53:47+00:00",
+     "title": "Klay Thompson Gets Rare Praise From Giannis Antetokounmpo As Miami Heat Star Highlights His Career-Best Condition",
+     "url": "https://sports.ndtv.com/us/nba/klay-thompson-gets-rare-praise-from-giannis-antetokounmpo-as-miami-heat-star-highlights-his-career-best-condition-12394523#publisher=newsstand",
+     "summary": "Antetokounmpo says Thompson is in career-best shape. The Miami star credits Thompson for taking shots, win or lose, and for playing hard every night. Thompson finished with 17 points as Miami beat Cleveland 124-119.",
+     "published": "2026-11-30T03:13:58+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/fb3frpuys_trae-young_625x300_29_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/ak03y7uxs_giannis-antetokounmpo-praises-klay-thompsons-motivation_625x300_30_November_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "ae6d5e2bc859",
+     "id": "c81d254fe88a",
      "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Jalen Rose’s Daughter Reveals She Was Unaware Of His Wedding",
-     "url": "https://sports.ndtv.com/us/nba/jalen-rose-s-daughter-reveals-she-was-unaware-of-his-wedding-12393844#publisher=newsstand",
-     "summary": "Jalen Rose’s daughter, Mariah, says she recently learned that her father had reportedly married in August. Her Thanksgiving post revealed that she had never met his new wife.",
-     "published": "2026-11-29T19:21:51+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/qzlt0040u_jalen-rose_625x300_30_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "a531a640ee8b",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Royce White Makes Bold Claim About LeBron James’ NBA Future",
-     "url": "https://sports.ndtv.com/us/nba/royce-white-makes-bold-claim-about-lebron-james-nba-future-12393815#publisher=newsstand",
-     "summary": "Royce White believes LeBron James could become the first NBA player to appear in a game at 50. The former NBA player pointed to James' size, experience and ability to adapt to a smaller role as reasons he could extend his career.",
-     "published": "2026-11-29T18:58:17+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/1ibgqetqd_lebron-james_625x300_28_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "4f8a06ee1a3e",
-     "category": "general",
-     "category_label": "General"
+     "category_label": "General",
+     "figures": [
+      "17 points as Miami beat Cleveland"
+     ]
     }
    ]
   },
@@ -1606,6 +1726,19 @@
    "upsc": false,
    "items": [
     {
+     "title": "Cancer-finding blood tests for patients with baffling disease",
+     "url": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss",
+     "summary": "The ctDNA blood test looks for tell-tale genetic material that can suggest where the cancer began.",
+     "published": "2026-11-30T00:10:40+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01f4/live/5770a220-ea3d-11f1-9fc4-ef897a334b75.jpg",
+     "licence": "linkout",
+     "id": "dfb17f0970b6",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
      "title": "Why solo dining is a rising self-care trend",
      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
      "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
@@ -1615,6 +1748,19 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f61/live/b46e53f0-ea3d-11f1-99a1-253766e7ad8b.png",
      "licence": "linkout",
      "id": "224ca0e3af2b",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "I've been in pain for years, but dentists won't touch my Turkey teeth",
+     "url": "https://www.bbc.co.uk/news/articles/c6x297rx3nkeo?at_medium=RSS&at_campaign=rss",
+     "summary": "Dentists warn there's a lack of options for patients who have complications after treatment abroad.",
+     "published": "2026-11-30T00:00:38+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a063/live/e273e480-cd5b-11f1-b962-b7ff822cde72.jpg",
+     "licence": "linkout",
+     "id": "41d7dac4b82b",
      "category": "general",
      "category_label": "General"
     },
@@ -1630,32 +1776,6 @@
      "id": "ac84c579b1d5",
      "category": "politics",
      "category_label": "Political controversy"
-    },
-    {
-     "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
-     "url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
-     "summary": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
-     "published": "2026-11-29T00:06:11+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f9c/live/e8884040-ea76-11f1-99b6-a35a62fa4264.jpg",
-     "licence": "linkout",
-     "id": "67b30e97cb90",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Paramedic talks mental health with Prince William",
-     "url": "https://www.bbc.co.uk/news/articles/cq0l36pdknp1o?at_medium=RSS&at_campaign=rss",
-     "summary": "Joe Cartwright says more support is needed for front-line workers who are dealing with trauma.",
-     "published": "2026-11-29T12:22:07+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc59/live/ce53f7b0-e99e-11f1-b880-15b494ba858d.jpg",
-     "licence": "linkout",
-     "id": "75e9d44dd5d4",
-     "category": "general",
-     "category_label": "General"
     }
    ]
   }
