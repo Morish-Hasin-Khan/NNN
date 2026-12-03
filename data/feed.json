@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T04:46:51.134210+00:00",
+ "generated_at": "2026-12-03T04:25:43.134188+00:00",
  "podcasts_fetched_at": "2026-12-01T07:06:22.589372+00:00",
  "markets": [
   {
@@ -84,16 +84,16 @@
   }
  ],
  "topics": [
-  "Paraguay Ueno",
-  "Israel Hezbollah",
+  "Front Page",
+  "Ressa Duterte",
   "Jazeera English",
   "News",
-  "Banks Must",
-  "Showrooms Celebrity",
-  "Sensiari Mizoram",
+  "Indian",
+  "Mexican",
   "National News",
-  "Jensen Huang",
-  "France"
+  "Despite Keralam",
+  "Anthropic",
+  "Afghans"
  ],
  "sections": [
   {
@@ -103,362 +103,333 @@
    "upsc": false,
    "items": [
     {
-     "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss",
-     "summary": "Former Paraguayan first lady Leticia Ocampos has been arrested on suspicion of money laundering and illicit enrichment.",
-     "published": "2026-12-02T04:28:06+00:00",
+     "title": "HC orders release of person arrested over violation in bind over case",
+     "url": "https://www.thehindu.com/news/national/telangana/hc-orders-release-of-person-arrested-over-violation-in-bind-over-case/article71770148.ece",
+     "summary": "",
+     "published": "2026-12-03T04:18:24+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/news/national/telangana/l9kjaa/article71771840.ece/alternates/LANDSCAPE_1200/NKV-TelanganaHC.jpg",
+     "licence": "linkout",
+     "id": "950a92f21bbc",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "National News"
+    },
+    {
+     "title": "Ressa recounts ‘hog tied’ drug-war victims at Duterte trial",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/ressa-recounts-hog-tied-drug-war-victims-at-duterte-trial?traffic_source=rss",
+     "summary": "Philippines journalist Maria Ressa has told the ICC that drug-war linked murders began when Duterte took office in 2016.",
+     "published": "2026-12-03T03:31:53+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796185624.jpg?resize=1920%2C1080&quality=80",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796268679.jpg?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "7a236e674650",
+     "id": "7962bace06ff",
      "category": "crime",
      "category_label": "Crime",
      "from_section": "Global News"
     },
     {
-     "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-     "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-     "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-     "published": "2026-12-01T17:47:29+00:00",
+     "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+     "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+     "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+     "published": "2026-12-02T14:53:53+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg",
      "licence": "linkout",
-     "id": "44d068d4ddaa",
+     "id": "254856ba5663",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "Global News",
+     "figures": [
+      "122 bodies found in Cape Town"
+     ]
+    },
+    {
+     "title": "Moment missile hits central Kyiv",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+     "summary": "Dashcam footage captures a missile striking central Kyiv during a Russian attack.",
+     "published": "2026-12-03T02:24:57+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796264662.jpg?resize=1920%2C1080&quality=80",
+     "licence": "linkout",
+     "id": "97c42aedb74e",
      "category": "conflict",
      "category_label": "War & conflict",
      "from_section": "Global News"
     },
     {
-     "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-     "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-     "published": "2026-12-01T13:46:27+00:00",
+     "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+     "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+     "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+     "published": "2026-12-03T00:15:42+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
      "licence": "linkout",
-     "id": "373c5a48c4ec",
+     "id": "64634a575d3f",
      "category": "conflict",
      "category_label": "War & conflict",
-     "from_section": "Global News"
+     "from_section": "Global News",
+     "figures": [
+      "25 killed in Russian attacks across"
+     ]
     },
     {
-     "title": "Special Parliament session on delimitation LIVE: Lok Sabha clears Bills with 363 votes in favour; Rajya Sabha debate today",
-     "url": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
-     "summary": "The Bills will now be taken up in the Rajya Sabha, with 16 hours allotted for discussion",
-     "published": "2026-12-02T04:38:22+00:00",
-     "source": "The Hindu",
+     "title": "'It used to be against my morals': The young defence entrepreneurs",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+     "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+     "published": "2026-12-03T00:08:05+00:00",
+     "source": "BBC News",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/173d31/article71767845.ece/alternates/LANDSCAPE_1200/20261201695L_Du6jvfu.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg",
      "licence": "linkout",
-     "id": "e031982621b4",
+     "id": "96b4c9b087ae",
+     "category": "conflict",
+     "category_label": "War & conflict",
+     "from_section": "Technology"
+    },
+    {
+     "title": "Today News Headlines for School Assembly, December 3, 2026: Indian biologist to become UK Royal Society foreign secretary",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTWxZN1RIUm0xNmhHekZzQVBXNW1RbGJZRXVUd0RNbzhuRlJ2dEQzZ0pNdm8wam5rWUJ6anFaRW1RMndRX2V5Zk9tSTdjR2cxTnVDbHFJdG01a0tqUDFDX3F1cTVWcnNWaFhJSTdZNTlFTVJGU3d3Um1iSFo5Q1BEeHlJT1ZZNDVPMnVpUVJmeU9ZcG5HUi1lQkdOQ0pHSlFBS1F3U0VTUkoyenFpX2pQOGtCMFRTelRuWXVCU253MHkzN3VvVHBla3h2bkdHNms0UmQ1NzFfaVFqeVZlRHhzUTA0TWpQZjFPeUdCZzk5ZGp5U0MxUWFxNHVnQ0gtODNGYUHSAYgCQVVfeXFMT3FjcklsVTN3NnJMWUVldUJ1RndkMVlUWnhSa3RaR1NDdm5SNGl6SV9GTUNsWTlsSFdfamdOdFVZOVp6anlRU2IwdE4wVDNhQW4zZ2NKemUyRzhCUnB1YlVEV0tySXd2VmVGeVJzVDBuenlMNi1SdUlXQ0FBdVVuRXkxQ2ItNkhBclhoVjRxZFRCRVp3OC1HUVlBeElPWWQ2VmFKTVlrTDYtTXBhODVhWjhCUnZnd1RpcGRUcUZpLTgwY0JtdzN3dWw3dy1rbTlfem5lTGJrbmJhd2I2UFRiVkVqNndtMEppWGJBaGlUV2RTWDNYRWc4NzR3NHppVlkwaDFZcmtIZjZs?oc=5",
+     "summary": "Today News Headlines for School Assembly, December 3, 2026: Indian biologist to become UK Royal Society foreign secretary The Indian Express",
+     "published": "2026-12-02T11:29:34+00:00",
+     "source": "The Indian Express",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "ebbd9e30beaa",
      "also": [
       {
-       "source": "NDTV",
-       "title": "Delimitation Bill LIVE Updates: Rajya Sabha To Debate Delimitation Bill For 16 Hours",
-       "url": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-debate-voting-parliament-session-news-womens-reservation-bill-rahul-gandhi-pm-modi-12405002#publisher=newsstand",
-       "summary": "Delimitation Bill LIVE Updates: Fourteen hours have been alloted as part of the two-day special sitting of the Rajya Sabha to debate The Constitution (132nd Amendment) Bill, 2026."
-      },
-      {
-       "source": "BBC News",
-       "title": "Modi government's bills to expand parliament clear first hurdle",
-       "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
-       "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval."
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Today News Headlines for School Assembly, December 2, 2026: Parliament votes on delimitation bill tonight",
-       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLXRURlhlc2JrcHFubl9LdDdVWHRha0lZZllNZmdwYS1uNnhuR0FoTmptN0pESUF6alJUeFlVYkJmdW1NRkU0LW9jWDg1Nk00YjBiWXRYVUctZndBS1JYV0NUY2Z1VUZjT1hEZjhGWnM5aVE2VXdQaFYtZUFXSzNGM0RGZG5kUnVUcndlUHJnNmx4WVA4Ulg4NlhWdGFydmV1S0l0ZDNtbTAxS21DaXlKM3V6c3d3UTVzT21NSzVpZDZWekxpZDlqOURmMVd5MUZ4ZnZYMUpJOUN5Yk1BZWhtYXU5ZGd2amJZeXVSdEZSdmtoeU81YjQ5NTdNd1nSAYMCQVVfeXFMT0NLYlltUmE1WmVwd0RocXJQU0FTSlprQ1ZCU0xzS0NVeXRuNUptd0puNDBjTU5OMUNhN0dCLVdxbmRTRlIyZzFJMnM0V2ozV2d1RWlUYXQ2WnZndHpNZ3VHbkwzcHRwUVNSWlNwVHh3bG9EbHJtQ1J6UGo4TEtkR0hGT0xROEtIRkJxUXQwTDAycDA3WUtXd2hfZl9jZ0RwVUx2Q0xTa1B1Qzk1UGZRaDNlclk3SDJEYWFGNWhNck1MTFZJWUZFVjJzdEpoVW4yWjFEYWhRMm1CejVGTWUzQjlNTHZNT2w3Qk84UHFLNGE2Zk5mMzdDQm04THdNZnVoM3c4cw?oc=5",
-       "summary": "Today News Headlines for School Assembly, December 2, 2026: Parliament votes on delimitation bill tonight The Indian Express"
+       "source": "India Today",
+       "title": "School assembly news headlines today- December 3: Top national, sports and world news curated for you",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOTQydjRWNko0RFZ3QzE3OGNqTkJBSHhWa2I1UGJ2cXdBZGRGMm9LcVZlOVN4QWhvdFNKWVduSG41ZWFlaFdGT3piR3VlTl9nYWN2OUNsVHhPUWRMcm5ZalMyNFFsUjRjQVVhMXJVLU9TSHZFeV9Jektpem5wTFI2Q25rMGtVeGM2NFVTemFYRkxDZ2dId3lJNHp0TU1NbEVnb2pRckpOM1k0NXU2WlYwcndHdjNyVVFhOENsNXVoYWZGd2pXQy00Y25reGFVam14bUJRX3ZOaDA5NkVWUVo2cDVaN2trQQ?oc=5",
+       "summary": "School assembly news headlines today- December 3: Top national, sports and world news curated for you India Today"
       }
      ],
      "category": "politics",
      "category_label": "Political controversy",
-     "from_section": "National News",
-     "figures": [
-      "363 votes in favour; Rajya Sabha",
-      "16 hours allotted for discussion"
-     ]
+     "from_section": "National Hotlines"
     },
     {
-     "title": "Spanish Footballers Clash Over 2026 Election Result After Ex-Barcelona Star's Fascism Warning",
-     "url": "https://sports.ndtv.com/football/spanish-footballers-clash-over-2026-election-result-after-ex-barcelona-stars-fascism-warning-12405084#publisher=newsstand",
-     "summary": "Spanish footballers Hector Bellerin and Dani Carvajal stirred a massive debate after clashing over the recent shift in Spain's political landscape.",
-     "published": "2026-12-02T04:13:55+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/7qunn6yai_bellerin-carvajal_625x300_02_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "e59732da5a49",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "from_section": "Sports"
-    },
-    {
-     "title": "How Missing Opposition MPs Smoothed The Path Of Delimitation Bill",
-     "url": "https://www.ndtv.com/india-news/how-missing-opposition-mps-smoothed-the-path-of-the-delimitation-bill-12403190#publisher=newsstand",
-     "summary": "That majority mark -- initially 360 -- had been chipped away by absentees among the Opposition ranks",
-     "published": "2026-12-02T04:13:42+00:00",
+     "title": "Lalu Yadav MP Went With INDIA Bloc To Convince MK Stalin, Tore BIll, Then Voted 'Aye'",
+     "url": "https://www.ndtv.com/india-news/delimitation-vote-rjs-cross-voting-lalu-yadav-mp-went-with-india-bloc-to-convince-mk-stalin-tore-bill-then-voted-aye-12410309#publisher=newsstand",
+     "summary": "RJD leaders, however, have continued to insist that their MPs voted against the delimitation bill",
+     "published": "2026-12-03T04:14:24+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/w41quwj7a_lok-sabha_625x300_01_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/f43gs8v34_kushwaha_625x300_03_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "7c5bef505a96",
+     "id": "fb8a731c104b",
      "category": "politics",
      "category_label": "Political controversy",
      "from_section": "National News"
     },
     {
-     "title": "Have at least 30-40% of your portfolio in global markets: Devina Mehra",
-     "url": "https://www.livemint.com/money/personal-finance/global-investing-geopolitical-risks-gold-vs-equities-11796124924230.html",
-     "summary": "Geographical diversification can protect investors from currency and market risks, but gold and US technology stocks are no guaranteed safe havens, said First Global’s Devina Mehra.",
-     "published": "2026-12-02T04:30:20+00:00",
+     "title": "Special Parliament session on delimitation LIVE: Rajya Sabha set to continue debate, vote on Bills",
+     "url": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
+     "summary": "Parties like the DMK, the NCP (SP), the AIADMK, the BRS, the BJD, and the YSRCP have promised to support the legislation in the Rajya Sabha",
+     "published": "2026-12-03T04:11:22+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/fcmagl/article71771704.ece/alternates/LANDSCAPE_1200/Modi-pitches-13GKJGSKNMD.4.jpg.jpg",
+     "licence": "linkout",
+     "id": "96a9ea69f14a",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "from_section": "National News"
+    },
+    {
+     "title": "Remembering Warren Buffett: lessons from Omaha",
+     "url": "https://www.livemint.com/money/personal-finance/remembering-warren-buffett-lessons-from-omaha-obituary-column-financial-markets-11796217726087.html",
+     "summary": "For young Indians now entering finance, his death is a moment to pause. His real gift was never a stock tip. It was a way of thinking about money, time and people that remains remarkably useful in a market as young and restless as ours.",
+     "published": "2026-12-03T04:05:14+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/02/600x338/invest__1708584735810_1796185563889_RD2e_85a6a801-a1c4-4fc8-b8f5-048476e907ec_suba.jpg",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/03/600x338/BUFFET-MEMORIALS-32_1796270113012_5CP9_1796270121623_nqKK_09f3c2ce-a3a9-48d5-87bf-e54281608e40_Dylq.jpg",
      "licence": "linkout",
-     "id": "a35c23b4dbe1",
+     "id": "df021b8140bc",
      "category": "money",
      "category_label": "Money & scams",
      "from_section": "Business"
     },
     {
-     "title": "FIR against 11 Ansal API officials over Rs 80 lakh villa fraud",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNTlNZ3g1a2hsQVJkakMwM05CYlNhUnNrcTRnUG9rM2l0OXpSY21QMEY1bkJqUTllS0ZIRENqaGtBMkl2YXRLNFk0NDZ5WHlSdjBvVDlMMmtIS3pqak03eGdIbnJXVEFWbjhCdXRXMk9vVHVPaGNFSENLcG4tVFBXbzRrQ0VLNHptOU9DWmlVM2ZJVWNrbUI1Vm1VZzd4eWE1SnFDYzg1OEtVbmNMcVJDbmhxZVJrNW95ZFlaTXRvcWxjMlBBTXk3Uk8wTTB3R2txMWgw0gHYAUFVX3lxTE04d3MyMDdaejJNdnlEOE1VUzRSVWl2ZllzSVBiMTNMdllNY1YxOWtRQXluX0ZEMlk4eUFfSDlFXzlBbHBVMFFFRjRjemhTRmFaWW9uQmE4NWxFbFBKT21JWW4wMlN3X29nbjc5b3pkeWxEYVdtczNWLV9uQWRSSHFyNlFXa3ozX3FjZWUzci1FZnkzMVYtMUdIREFWNEpDUDY1LTM1amM0S1lweVRVR0ZBUUxIeDRXM3JRdGRSMVlTcnZYVU45ekxCRC00S3hjSTg3Nm1zbTlYUg?oc=5",
-     "summary": "FIR against 11 Ansal API officials over Rs 80 lakh villa fraud The Times of India",
-     "published": "2026-12-02T04:26:00+00:00",
-     "source": "The Times of India",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "c6b69dc68ae3",
-     "category": "money",
-     "category_label": "Money & scams",
-     "from_section": "Scandals & Investigations",
-     "figures": [
-      "11 Ansal API officials over Rs",
-      "Rs 80 lakh villa fraud",
-      "Rs 80 lakh villa fraud The Times"
-     ]
-    },
-    {
-     "title": "Gold, silver prices today, 2 December Wed: Check 24K, 22K gold, 999 silver rates in Delhi, Kolkata, Mumbai and others",
-     "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-2-december-wed-check-24k-22k-gold-999-silver-rates-in-delhi-kolkata-mumbai-and-others-11796181496367.html",
-     "summary": "Gold and silver prices fell on 2 December amid expectations of a US Fed rate hike. Check the latest 24K, 22K gold and 999 silver rates across major Indian cities, domestic futures prices and expert views on the outlook for bullion.",
-     "published": "2026-12-02T03:52:47+00:00",
+     "title": "Gold, silver prices today, 3 December Thursday: Check 24K, 22K gold, 999 silver rates in Delhi, Mumbai and Kolkata",
+     "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-3-december-thursday-check-24k-22k-gold-999-silver-rates-in-delhi-mumbai-and-kolkata-11796268272630.html",
+     "summary": "Gold and silver prices rises on Thursday, 3 December, despite concerns over a possible US Fed rate hike. Check the latest 24K gold and silver prices in India, what is driving the gains, and the price outlook experts are watching.",
+     "published": "2026-12-03T03:57:42+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/02/600x338/gold_siss_1796183218424_lRQx_1796183223580_PlnM_7d4acd6b-cfc0-4568-a009-ac7460b0c308_oAEG.png",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/03/600x338/golddsilver_1796269439593_Lt3x_1796269448852_LSE0_9b58da05-7e22-4a3d-836f-2b7fe8616798_vNiI.png",
      "licence": "linkout",
-     "id": "e4377166a822",
+     "id": "ca2604e3e83a",
      "category": "money",
      "category_label": "Money & scams",
      "from_section": "Business",
      "figures": [
-      "999 silver rates in Delhi, Kolkata",
-      "999 silver rates across major Indian"
+      "999 silver rates in Delhi, Mumbai"
      ]
     },
     {
-     "title": "Tributes flow for Michael Caine, dead at 93",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss",
-     "summary": "Tributes have been flowing in for British actor Michael Caine who died at age 93.",
-     "published": "2026-12-02T04:15:21+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-11.13.21-PM-1796184883.png?resize=1200%2C675",
-     "licence": "linkout",
-     "id": "7a5fc0770520",
-     "also": [
-      {
-       "source": "BBC News",
-       "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
-       "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
-       "summary": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93."
-      }
-     ],
-     "category": "celebrity",
-     "category_label": "Celebrity",
-     "from_section": "Global News",
-     "figures": [
-      "93. Tributes have been flowing"
-     ]
-    },
-    {
-     "title": "Sensiari II: Mizoram film sequel highlights challenge of HIV transmission via unprotected sex",
-     "url": "https://www.thehindu.com/news/national/mizoram/sensiari-ii-mizoram-film-sequel-highlights-challenge-of-hiv-transmission-via-unprotected-sex/article71766140.ece",
-     "summary": "Released on World AIDS Day, the film seeks to emulate its 25-year-old predecessor, which fused entertainment with awareness about injecting drug users",
-     "published": "2026-12-02T04:41:24+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/gscw0i/article71766783.ece/alternates/LANDSCAPE_1200/IMG-20261201-WA0001.jpg",
-     "licence": "linkout",
-     "id": "2258231ebc89",
-     "category": "celebrity",
-     "category_label": "Celebrity",
-     "from_section": "National News"
-    },
-    {
-     "title": "Sir Michael Caine: A life on the big screen",
-     "url": "https://www.bbc.co.uk/news/videos/cmde1697xx0lo?at_medium=RSS&at_campaign=rss",
-     "summary": "Caine's films - from The Italian Job to Alfie and Batman - helped cement him as one of Britain's greatest actors.",
-     "published": "2026-12-01T17:33:28+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a74d/live/4aab63a0-edac-11f1-99a1-253766e7ad8b.jpg",
-     "licence": "linkout",
-     "id": "ba8672ddeb9c",
-     "category": "celebrity",
-     "category_label": "Celebrity",
-     "from_section": "Culture"
-    },
-    {
-     "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
-     "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
-     "summary": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
-     "published": "2026-12-02T01:34:22+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94f4/live/af7d94f0-edc1-11f1-99a1-253766e7ad8b.jpg",
-     "licence": "linkout",
-     "id": "68ec2ef87a73",
-     "category": "human",
-     "category_label": "Human interest",
-     "from_section": "Culture"
-    },
-    {
-     "title": "Don’t take coercive steps to recover farm loans in view of drought in Karnataka, banks in Yadgir told",
-     "url": "https://www.thehindu.com/news/national/karnataka/dont-take-coercive-steps-to-recover-farm-loans-in-view-of-drought-in-karnataka-banks-in-yadgir-told/article71765019.ece",
-     "summary": "Zilla Panchayat CEO directs all banks and their branches to extend drought-relief measures to all eligible customers strictly in accordance with government guidelines and Standard Operating Procedures (SOPs)",
-     "published": "2026-12-02T04:31:17+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/35qs96/article71767833.ece/alternates/LANDSCAPE_1200/YDRKN_18_11_2026_18_54_25_1_IMG_20261118_WA0028.JPG",
-     "licence": "linkout",
-     "id": "c9f8b37a25da",
-     "category": "weather",
-     "category_label": "Weather & disaster",
-     "from_section": "National Hotlines"
-    },
-    {
-     "title": "AI leader sets eyes on using advanced imaging software to manage asymptomatic heart patients",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZkF0UW1UdEROZUFiamRDZmxwcnhfSFFyeV9BV2k3ZG5QQXpQQ3Vqby0taDQ1aGFzQW13NHFaaGhRY05UX1FzTzNxSGZ1WUJGZU9kMTE2TmpIYm1vTkt3TUxpSGNsaml5NDR2elFvMnhNVjROSXl5U0pQMHA3Y1dGbHYwUzFHYXFSa0pmUEk0cUhTZGhocXY0dURNVWc2eFFTYlRYcm5VV2JYNVNDSkZqNmlGemdub2ROcjJQR1QtdE53MmJ4QVYyYzVUUGtpcDI0d09YNDR1N3NVMnp2?oc=5",
-     "summary": "AI leader sets eyes on using advanced imaging software to manage asymptomatic heart patients Cardiovascular Business",
-     "published": "2026-12-01T21:03:15+00:00",
-     "source": "Cardiovascular Business",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "8613caec0d80",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Technology"
-    },
-    {
-     "title": "In The Age Of Artificial Intelligence: Navigating Hallucinations And Human Responsibility In The Indian Jurisprudence",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORFkwRC0yR2V2SnNRNGdIUWpXN0V1YzJ3LWl5RnMycDlwZkl5OTZMWmpBQ1NUeV9IaHdOY1hQY2o0VlpGZWhmVXRuNl9qZkpGUE1XeVdWbkhMcHNTbExoUHE4NEZmM1NXZVpSSmQwYTBTUDJsM1VMOHlNRzN2cEpxby1OZ3pFRzZjVXVUcDZtVldOLWR4Uy1hWGZSWjRQUGcyM2hBVlB2VDJQU1JjMVRZNUdhbS04WFhyY2tKTGpUSURnMWpHc3IxSEZfSjU2eGIyX1FNcW43dVJXVGowT1lFNERfTDNpNG1aTkxsdHdVemNPTkVocVBPSGtQR3pVZmRX?oc=5",
-     "summary": "In The Age Of Artificial Intelligence: Navigating Hallucinations And Human Responsibility In The Indian Jurisprudence Legal 500",
-     "published": "2026-12-01T19:55:10+00:00",
-     "source": "Legal 500",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "f51f47a2228f",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Technology"
-    },
-    {
-     "title": "Using Artificial Intelligence Is Not Enough: Latin America and the Caribbean Must Appropriate its Value to Overcome Development Traps - Comisión Económica para América Latina y el Caribe",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONm1kSGl5WTF0YUppbnVwQTk2akF2VWVjdTNudk5BSEk5TlkzcGJ2eURpems0NzRWLXdfcktVSVFQMU1idzd4ZWh1NEVpSllVa2FVWnRJdkNxbnBEOGxkMFk3dTB5T1dacjNfbTF1MkI2Q1VHWWp0a2pVa3d5eEN4cFlObGhLZHh0eXg5cmo5TGpuTzJmdnlMYXZJWERlaEo4bFl2YXZjbVUzY0pNb3JBVkhDX21ydk9oM2ZTRVZCZTVtdw?oc=5",
-     "summary": "Using Artificial Intelligence Is Not Enough: Latin America and the Caribbean Must Appropriate its Value to Overcome Development Traps Comisión Económica para América Latina y el Caribe",
-     "published": "2026-12-01T19:43:10+00:00",
-     "source": "Google News",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "31155e07d2f6",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Technology"
-    },
-    {
-     "title": "Belagavi girls win silver medal at State-level hockey tournament",
-     "url": "https://www.thehindu.com/news/national/karnataka/belagavi-girls-win-silver-medal-at-state-level-hockey-tournament/article71765886.ece",
-     "summary": "Two players from the team have been selected for the national-level tournament",
-     "published": "2026-12-02T04:39:56+00:00",
+     "title": "HMR holds first pre-bid meeting for ₹924-crore tender for 60 metro coaches",
+     "url": "https://www.thehindu.com/news/cities/Hyderabad/hmr-holds-first-pre-bid-meeting-for-924-crore-tender-for-60-metro-coaches/article71769392.ece",
+     "summary": "The process for submission of technical and financial bids is expected to begin next month, and the contract could be awarded by April, according to senior officials",
+     "published": "2026-12-03T03:47:10+00:00",
      "source": "The Hindu",
      "byline": "",
      "image": "https://www.thehindu.com/theme/images/og-image.png",
      "licence": "linkout",
-     "id": "81929a3482c6",
-     "category": "sports",
-     "category_label": "Sports",
-     "from_section": "National News"
-    },
-    {
-     "title": "On Gautam Gambhir's 'NRI Commentators Dig', Ravi Shastri Gives Fiery Reply",
-     "url": "https://sports.ndtv.com/new-zealand-vs-india-2026-27/perennially-in-transition-ravi-shastri-mocks-gautam-gambhir-amid-nri-commentators-row-12404588#publisher=newsstand",
-     "summary": "Former India head coach Ravi Shastri took a sarcastic dig at Gautam Gambhir following India's 0-0 Test series draw against New Zealand, taking to social media to mock the team's continued transition and the outcome under the current head coach.",
-     "published": "2026-12-02T03:40:24+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/pohpepy8c_ravi-shastri-gautam-gambhir_625x300_02_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "f261d67d233f",
-     "category": "sports",
-     "category_label": "Sports",
-     "from_section": "Sports",
+     "id": "ee7894072feb",
+     "category": "money",
+     "category_label": "Money & scams",
+     "from_section": "National Hotlines",
      "figures": [
-      "0 Test series draw against New"
+      "₹924 -crore tender for 60",
+      "60 metro coaches"
      ]
     },
     {
-     "title": "NRI, Spokesperson, Hasn't Picked Up A Bat: Who Is Gautam Gambhir Referring To?",
-     "url": "https://sports.ndtv.com/cricket/nri-spokesperson-hasnt-picked-up-a-bat-who-is-gautam-gambhir-referring-to-12400944#publisher=newsstand",
-     "summary": "Gautam Gambhir's fiery rant in the press conference has made fans wonder who is the NRI, spokesperson and non-cricketer that he was referring to.",
-     "published": "2026-12-02T03:39:48+00:00",
+     "title": "How Sir Michael Caine had the last laugh with his film flops",
+     "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
+     "summary": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
+     "published": "2026-12-02T17:59:37+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5728/live/1efcb480-ee78-11f1-99b6-a35a62fa4264.jpg",
+     "licence": "linkout",
+     "id": "301f865f1fee",
+     "category": "celebrity",
+     "category_label": "Celebrity",
+     "from_section": "Culture"
+    },
+    {
+     "title": "Phoebe Bridgers' fans criticise huge delays to enter London's O2 concert",
+     "url": "https://www.bbc.co.uk/news/articles/ck1ew4vl5n1yo?at_medium=RSS&at_campaign=rss",
+     "summary": "The US singer kicked off the UK leg of her tour last week and is due to play a second show at the O2 later.",
+     "published": "2026-12-02T13:32:46+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db17/live/09eed610-e42b-11f1-bdfb-a33543c4dc85.jpg",
+     "licence": "linkout",
+     "id": "98b3d93db901",
+     "category": "celebrity",
+     "category_label": "Celebrity",
+     "from_section": "Culture"
+    },
+    {
+     "title": "Technology creates monsters. The impact of artificial intelligence on work",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdF9LZU1LbGNxYmNjTE9NVXZqRk9ya2F6VkhYZmdyLUhIbTZseGVMcnV3b3BzQUU4M1VhbW04UkVxM1IteE44V2JPQi1yaEJPelhsVnZ0am05VDVVRkJTWi1aY0kwanVrMmxzYnRNVEYxUWRGYjZsLVloY2ZJNzc3NnI4VDdLUzhoYjA0ZDQtSnNIZUpyaWdnc2VTaTM4NEhwMXRZeC1FZEZoOGNt?oc=5",
+     "summary": "Technology creates monsters. The impact of artificial intelligence on work International Viewpoint",
+     "published": "2026-12-02T21:32:23+00:00",
+     "source": "International Viewpoint",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "2b243a0b1f74",
+     "also": [
+      {
+       "source": "Nasdaq",
+       "title": "Artificial Intelligence Technology Solutions, Inc. Announces Demonstrations of RAIA in the Permian Basin",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNFd2ZnJsUzA5a0MxSGVmNzUxeHBRVVktOTAtajNmTndjOFU0djl3TGt5RGRhWWpHaDNnVDRTVFItRHdoRjZXcUhOcXVYT09tYlc2LWlCNllLT0VfWXotbTZYbWVWMXRLYzlCOXJPa21nNXZxVFktS2J2TWZXbHpnZ3lNLXVtQ1RpSU1idk5pSzFidHV2TmNBN0t4cjZ3N1BzZkV1V19UX2tPaXJTa3FqbERYSUltcGxweGc?oc=5",
+       "summary": "Artificial Intelligence Technology Solutions, Inc. Announces Demonstrations of RAIA in the Permian Basin Nasdaq"
+      },
+      {
+       "source": "TradingView",
+       "title": "Artificial Intelligence Technology Solutions to Demonstrate RAIA at Permian Basin Oil Fields",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT1ZkMl95X0xzbWpnVk1qaFAyODFWSC0ybG9CUkV5SjF4RnJGVDZWM0E2WXRHWndBRWFwamtGbmFTaVJyeF84N3Vtc0V4WnZ5T0YyRmFzMkJ1X25MNEdodlliTUgzVGlJZUhPdl9PZUlMSGVhSTU1LUg5TnFEaXFGc1BreXBXLVdJazFhb2dPOHI1WFh0Ni0yMGhDeEFtRFI3cDFsc1E0UFROWEpsOUNnYXNJR01TY3BKTmRNQ1dYOTRENDVpTnM0UHlmbEo5elRoVFpPM2g3WC04MDF6SEpkYTFockc0Y2x3OGc?oc=5",
+       "summary": "Artificial Intelligence Technology Solutions to Demonstrate RAIA at Permian Basin Oil Fields TradingView"
+      }
+     ],
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "Technology"
+    },
+    {
+     "title": "Exclusive: Centre Plans AI Safety Fund, Safeguards For Children's Dependence On Chatbots",
+     "url": "https://www.ndtv.com/india-news/exclusive-centre-plans-ai-safety-fund-over-childrens-emotional-dependence-on-chatbots-12410273#publisher=newsstand",
+     "summary": "The draft consultation paper prepared by the Ministry of Electronics and Information Technology (MeitY), accessed by NDTV, flags concerns that AI-powered chatbots and companion applications could simulate human relationships.",
+     "published": "2026-12-03T04:14:48+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-01/ocl5n6bs_artificialintelligence-chatbots_625x300_15_January_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "085de3a608c1",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "National News"
+    },
+    {
+     "title": "Data entry clerks, administrative assistants to see maximum job losses: Survey",
+     "url": "https://www.thehindu.com/business/data-entry-clerks-administrative-assistants-to-see-maximum-job-losses-survey/article71771796.ece",
+     "summary": "The survey found that the roles likely to see the largest gains in India are AI and machine learning specialists, as well as sales, account and relationship managers",
+     "published": "2026-12-03T03:58:52+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/news/national/w1fpqa/article71771803.ece/alternates/LANDSCAPE_1200/DataEntry.jpg",
+     "licence": "linkout",
+     "id": "bde786f5bc7b",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "National News"
+    },
+    {
+     "title": "Max Verstappen Hunts Record Sixth Win In Seven Years At Season Finale",
+     "url": "https://sports.ndtv.com/formula-1/max-verstappen-hunts-record-sixth-win-in-seven-years-at-season-finale-12409899#publisher=newsstand",
+     "summary": "Max Verstappen will be hunting a record sixth win in seven years at this weekend's season-ending Abu Dhabi Grand Prix with Red Bull seeking third place in theconstructors' championship.",
+     "published": "2026-12-03T03:06:28+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/2y7uj5ggo_gambhir-close-up-afp_625x300_01_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/ptvg7ecg_max-verstappen_625x300_22_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "7fca9e4c089a",
+     "id": "caf4d53cbfe1",
      "category": "sports",
      "category_label": "Sports",
      "from_section": "Sports"
     },
     {
-     "title": "New children's hospital now £130m over budget, says whistleblower",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pl773346o?at_medium=RSS&at_campaign=rss",
-     "summary": "The new Children's Hospital in Belfast is now up to £130m over budget and its opening date is set to be further delayed.",
-     "published": "2026-12-01T18:02:08+00:00",
-     "source": "BBC News",
+     "title": "Taylor Swift Calls Travis Kelce’s Non-Judgmental Nature 'Rare’ While Recalling Their First Date",
+     "url": "https://sports.ndtv.com/us/nfl/taylor-swift-calls-travis-kelce-s-non-judgmental-nature-rare-while-recalling-their-first-date-12409791#publisher=newsstand",
+     "summary": "Taylor Swift recalls asking Travis Kelce a ‘dumb’ football question on their first date and reveals how his gentle, non-judgmental response made her fall for his warmhearted nature.",
+     "published": "2026-12-03T02:03:32+00:00",
+     "source": "NDTV Sports",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecf8/live/e4cbf2d0-1098-11f0-b6ff-f7b4e8c1b1b9.jpg",
+     "image": "https://c.ndtvimg.com/2026-12/sxzf944kg_travis-kelce-taylor-swift_625x300_03_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "da892e12202f",
-     "category": "mystery",
-     "category_label": "Mystery & investigation",
-     "from_section": "Health & Science",
-     "figures": [
-      "£130 m over budget"
-     ]
+     "id": "e37803ae0b23",
+     "category": "sports",
+     "category_label": "Sports",
+     "from_section": "Sports"
     },
     {
-     "title": "‘Ajit Pawar’s ACB inquiry launched by NCP, not Congress’: Prithviraj Chavan hits back at Supriya Sule",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZ3VOZlNma2hESmg1S0dRcm5VdlNPTkZMRFpqb3NOQ1lLSU1TemFoWklTSDdqZFVRWGc1V1hVUFN2Z3FGSy05Y3loZ0dfenZOUkhrZURJXzNlNjd2a1gtY1JlQTZlUmZ2bEZZenFBLVE3T1ZiWGJmUGlDbUF0X3VyTG5zQVRXN2xPSldrUXRELVJibkQ1Q0YwX1V5TEx5NXl5NGRBN1l3a0pXcFdUSDJnVDExSDBPLUVibnlGZnZxSFFLSllaMHhCLWN5UHdGdEpweW1oWFd4VXZzSkwwOUFSVHYxYmRKbUVR0gHvAUFVX3lxTE5qeGR6cFdjdGMxUFNvb0RWSXIya2JuTDg4Z1hzNnB6Y19laVpRdWhMQUQzSnh1U1hOSkNPdk0wTWxQWkdsaXVYTHpkN05PbDlFNXozMDdYYjFfV3dXMGQzWDhqR3MyUzFRbktOa0R6d2JOcExhYkdBNlJxdHNOMWNxelprcXJmZWZVd0UyWVFNakl2WDRqelpGZlhDY1ZOZkJNQ0NoajJaNHh4eUxOSW1IbzF0T0d3ZDg0MXcwblpLbDlYd2d4aVE1Mlo5ZTJ5cGY4TktqT2NiTzRqcGZTdkdLV1J3QThVNUFmUG1ZRmtz?oc=5",
-     "summary": "‘Ajit Pawar’s ACB inquiry launched by NCP, not Congress’: Prithviraj Chavan hits back at Supriya Sule The Indian Express",
-     "published": "2026-12-01T17:36:29+00:00",
-     "source": "The Indian Express",
+     "title": "\"Not The 1st Time\": Congress MP Who Missed Delimitation Vote Due To Accident",
+     "url": "https://www.ndtv.com/india-news/not-the-1st-time-congress-mp-prashant-padole-who-missed-delimitation-vote-due-to-accident-12408416#publisher=newsstand",
+     "summary": "Congress MP Prashant Padole seeks impartial probe after flight delay blocked his Lok Sabha vote.",
+     "published": "2026-12-03T03:56:00+00:00",
+     "source": "NDTV",
      "byline": "",
-     "image": null,
+     "image": "https://c.ndtvimg.com/2026-12/69os6rvsj_padole1_625x300_01_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "35c47fccc8fb",
+     "id": "34fb7cc69e86",
      "category": "mystery",
      "category_label": "Mystery & investigation",
-     "from_section": "Scandals & Investigations"
+     "from_section": "National News"
+    },
+    {
+     "title": "Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told",
+     "url": "https://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss",
+     "summary": "While MSPs heard of dangerous conditions, one former surgeon took aim at a fellow whistleblower.",
+     "published": "2026-12-02T18:29:22+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ec0/live/417a5490-ee4b-11f1-a094-5fdc692f3e33.jpg",
+     "licence": "linkout",
+     "id": "ef8bd7cba518",
+     "category": "mystery",
+     "category_label": "Mystery & investigation",
+     "from_section": "Health & Science"
     }
    ]
   },
@@ -474,7 +445,7 @@
      "url": "https://www.aljazeera.com/live/",
      "note": "24/7 world news",
      "summary": "24/7 world news",
-     "published": "2026-12-02T04:46:36.135484+00:00",
+     "published": "2026-12-03T04:25:28.276567+00:00",
      "image": "https://www.aljazeera.com/wp-content/uploads/2025/06/live-poster-aje-1750250701.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -485,7 +456,7 @@
      "url": "https://www.dw.com/en/live-tv/channel-english",
      "note": "Europe desk",
      "summary": "Europe desk",
-     "published": "2026-12-02T04:46:36.135493+00:00",
+     "published": "2026-12-03T04:25:28.276580+00:00",
      "image": "https://static.dw.com/image/71501457_6.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -496,7 +467,7 @@
      "url": "https://www.france24.com/en/live",
      "note": "World, from Paris",
      "summary": "World, from Paris",
-     "published": "2026-12-02T04:46:36.135497+00:00",
+     "published": "2026-12-03T04:25:28.276583+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -507,7 +478,7 @@
      "url": "https://www.ndtv.com/video/live/channel/ndtv24x7",
      "note": "India",
      "summary": "India",
-     "published": "2026-12-02T04:46:36.135505+00:00",
+     "published": "2026-12-03T04:25:28.276586+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -518,7 +489,7 @@
      "url": "https://sansadtv.nic.in/live-tv/",
      "note": "Lok Sabha & Rajya Sabha",
      "summary": "Lok Sabha & Rajya Sabha",
-     "published": "2026-12-02T04:46:36.135510+00:00",
+     "published": "2026-12-03T04:25:28.276588+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -529,41 +500,10 @@
      "url": "https://www.ddnews.gov.in/en/live-tv/",
      "note": "Public broadcaster",
      "summary": "Public broadcaster",
-     "published": "2026-12-02T04:46:36.135515+00:00",
+     "published": "2026-12-03T04:25:28.276590+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
-    },
-    {
-     "title": "Delimitation Bill LIVE Updates: Rajya Sabha To Debate Delimitation Bill For 16 Hours",
-     "url": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-debate-voting-parliament-session-news-womens-reservation-bill-rahul-gandhi-pm-modi-12405002#publisher=newsstand",
-     "summary": "Delimitation Bill LIVE Updates: Fourteen hours have been alloted as part of the two-day special sitting of the Rajya Sabha to debate The Constitution (132nd Amendment) Bill, 2026.",
-     "published": "2026-12-02T04:07:02+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/eubqmmyfr_parliament_625x300_01_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "e5c438849a3b",
-     "kind": "liveblog",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "figures": [
-      "16 Hours"
-     ]
-    },
-    {
-     "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
-     "summary": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News NDTV",
-     "published": "2026-12-01T21:58:00+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "94b7155dc077",
-     "kind": "liveblog",
-     "category": "general",
-     "category_label": "General"
     }
    ]
   },
@@ -574,51 +514,113 @@
    "upsc": false,
    "items": [
     {
-     "title": "Banks Must Release Frozen Cyber Fraud Funds In 48 Hours",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV290Z1UtbTZBNUtJREdFNjBqZzIxNTVUOTBjc0RxZFhEcWZuc2J2ZnVxMUtraVhaajBkMy16dWJsdl81dU1pZmFJVkxjdGZoOWhTQTVaSWUyMjJmYUVYN1pNTmVRNFAwMDlOWU8ybzVBQ0trVWRSMnFqTmZsUFVBeXZoWWFGNkx2SUlLdXRpOXIyWm5pWktqVzctTnVGVVcyRF9McEZkSXJBdVnSAa4BQVVfeXFMTU15WGVFdm12UEN5UjJZV0Z1LVdicGlzbWZMUXUzWTVyTWxrQ0F6N0VYN1UxN1U3ZVRKbXRQTXVEWFZ1X0Y4cjhkZkJYcHBtdmhGUUhTcTRlbmFtWFFpdDJFV0ZJUnllcTlBdFB6c2xqMlZ1Sk1XZlhpdDMzSF9PUW1EMGlMZjFiSklLSEZlcjR3LTVvVTFheEExX3FVOFBpT0NWWmlYMGI4OFJlV1FB?oc=5",
-     "summary": "Banks Must Release Frozen Cyber Fraud Funds In 48 Hours Rediff.com",
-     "published": "2026-12-01T08:36:30+00:00",
-     "source": "Rediff.com",
+     "title": "UK seeks govt-level deal to allow Indian CAs to register for audit work, address auditor shortage",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQm5OaEkwMk5udGNhdV9GMG5Jd2FvaTB6T2Z1WHlGQlJvc3VjMGcyMGcxNG93WkRJcXIxYW8tQnRmbkx5RFhYOS1ON1BTbkluXzZNZ05DUXVncUwtVFgxQlRNVU5yMXJ3akdqOUJvLWtDWWkxQlZydHFXWkNJbnJtWXpBTnVGS0FqT0hNU3lLVEFYTEFTYVhfQUt3R1F4cDFQN3RZenl0aGtaM24weDFNdFVyTUZHRXlhczZwWUg0a1ptcWtMV1lxMzJfZ1hBQkN5c25IeUwxMGUtT29MZy1VV2p5RmMwelVYWnAtcDBNTng2U03SAfgBQVVfeXFMTkJFTS0wM3ZGOGpNcmhXQWdLWGtoLUNtXzl2anFPaGhfaWZlWEs5QWVFQjJjVks4Z3YwdV9xRG42QVVOcE9GbmJMWjlka1NVSmQwbVhvOHJ4V1pGWjlFRHdvSWxwWUhWc09TeUZuRFRhVDR3MDZZdWJhNEJ0X3RPOEhwVGpPWTJCVUk4aTRIM3Axelpjc21VTWc3d3dwQ2x2TDJkSnZsOUJqcnNKYjlwOXlCUWI3dWtfOE5lZ2J4VDFFU2NkRm5FXzRZOXJQMEhNVjhXUTdpWm9xMGoyRElmYnp1YjhVaGp3YlhZM0YzRGlnUzBIUHZNSUk?oc=5",
+     "summary": "UK seeks govt-level deal to allow Indian CAs to register for audit work, address auditor shortage Moneycontrol.com",
+     "published": "2026-12-02T15:23:46+00:00",
+     "source": "Moneycontrol.com",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "083ba6c34db4",
-     "category": "money",
-     "category_label": "Money & scams",
-     "figures": [
-      "48 Hours",
-      "48 Hours Rediff"
-     ]
+     "id": "a4c8527a67ee",
+     "category": "general",
+     "category_label": "General"
     },
     {
-     "title": "14 Showrooms, Celebrity Connections and ₹11,500 Crore Fraud: The Rise and Fall of Billionaire Jeweller Nirav Modi",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNFJzakt1b1VtNjh4eDRuMFlYLTJyVld6SjlzcTZQYkpYQ2FHM1hUYUIydkRwSFpSRDlyMFA5ZUZVZUJOekxMZGw1aEhtM1Nqc1prQy1oWjJpOGd3M3ZlRnVhMUQ4eTFYZV9hazJPYjZBUzZxU0pIaVRzUnlleHJxOWptb1o0QWFFQzUzbTY3NEJyek9hWDVvU3U5OFZxa1A2cVdRNWxjNmV0TG55cy05VWphNDNVeFNyQUxmQWh1V3kyZ2tmeFFTRVVXc3FxdW1XOGJN?oc=5",
-     "summary": "14 Showrooms, Celebrity Connections and ₹11,500 Crore Fraud: The Rise and Fall of Billionaire Jeweller Nirav Modi The 420.in",
-     "published": "2026-12-02T00:30:25+00:00",
-     "source": "The 420.in",
+     "title": "A Mexican woman spent 219 days in US immigration detention and was held until her 35th week of pregnancy;",
+     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNdDBQSmFYWGh4VjJpVDI1VVRtVnhIcEtpaFBiSnFqcU44OHdKQWVPcGFqZ29zVVlyWjl6bUppRVRzRjRoanB4X3FlQmhVTkwyS3AwbjhpSTZVY3dzMlA5SDZ4ZVNJU0hpajFwa3owNkIyaG1RV2M2d1U4OXVPOThtYzdEVVQ0WGhBRGdDTWlwUjhzZ214bk9aNkg1WWR0cVhvdU80VFZKLTRnOUhlbklzb1RPTFUzaFp5VlE2OHFKT3FuVXpmR1pWdlV5LWQ0cUtwMkpfTVVtMzBrYWxuUV9oSS1sVmhrVC0tQ2VuZ1Azc0s0T1B0Y2pneXdkZVo3VVpTdkpMdGJoZmdDQkVvd2pPN2JCS2VybW1jUE5hS0t1MEJsVkVXRllUbldta0lwSkZia1B4QkR4cWJfQVMtUDhKNEhleXNzTFpSY3NSRUM5SFFORjlvQm40b0xpVFdOU2FNc2dhUXJxa19EOS1GU2NDd3NOSFVYTnBkV05xcNIBggNBVV95cUxPVWNsRGZhVkJkM3kwT3BvUzRvOWlxcWxyTWJQNVNrSjc2T2ZEUHcyZWVxOUFPSmdCbUJ5eG9tWFFoZGl1WlJEVDRGTEoyeEh2ZGJRa1ZLeTZrdm10X2tmMTIwRFZhMWUwcG1aZFNnLXlJQzhBSHpVSnFKX0FXa0FVVmxNaUIyd09ncmY1UVR0bFZsQUZZQ1V6d05lLUxvS1AzY2VYYmlWR3N6Y1RpOFdzVXFWeHhJT1pjak84ZTh0LXlEN3hfS1BtdmhacWtCQWMtTHBiMEVWcGk1YThlVFN5SHZnX2haTzJRMlZWWkN2MlVROEh0TVhyTGJfUlQ5TXZlcHFxNDZSVUpBbDdhZjBTN18yenlXNjFqZGtNUHFaeUdjTGdYc3NZM1U2bWhLOFJOemJZRmt4Y0VZcmVLQThPUDdpcl8yRVk3a1RQRDRURkw0c3VSaC0tWm05ZDZLZjFSZlgtRW4yZnVGWGlXZzJkandhaW1iQ2Z6dmxxMzg0aWFRQQ?oc=5",
+     "summary": "A Mexican woman spent 219 days in US immigration detention and was held until her 35th week of pregnancy; The Times of India",
+     "published": "2026-12-02T17:31:00+00:00",
+     "source": "The Times of India",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "1ba1ffcbec05",
-     "category": "money",
-     "category_label": "Money & scams",
+     "id": "3161cd037cf2",
+     "category": "general",
+     "category_label": "General",
      "figures": [
-      "14 Showrooms , Celebrity Connections",
-      "₹11,500 Crore Fraud: The Rise"
+      "219 days in US immigration detention"
      ]
     },
     {
-     "title": "‘Ajit Pawar’s ACB inquiry launched by NCP, not Congress’: Prithviraj Chavan hits back at Supriya Sule",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZ3VOZlNma2hESmg1S0dRcm5VdlNPTkZMRFpqb3NOQ1lLSU1TemFoWklTSDdqZFVRWGc1V1hVUFN2Z3FGSy05Y3loZ0dfenZOUkhrZURJXzNlNjd2a1gtY1JlQTZlUmZ2bEZZenFBLVE3T1ZiWGJmUGlDbUF0X3VyTG5zQVRXN2xPSldrUXRELVJibkQ1Q0YwX1V5TEx5NXl5NGRBN1l3a0pXcFdUSDJnVDExSDBPLUVibnlGZnZxSFFLSllaMHhCLWN5UHdGdEpweW1oWFd4VXZzSkwwOUFSVHYxYmRKbUVR0gHvAUFVX3lxTE5qeGR6cFdjdGMxUFNvb0RWSXIya2JuTDg4Z1hzNnB6Y19laVpRdWhMQUQzSnh1U1hOSkNPdk0wTWxQWkdsaXVYTHpkN05PbDlFNXozMDdYYjFfV3dXMGQzWDhqR3MyUzFRbktOa0R6d2JOcExhYkdBNlJxdHNOMWNxelprcXJmZWZVd0UyWVFNakl2WDRqelpGZlhDY1ZOZkJNQ0NoajJaNHh4eUxOSW1IbzF0T0d3ZDg0MXcwblpLbDlYd2d4aVE1Mlo5ZTJ5cGY4TktqT2NiTzRqcGZTdkdLV1J3QThVNUFmUG1ZRmtz?oc=5",
-     "summary": "‘Ajit Pawar’s ACB inquiry launched by NCP, not Congress’: Prithviraj Chavan hits back at Supriya Sule The Indian Express",
-     "published": "2026-12-01T17:36:29+00:00",
+     "title": "Rs 419 crore cleared under AAP yet 16 schools not complete: Delhi government orders probe",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUdYN0E0TW5VWnpOaWdBOE84SkFJZ0I5cmVyOXhReVVpRFV3a29fcnZodlo1d0RiTDA1TXZuM2ZIVzctRUpYalUzSVphZmgzTmZCLVdRN09BYVdqNm0xMmItVDV4dWVQbDJEZHJXaGtld0cyUWltN3RnUUVMTVNEQ2U4RlBtUURTWW95TVNELU1jRzdEMkc3Qi1LUXFIakk5NGpYbElvcm9oNkNya0h30gG2AUFVX3lxTE9QcGpabDRRU1Z6WVh3ZGE1WmM4WjJaMHF6ODZvSjJJRTYtNzNyT0I2clNUQTFnQklOUFJvTmQ3MlRCNGhOZnY4Z3ZlX05OLVRmdnVZb014SmNFamdYNmJXRV9BVDdqRUNIQ3hCbGZLMnlkTURkb0hfblBkR3pvSzY0azFybG1Jc29qd2VPcWx0MzJaeDN1UGFJbEhmbU5Wb2dHZWpxc3c0Z0hfQU5WOE1MNlpqcGdB?oc=5",
+     "summary": "Rs 419 crore cleared under AAP yet 16 schools not complete: Delhi government orders probe The Indian Express",
+     "published": "2026-12-02T05:00:59+00:00",
      "source": "The Indian Express",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "35c47fccc8fb",
-     "category": "mystery",
-     "category_label": "Mystery & investigation"
+     "id": "bf89eb7fe016",
+     "category": "money",
+     "category_label": "Money & scams",
+     "figures": [
+      "Rs 419 crore cleared under AAP yet",
+      "16 schools not complete: Delhi government"
+     ]
+    },
+    {
+     "title": "FIR against 11 Ansal API officials over Rs 80 lakh villa fraud",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNTlNZ3g1a2hsQVJkakMwM05CYlNhUnNrcTRnUG9rM2l0OXpSY21QMEY1bkJqUTllS0ZIRENqaGtBMkl2YXRLNFk0NDZ5WHlSdjBvVDlMMmtIS3pqak03eGdIbnJXVEFWbjhCdXRXMk9vVHVPaGNFSENLcG4tVFBXbzRrQ0VLNHptOU9DWmlVM2ZJVWNrbUI1Vm1VZzd4eWE1SnFDYzg1OEtVbmNMcVJDbmhxZVJrNW95ZFlaTXRvcWxjMlBBTXk3Uk8wTTB3R2txMWgw0gHYAUFVX3lxTE04d3MyMDdaejJNdnlEOE1VUzRSVWl2ZllzSVBiMTNMdllNY1YxOWtRQXluX0ZEMlk4eUFfSDlFXzlBbHBVMFFFRjRjemhTRmFaWW9uQmE4NWxFbFBKT21JWW4wMlN3X29nbjc5b3pkeWxEYVdtczNWLV9uQWRSSHFyNlFXa3ozX3FjZWUzci1FZnkzMVYtMUdIREFWNEpDUDY1LTM1amM0S1lweVRVR0ZBUUxIeDRXM3JRdGRSMVlTcnZYVU45ekxCRC00S3hjSTg3Nm1zbTlYUg?oc=5",
+     "summary": "FIR against 11 Ansal API officials over Rs 80 lakh villa fraud The Times of India",
+     "published": "2026-12-02T04:26:00+00:00",
+     "source": "The Times of India",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "c6b69dc68ae3",
+     "category": "money",
+     "category_label": "Money & scams",
+     "figures": [
+      "11 Ansal API officials over Rs",
+      "Rs 80 lakh villa fraud",
+      "Rs 80 lakh villa fraud The Times"
+     ]
+    },
+    {
+     "title": "Manickam Tagore accuses DMK of joining ‘BJP washing machine’ to escape corruption cases",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQdTljUDdSd3NQYXREZmkyaUo1VmFoQVluSmZfYUNkbEhjT1JRSFdqT1NkQmd6azhFX0gwWDZfZGtYZ282UGhnZ2o4Z2k0eTFjLWVqTklCUGNCdlNpdGY5bGRYbkR3UjYxWlU1TEVhX2xTcUZtM1VlZ0pKemhUVnM4RWk4bmRTM1UtUzQwQTlaT2dVUHdKUHQ2RjhoejBkMFZWeVFVWDZNMGZKUnI0MnVfVjJPdVEtM0xkM2RyMXBVTjdxVkJzZjVqLVQ4eW5PdWxjR3JhRHl1aThaUUlfemMxWEdidWVpMVJPbmVzZEhhaWxJM2dETVFvYmV0bzhLRHJPQ0tjTjhJS0dHcmFGT1o4M3NPZUlxdjRQMUlUcXFyMNIBpAJBVV95cUxPUXgzVWtzQ2xDLWN0Z0JpSmM3SndHb3diT3l1Q1daSXVmcGVpYTRDRk1Sa0NWN0ZUNElhVnZSdWpUN3lBRkJqbEtfQjE0cjU2R3E4a1JrYWZIQ3Q3Wno1aEE3dHV0bHZIYUZ1S2RLQUF3SjUweUE4d2lXVHpvSm80aEtpU2hJSkU3MVFzWUJnazlqb3F2YlllaUtmbTNzdGlDVEpEbjFxQkFRdXNpNVpJSjJCTTFlc1BRem80UUFUbjFhc3pnVHpKczBaRzdUT05fSlhldTRFZXYwM281UGVjVE5sbVZYTnpsQnlBajdiNi16TEFHMjBmSWRhc2psLUpOMUVCX05EWXllUTItY2pfYXJ3cFJzT1Q5U0hPNDEycEhuVDhv?oc=5",
+     "summary": "Manickam Tagore accuses DMK of joining ‘BJP washing machine’ to escape corruption cases The Economic Times",
+     "published": "2026-12-02T08:44:43+00:00",
+     "source": "The Economic Times",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "9b19e4b80b4e",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "ED files charge sheet in Rs 61.43 cr deposit fraud case",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONDVqX1Z3OV9MY041TVBSX2c1UkZVTVVYWVNPV2RudXdhU3BJeFBOaF84T1BkZ1N5ZnBaQlRVXzYzUXVPWHRRTDZKSzZ4a25WSXRnMjh6NXhEYVN4R0R4dURUdWwtQUZ5QjZXRFdIcHRBZHFCU1M1RWlNTExDZVdLOXY2Z2kyZ3RXakEtejM1T1lyb0UwR1J5RmtVWV9ZMXV4cW9IajR1Q1dMaUFQc3p3ZNIBtgFBVV95cUxPeFAwQkloTWJsb0tWN084NWxwT0c1M0tpdTgzYXc2dUJzaXc5clphN1hlalRHd1BBV05PX3FTU1gzTHBBUzdaMHREeVVQY2dwYmtXNWdRM005UVJLNXE3RDVTUHBkSzBUZkdpQ0xydWlHUFFiOFlwMDA2WEd2cjJVcmJlME5FckhYakktMy1oY2lsdldVWjBjMWQ2VmVpVE9CMTJuOGh0V1lCOWhpWlBWbzVvNGtEQQ?oc=5",
+     "summary": "ED files charge sheet in Rs 61.43 cr deposit fraud case The Hans India",
+     "published": "2026-12-02T21:02:49+00:00",
+     "source": "The Hans India",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "669b5f5f1b84",
+     "category": "money",
+     "category_label": "Money & scams",
+     "figures": [
+      "Rs 61.43  cr deposit fraud case"
+     ]
+    },
+    {
+     "title": "PMC Bank Scam: The ₹4,355 Crore Fraud That Shook India’s Banking System",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMW9FcE1VcnJCZ0QzV1BqdXBoQldYLUI3TDJLRjlwZS1nRHBUNHhrek1Mb3V1N3N2QzRjVUlDS085M3RPT0ZGOU1LeWRSSHkzajdqNTByc3pRcVFDREFZWUFNYzYwNWNzaVpubEIxQ1FBNjFWYXJUX185NHVRTlpmTFFrcWwtTGJHc0FkMVl5QjJYcFFHNEREaVEzbzgwZTJmYWo2VzNhTkpDSS1ieXhoY2Z4NUM1WVExZV9J?oc=5",
+     "summary": "PMC Bank Scam: The ₹4,355 Crore Fraud That Shook India’s Banking System oneworldnews.com",
+     "published": "2026-12-02T09:39:40+00:00",
+     "source": "oneworldnews.com",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "c48309c9b655",
+     "category": "money",
+     "category_label": "Money & scams",
+     "figures": [
+      "₹4,355 Crore Fraud That Shook India’s"
+     ]
     }
    ]
   },
@@ -629,93 +631,85 @@
    "upsc": false,
    "items": [
     {
-     "title": "Sensiari II: Mizoram film sequel highlights challenge of HIV transmission via unprotected sex",
-     "url": "https://www.thehindu.com/news/national/mizoram/sensiari-ii-mizoram-film-sequel-highlights-challenge-of-hiv-transmission-via-unprotected-sex/article71766140.ece",
-     "summary": "Released on World AIDS Day, the film seeks to emulate its 25-year-old predecessor, which fused entertainment with awareness about injecting drug users",
-     "published": "2026-12-02T04:41:24+00:00",
+     "title": "HC orders release of person arrested over violation in bind over case",
+     "url": "https://www.thehindu.com/news/national/telangana/hc-orders-release-of-person-arrested-over-violation-in-bind-over-case/article71770148.ece",
+     "summary": "",
+     "published": "2026-12-03T04:18:24+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/gscw0i/article71766783.ece/alternates/LANDSCAPE_1200/IMG-20261201-WA0001.jpg",
+     "image": "https://th-i.thgim.com/public/news/national/telangana/l9kjaa/article71771840.ece/alternates/LANDSCAPE_1200/NKV-TelanganaHC.jpg",
      "licence": "linkout",
-     "id": "2258231ebc89",
-     "category": "celebrity",
-     "category_label": "Celebrity"
+     "id": "950a92f21bbc",
+     "category": "crime",
+     "category_label": "Crime"
     },
     {
-     "title": "HIV care must go beyond virus control to include heart health: study",
-     "url": "https://www.thehindu.com/news/national/karnataka/hiv-care-must-go-beyond-virus-control-to-include-heart-health-jayadeva-study/article71765513.ece",
-     "summary": "The study highlights the importance of early cardiac evaluation, particularly echocardiography, to detect complications and facilitate timely intervention",
-     "published": "2026-12-02T04:40:00+00:00",
+     "title": "Despite increased funding, Keralam fails to stem infant deaths in Attappady",
+     "url": "https://www.thehindu.com/news/national/kerala/despite-pumping-in-funds-keralam-fails-to-stem-infant-deaths-in-attappady/article71769838.ece",
+     "summary": "Eight of 167 tribal babies born in the region during the first seven months of the 2026-27 financial year died before turning one, putting the infant mortality rate at nearly 48 per 1,000 live births",
+     "published": "2026-12-03T04:12:58+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/6arh51/article71766039.ece/alternates/LANDSCAPE_1200/IMG_PO12_Doctor_2_1_SBDR7QBA.jpg",
+     "image": "https://th-i.thgim.com/public/news/national/kerala/dzmuwb/article71771831.ece/alternates/LANDSCAPE_1200/attappady.jpg",
      "licence": "linkout",
-     "id": "e877f035ba9f",
+     "id": "09371cf16f52",
      "category": "general",
-     "category_label": "General"
+     "category_label": "General",
+     "figures": [
+      "167 tribal babies born",
+      "27 financial year died before turning",
+      "1,000 live births"
+     ]
     },
     {
-     "title": "Belagavi girls win silver medal at State-level hockey tournament",
-     "url": "https://www.thehindu.com/news/national/karnataka/belagavi-girls-win-silver-medal-at-state-level-hockey-tournament/article71765886.ece",
-     "summary": "Two players from the team have been selected for the national-level tournament",
-     "published": "2026-12-02T04:39:56+00:00",
+     "title": "Special Parliament session on delimitation LIVE: Rajya Sabha set to continue debate, vote on Bills",
+     "url": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
+     "summary": "Parties like the DMK, the NCP (SP), the AIADMK, the BRS, the BJD, and the YSRCP have promised to support the legislation in the Rajya Sabha",
+     "published": "2026-12-03T04:11:22+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://www.thehindu.com/theme/images/og-image.png",
+     "image": "https://th-i.thgim.com/public/incoming/fcmagl/article71771704.ece/alternates/LANDSCAPE_1200/Modi-pitches-13GKJGSKNMD.4.jpg.jpg",
      "licence": "linkout",
-     "id": "81929a3482c6",
-     "category": "sports",
-     "category_label": "Sports"
+     "id": "96a9ea69f14a",
+     "category": "politics",
+     "category_label": "Political controversy"
     },
     {
-     "title": "Kerala HC seeks Sabarimala Tantri’s response on entry of transwoman",
-     "url": "https://www.thehindu.com/news/national/kerala/kerala-hc-seeks-sabarimala-tantris-response-on-entry-of-transwoman/article71767735.ece",
-     "summary": "Division Bench was considering an affidavit by Sathyashri Sharmila Rehemathali stating that she did not have a uterus, does not menstruate, and could not become pregnant or carry a child",
-     "published": "2026-12-02T04:38:33+00:00",
+     "title": "Delimitation Bill Parliament Session: Key developments on Day 3",
+     "url": "https://www.thehindu.com/news/national/delimitation-bill-rajya-sabha-parliament-session-key-developments-2026-day-3-december-2-2026/article71769343.ece",
+     "summary": "The Lower House of the Parliament, Lok Sabha, passed the three bills on December 1, 2026 with a two-thirds majority.",
+     "published": "2026-12-03T03:49:59+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/news/national/kerala/qy2cfe/article71767830.ece/alternates/LANDSCAPE_1200/Kerala%20HC%20%20%20-%20R%20K%20Nithin.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/rhr35z/article71770552.ece/alternates/LANDSCAPE_1200/20261202574L.jpg",
      "licence": "linkout",
-     "id": "5bdc3c8afb96",
-     "category": "general",
-     "category_label": "General"
+     "id": "091f3ac16b79",
+     "category": "politics",
+     "category_label": "Political controversy"
     },
     {
-     "title": "MK Stalin, Sharad Pawar Flip Wasn't Enough, Cross-Voting Saved The Day For Centre",
-     "url": "https://www.ndtv.com/india-news/delimitation-bill-vote-parliament-dmk-sharad-pawar-flip-wasnt-enough-cross-voting-saved-the-day-for-centre-12405085#publisher=newsstand",
-     "summary": "With DMK's 22 and seven of the eight from NCP (SP), the government's tally would have stood at 353, one short of the magic number.",
-     "published": "2026-12-02T04:15:08+00:00",
+     "title": "Bar Council Of India Releases Law Exam Answer Keys, Objection Window Now Open",
+     "url": "https://www.ndtv.com/education/bar-council-of-india-releases-law-exam-answer-keys-objection-window-now-open-12410292#publisher=newsstand",
+     "summary": "AIBE 22: The objection tracker window will remain open from December 2 (4 pm) to December 9 (11:59 pm).",
+     "published": "2026-12-03T04:09:23+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/52ku3pxl9_lok-sabha-ani_650x400_01_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-08/s18jfmgk_aibe_625x300_18_August_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "a15fcdf92297",
+     "id": "c653d433adc9",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "MK Stalin's 6-Word Mic Drop Reply To DK Shivakumar On Seat Share",
-     "url": "https://www.ndtv.com/india-news/mk-stalin-6-word-mic-drop-reply-to-dk-shivakumar-on-delimitation-seat-share-12405046#publisher=newsstand",
-     "summary": "DK Shivakumar's complaint that Tamil Nadu got a much bigger seat share than Karnataka ended up giving MK Stalin evidence that the DMK had indeed bagged a favourable deal for his state",
-     "published": "2026-12-02T03:54:51+00:00",
+     "title": "'Explain Bill To Our Leaders': Pralhad Joshi To NDTV On What Congress MPs Said Privately",
+     "url": "https://www.ndtv.com/india-news/explain-delimitation-bill-to-our-leaders-pralhad-joshi-on-what-congress-mps-said-privately-12410250#publisher=newsstand",
+     "summary": "Union minister Pralhad Joshi rejected Congress president Mallikarjun Kharge's allegation in the upper house that the government was pushing a \"manufactured mandate\" by intimidating MPs and splitting parties",
+     "published": "2026-12-03T04:00:31+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/v3j4krxtv_shivakumar-stalin_625x300_02_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/etpya8swb_pralhad-joshi_625x300_03_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "0a275bd65e4d",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Reserve Bank Of India Grade A Notification 2026 Out: Check Recruitment Details",
-     "url": "https://www.ndtv.com/education/reserve-bank-of-india-grade-a-notification-2026-out-check-recruitment-details-12404975#publisher=newsstand",
-     "summary": "RBI Recruitment: The detailed advertisement will contain information about eligibility requirements, category-wise vacancies, application fees, examination pattern and selection procedures.",
-     "published": "2026-12-02T03:33:05+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2023-04/vebd4e28_reserve-bank-of-india-rbi_625x300_20_April_23.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "45a40f09c9fa",
+     "id": "241a22e0cf64",
      "category": "politics",
      "category_label": "Political controversy"
     }
@@ -728,97 +722,97 @@
    "upsc": false,
    "items": [
     {
-     "title": "US lawmakers react to Jensen Huang closed-door testimony",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss",
-     "summary": "Nvidia CEO Jensen Huang has been grilled by US lawmakers in an 11-hour long closed-door session on Capitol Hill.",
-     "published": "2026-12-02T04:36:14+00:00",
+     "title": "AI users as satisfied with life as general public, Anthropic study says",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss",
+     "summary": "Claude users who engage with AI intentionally report greater wellbeing, study finds.",
+     "published": "2026-12-03T03:50:29+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796186131.jpg?resize=1920%2C1080&quality=80",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-10T184736Z_1618194784_RC2UNLANRGUU_RTRMADP_3_ANTHROPIC-CLAUDE-GOOGLE-1796259075_af91c3-1796267411.jpg?resize=1200%2C630&quality=80",
      "licence": "linkout",
-     "id": "cb025d90988a",
-     "category": "general",
-     "category_label": "General"
+     "id": "e0c579553836",
+     "category": "tech",
+     "category_label": "AI & technology"
     },
     {
-     "title": "France strike puts wages and students’ futures in the spotlight",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_2-12-sv-workers-students-nationwide-strike-021226?traffic_source=rss",
-     "summary": "Workers and students have taken to the streets of Paris to demand higher wages and better funding for schools.",
-     "published": "2026-12-02T04:28:20+00:00",
+     "title": "Ressa recounts ‘hog tied’ drug-war victims at Duterte trial",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/ressa-recounts-hog-tied-drug-war-victims-at-duterte-trial?traffic_source=rss",
+     "summary": "Philippines journalist Maria Ressa has told the ICC that drug-war linked murders began when Duterte took office in 2016.",
+     "published": "2026-12-03T03:31:53+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796185597.jpg?resize=1618%2C1080&quality=80",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796268679.jpg?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "83b0ac99c862",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss",
-     "summary": "Former Paraguayan first lady Leticia Ocampos has been arrested on suspicion of money laundering and illicit enrichment.",
-     "published": "2026-12-02T04:28:06+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796185624.jpg?resize=1920%2C1080&quality=80",
-     "licence": "linkout",
-     "id": "7a236e674650",
+     "id": "7962bace06ff",
      "category": "crime",
      "category_label": "Crime"
     },
     {
-     "title": "Trump praises Azerbaijani rug featuring his face",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss",
-     "summary": "Donald Trump praised a portrait rug gifted by Azerbaijan, calling it a ‘magnificent masterpiece’.",
-     "published": "2026-12-02T03:09:44+00:00",
+     "title": "Italy’s Salvini calls ‘Islamic hatred’ the country’s ‘number one problem’",
+     "url": "https://www.aljazeera.com/news/2026/12/3/italys-salvini-calls-islamic-hatred-the-countrys-number-one-problem?traffic_source=rss",
+     "summary": "The deputy prime minister attacks Islam as he rallies young League supporters ahead of next year's elections.",
+     "published": "2026-12-03T03:05:08+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796180689.jpg?resize=1920%2C1080&quality=80",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10cd49-1796263241.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "cafb15b85d75",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-     "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-     "published": "2026-12-02T04:40:45+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
-     "licence": "linkout",
-     "id": "5a6d3676b4c6",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
-     "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
-     "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
-     "published": "2026-12-01T15:36:57+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ac/live/a76eb870-ed94-11f1-ab94-57f965707d21.jpg",
-     "licence": "linkout",
-     "id": "09cd53a2809d",
+     "id": "1743e1f8fdab",
      "category": "politics",
      "category_label": "Political controversy"
     },
     {
-     "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-     "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-     "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-     "published": "2026-12-01T22:32:29+00:00",
+     "title": "BBC launches independent review of its coverage of Israel and Palestine",
+     "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
+     "summary": "Five-member panel to spend a year assessing the BBC's reporting for accuracy, fairness and context.",
+     "published": "2026-12-03T02:41:59+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261202__D98T37B__v3__HighRes__TopshotPalestinianIsraelGazaConflict-1796218543.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "ac3817b3df23",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Rubio warns Ukraine war risks spreading into other countries",
+     "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+     "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+     "published": "2026-12-02T23:41:16+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
      "licence": "linkout",
-     "id": "2b2b015f4d60",
+     "id": "c62347ff0ec8",
+     "category": "conflict",
+     "category_label": "War & conflict"
+    },
+    {
+     "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+     "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+     "published": "2026-12-02T10:18:44+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg",
+     "licence": "linkout",
+     "id": "2f631b0c9171",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+     "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+     "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+     "published": "2026-12-02T20:42:41+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f135/live/4fc906d0-ee8d-11f1-99a1-253766e7ad8b.jpg",
+     "licence": "linkout",
+     "id": "9f48f43b7131",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "560 alleged gang members begins"
+      "300 people , according to reports"
      ]
     }
    ]
@@ -830,10 +824,49 @@
    "upsc": false,
    "items": [
     {
+     "title": "Afghans face deportation from US despite fears for their safety",
+     "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+     "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
+     "published": "2026-12-03T03:32:31+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/305c/live/1c767bd0-ee99-11f1-84ef-d165e8353ef2.jpg",
+     "licence": "linkout",
+     "id": "f6da29eccc57",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "North Korea and China pledged closer ties in Kim's first state visit",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+     "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+     "published": "2026-12-02T05:04:02+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg",
+     "licence": "linkout",
+     "id": "099c45188837",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "Chinese cuisine gains Unesco cultural heritage status",
+     "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+     "summary": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
+     "published": "2026-12-02T08:23:26+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e62/live/0e5e6df0-ee2b-11f1-91b4-2768c76e3792.jpg",
+     "licence": "linkout",
+     "id": "5b7641f47abf",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
      "title": "China tested a new space-based weapon, Pentagon says",
      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
-     "published": "2026-12-02T04:17:13+00:00",
+     "published": "2026-12-02T11:10:28+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg",
@@ -843,43 +876,17 @@
      "category_label": "General"
     },
     {
-     "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-     "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
-     "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
-     "published": "2026-12-01T14:11:21+00:00",
+     "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+     "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
+     "summary": "The man said he targeted the woman so that he would receive the death penalty.",
+     "published": "2026-12-02T07:19:41+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea0a/live/8520bf40-ed92-11f1-a094-5fdc692f3e33.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e666/live/47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg",
      "licence": "linkout",
-     "id": "4103cb2c9efb",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "Modi government's bills to expand parliament clear first hurdle",
-     "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
-     "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
-     "published": "2026-12-01T13:35:54+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7083/live/abac0e30-edfb-11f1-b3d6-d50fde2e5559.jpg",
-     "licence": "linkout",
-     "id": "7ba188b87a48",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-     "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
-     "summary": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
-     "published": "2026-12-01T07:33:52+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab0f/live/27105c30-ed56-11f1-9331-5f10f19f68d9.jpg",
-     "licence": "linkout",
-     "id": "f7d870e15330",
-     "category": "general",
-     "category_label": "General"
+     "id": "42c8c28fa079",
+     "category": "crime",
+     "category_label": "Crime"
     }
    ]
   },
@@ -890,80 +897,88 @@
    "upsc": false,
    "items": [
     {
-     "title": "Sensiari II: Mizoram film sequel highlights challenge of HIV transmission via unprotected sex",
-     "url": "https://www.thehindu.com/news/national/mizoram/sensiari-ii-mizoram-film-sequel-highlights-challenge-of-hiv-transmission-via-unprotected-sex/article71766140.ece",
-     "summary": "Released on World AIDS Day, the film seeks to emulate its 25-year-old predecessor, which fused entertainment with awareness about injecting drug users",
-     "published": "2026-12-02T04:41:24+00:00",
+     "title": "HC orders release of person arrested over violation in bind over case",
+     "url": "https://www.thehindu.com/news/national/telangana/hc-orders-release-of-person-arrested-over-violation-in-bind-over-case/article71770148.ece",
+     "summary": "",
+     "published": "2026-12-03T04:18:24+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/gscw0i/article71766783.ece/alternates/LANDSCAPE_1200/IMG-20261201-WA0001.jpg",
+     "image": "https://th-i.thgim.com/public/news/national/telangana/l9kjaa/article71771840.ece/alternates/LANDSCAPE_1200/NKV-TelanganaHC.jpg",
      "licence": "linkout",
-     "id": "2258231ebc89",
-     "category": "celebrity",
-     "category_label": "Celebrity"
+     "id": "950a92f21bbc",
+     "category": "crime",
+     "category_label": "Crime"
     },
     {
-     "title": "HIV care must go beyond virus control to include heart health: study",
-     "url": "https://www.thehindu.com/news/national/karnataka/hiv-care-must-go-beyond-virus-control-to-include-heart-health-jayadeva-study/article71765513.ece",
-     "summary": "The study highlights the importance of early cardiac evaluation, particularly echocardiography, to detect complications and facilitate timely intervention",
-     "published": "2026-12-02T04:40:00+00:00",
+     "title": "Despite increased funding, Keralam fails to stem infant deaths in Attappady",
+     "url": "https://www.thehindu.com/news/national/kerala/despite-pumping-in-funds-keralam-fails-to-stem-infant-deaths-in-attappady/article71769838.ece",
+     "summary": "Eight of 167 tribal babies born in the region during the first seven months of the 2026-27 financial year died before turning one, putting the infant mortality rate at nearly 48 per 1,000 live births",
+     "published": "2026-12-03T04:12:58+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/6arh51/article71766039.ece/alternates/LANDSCAPE_1200/IMG_PO12_Doctor_2_1_SBDR7QBA.jpg",
+     "image": "https://th-i.thgim.com/public/news/national/kerala/dzmuwb/article71771831.ece/alternates/LANDSCAPE_1200/attappady.jpg",
      "licence": "linkout",
-     "id": "e877f035ba9f",
+     "id": "09371cf16f52",
      "category": "general",
-     "category_label": "General"
+     "category_label": "General",
+     "figures": [
+      "167 tribal babies born",
+      "27 financial year died before turning",
+      "1,000 live births"
+     ]
     },
     {
-     "title": "Belagavi girls win silver medal at State-level hockey tournament",
-     "url": "https://www.thehindu.com/news/national/karnataka/belagavi-girls-win-silver-medal-at-state-level-hockey-tournament/article71765886.ece",
-     "summary": "Two players from the team have been selected for the national-level tournament",
-     "published": "2026-12-02T04:39:56+00:00",
+     "title": "Special Parliament session on delimitation LIVE: Rajya Sabha set to continue debate, vote on Bills",
+     "url": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
+     "summary": "Parties like the DMK, the NCP (SP), the AIADMK, the BRS, the BJD, and the YSRCP have promised to support the legislation in the Rajya Sabha",
+     "published": "2026-12-03T04:11:22+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://www.thehindu.com/theme/images/og-image.png",
+     "image": "https://th-i.thgim.com/public/incoming/fcmagl/article71771704.ece/alternates/LANDSCAPE_1200/Modi-pitches-13GKJGSKNMD.4.jpg.jpg",
      "licence": "linkout",
-     "id": "81929a3482c6",
-     "category": "sports",
-     "category_label": "Sports"
+     "id": "96a9ea69f14a",
+     "category": "politics",
+     "category_label": "Political controversy"
     },
     {
-     "title": "AAP seeks party MP Malvinder Singh Kang’s removal from Lok Sabha for alleged cross-voting on Delimitation Bills",
-     "url": "https://www.thehindu.com/news/national/aap-seeks-party-mp-malvinder-singh-kangs-removal-from-lok-sabha-for-alleged-cross-voting-on-delimitation-bills/article71767804.ece",
-     "summary": "AAP Rajya Sabha MP Sanjay Singh took to X to name party MP Malvinder Singh Kang as one of those who allegedly cross-voted in favour of the Bills",
-     "published": "2026-12-02T04:22:02+00:00",
+     "title": "Lakshmi Venu urges Madras HC to restrain her father Venu Srinivasan from alienating ₹1,000 crore worth properties",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/lakshmi-venu-urges-madras-hc-to-restrain-her-father-venu-srinivasan-from-alienating-1000-crore-worth-properties/article71768445.ece",
+     "summary": "She has also sought appointment of an advocate commissioner to ascertain and calculate her one-third share in the family properties",
+     "published": "2026-12-03T03:45:19+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/nb8ru0/article71767798.ece/alternates/LANDSCAPE_1200/kang.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/hd6scz/article71771792.ece/alternates/LANDSCAPE_1200/Untitled%20design%205.png",
      "licence": "linkout",
-     "id": "bb180a4b2783",
-     "category": "general",
-     "category_label": "General"
+     "id": "215a9e2355db",
+     "category": "money",
+     "category_label": "Money & scams",
+     "figures": [
+      "₹1,000 crore worth properties"
+     ]
     },
     {
-     "title": "Bengaluru metro’s Pink, Yellow Line trains to go fully driverless by 2028",
-     "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-metros-pink-yellow-line-trains-to-go-fully-driverless-by-2028/article71765849.ece",
-     "summary": "Although trains operating on both corridors are already equipped with technology that supports driverless operations, they currently run with train operators on board.",
-     "published": "2026-12-02T04:07:53+00:00",
+     "title": "Three exams scrapped in six days: How the UPPSC quota ruling has become Adityanath’s poll headache",
+     "url": "https://www.thehindu.com/news/national/uttar-pradesh/three-exams-scrapped-in-six-days-how-the-uppsc-quota-ruling-has-become-adityanaths-poll-headache/article71763742.ece",
+     "summary": "The Allahabad High Court’s overhaul of UPPSC reservation rules has handed Akhilesh Yadav’s PDA pitch fresh ammunition ahead of the UP polls, leaving CM Yogi Adityanath walking a tightrope between judicial pushback, frustrated youth and restive upper-caste voters",
+     "published": "2026-12-03T03:36:32+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/61abu/article71765980.ece/alternates/LANDSCAPE_1200/IMG_4861.jpeg",
+     "image": "https://th-i.thgim.com/public/incoming/lk3pi4/article71763754.ece/alternates/LANDSCAPE_1200/20261128167L.jpg",
      "licence": "linkout",
-     "id": "3b38b1944502",
-     "category": "general",
-     "category_label": "General"
+     "id": "1d0f7ad5928e",
+     "category": "politics",
+     "category_label": "Political controversy"
     },
     {
-     "title": "Today News Headlines for School Assembly, December 2, 2026: Parliament votes on delimitation bill tonight",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLXRURlhlc2JrcHFubl9LdDdVWHRha0lZZllNZmdwYS1uNnhuR0FoTmptN0pESUF6alJUeFlVYkJmdW1NRkU0LW9jWDg1Nk00YjBiWXRYVUctZndBS1JYV0NUY2Z1VUZjT1hEZjhGWnM5aVE2VXdQaFYtZUFXSzNGM0RGZG5kUnVUcndlUHJnNmx4WVA4Ulg4NlhWdGFydmV1S0l0ZDNtbTAxS21DaXlKM3V6c3d3UTVzT21NSzVpZDZWekxpZDlqOURmMVd5MUZ4ZnZYMUpJOUN5Yk1BZWhtYXU5ZGd2amJZeXVSdEZSdmtoeU81YjQ5NTdNd1nSAYMCQVVfeXFMT0NLYlltUmE1WmVwd0RocXJQU0FTSlprQ1ZCU0xzS0NVeXRuNUptd0puNDBjTU5OMUNhN0dCLVdxbmRTRlIyZzFJMnM0V2ozV2d1RWlUYXQ2WnZndHpNZ3VHbkwzcHRwUVNSWlNwVHh3bG9EbHJtQ1J6UGo4TEtkR0hGT0xROEtIRkJxUXQwTDAycDA3WUtXd2hfZl9jZ0RwVUx2Q0xTa1B1Qzk1UGZRaDNlclk3SDJEYWFGNWhNck1MTFZJWUZFVjJzdEpoVW4yWjFEYWhRMm1CejVGTWUzQjlNTHZNT2w3Qk84UHFLNGE2Zk5mMzdDQm04THdNZnVoM3c4cw?oc=5",
-     "summary": "Today News Headlines for School Assembly, December 2, 2026: Parliament votes on delimitation bill tonight The Indian Express",
-     "published": "2026-12-01T11:39:45+00:00",
-     "source": "The Indian Express",
+     "title": "School assembly news headlines today- December 3: Top national, sports and world news curated for you",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOTQydjRWNko0RFZ3QzE3OGNqTkJBSHhWa2I1UGJ2cXdBZGRGMm9LcVZlOVN4QWhvdFNKWVduSG41ZWFlaFdGT3piR3VlTl9nYWN2OUNsVHhPUWRMcm5ZalMyNFFsUjRjQVVhMXJVLU9TSHZFeV9Jektpem5wTFI2Q25rMGtVeGM2NFVTemFYRkxDZ2dId3lJNHp0TU1NbEVnb2pRckpOM1k0NXU2WlYwcndHdjNyVVFhOENsNXVoYWZGd2pXQy00Y25reGFVam14bUJRX3ZOaDA5NkVWUVo2cDVaN2trQQ?oc=5",
+     "summary": "School assembly news headlines today- December 3: Top national, sports and world news curated for you India Today",
+     "published": "2026-12-02T13:23:42+00:00",
+     "source": "India Today",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "cc2a72234610",
+     "id": "7aedae764ff4",
      "category": "politics",
      "category_label": "Political controversy"
     }
@@ -976,14 +991,14 @@
    "upsc": true,
    "items": [
     {
-     "title": "Money Market Operations as on December 01, 2026",
-     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64097",
+     "title": "Money Market Operations as on December 02, 2026",
+     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64108",
      "summary": "",
-     "published": "2026-12-02T00:00:00+00:00",
+     "published": "2026-12-03T00:00:00+00:00",
      "source": "Reserve Bank of India",
      "image": "https://rbi.org.in/images/Twitter_New.png",
      "licence": "linkout",
-     "id": "1d9bae634f75",
+     "id": "a76afb2d28c1",
      "upsc": {
       "papers": [
        "GS-II — Governance"
@@ -995,14 +1010,35 @@
      "category_label": "Money & scams"
     },
     {
-     "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
-     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64096",
+     "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
+     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64107",
      "summary": "",
-     "published": "2026-12-02T00:00:00+00:00",
+     "published": "2026-12-03T00:00:00+00:00",
      "source": "Reserve Bank of India",
      "image": "https://rbi.org.in/images/Twitter_New.png",
      "licence": "linkout",
-     "id": "ce6076eff907",
+     "id": "efbebfe48ef9",
+     "upsc": {
+      "papers": [
+       "GS-III — Economy"
+      ],
+      "terms": [
+       "RBI"
+      ],
+      "prompt": "Note the what, the who-issues-it and the date — GS-III answers score on specifics, not adjectives."
+     },
+     "category": "money",
+     "category_label": "Money & scams"
+    },
+    {
+     "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 03, 2026",
+     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64106",
+     "summary": "",
+     "published": "2026-12-03T00:00:00+00:00",
+     "source": "Reserve Bank of India",
+     "image": "https://rbi.org.in/images/Twitter_New.png",
+     "licence": "linkout",
+     "id": "1172a26dc19b",
      "upsc": {
       "papers": [
        "GS-III — Economy"
@@ -1018,57 +1054,67 @@
      "category_label": "General"
     },
     {
-     "title": "Sources of Variation in India’s Foreign Exchange Reserves during April-September 2026",
-     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64094",
+     "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
+     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64105",
      "summary": "",
-     "published": "2026-12-02T00:00:00+00:00",
+     "published": "2026-12-03T00:00:00+00:00",
      "source": "Reserve Bank of India",
      "image": "https://rbi.org.in/images/Twitter_New.png",
      "licence": "linkout",
-     "id": "97c34cf049f4",
+     "id": "44caa5124802",
      "upsc": {
       "papers": [
-       "GS-II — Governance"
+       "GS-II — Polity & Governance",
+       "GS-III — Economy"
       ],
-      "terms": [],
+      "terms": [
+       "RBI"
+      ],
       "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
      },
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27",
-     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64095",
+     "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
+     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64104",
      "summary": "",
-     "published": "2026-12-02T00:00:00+00:00",
+     "published": "2026-12-03T00:00:00+00:00",
      "source": "Reserve Bank of India",
      "image": "https://rbi.org.in/images/Twitter_New.png",
      "licence": "linkout",
-     "id": "a5084e6d3073",
+     "id": "891a43b41304",
      "upsc": {
       "papers": [
-       "GS-II — Governance"
+       "GS-III — Economy",
+       "GS-II — Social Justice"
       ],
-      "terms": [],
-      "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
+      "terms": [
+       "Ombudsman Scheme",
+       "RBI"
+      ],
+      "prompt": "Note the what, the who-issues-it and the date — GS-III answers score on specifics, not adjectives."
      },
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Processing of Applications Received Under the Citizen’s Charter Status as on November 30, 2026",
-     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64093",
-     "summary": "",
-     "published": "2026-12-02T00:00:00+00:00",
-     "source": "Reserve Bank of India",
-     "image": "https://rbi.org.in/images/Twitter_New.png",
+     "title": "UPSC Prelims Current Affairs for 2 December 2026",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUZFUk1ISXFHNm0wV1Ytb0dmQ0J5T25kZVJVblhTM0RPbkpnQmFCdEVCeE5hRjBuMTllbUxIcXA5YmhvcHNUeS05cHlwQWlpVzB0OGgwWlBIWkloVV9zOWJOMUZEeDJiaF9sWkJTZW9ERlQ3REdYN3pZQ0w5ZFk2NThENWZxNVdDdjlz?oc=5",
+     "summary": "UPSC Prelims Current Affairs for 2 December 2026 Vajiram & Ravi",
+     "published": "2026-12-02T07:45:50+00:00",
+     "source": "Vajiram & Ravi",
+     "byline": "",
+     "image": null,
      "licence": "linkout",
-     "id": "e84424379636",
+     "id": "26f58120bfdd",
      "upsc": {
       "papers": [
        "GS-II — Governance"
       ],
-      "terms": [],
+      "terms": [
+       "UPSC"
+      ],
       "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
      },
      "category": "general",
@@ -1123,142 +1169,18 @@
      "category_label": "Money & scams"
     },
     {
-     "title": "COP 31 was a flop — so where do Small Island Developing States go from here?",
-     "url": "https://globalvoices.org/2026/12/01/cop-31-was-a-flop-so-where-do-small-island-developing-states-go-from-here/",
-     "summary": "“For CARICOM [Caribbean Community] countries, given their vulnerabilities, this can’t be the end of the process. But it was important to draw red lines.”",
-     "published": "2026-12-01T13:25:43+00:00",
-     "source": "Global Voices",
-     "byline": "Emma Lewis",
-     "image": "https://globalvoices.org/wp-content/uploads/2026/11/55657038593_43e26b943c_k-800x450.webp",
-     "licence": "cc-by",
-     "body": [
-      {
-       "kind": "p",
-       "text": "‘[T]hose who have contributed most to this crisis must pay their fair share’"
-      },
-      {
-       "kind": "p",
-       "text": "Originally published on Global Voices"
-      },
-      {
-       "kind": "p",
-       "text": "Representatives of Indigenous Peoples attend the COP31 Forest Leaders Summit at the Antalya Exhibition Centre in Antalya, Turkey. Photo by Ricardo Stuckert/PR on Flickr (CC BY-SA 4.0)."
-      },
-      {
-       "kind": "p",
-       "text": "“I leave the deadlock of the negotiations to the judgement of the entire world and humanity.” With these words, uttered at 7:33 p.m. on November 22, 2026, in Antalya, Murat Kurum — Turkey’s minister of environment, urbanisation and climate change, and president of the 2026 United Nations Climate Change Conference — closed the final session of the longest-running Conference of Parties (COP 31)."
-      },
-      {
-       "kind": "p",
-       "text": "The meeting, which ran into 50 hours’ overtime, ended in an atmosphere of disappointment and bitter recrimination. In the words of many participants, it was a failure. Parties could not reach agreement on the final draft of COP 31’s presidency-led cover decision, for which Kurum presented two proposals, collectively constituting the “Antalya Pact”: one under the Conference of the Parties (COP) and the other under the COP serving as the meeting of the Parties to the Paris Agreement (CMA)."
-      },
-      {
-       "kind": "p",
-       "text": "Nearly 40 countries objected to this, notably Panama, the Marshall Islands, Vanuatu, Belize, Norway, Canada, the United Kingdom (UK) and the European Union (EU). In heartfelt remarks which drew loud applause, Panama’s Environment Minister Juan Carlos Navarro described COP parties as being happily held hostage by fossil fuel companies, in a Stockholm Syndrome scenario."
-      },
-      {
-       "kind": "p",
-       "text": "Despite UN officials having reported progress in some aspects of the negotiations, UN Climate Change Executive Secretary Simon Stiell (a Grenadian by birth) shared the parties’ “deep disappointment” at the outcome, saying, “There are lessons that must be learnt. Our process must follow the science and meet the challenge.”"
-      },
-      {
-       "kind": "p",
-       "text": "The fundamental reasons for the talks’ collapse included the omission of any mention of fossil fuels in the cover decision’s language; the lack of consideration for science and the related overshoot of the 1.5 degrees Celsius benchmark that was the cornerstone of the Paris Agreement; and the inadequate adaptation financing for developing countries."
-      },
-      {
-       "kind": "p",
-       "text": "Among these developing states, the small islands of the Pacific — which were well prepared for COP 31 at the Pre-COP in Fiji in October — were quite vocal, alongside countries in the Latin America and Caribbean region. With the United States absent, the finger was pointed at the European Union and other developed countries for blocking the availability of climate finance; it was widely reported that before negotiations had even begun, EU Climate Commissioner Wopke Hoekstra said any discussions on new climate finance were “dead in the water.”"
-      },
-      {
-       "kind": "p",
-       "text": "Now, even as Irish Green Party leader Roderic O’Gorman commented that for developing countries, the lack of a deal is a bitter pill to swallow, some are asking whether no deal is better than a bad deal. The question remains: How will COP 31 impact Small Island Developing States (SIDS) — including those in the Caribbean — and what will be their response?"
-      },
-      {
-       "kind": "p",
-       "text": "One significant development has been the steady growth of a bloc of 30 countries from the Global South, who have been working on a proposed Fossil Fuel Treaty to phase out oil and gas. At COP 31, St. Vincent and the Grenadines as well as Guatemala, Panama, Kenya and Ghana joined the group, with St. Vincent’s Ambassador Kevin Hope observing that “the nations that have contributed least to the climate crisis are those demonstrating the greatest leadership in resolving it.”"
-      },
-      {
-       "kind": "p",
-       "text": "“The international community has agreed on the need to transition away from fossil fuels,” Hope continued. “What remains absent is a framework to determine how: who must act first, at what pace, and with what financial support. It is for this reason that an international instrument such as a treaty is of vital importance to our nations of the Global South. For the Caribbean, the phase-out of fossil fuels is a matter of survival.”"
-      },
-      {
-       "kind": "p",
-       "text": "Co-convened by Colombia and the Netherlands, the Fossil Fuel Treaty Initiative held its first conference in Santa Marta, Colombia, where Jamaica, the Maldives, Panama, the Dominican Republic, and Saint Lucia were also represented. The next conference will be held in Tuvalu."
-      },
-      {
-       "kind": "p",
-       "text": "Do Caribbean nations need to be more assertive in climate change negotiations? Even as she highlighted the urgent need for the Loss and Damage Fund to be topped up, former UN Global Ambassador for Climate Change and Caribbean Climate-Smart Accelerator Chief Executive Officer Raquel Moses believes the region should be more proactive and work harder at collaborating."
-      },
-      {
-       "kind": "p",
-       "text": "Jamaica’s Minister of Environment, Water and Climate Change Matthew Samuda, for example, was apparently not present at COP 31, prompting one young climate activist to tweet:"
-      },
-      {
-       "kind": "p",
-       "text": "I had assumed that the country hit by one of the strongest hurricanes in Atlantic history would have been one of the loudest voices at this year’s climate negotiations. I will assume they are raising hell in the sessions we can’t see."
-      },
-      {
-       "kind": "p",
-       "text": "— LNR (@JamaicanLabrat) November 21, 2026"
-      },
-      {
-       "kind": "p",
-       "text": "However, Jamaica’s National Statement was presented in Antalya, urging: “Resilience has a cost. And those who have contributed most to this crisis must pay their fair share.”"
-      },
-      {
-       "kind": "p",
-       "text": "And what of the UN system, which may need to be reformed? Caribbean diplomat Ronald Sanders commented that multilateralism had its pros and cons, and contended that in the absence of consensus at the COP, Caribbean nations should rely more on international law, and on forming “coalitions of the willing” with other countries while speaking out at different fora."
-      },
-      {
-       "kind": "p",
-       "text": "A Jamaica Gleaner editorial on the issue concluded that “for CARICOM countries, given their vulnerabilities, this can’t be the end of the process. But it was important to draw red lines.” The editorial agreed with the position of Bahamas Prime Minister Philip Davis, who said, “We will return to the table, because it remains the one place where a small nation can stand as an equal.”"
-      },
-      {
-       "kind": "p",
-       "text": "Despite the overarching disappointment, some promising initiatives did take place at COP 31, which Caribbean SIDS might be expected to build on: the Antalya Ocean and Seas Compact focuses on the blue economy and the “climate-resilient and sustainable use of marine resources” by partners in the so-called Blue Thread, while recognising the need for innovative ways to overcome the challenge of inadequate financing. This focus on the ocean would involve small island states seeking “blue” solutions."
-      },
-      {
-       "kind": "p",
-       "text": "Another COP 31 initiative, the 35 by 35 Electrification Pledge, was endorsed by Antigua and Barbuda’s Minister of Health, Wellness, and Environment Michael Joseph, who concluded, in a Facebook post, that “climate action must move beyond commitments to implementation, with the protection of vulnerable communities and future generations at its centre.”"
-      },
-      {
-       "kind": "p",
-       "text": "Meanwhile, St. Kitts and Nevis were proud to unveil their National Loss and Damage Strategy in Antalya, noting that it was a first for the Caribbean."
-      },
-      {
-       "kind": "p",
-       "text": "Addressing the final plenary at COP 31, UN Executive Secretary Stiell declared, “Our process must follow the science and meet the challenge […] Over many COPs, climate cooperation has delivered vast progress — taking humanity off an unsurvivable path of global heating. But clearly much, much more is needed. The fight continues.”"
-      },
-      {
-       "kind": "p",
-       "text": "For the Caribbean and other SIDS — quite apart from an increased determination to work together for solutions — much, much more funding is needed, for which Jamaican environmental activist Diana McCaulay’s prognosis was gloomy:"
-      },
-      {
-       "kind": "p",
-       "text": "#COP31 has failed. No agreement at all. Buckle up, island people everywhere. And could we at least stop flying thousands of people around the world to participate in this dead process? #ClimateCrisis"
-      },
-      {
-       "kind": "p",
-       "text": "— Diana McCaulay (@dmccaulay) November 22, 2026"
-      }
-     ],
-     "publisher": "Global Voices",
-     "id": "688cea189bcf",
-     "category": "human",
-     "category_label": "Human interest"
-    },
-    {
-     "title": "A year after losing hospital coverage, Syrian refugees in Lebanon still struggle for care",
-     "url": "https://globalvoices.org/2026/12/01/a-year-after-losing-hospital-coverage-syrian-refugees-in-lebanon-still-struggle-for-care/",
-     "summary": "UNHCR ended hospital coverage for Syrian refugees in Lebanon a year ago. Families now rely on debt and delay, and no durable solution is in sight",
-     "published": "2026-12-01T05:30:51+00:00",
+     "title": "Ugandan fishing communities wait for accountability over a conservation project that led to violence and killings",
+     "url": "https://globalvoices.org/2026/12/02/ugandan-fishing-communities-wait-for-accountability-over-a-conservation-project-that-led-to-violence-and-killings/",
+     "summary": "The LEAF II project had failed to protect the very people it was supposed to benefit. Three years on, affected communities are still waiting for justice.",
+     "published": "2026-12-02T23:18:24+00:00",
      "source": "Global Voices",
      "byline": "Guest Contributor",
-     "image": "https://globalvoices.org/wp-content/uploads/2026/11/11174124425_cf1829d8cc_k-1-800x450.webp",
+     "image": "https://globalvoices.org/wp-content/uploads/2026/12/Fisherfolk-at-lake-Albert-Uganda-800x450.webp",
      "licence": "cc-by",
      "body": [
       {
        "kind": "p",
-       "text": "A funding gap has left Syrian refugees in Lebanon without hospital care, even for emergencies"
+       "text": "The project, funded by the African Development Bank, led to the loss of livelihoods, gender-based violence and even killings"
       },
       {
        "kind": "p",
@@ -1266,109 +1188,421 @@
       },
       {
        "kind": "p",
-       "text": "Two Syrian women wait to collect a prescription at a health clinic in Lebanon's Bekaa Valley, November 5, 2013. Photo by Russell Watkins/Department for International Development on Flickr (CC BY 2.0)."
+       "text": "Fisherfolk at the Kanara landing site, Lake Albert. Photo by Twerwaneho Listeners Club (TLC). Used with permission."
       },
       {
        "kind": "p",
-       "text": "This post by Iman Al Joudiya is part of Global Voices’ December 2026 Spotlight series, “Digital communities.” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights, will explore the multiverse of digital communities — starting with our own. You can support this coverage by donating here."
+       "text": "This post by Lorena Cotza is part of Global Voices’ November 2026 Spotlight series, “Justice as infrastructure.” In this Spotlight, Global Voices is partnering with The Hague Institute for Innovation of Law (HiiL) to highlight the ways justice functions as critical infrastructure for any society. You can support this coverage by donating here."
       },
       {
        "kind": "p",
-       "text": "Since December 1, 2025, Syrian refugees in Lebanon have been without a safety net for one of their most basic needs: hospital care. On that date, the UN Refugee Agency (UNHCR) in Lebanon ended its support for hospitalization costs, including emergency admissions and maternity deliveries, citing a severe global funding shortfall. One year later, the policy remains in effect, leaving tens of thousands of refugees without coverage for life-threatening medical emergencies."
+       "text": "In June 2023, fishing communities living along Lakes Albert and Edward, in Western Uganda, hoped they would finally see justice. Following a year-long investigation into their complaint, the accountability mechanism of the African Development Bank (AfDB) published a damning report, acknowledging that the fishery and water management project known as LEAF II had failed to protect the very people it was supposed to benefit. Instead, it led to loss of livelihoods, gender-based violence and even killings. Three years on, affected communities are still waiting for justice."
       },
       {
        "kind": "p",
-       "text": "Lebanon hosts over 860,000 Syrian refugees who are registered with UNHCR, one of the highest refugee populations per capita in the world. Unlike in neighboring countries, refugees in Lebanon are not housed in formal camps; most live scattered across informal settlements, rented apartments, and makeshift shelters, relying heavily on humanitarian support to access basic services, including healthcare."
+       "text": "The remedial actions proposed by the AfDB remain nothing more than promises on paper: the mediation process has stalled, the Ugandan government is yet to provide compensation, while Twerwaneho Listeners Club (TLC) — the civil society organization that filed the complaint on behalf of the local community — is facing false accusations. Meanwhile, the AfDB is considering funding the third phase of the project. But moving forward without first addressing the harm caused previously can lead to further violations and jeopardize the project itself"
       },
       {
        "kind": "p",
-       "text": "Before the cut, UNHCR’s hospital referral program required refugees to pay a flat fee of USD 100 plus 40 percent of the remaining bill, with the agency covering the rest. Since December 2025, that support for most cases has stopped entirely."
+       "text": "Rivers and lakes of Uganda. Image via Wikimedia Commons. License CC BY-SA 3.0."
       },
       {
        "kind": "h",
-       "text": "A funding crisis, not a policy choice"
+       "text": "Promises versus reality"
       },
       {
        "kind": "p",
-       "text": "The decision was not isolated. According to the OCHA Financial Tracking Service, Lebanon’s 2026 humanitarian response plan, which covers both Syrian refugees and vulnerable Lebanese host communities, was about 53 percent funded as of mid-November 2026, with roughly $342 million received against $640 million required. Globally, humanitarian appeals in 2026 were only 45 percent funded, according to the same data, reflecting a broader pattern of underfunded crises worldwide."
+       "text": "Lakes Albert and Edward are two interconnected freshwater lakes straddling the border between Uganda and the Democratic Republic of Congo (DRC). They are extremely rich in biodiversity, but are threatened by oil exploration, overfishing, and other human activities."
       },
       {
        "kind": "p",
-       "text": "The European Union’s Civil Protection and Humanitarian Aid Operations (ECHO) describes Lebanon’s health system as “under severe strain,” noting that the termination of hospitalization support left tens of thousands without inpatient care, doubling the burden on hospitals, especially public ones."
+       "text": "For local communities, fish is a key staple food and a primary cash generator: It is estimated that 73 percent of the 12 million people in this area depend on fisheries. But over the past decade, fish production has plummeted, leaving local communities struggling to make a living. This is due to various factors, including the use of inadequate nets, the degradation of fish breeding areas, and adverse effects from the climate crisis."
+      },
+      {
+       "kind": "p",
+       "text": "In 2015, the AfDB approved a USD 22 million five-year project known as LEAF II. Its stated goal was to “reduce poverty, improve access to sustainable livelihoods for local fishing communities, and ensure sustainable management of natural resources” by banning destructive fishing gear, conducting patrolling missions to tackle illegal fishing, creating resource management committees, and promoting alternative livelihoods for women, among other activities."
+      },
+      {
+       "kind": "p",
+       "text": "LEAF II had an ambitious set of objectives, but it clearly illustrates how even the most well-intended project can lead to disastrous consequences if communities are not consulted and their concerns are disregarded."
+      },
+      {
+       "kind": "p",
+       "text": "Fisherfolk from the Kanara landing site (Lake Albert) during a meeting to discuss updates around the complaint against the AfDB LEAF II project. Photo by Twerwaneho Listeners Club (TLC). Used with permission."
+      },
+      {
+       "kind": "p",
+       "text": "In early 2021, some community members contacted Ugandan civil society group TLC to share concerns about the lack of community consultations and loss of livelihoods, and to denounce widespread violations linked to the presence of military forces. TLC helped the community document these harms, and in November 2021 it filed a complaint on their behalf. Eighteen months later, the AfDB’s Independent Recourse Mechanism (IRM) investigation confirmed the project had indeed violated several of the AfDB’s own safeguards — although the Bank’s management had tried to shirk responsibility and denied its wrongdoings."
       },
       {
        "kind": "h",
-       "text": "How families are coping"
+       "text": "Harm that could have been prevented"
       },
       {
        "kind": "p",
-       "text": "With no large-scale community alternative replacing UNHCR’s hospitalization coverage, many refugee families have turned to negative coping strategies. Research on healthcare access among Syrian refugees in Lebanon has documented families delaying medical visits, relying on pharmacists instead of doctors for consultations, or accumulating debt to cover emergency costs."
+       "text": "During the patrolling missions, officers confiscated, burned and destroyed boats and equipment that were deemed “illegal” because they were not complying with new fishery regulations. Most fisherfolk who lost their gear could not afford to buy new equipment and did not receive any support to purchase it or access alternative livelihood options."
       },
       {
        "kind": "p",
-       "text": "For families like that of Saddam Smadi, displaced from Syria and later forced to flee again within Lebanon, the crisis is not abstract. His family, now sheltering in a converted school in Tripoli, represents thousands of others navigating repeated displacement — now compounded by the loss of a reliable path to hospital care."
+       "text": "A project of this type requires extensive community consultations as it’s likely to trigger tensions. However, according to the IRM report, the African Development Bank only consulted 16 local fishermen, none of whom were women. It is also worth noting that in Uganda, several laws regulate fisheries and they can sometimes be contradictory. For instance, most boats are technically illegal, but nevertheless they receive an official license. In this ambiguous situation, an officer’s choice to enforce such laws is often arbitrary."
       },
       {
        "kind": "p",
-       "text": "According to Lebanon’s 2026 Crisis Response Plan, the International Organization for Migration (IOM) Multipurpose Cash Assistance (MPCA) remains one of the few institutional mechanisms helping families cover emergency healthcare costs without resorting to harmful trade-offs."
+       "text": "This is particularly concerning because in 2017, a year after the beginning of LEAF II, the Ugandan president set up the Fisheries Protection Unit (FPU) under the command of the army (UPDF). This new unit started using the patrol boats purchased under the LEAF II project. And even though the UPDF had previously been accused of excessive use of force, the Bank did not consider additional safeguards to prevent abuses during surveillance activities."
       },
       {
        "kind": "p",
-       "text": "Still, the financial burden remains disproportionately high. A 2026 study published in Frontiers in Health Services found that 78.3 percent of Syrian refugee households in Lebanon now pay out-of-pocket for healthcare, the highest rate recorded among refugee populations in Lebanon, Jordan, and the Kurdistan region of Iraq."
+       "text": "In 2019, at the time of AfDB’s mid-term project review, the Ugandan parliament ordered the suspension of FPU operations, following allegations of torture, arrests, extortion, rape, and killings across different lakes. This suspension was never really enforced and the UPDF-FPU remained in charge of surveillance for the LEAF project and continued perpetrating violations using project-funded boats."
       },
       {
        "kind": "p",
-       "text": "Local organizations such as Amel Association, a Lebanese NGO operating health centers across the country, continue to provide primary healthcare services to both refugees and vulnerable Lebanese communities. However, the scale of support available through local and international NGOs falls far short of replacing hospital-level coverage for emergencies and maternity care."
+       "text": "According to the IRM report, the militarization of the area also contributed to gender-based violence. The extent of violence against women is largely underreported, but several people shared that women fishmongers were “constantly sexually exploited and harassed by the surveillance and enforcement teams.” Additionally, as the project favored semi-industrial fishing companies, women were largely pushed out of business or forced into trading fish illegally caught by the remaining fishermen."
       },
       {
        "kind": "h",
-       "text": "What solutions may be available to refugees in this situation?"
+       "text": "The truth emerged, but justice is yet to be served"
       },
       {
        "kind": "p",
-       "text": "International law identifies three traditional “durable solutions” for refugees: voluntary repatriation, local integration, and third-country resettlement. For Syrian refugees in Lebanon, each path remains deeply constrained."
+       "text": "In its report, the IRM recommended a series of remedial actions, setting a strong precedent for what development banks’ accountability mechanisms can and should demand when non-compliance leads to serious harm. These included a Resettlement Action Plan (RAP) audit to establish the extent of harm to livelihoods and lost property, and an independent investigation into the military’s conduct."
       },
       {
        "kind": "p",
-       "text": "Voluntary repatriation has gained some traction: Lebanon’s Ministry of Social Affairs reported that over 500,000 refugees returned to Syria by early 2026, supported by a joint UNHCR-IOM return plan offering $100 per departing refugee and an additional $400 upon arrival in Syria. However, UNHCR has consistently stated that conditions inside Syria do not yet meet the threshold for promoted, large-scale returns, given ongoing insecurity, destroyed infrastructure, and limited access to basic services in many areas."
+       "text": "In May 2024, the Bank released its Management Action Plan (MAP), acknowledging the project had failed to comply with some of its safeguards. While maintaining that compensation was the government’s responsibility, it included provision for the AfDB to contribute to remedy through existing agricultural projects."
       },
       {
        "kind": "p",
-       "text": "Local integration, meanwhile, is not a policy option Lebanon has embraced. The country is not a signatory to the 1951 Refugee Convention, does not recognize Syrians as “refugees” in a legal sense (referring to them instead as “displaced”), and restricts refugees’ access to formal residency, work permits, and property rights."
-      },
-      {
-       "kind": "p",
-       "text": "Third-country resettlement, the solution offering the most stability, remains available to only a small fraction of refugees, typically those with the most severe protection needs, due to limited resettlement quotas set by receiving countries."
+       "text": "The MAP also suggested that the Ugandan Human Rights Commission could investigate the FPU’s abuses. This raised concerns, as several Ugandan CSOs and UN bodies had questions around the independence and effectiveness of this body."
       },
       {
        "kind": "h",
-       "text": "What are the obstacles?"
+       "text": "Under attack for supporting local communities"
       },
       {
        "kind": "p",
-       "text": "The central obstacle cutting across all three solutions is funding. With Lebanon’s 2026 response plan only 53 percent funded, UNHCR and partner organizations lack the resources to support safe, voluntary returns, expand resettlement processing, or strengthen services that might make local integration viable."
+       "text": "In early 2025, the Ugandan government contracted a consultant to draft the resettlement plan audit. Ignoring IRM’s recommendations, the consultant proposed inadequate compensation and livelihood restoration actions. His audit also included serious allegations against TLC, accusing it of operating in the region without a valid permit, despite being regularly registered."
       },
       {
        "kind": "p",
-       "text": "A second obstacle is political will. Lebanon’s own economic collapse has fueled public pressure to prioritize returns over integration, even as instability in Syria raises protection concerns."
+       "text": "To justify the limited scope of the audit, the consultant also claimed TLC had refused to provide information about the victims. However, TLC had requested that the Bank share this information under its existing confidentiality safeguards, a request which the AfDB refused. Furthermore, during a field visit in December 2025, some government officials offered cash to some complainants in an attempt to persuade them to dispute TLC’s legitimacy as their representatives."
       },
       {
        "kind": "p",
-       "text": "Finally, the absence of formal legal status for most Syrians in Lebanon means that even positive developments cannot easily translate into structural change, since refugees often lack the documentation needed to access whatever pathways do open up."
+       "text": "In early 2026, the Bank’s management engaged with TLC and accepted the idea of hiring an independent mediator who could help prepare a framework for a new resettlement plan and a truly independent investigation. However, once again the process was stalled, and communities have been left in the dark."
       },
       {
        "kind": "p",
-       "text": "Taken together, these obstacles suggest that for most Syrian refugees in Lebanon, no single durable solution is likely to be realized soon, leaving many to continue navigating daily life in the same precarious, informal conditions."
-      },
-      {
-       "kind": "p",
-       "text": "Iman Al Joudiya is a Business Administration student at the University of the People and a volunteer translator with Translators without Borders. She is interested in human rights, refugee protection and humanitarian response in Lebanon."
+       "text": "The Ugandan government is now trying to mobilize USD 166.87 million to fund the new phase of the LEAF project. With the fish population rapidly declining and local communities losing their livelihoods, protecting this endangered ecosystem is now more urgent than ever. But first, the AfDB and the Ugandan government should learn from past mistakes, remedy harm, and work closely with local communities and CSOs to imagine a clear pathway to justice together."
       }
      ],
      "publisher": "Global Voices",
-     "id": "59cc87b19ea2",
-     "category": "human",
-     "category_label": "Human interest"
+     "id": "28ea9afdc53a",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Is Latin America ready to grow old?",
+     "url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old/",
+     "summary": "In Latin America, the population is aging faster than its safety nets and institutions can adapt.",
+     "published": "2026-12-02T16:30:05+00:00",
+     "source": "Global Voices",
+     "byline": "Connectas",
+     "image": "https://globalvoices.org/wp-content/uploads/2026/11/descarga-800x450.webp",
+     "licence": "cc-by",
+     "body": [
+      {
+       "kind": "p",
+       "text": "Experts say the drift toward predominantly older societies could trigger serious crises in the coming years"
+      },
+      {
+       "kind": "p",
+       "text": "Originally published on Global Voices"
+      },
+      {
+       "kind": "p",
+       "text": "Illustration by Connectas. Used with permission."
+      },
+      {
+       "kind": "p",
+       "text": "This article by Carlos Gutierrez first appeared in CONNECTAS, in Spanish, on October 7, 2026. An edited version is being republished on Global Voices under a content partnership agreement."
+      },
+      {
+       "kind": "p",
+       "text": "This post is part of Global Voices’ November 2026 Spotlight series, “Justice as infrastructure.” In this Spotlight, Global Voices is partnering with The Hague Institute for Innovation of Law (HiiL) to highlight the ways justice functions as critical infrastructure for any society. You can support this coverage by donating here."
+      },
+      {
+       "kind": "p",
+       "text": "The story of Maricarmen, the 87-year-old Madrid woman evicted by police from the apartment she had lived in since 1956 (she died shortly afterward), drew rare international attention for a housing dispute. Yet, the same problem afflicts thousands of older people in Latin America. In Mexico City alone, civil society groups have documented more than 1,200 evictions of older residents over the past five years. Those figures hint at something bigger facing many seniors: the struggle simply to live with dignity."
+      },
+      {
+       "kind": "p",
+       "text": "In this region, the problem is set to grow, because Latin America is aging before it has built sturdy systems of pensions, health, care, housing and social protection. The United Nations (UN) estimates that by 2030, older people will outnumber children under 15. By 2050, according to the Economic Commission for Latin America and the Caribbean (ECLAC), one in four people will be over 60."
+      },
+      {
+       "kind": "p",
+       "text": "Ilan Goldfajn, president of the Inter-American Development Bank (IDB), wrote that Latin America and the Caribbean are going through “one of the fastest demographic transitions in the history of humanity.” Fertility has fallen to 1.8 children per woman and has sat below the replacement rate of 2.1 for a decade."
+      },
+      {
+       "kind": "p",
+       "text": "Some experts warn that the drift toward predominantly older societies could trigger serious crises in the coming years. If pension, health, care, and social protection systems fail to keep pace, vulnerabilities that now look like isolated episodes, such as Maricarmen’s, could become everyday stories for millions."
+      },
+      {
+       "kind": "p",
+       "text": "Take Honduras. A study published in Economía y Administración, led by Karen Emilce Zapata and a team of experts, projects that the transition there will bring financial strain, more chronic disease, and institutions too thin to meet the needs of an older population."
+      },
+      {
+       "kind": "h",
+       "text": "The pyramid flips"
+      },
+      {
+       "kind": "p",
+       "text": "In Chile, a forward-looking study by the Santiago-based think tank Centro de Estudios Públicos concludes that population aging will be one of the main sources of structural fiscal pressure. This supports ECLAC’s calculation that by 2050, people over 80 will make up the largest group, which will triple over the following 30 years."
+      },
+      {
+       "kind": "p",
+       "text": "“Latin America has a problem with the future: it is aging rapidly, but it is not necessarily accumulating sufficient resources to finance that old age,” Funds Society notes in a report. The challenge is not merely counting how many people will be able to work a few decades from now; it also means asking what kind of work they will have, what contributions they will make, and what labor conditions will await them."
+      },
+      {
+       "kind": "p",
+       "text": "The upshot: more people will need income in retirement, while proportionally fewer young workers will be around to fund them through traditional pay-as-you-go schemes. Add soaring demand for health services, long-term care and pensions, all of which will fall short. According to ECLAC, 43 percent of people in the region were already receiving pensions too small to cover their basic needs in 2023."
+      },
+      {
+       "kind": "p",
+       "text": "Longer lives add to the strain, and that is already happening worldwide. This year, for the first time, Japan counted more than 107,000 people aged 100 or older, according to its health ministry. In 1963, there were just 153. The ECLAC report also highlights that in Latin America, according to the World Bank (WB), life expectancy rose from 51.8 years in 1950 to 76.3 in 2025, a gain of 25 years."
+      },
+      {
+       "kind": "p",
+       "text": "In a paper, Mexican academics María de Lourdes Velasco and Irene Casique describe Latin American states as heirs to a tradition that treated elder care as a “natural” female duty belonging to the home, beyond the reach of public policy. Yet that family-centered model is cracking too, as more women have entered the workforce."
+      },
+      {
+       "kind": "h",
+       "text": "How families are changing"
+      },
+      {
+       "kind": "p",
+       "text": "In some countries, such as Chile, people are increasingly living alone: single-person households went from 8.3 percent in 1992 to 21.8 percent in 2024, according to the latest census. Meanwhile, a sizable share of workers hold informal jobs, pay into social security only intermittently, or stay outside health systems altogether."
+      },
+      {
+       "kind": "p",
+       "text": "Given the current economic climate in such countries, Fernando Rada Schultze, who researches aging at Argentina’s National Scientific and Technical Research Council (CONICET), asks, “Who cares for whom?” He raises the point because in some multigenerational households, older people’s pensions keep the family afloat. “If the fixed income that households have is that of the older person, I would start to debate a little bit who carries the responsibility.”"
+      },
+      {
+       "kind": "p",
+       "text": "The demographic shift also poses a cultural question: what does it mean to be an older adult? Seniors have long faced discrimination and been cast as a burden on the rest of society, an image that hardly fits the new generations reaching old age."
+      },
+      {
+       "kind": "p",
+       "text": "Ruiz co-hosts the podcast Las menopáusicas with María Elvira Samper. Among other aims, the show sets out to reclaim a word that has become an insult, and to challenge how this stage of life is portrayed. Both hosts are older adults, and in their interviews they have met women who, past 70, launch ventures, get divorced, fall in love again, change their lives or careers and, in short, remain highly productive."
+      },
+      {
+       "kind": "p",
+       "text": "Population aging, then, should be seen not only through the lens of human rights, but also through the valuable contributions that older people make to the common good, to society and to the economy."
+      },
+      {
+       "kind": "p",
+       "text": "For more than a decade, international bodies, some governments and civil society groups have sought ways to confront this scenario. In 2015, the Organization of American States (OAS) adopted the Inter-American Convention on Protecting the Human Rights of Older Persons, aimed at contributing to their “full inclusion, integration and participation in society.”"
+      },
+      {
+       "kind": "p",
+       "text": "Mónica Roque, president of the Latin American Association of Community Gerontology (ALGEC), says countries like Uruguay, Chile, Brazil and Argentina pushed hard for the convention. In Argentina, however, ground was lost once Javier Milei took office."
+      },
+      {
+       "kind": "p",
+       "text": "Although the convention obliges states to guarantee older people’s dignity, autonomy and comprehensive care, 21 member countries have yet to ratify it; Venezuela is one of them. Marino Alvarado, legal enforceability coordinator at Provea, a Venezuelan human rights organization, says that the omission compounds the uncertainty of thousands of people already coping with a collapsed public health system, and household incomes that cannot cover the consumer basket of goods."
+      },
+      {
+       "kind": "p",
+       "text": "Roque, for her part, holds out little hope for progress in countries such as Nicaragua, El Salvador or Honduras, where overall poverty exceeds 60 percent. Those governments, she says, “have devoted very little to the issue of older people, and that is why they never ratified the convention.”"
+      },
+      {
+       "kind": "p",
+       "text": "Some countries are working on solutions. This year, Mexico City passed a law that seeks to decommodify, defamilialize and defeminize care, while guaranteeing free, universal access to it. Under the law, the state shoulders responsibilities, but the model also enlists society and private business."
+      },
+      {
+       "kind": "p",
+       "text": "Human Rights Watch, however, argues that the law will only work if it clears the financial hurdle. “Without adequate funding, the system cannot move from the formal recognition of rights to guaranteeing real support in people’s daily lives,” Carlos Ríos Espinosa, the group’s associate director for disability rights, maintained."
+      },
+      {
+       "kind": "p",
+       "text": "The great challenge for Latin American countries, as Roque puts it, is for people to reach old age “with the best possible health.” The real question, then, is whether countries can lay the groundwork now: first, by accepting that growing old is simply one more stage of life; then, by designing systems that keep people from arriving there exposed to precarity, dependency or abandonment on a massive scale."
+      }
+     ],
+     "publisher": "Global Voices",
+     "id": "2fe376aefd52",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "A veteran labour rights activist discusses Hong Kong’s high construction industry fatality rate",
+     "url": "https://globalvoices.org/2026/12/02/a-veteran-labour-rights-activist-discusses-hong-kongs-high-construction-industry-fatality-rate/",
+     "summary": "Global Voices interviewed Fay Siu, director of the Association for the Rights of Industrial Accident Victims, to get the labour rights activist's opinion on Hong Kong’s poor construction safety track record.",
+     "published": "2026-12-02T08:18:15+00:00",
+     "source": "Global Voices",
+     "byline": "Oiwan Lam",
+     "image": "https://globalvoices.org/wp-content/uploads/2026/11/Screenshot-2026-11-23-1.15.56-PM-800x450.webp",
+     "licence": "cc-by",
+     "body": [
+      {
+       "kind": "p",
+       "text": "When construction companies outsource work to subcontractors, they also outsource responsibility"
+      },
+      {
+       "kind": "p",
+       "text": "Originally published on Global Voices"
+      },
+      {
+       "kind": "p",
+       "text": "A petition organised by the Association for the Rights of Industrial Accident Victims on the World Day for Safety and Health at Work, April 28, 2023, outside the Hong Kong government office. Photo from inmediahk.net CC: BY-NC-SA."
+      },
+      {
+       "kind": "p",
+       "text": "Data from the Hong Kong Labour Department shows that the total number of occupational injuries and fatalities in Hong Kong in 2025 reached 26,365, with construction accidents accounting for 2,425 of those cases (9.2 percent)."
+      },
+      {
+       "kind": "p",
+       "text": "Although overall accident figures have declined over the past decade, the accident rate per 1,000 workers in the construction industry remained at 21.3 in 2025 — far higher than the average of 11.1 across all industries. In addition, a total of 21 construction industry fatalities were recorded during the year, with the fatality rate at 18.4 per 100,000 workers, above the global average (10–14) and far higher than that of advanced economies on par with Hong Kong (1.5–4)."
+      },
+      {
+       "kind": "p",
+       "text": "The trend is worrisome, as despite more advanced protective gear being available, the fatality rate has increased in the past decade from 9.3 in 2016 to 17.8 in 2024, and has further risen to the current level. Prominent causes of fatal construction accidents in the city are falls from heights and being struck by objects."
+      },
+      {
+       "kind": "p",
+       "text": "Oiwan Lam, East Asia Editor of Global Voices, interviewed Fay Siu, director of the Association for the Rights of Industrial Accident Victims, to get a veteran labour rights activist’s take on Hong Kong’s poor performance in construction safety. The interview was conducted in Cantonese in early November 2026 at the NGO’s office."
+      },
+      {
+       "kind": "h",
+       "text": "A rushed construction work culture"
+      },
+      {
+       "kind": "p",
+       "text": "Oiwan Lam (OL): Can you explain why Hong Kong’s industrial fatality rate is far higher than that of the advanced economies?"
+      },
+      {
+       "kind": "p",
+       "text": "Fay Siu (FS): Hong Kong is, of course, a very dense city with a lot of high-rise buildings. We can say that workers have to work in a high-risk environment. However, the high fatality rate, to a certain extent, has something to do with the industrial work culture. For example, in other countries, they have a lot more time to build a high-rise. In Hong Kong, workers often spend four to five days on one floor; the same kind of work can take 10–20 days in other countries. Often, property owners want the work done as soon as possible because they need to sell the property to pay back their bank loan. Moreover, they work with contractors, and each contractor works with another layer of contractors, so the extraction of working time also comes in layers. This makes industrial supervision more difficult to coordinate, as different contractors work on the same site with their own schedules. Workers, thus, count their work by pieces. They tend to rush through their work on one site and dash to another. Everything is very rushed. Many workers care more about their “rice bowls” than safety. They often choose to work fast and [take] overtime, rather than work safely."
+      },
+      {
+       "kind": "p",
+       "text": "Other factors also contribute, such as an inadequate legal framework to fully protect workers. For example, we have a Code of Practice for Work Safety, which is considered quite well written, but violating the Code does not, in itself, constitute a crime because it is just a set of practical guidelines. Often, only when a serious accident occurs can the violation be presented in court as indirect evidence of “failure to exercise due diligence.”"
+      },
+      {
+       "kind": "p",
+       "text": "Fay Siu, director of the Association for the Rights of Industrial Accident Victims. Photo taken from inmediahk's Flickr account. CC: AT-NC-SA 2.0."
+      },
+      {
+       "kind": "h",
+       "text": "Subcontracting responsibility"
+      },
+      {
+       "kind": "p",
+       "text": "OL: What can be done to reduce industrial accidents?"
+      },
+      {
+       "kind": "p",
+       "text": "FS: The government should take the lead in restricting subcontracting practices. When construction companies outsource work to subcontractors, they also outsource responsibility. When an industrial accident happens, the construction company escapes responsibility; the subcontractors take the blame. While banning outsourcing is unrealistic, the government can restrict subcontracting to, say, two layers. This can also improve industrial safety supervision. In addition, the government should also introduce measures demanding that property developers adopt a more reasonable construction schedule. In countries like Singapore and the U.K., they have adopted the principle of Design for Safety and introduced regulations requiring construction contracts to include industrial safety standards so that property owners, project advisors, and experts like engineers and architects take responsibility for work safety during the design and planning stage."
+      },
+      {
+       "kind": "p",
+       "text": "As ordinary citizens, we can be more active by reminding workers to take safety measures and reporting safety issues to the Labour Department, rather than posting photos on social media. We need more public education to enhance citizens’ awareness that work safety is not merely a workers’ responsibility; we should take care of our fellows who build the city."
+      },
+      {
+       "kind": "p",
+       "text": "OL: What are the common problems workers face when claiming work injury compensation?"
+      },
+      {
+       "kind": "p",
+       "text": "FS: Since all injuries that happen at work, regardless of who is responsible, are considered work injuries, there isn’t much controversy about claiming compensation. Most disputes are minor, such as employers being unhappy with the duration of recovery leave. One major problem is that compensation takes a long time to be released. In a fatal case, it can take at least one year for the worker’s family to receive compensation."
+      },
+      {
+       "kind": "p",
+       "text": "OL: According to figures from the Labour Department, there were 26,365 work injury cases in 2025. While the Department conducted 76,429 inspections at construction sites, issued 4,512 temporary work suspension and safety improvement notices and filed 2,097 prosecutions in 2025, both the injury and fatality rates were still above the global average. What are the problems regarding law enforcement?"
+      },
+      {
+       "kind": "p",
+       "text": "FS: Although the government amended work safety-related law in 2023, with the introduction of a HKD 10 million fine (USD 1,275,441) and a two-year jail sentence for extreme violations of work safety cases, an increase in employer summary proceedings fines from HKD 500,000 to 3 million (roughly USD 63,772 to 382,632) and employee from HKD 50,000 to 150,000 (USD 6,377 to 19,131), the actual fines have been far lower than the maximum fines written."
+      },
+      {
+       "kind": "p",
+       "text": "A more effective measure, aside from increasing fines, is to introduce a point-deduction system for construction companies and contractors, with penalties such as suspension from public work projects. This black list can also serve as a reference for private property developers and owners."
+      },
+      {
+       "kind": "p",
+       "text": "In addition, the authorities should publish their investigation reports on work safety cases. This can inform the public about what has gone wrong in the construction sector, raise public awareness of workplace safety, and encourage people to report issues to the authorities when they see something wrong. The release of the investigation report on the Hung Hom Coliseum Screen-Falling Incident on July 28 2022, is an excellent example. Through media reports, the public learned the accident was caused by substandard wires, inaccurate loading data in the stage design, vested interests, and negligence in safety inspections. If authorities open their investigations to public access, it can help small contractors cross-check each other’s safety practices and file reports when they spot potential problems."
+      },
+      {
+       "kind": "h",
+       "text": "Imported labour and gig workers"
+      },
+      {
+       "kind": "p",
+       "text": "OL: Hong Kong has imported a large number of foreign domestic workers (382,000 in 2026) and workers from mainland China (140,000 since 2023). What difficulties do they face regarding work safety?"
+      },
+      {
+       "kind": "p",
+       "text": "FS: All workers, regardless of origin and visa type, are protected by the same laws. The major problem imported labour faces is a lack of bargaining power. Cases involving very serious injuries and deaths cannot be covered up. However, in minor cases, workers are sometimes forced to accept the employer’s settlement, even if it is to their disadvantage."
+      },
+      {
+       "kind": "p",
+       "text": "We have handled some cases involving mainland Chinese imported workers in the past few years. In one of these cases, the workers were very eager to seek our help at the beginning, but then they suddenly stopped communicating. One worker told us they were worried the employers would blacklist them and block them from future employment."
+      },
+      {
+       "kind": "p",
+       "text": "Even if the work injury case is handled properly under local laws. Some workers prefer to receive treatment back in mainland China so their families can care for them. However, the law currently requires local registered doctors to issue medical proof for the compensation claim. This means workers must pay extra and return to Hong Kong regularly for treatment to obtain medical proof for sick leave and compensation, despite their injuries."
+      },
+      {
+       "kind": "p",
+       "text": "Although the Immigration Department allows workers to extend their visa during work-injury recovery, because their visa is tied to a specific employer, they have no way to support themselves if employers do not cover their expenses."
+      },
+      {
+       "kind": "p",
+       "text": "Both the central and Hong Kong governments have promoted and facilitated the integration of the Greater Bay Area into a coordinated economic entity for over a decade, but we still don’t have an integrated labour protection policy."
+      },
+      {
+       "kind": "p",
+       "text": "OL: Hong Kong currently has about 360,000 to 500,000 part-time workers. Are they protected by the current work safety law?"
+      },
+      {
+       "kind": "p",
+       "text": "FS: For gig workers, the employment relationship is not clear. Some freelancers consider themselves contractors for a specific work rather than employees. If they are self-employed, they can subscribe to Employees’ Compensation Insurance on their own. Alternatively, employers should pay for their insurance. However, the line is often unclear, and once an industrial accident happens, disputes emerge."
+      },
+      {
+       "kind": "p",
+       "text": "Even if employers buy compensation insurance, because compensation is tied directly to employees’ salaries, it is difficult to calculate the basic income of irregular part-timers."
+      },
+      {
+       "kind": "p",
+       "text": "The most problematic sector concerns the platform economy. Currently, platform companies buy only accident insurance for their service providers, such as drivers or delivery workers; the compensation is much lower than Employees’ Compensation Insurance."
+      },
+      {
+       "kind": "p",
+       "text": "The rise of the gig economy is a global challenge; work safety is not just about compensation, but about how to ensure workers’ safety by intervening in platform design, for example, adjusting the reward system so that workers won’t be compelled to rush for their work or compete for work at the expense of their safety."
+      },
+      {
+       "kind": "p",
+       "text": "Mainland Chinese authorities have performed better than Hong Kong in enforcing platform companies to adjust their algorithms to prevent vicious competition among workers. In some Chinese cities, they even allow delivery workers to bargain collectively with platform companies to improve their working conditions."
+      },
+      {
+       "kind": "p",
+       "text": "Hong Kong has to keep up with the rapidly evolving economy to protect labour rights."
+      },
+      {
+       "kind": "p",
+       "text": "OL: You have worked in the labour rights sector for 17 years; can you share with us the happiest and most upsetting moment of your career?"
+      },
+      {
+       "kind": "p",
+       "text": "FS: The happiest moment is seeing our efforts help workers and their families through their most difficult times. One regret is that we still haven’t established a monument for workers who lost their lives building the city. We have advocated for its establishment for years. The Hong Kong government should not take this initiative negatively; it is the minimum respect we owe the city's constructors."
+      }
+     ],
+     "publisher": "Global Voices",
+     "id": "b829a23a3c8e",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "26,365, with construction accidents accounting",
+      "9.2 percent )"
+     ]
     }
    ]
   },
@@ -1527,118 +1761,111 @@
    "upsc": false,
    "items": [
     {
-     "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-     "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-     "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
-     "published": "2026-12-02T00:09:36+00:00",
+     "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+     "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+     "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+     "published": "2026-12-03T00:01:15+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b67/live/247d19d0-ede8-11f1-8f7f-9f802976b4bc.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg",
      "licence": "linkout",
-     "id": "df1151d39d07",
+     "id": "9300133d4ff0",
      "category": "money",
      "category_label": "Money & scams"
     },
     {
-     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-     "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-     "published": "2026-12-02T04:40:45+00:00",
+     "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+     "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+     "published": "2026-12-03T04:17:37+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
      "licence": "linkout",
-     "id": "5a6d3676b4c6",
+     "id": "ad1c1e1c2f99",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Ford to end car production in Germany after more than 100 years",
-     "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-     "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
-     "published": "2026-12-01T13:54:09+00:00",
+     "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+     "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+     "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+     "published": "2026-12-03T00:31:07+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/067d/live/69e8bf00-ee3e-11f1-83a2-e1dbe21ba024.jpg",
      "licence": "linkout",
-     "id": "5f6ac45c0f13",
-     "category": "celebrity",
-     "category_label": "Celebrity",
-     "figures": [
-      "100 years"
-     ]
+     "id": "80810c768651",
+     "category": "politics",
+     "category_label": "Political controversy"
     },
     {
-     "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-     "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-     "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
-     "published": "2026-12-01T22:23:25+00:00",
+     "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+     "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+     "summary": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+     "published": "2026-12-03T00:01:33+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e83/live/06286bc0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49cb/live/2d3ac9f0-ee83-11f1-a647-5d854ff6b6ff.jpg",
      "licence": "linkout",
-     "id": "897b65be41ab",
+     "id": "b9bc04694c21",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Decision on Rosebank oil field likely to be pushed into next year",
+     "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+     "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+     "published": "2026-12-02T22:37:03+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a5/live/584f1ed0-cfb0-11f1-9012-0172b9f73a72.jpg",
+     "licence": "linkout",
+     "id": "f4daa764d53d",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Have FD with Bajaj Finance, Shriram Finance or other NBFCs? 3 RBI rule changes you should know",
+     "url": "https://www.livemint.com/money/personal-finance/have-fd-with-bajaj-finance-shriram-finance-or-other-nbfcs-3-rbi-rule-changes-you-should-know-11796263436702.html",
+     "summary": "RBI has proposed new rules for NBFC fixed deposits, including changes to maturity notifications, direct credit of maturity proceeds to bank accounts and revised interest rates on premature withdrawals. The proposed rules could take effect from 1 April 2027.",
+     "published": "2026-12-03T03:35:31+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/03/600x338/ncgfss_1796267417938_Gpg8_1796267422133_PhQS_16fc0e82-8f5c-43a3-a2bb-1fd58df56baf_FqgP.png",
+     "licence": "linkout",
+     "id": "46a25696bc79",
      "category": "money",
      "category_label": "Money & scams"
     },
     {
-     "title": "Could hackers take control of your car?",
-     "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-     "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-     "published": "2026-12-02T00:49:42+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
-     "licence": "linkout",
-     "id": "fa5ac07bc3cd",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "8th Pay Commission: JPMorgan sees arrears payments in two instalments; employees may get 40% in FY28 and 60% next year",
-     "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-jpmorgan-sees-arrears-payments-in-two-instalments-employees-may-get-40-in-fy28-and-60-next-year-11796176990050.html",
-     "summary": "JPMorgan expects the Centre to pay 8th Pay Commission arrears in two instalments, with 40% in FY28 and 60% in FY29. This could mean an average payout of ₹1.4 lakh first and ₹2 lakh later per beneficiary.&nbsp;",
-     "published": "2026-12-02T03:22:47+00:00",
+     "title": "Bank holiday today: Are SBI, HDFC branches in Panaji closed on Thursday, 3 December, for St Francis Xavier's feast?",
+     "url": "https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-icici-branches-panaji-goa-closed-thursday-3-december-st-francis-xaviers-feast-rbi-calendar-11796264745907.html",
+     "summary": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weekend offs, as per the RBI calendar.",
+     "published": "2026-12-03T03:08:09+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/02/600x338/8th_Pay_Commission__Salary_Arrears_Outlook_1796179_1796179149777_jRZR_1796179149911_kCFz_7dd94da5-e32b-4ab3-9681-f6227ffd8ced_I8cl.png",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/03/600x338/bank_1789638010583_wfKH_1789638013481_li4B_091bb7c_1796267084881_EiRg_1796267085022_cfkd_dddf40db-ee63-4635-aa87-3614eee9b7e4_R99w.jpg",
      "licence": "linkout",
-     "id": "b3d2505beb9e",
-     "category": "general",
-     "category_label": "General",
+     "id": "4bc152569eac",
+     "category": "money",
+     "category_label": "Money & scams",
      "figures": [
-      "₹1.4 lakh first and ₹2 lakh",
-      "₹2 lakh later per beneficiary"
+      "17 days this month, including regional"
      ]
     },
     {
-     "title": "‘Oracle of Omaha’ leaves behind a legacy of wisdom: 10 golden investing rules and money lessons from Warren Buffett",
-     "url": "https://www.livemint.com/money/personal-finance/oracle-of-omaha-leaves-behind-a-legacy-of-wisdom-10-golden-investing-rules-and-money-lessons-from-warren-buffett-11796172383894.html",
-     "summary": "Warren Buffett’s investing philosophy offers timeless lessons on value investing, patience, risk management, and long-term wealth creation. Here are 10 key principles from his investment approach that investors can learn from.",
-     "published": "2026-12-02T01:56:38+00:00",
+     "title": "Quant Mutual Fund picks silver in November, points to bottoming out of precious metal prices in Q4 2026: Check details",
+     "url": "https://www.livemint.com/money/personal-finance/quant-mutual-fund-picks-silver-in-november-points-to-bottoming-out-of-precious-metal-prices-in-q4-2026-check-details-11796258814899.html",
+     "summary": "Quant Mutual Fund has shared its latest investment outlook amid global market volatility, highlighting its views on precious metals and emerging opportunities in Indian equities. Here are key takeaways from its December 2026 factsheet.",
+     "published": "2026-12-03T02:05:39+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/02/600x338/buff_1796176035015_Djzp_1796176039716_FQYV_1a974c43-182e-4988-b1a7-20ff5b81a563_ivMh.png",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/03/600x338/siee_1796262161742_hiex_1796262165754_oRlt_0e73157a-e659-48fc-8015-1f8a9cf502bb_sTt1.png",
      "licence": "linkout",
-     "id": "0096e3803400",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "10 golden investing rules and money"
-     ]
-    },
-    {
-     "title": "NPS rules revised from Dec 1: Know about new scheme names, revised PoP charges, digital account exemptions and more",
-     "url": "https://www.livemint.com/money/personal-finance/nps-rules-revised-from-dec-1-know-about-new-scheme-names-revised-pop-charges-digital-account-exemptions-and-more-11796149217704.html",
-     "summary": "The Pension Fund Regulatory and Development Authority (PFRDA) announced four key changes to the National Pension System to be effective from December 1, 2026. A circular dated November 2, 2026, was shared previously.",
-     "published": "2026-12-01T18:30:56+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/01/600x338/Gemini_1796149823494_dRTZ_1796149823740_dSLW_77cb1b65-222f-4863-b4f4-119510607b97_PrLJ.png",
-     "licence": "linkout",
-     "id": "6abb19540054",
-     "category": "general",
-     "category_label": "General"
+     "id": "18f426e0ffdd",
+     "category": "money",
+     "category_label": "Money & scams"
     }
    ]
   },
@@ -1649,96 +1876,109 @@
    "upsc": false,
    "items": [
     {
-     "title": "Republicans say Jensen Huang was evasive in hearing and had 'willful blindness' in Chinese spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-     "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
-     "published": "2026-12-02T04:45:43+00:00",
+     "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+     "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+     "published": "2026-12-03T04:17:37+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
      "licence": "linkout",
-     "id": "11c5749e6a29",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "12 hours over the events"
-     ]
-    },
-    {
-     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-     "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-     "published": "2026-12-02T04:40:45+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
-     "licence": "linkout",
-     "id": "5a6d3676b4c6",
+     "id": "ad1c1e1c2f99",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Could hackers take control of your car?",
-     "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-     "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-     "published": "2026-12-02T00:49:42+00:00",
+     "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+     "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+     "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+     "published": "2026-12-03T00:52:38+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg",
      "licence": "linkout",
-     "id": "fa5ac07bc3cd",
+     "id": "211fb53ce0a8",
      "category": "general",
      "category_label": "General"
+    },
+    {
+     "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+     "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+     "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+     "published": "2026-12-03T00:31:07+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/067d/live/69e8bf00-ee3e-11f1-83a2-e1dbe21ba024.jpg",
+     "licence": "linkout",
+     "id": "80810c768651",
+     "category": "politics",
+     "category_label": "Political controversy"
     },
     {
      "title": "Canada warns some public websites may go offline after AI cyber threats",
      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-     "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
-     "published": "2026-12-01T19:35:47+00:00",
+     "summary": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
+     "published": "2026-12-02T17:43:28+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
      "licence": "linkout",
      "id": "e40c4e5ec2e1",
      "category": "tech",
-     "category_label": "AI & technology"
+     "category_label": "AI & technology",
+     "figures": [
+      "125,000 files were breached from one"
+     ]
     },
     {
-     "title": "How Nvidia became a money-making machine worth trillions",
-     "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-     "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-     "published": "2026-12-01T10:22:28+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png",
-     "licence": "linkout",
-     "id": "1e1be0b6fe0d",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Artificial Intelligence Developers Testify on Technology's Impact on American Lives - C-SPAN",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMTNjQ2xLZlBMcV9xVmxfazV5el95c2J4UGU2Z1gyNS1yZnozYWVJMjd0UzlUMUlSUjZQYkJWeFh4bHRHejhjbkI4RmJNUmVIZzJ0ckU5X2tKQkhhMkZUQTNGYm1RRnVJMjhFQVpCMmJsblkxaWFrTVZJWjRPVlpiQzRQc3dRSkJHNC1wTlpLM1lqUl9sQU1wLWEwUnZZak82V0cwcnd6SWdsOExtUm9tb1c4MFJFM2RZSS1aOS1UNXRlS1lWUnVjbU1xNFQ0Z1g0alE?oc=5",
-     "summary": "Artificial Intelligence Developers Testify on Technology's Impact on American Lives C-SPAN",
-     "published": "2026-12-01T19:01:44+00:00",
-     "source": "Google News",
+     "title": "Opinion | Artificial Intelligence and Global Hegemony: The US-China Rivalry in Focus",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd19xdXlMdnd6MzJHZWlGUHdtZXRlaDdBNThEYmxkU21NOFI2eDNhN1c2akdJamtxbVpfUjNPMjlYbHJfY2RLM2s0bFd5SzZFWXBlZnNndFhqSjVHc0Nnc09kUW1fVHJiQi04TnNmZ214cURrd2wxN1ZWT25nRm1HdnAwR3lsN19PY0xKNi1uVE1LMF82SjZ0c2FrbEpEYmZ4emV1Nm1KWUxBd2l6Xy1JSE5JYTRvUkp2V0xfVw?oc=5",
+     "summary": "Opinion | Artificial Intelligence and Global Hegemony: The US-China Rivalry in Focus Dailynewsegypt",
+     "published": "2026-12-02T16:51:58+00:00",
+     "source": "Dailynewsegypt",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "a55c28369d57",
+     "id": "a0d616402227",
      "category": "tech",
      "category_label": "AI & technology"
     },
     {
-     "title": "Artificial intelligence is changing the security paradigm. A conversation with Prof. Baldoni",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWm85RmUwWGp0RzhQU0VrODA4VkozSDZ6amduTFBUVVk1U1QwdnNCYVI1OE00N1FtTFRBak1NckJqWDRQdmpHSnpfUW9pdXRDQU5SOEtZX1NaaVBES3lzcW8wbldXbnVFUkV1S0w1RzRtU3dNVEZERTlOWlJfaDFna2Q2VXZmeUlURk11eEg4V2dKMlJocWpfaFhVZlRrQW9LNWhUb3FQNzMwS3JKRW9FcVNOOERtLUtiaWc?oc=5",
-     "summary": "Artificial intelligence is changing the security paradigm. A conversation with Prof. Baldoni Decode39",
-     "published": "2026-12-01T15:13:11+00:00",
-     "source": "Decode39",
+     "title": "Palantir deploys AI tools in 5-year tie-up with Italian drug ingredients maker FIS",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOekhkLWJPbmpwZUk2UTN0SUdNaVhnS0M3NU1iOTh0VUF1UWg5VTlJM2Q3ZlRKVXBXZkdxaXMzTHRiXzM2NVF1R2M3U1pPYS1CRUZ1QnZUQUREZFdRZEJPU2M2aFk5VFQtWFp3S1VNOWV5MUxUZk9Qb1ptRFV1Wkh1UVVGM0JxT29YNHJod3pqcUhuNDZwel93VERyVWw2VXc3UFRLWm9LeW9fUVk?oc=5",
+     "summary": "Palantir deploys AI tools in 5-year tie-up with Italian drug ingredients maker FIS Fierce Pharma",
+     "published": "2026-12-02T19:46:05+00:00",
+     "source": "Fierce Pharma",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "d3ce77d3def1",
+     "id": "b3fefdcbe71e",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
+     "title": "Artificial Intelligence Technology Solutions, Inc. Announces Demonstrations of RAIA in the Permian Basin",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNFd2ZnJsUzA5a0MxSGVmNzUxeHBRVVktOTAtajNmTndjOFU0djl3TGt5RGRhWWpHaDNnVDRTVFItRHdoRjZXcUhOcXVYT09tYlc2LWlCNllLT0VfWXotbTZYbWVWMXRLYzlCOXJPa21nNXZxVFktS2J2TWZXbHpnZ3lNLXVtQ1RpSU1idk5pSzFidHV2TmNBN0t4cjZ3N1BzZkV1V19UX2tPaXJTa3FqbERYSUltcGxweGc?oc=5",
+     "summary": "Artificial Intelligence Technology Solutions, Inc. Announces Demonstrations of RAIA in the Permian Basin Nasdaq",
+     "published": "2026-12-02T12:50:00+00:00",
+     "source": "Nasdaq",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "cc4487a3f48e",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
+     "title": "Artificial Intelligence Technology Solutions to Demonstrate RAIA at Permian Basin Oil Fields",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT1ZkMl95X0xzbWpnVk1qaFAyODFWSC0ybG9CUkV5SjF4RnJGVDZWM0E2WXRHWndBRWFwamtGbmFTaVJyeF84N3Vtc0V4WnZ5T0YyRmFzMkJ1X25MNEdodlliTUgzVGlJZUhPdl9PZUlMSGVhSTU1LUg5TnFEaXFGc1BreXBXLVdJazFhb2dPOHI1WFh0Ni0yMGhDeEFtRFI3cDFsc1E0UFROWEpsOUNnYXNJR01TY3BKTmRNQ1dYOTRENDVpTnM0UHlmbEo5elRoVFpPM2g3WC04MDF6SEpkYTFockc0Y2x3OGc?oc=5",
+     "summary": "Artificial Intelligence Technology Solutions to Demonstrate RAIA at Permian Basin Oil Fields TradingView",
+     "published": "2026-12-02T11:13:00+00:00",
+     "source": "TradingView",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "76ad17db01e8",
      "category": "tech",
      "category_label": "AI & technology"
     }
@@ -1751,60 +1991,67 @@
    "upsc": false,
    "items": [
     {
-     "title": "\"Don't Know What He Has Achieved\": Inside Gautam Gambhir-Ravi Shastri Divide",
-     "url": "https://sports.ndtv.com/cricket/dont-know-what-he-has-achieved-inside-gautam-gambhir-ravi-shastri-feud-12405150#publisher=newsstand",
-     "summary": "Ravi Shastri gave a sarcastic reponse to Gautam Gambhir's criticism of 'commentators' after the end of India's tour of New Zealand. But, it's not the first time that the two had a clash.",
-     "published": "2026-12-02T04:32:21+00:00",
+     "title": "Max Verstappen Hunts Record Sixth Win In Seven Years At Season Finale",
+     "url": "https://sports.ndtv.com/formula-1/max-verstappen-hunts-record-sixth-win-in-seven-years-at-season-finale-12409899#publisher=newsstand",
+     "summary": "Max Verstappen will be hunting a record sixth win in seven years at this weekend's season-ending Abu Dhabi Grand Prix with Red Bull seeking third place in theconstructors' championship.",
+     "published": "2026-12-03T03:06:28+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/zdw2c7c30_ravi-shastri-and-gautam-gambhir-getty_625x300_02_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/ptvg7ecg_max-verstappen_625x300_22_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "dc2e042850ec",
+     "id": "caf4d53cbfe1",
+     "category": "sports",
+     "category_label": "Sports"
+    },
+    {
+     "title": "Lexie Hull Gets Personal About Caitlin Clark With Candid Admission About Their Indiana Fever Bond",
+     "url": "https://sports.ndtv.com/us/nba/lexie-hull-gets-personal-about-caitlin-clark-with-candid-admission-about-their-indiana-fever-bond-12410058#publisher=newsstand",
+     "summary": "Hull named Clark the Fever player with the most team spirit on the Courtside Club podcast, calling Clark loyal and competitive, and the first to defend the team. Co-founded by Hull, Forta Cosmetics sells a setting spray and other products.",
+     "published": "2026-12-03T03:04:33+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/9ecuxcy39_caitlin-clark-gets-heartwarming-recognition-from-lexie-hull_625x300_03_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "55ca18087d2c",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Spanish Footballers Clash Over 2026 Election Result After Ex-Barcelona Star's Fascism Warning",
-     "url": "https://sports.ndtv.com/football/spanish-footballers-clash-over-2026-election-result-after-ex-barcelona-stars-fascism-warning-12405084#publisher=newsstand",
-     "summary": "Spanish footballers Hector Bellerin and Dani Carvajal stirred a massive debate after clashing over the recent shift in Spain's political landscape.",
-     "published": "2026-12-02T04:13:55+00:00",
+     "title": "India Star Selected For New Zealand Tour Because Of Friendship With Shubman Gill? He Responds",
+     "url": "https://sports.ndtv.com/new-zealand-vs-india-2026-27/if-shubman-gill-is-my-friend-gurnoor-brar-responds-to-selection-bias-accusation-on-new-zealand-tour-12409963#publisher=newsstand",
+     "summary": "Gurnoor Brar made his Test debut for India on the tour of New Zealand, featuring in both Tests as a veteran like Mohammed Siraj was benched for the entire series.",
+     "published": "2026-12-03T02:49:09+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/7qunn6yai_bellerin-carvajal_625x300_02_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/7cxo888im_gill-gurnoor-and-rahul-bcci_625x300_03_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "e59732da5a49",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "Indiana Pacers Star Tyrese Haliburton Sits Out After First Half, Triggering Fresh Injury Concerns",
-     "url": "https://sports.ndtv.com/us/nba/indiana-pacers-star-tyrese-haliburton-sits-out-after-first-half-triggering-fresh-injury-concerns-12404957#publisher=newsstand",
-     "summary": "Haliburton sat out the second half in Cleveland on Dec. 1 because of a minutes limit, not a new injury. Indiana beat the Cavaliers to reach 7-14. Haliburton finished with 12 points, six assists and no turnovers in 15 minutes, 37 seconds.",
-     "published": "2026-12-02T03:40:35+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/mpgu32mrp_pacers-face-tyrese-haliburton-uncertainty_625x300_02_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "8f8954f06541",
+     "id": "de4d93729379",
      "category": "general",
-     "category_label": "General",
-     "figures": [
-      "1 because of a minutes limit",
-      "14. Haliburton finished with 12 points",
-      "12 points , six assists",
-      "15 minutes , 37 seconds"
-     ]
+     "category_label": "General"
     },
     {
-     "title": "Jey Uso Net Worth In 2026: Merchandise, Popularity And The Yeet Era",
-     "url": "https://sports.ndtv.com/us/wwe/jey-uso-net-worth-in-2026-merchandise-popularity-and-the-yeet-era-12404880#publisher=newsstand",
-     "summary": "Jey Uso has gone from tag team specialist to WWE's hottest solo act, and the merch charts back it up. Here's a look at what he's worth in 2026 and how the Yeet era changed everything for him financially.",
-     "published": "2026-12-02T03:24:49+00:00",
+     "title": "Klay Thompson Sends Heartfelt Message As He Closes In On Passing NBA Legend Ray Allen",
+     "url": "https://sports.ndtv.com/us/nba/klay-thompson-sends-heartfelt-message-as-he-closes-in-on-passing-nba-legend-ray-allen-12409991#publisher=newsstand",
+     "summary": "Thompson needs one 3-pointer to tie Allen at 2,973 for third place on the NBA's career list, and a second to pass him. The chance could arrive Thursday when the Heat host the Washington Wizards.",
+     "published": "2026-12-03T02:43:25+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/nvw1ov1fr_jey-uso-net-worth-in-2026-wwe-earnings-and-popularity_625x300_02_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/mj34fe6mb_klay-thompson-gets-real-about-passing-ray-allen_625x300_03_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "010da75c4507",
+     "id": "a14d9d86ba53",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "\"Finding a Dead Body\": LeBron James' 2004 Boston Celtics Clash Nearly Turned Into a Fight",
+     "url": "https://sports.ndtv.com/us/nba/lebron-james-and-paul-pierce-nearly-came-to-blows-after-2004-celtics-cavaliers-preseason-game-12409602#publisher=newsstand",
+     "summary": "Brian Windhorst recalled LeBron James' heated 2004 preseason confrontation with Paul Pierce, which began after the Celtics star spat toward the Cavaliers' bench and continued in a hallway after the game.",
+     "published": "2026-12-03T02:04:01+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/avaaobt4_lebron-james_625x300_26_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "d7ae869b5280",
      "category": "general",
      "category_label": "General"
     }
@@ -1817,78 +2064,73 @@
    "upsc": false,
    "items": [
     {
-     "title": "Channel 4 drops Huw Edwards documentary after backlash",
-     "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
-     "summary": "The broadcaster makes a late U-turn after \"unprecedented levels of concern raised by victims' groups\".",
-     "published": "2026-12-01T22:56:51+00:00",
+     "title": "How Sir Michael Caine had the last laugh with his film flops",
+     "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
+     "summary": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
+     "published": "2026-12-02T17:59:37+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79f4/live/850b29e0-edde-11f1-99b6-a35a62fa4264.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5728/live/1efcb480-ee78-11f1-99b6-a35a62fa4264.jpg",
+     "licence": "linkout",
+     "id": "301f865f1fee",
+     "category": "celebrity",
+     "category_label": "Celebrity"
+    },
+    {
+     "title": "Hit songwriter Kamille to represent UK at Eurovision 2027",
+     "url": "https://www.bbc.co.uk/news/articles/crgqxzjyvlq7o?at_medium=RSS&at_campaign=rss",
+     "summary": "The musician has previously written number one hits for Little Mix, Clean Bandit, and Jess Glynne.",
+     "published": "2026-12-02T17:23:59+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/062d/live/f272faa0-ee72-11f1-99a1-253766e7ad8b.jpg",
+     "licence": "linkout",
+     "id": "e93c84f506c1",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+     "url": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro?at_medium=RSS&at_campaign=rss",
+     "summary": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises.",
+     "published": "2026-12-02T12:59:18+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61e0/live/633b8b00-ee35-11f1-9d3a-1beaa81e5006.jpg",
+     "licence": "linkout",
+     "id": "500b1188a006",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after backlash",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+     "summary": "Andy Burnham believes Channel 4 made the \"right decision\" to pull its documentary about the ex-BBC newsreader.",
+     "published": "2026-12-02T13:41:56+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d87/live/49fe13c0-ee48-11f1-a094-5fdc692f3e33.jpg",
      "licence": "linkout",
      "id": "5b918b7cd0b1",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "4 drops Huw Edwards documentary"
+      "4 dropping Huw Edwards documentary",
+      "4 made the \"right decision\""
      ]
     },
     {
-     "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
-     "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
-     "summary": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
-     "published": "2026-12-02T01:34:22+00:00",
+     "title": "Michael Sheen to play King Henry VIII in new drama series",
+     "url": "https://www.bbc.co.uk/news/articles/cvkg5990k5w5o?at_medium=RSS&at_campaign=rss",
+     "summary": "Sheen is known for playing real-life roles, from Andrew Mountbatten-Windsor to ex-PM Tony Blair.",
+     "published": "2026-12-02T18:01:27+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94f4/live/af7d94f0-edc1-11f1-99a1-253766e7ad8b.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/624a/live/2cdf91c0-ee5b-11f1-b874-cd6f22e3a956.jpg",
      "licence": "linkout",
-     "id": "68ec2ef87a73",
-     "category": "human",
-     "category_label": "Human interest"
-    },
-    {
-     "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
-     "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
-     "summary": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
-     "published": "2026-12-01T18:32:36+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d650/live/129612b0-edb3-11f1-99a1-253766e7ad8b.jpg",
-     "licence": "linkout",
-     "id": "a4ebd485e76a",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "100 films"
-     ]
-    },
-    {
-     "title": "Archers cast 'delighted' show will stay in city",
-     "url": "https://www.bbc.co.uk/news/articles/cmlydkyd1930o?at_medium=RSS&at_campaign=rss",
-     "summary": "But the cast say celebrations are \"slightly muted\" without further details.",
-     "published": "2026-12-01T15:08:16+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/381e/live/78102330-e82a-11f1-99a1-253766e7ad8b.jpg",
-     "licence": "linkout",
-     "id": "f1d7b0a43abc",
+     "id": "620baaefdabc",
      "category": "general",
      "category_label": "General"
-    },
-    {
-     "title": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
-     "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
-     "summary": "The 75-year-old, who managed the band for 35 years, died in London on Monday.",
-     "published": "2026-12-01T10:31:00+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb2/live/99140b60-ed6a-11f1-99a1-253766e7ad8b.jpg",
-     "licence": "linkout",
-     "id": "fb6969c522f3",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "35 years , died in London"
-     ]
     }
    ]
   },
@@ -1899,62 +2141,82 @@
    "upsc": false,
    "items": [
     {
-     "title": "Thousands of one-year-olds invited for flu vaccine across England",
-     "url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
-     "summary": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
-     "published": "2026-12-02T01:24:37+00:00",
+     "title": "Got the winter itch? Here's why - and how to treat it",
+     "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
+     "summary": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.",
+     "published": "2026-12-03T00:57:45+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9019/live/92c40600-ed76-11f1-85fa-2f5ea19ff05f.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2482/live/56f85260-e75f-11f1-b407-33329b1ec67a.jpg",
      "licence": "linkout",
-     "id": "33807b71ccb3",
+     "id": "652158198dcf",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "New children's hospital now £130m over budget, says whistleblower",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pl773346o?at_medium=RSS&at_campaign=rss",
-     "summary": "The new Children's Hospital in Belfast is now up to £130m over budget and its opening date is set to be further delayed.",
-     "published": "2026-12-01T18:02:08+00:00",
+     "title": "Children prioritised for new hearts after NHS transplant policy criticised",
+     "url": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o?at_medium=RSS&at_campaign=rss",
+     "summary": "Until now, when a heart became available from a donor aged 16 or older, children were placed behind adults in the queue.",
+     "published": "2026-12-02T06:02:03+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecf8/live/e4cbf2d0-1098-11f0-b6ff-f7b4e8c1b1b9.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cbb/live/b8bc5070-eda2-11f1-b42b-bf3e2a1d8570.jpg",
      "licence": "linkout",
-     "id": "da892e12202f",
+     "id": "fb267e92b039",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told",
+     "url": "https://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss",
+     "summary": "While MSPs heard of dangerous conditions, one former surgeon took aim at a fellow whistleblower.",
+     "published": "2026-12-02T18:29:22+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ec0/live/417a5490-ee4b-11f1-a094-5fdc692f3e33.jpg",
+     "licence": "linkout",
+     "id": "ef8bd7cba518",
      "category": "mystery",
-     "category_label": "Mystery & investigation",
-     "figures": [
-      "£130 m over budget"
-     ]
+     "category_label": "Mystery & investigation"
     },
     {
-     "title": "Man who lost two family members to diabetes reverses his own diagnosis",
-     "url": "https://www.bbc.co.uk/news/articles/cwlym948yjyyo?at_medium=RSS&at_campaign=rss",
-     "summary": "A County Antrim man who was diagnosed with prediabetes reduced his risk with diet and exercise.",
-     "published": "2026-12-01T11:02:23+00:00",
+     "title": "Scotland's health boards to be cut from 14 to two by 2028",
+     "url": "https://www.bbc.co.uk/news/articles/cvrlg9p8xk99o?at_medium=RSS&at_campaign=rss",
+     "summary": "The government has announced its timetable for the sweeping reforms to the country's health service.",
+     "published": "2026-12-02T16:19:52+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b276/live/9e50b810-ed76-11f1-99b6-a35a62fa4264.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d2b/live/a4a026b0-ee66-11f1-99a1-253766e7ad8b.jpg",
      "licence": "linkout",
-     "id": "446eacd5e5b1",
+     "id": "f5a22ba22c53",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "'One-in-a-million match' donor saves woman 4,000 miles away after transplant",
-     "url": "https://www.bbc.co.uk/news/articles/cr74p4egkq0vo?at_medium=RSS&at_campaign=rss",
-     "summary": "A charity says finding a match for a transplant patient is like finding a needle in a haystack.",
-     "published": "2026-12-01T05:59:56+00:00",
+     "title": "I took a Snapchat of her - two minutes later Ebony was gone",
+     "url": "https://www.bbc.co.uk/news/videos/ckge3xxyvl75o?at_medium=RSS&at_campaign=rss",
+     "summary": "Ebony Morrice collapsed and died while at a concert with her mother after suffering a sudden cardiac arrest, just two days before her 18th birthday.",
+     "published": "2026-12-02T07:53:56+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9902/live/0c7ba730-df64-11f1-a8af-15d7a25dc0d1.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e7f/live/1428cbc0-ee23-11f1-99b6-a35a62fa4264.jpg",
      "licence": "linkout",
-     "id": "3521f74f8d02",
+     "id": "adbd0b762425",
+     "category": "crime",
+     "category_label": "Crime"
+    },
+    {
+     "title": "Public advised to get vaccinated after flu and Covid surge",
+     "url": "https://www.bbc.co.uk/news/articles/ckg5rm2rqy63o?at_medium=RSS&at_campaign=rss",
+     "summary": "Latest figures show a sharp increase in flu and Covid hospital admissions across Northern Ireland.",
+     "published": "2026-12-02T07:15:40+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0c2/live/0d1ac140-eda5-11f1-b42b-bf3e2a1d8570.jpg",
+     "licence": "linkout",
+     "id": "ab1fdee86c2b",
      "category": "general",
-     "category_label": "General",
-     "figures": [
-      "4,000 miles away after transplant"
-     ]
+     "category_label": "General"
     }
    ]
   }
