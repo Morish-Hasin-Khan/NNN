@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:31:13.558528+00:00",
+ "generated_at": "2026-12-17T00:29:24.357829+00:00",
  "podcasts_fetched_at": "2026-12-15T15:51:31.615916+00:00",
  "markets": [
   {
@@ -79,20 +79,21 @@
    "value": 42653.0,
    "change": -4949.0,
    "changePct": -10.4,
-   "decimals": 0
+   "decimals": 0,
+   "stale": true
   }
  ],
  "topics": [
-  "Israeli Syria",
-  "Florida",
+  "Nepalese Peacekeepers",
+  "Nvidia Huang",
   "Jazeera English",
   "News",
   "Chinakuri Mine",
-  "Tribal Rahul",
-  "APSRTC January",
-  "Andhra Pradesh",
-  "Palestinian Gaza",
-  "Live Israeli"
+  "Bengal Asansol",
+  "Expulsion Haryana",
+  "India January",
+  "Another Gaza",
+  "Iran Houthi"
  ],
  "sections": [
   {
@@ -102,165 +103,187 @@
    "upsc": false,
    "items": [
     {
-     "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-     "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-     "published": "2026-12-16T18:08:21+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
-     "licence": "linkout",
-     "id": "85d62c0eb5e4",
-     "category": "crime",
-     "category_label": "Crime",
-     "from_section": "Global News"
-    },
-    {
-     "title": "Florida couple charged after pet raccoon kills baby at nursery",
-     "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-     "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-     "published": "2026-12-16T17:46:06+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg",
-     "licence": "linkout",
-     "id": "cfe151a71af9",
-     "category": "crime",
-     "category_label": "Crime",
-     "from_section": "Global News"
-    },
-    {
-     "title": "3 Hours Before Murder, A Call From Police: Mohali Congress Chief's Son Shares 'Alto' Threat Details",
-     "url": "https://www.ndtv.com/india-news/3-hours-before-murder-a-call-from-police-mohali-congress-chief-kamal-kishore-sharmas-son-shares-alto-threat-details-12474714#publisher=newsstand",
-     "summary": "Family was warned about an Alto car around noon, says son; men from an Alto shot the Mohali Congress chief in Chandigarh after 3 pm.",
-     "published": "2026-12-16T17:19:29+00:00",
+     "title": "3 Nepalese UN Peacekeepers In Syria Killed In Israeli Shelling, Indian Soldiers Safe",
+     "url": "https://www.ndtv.com/india-news/3-nepalese-un-peacekeepers-in-syria-killed-in-israeli-shelling-indian-soldiers-safe-12474877#publisher=newsstand",
+     "summary": "Foreign Minister Yair Lapid spoke to his Nepalese counterpart Shisir Khanal to express his deep sorrow and assure him that those killed and injured will receive the best possible treatment.",
+     "published": "2026-12-16T18:50:05+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/ey6omuta6_kamal-kishores-son-amandeep-sharma-spoke-to-ndtv-in-kharar-mohali-on-wednesday-night_625x300_16_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/gwm9th6n7_mount-hermon-afp_625x300_16_December_26.jpeg",
      "licence": "linkout",
-     "id": "7aefd4711f0c",
+     "id": "bba0b4a3b03b",
+     "also": [
+      {
+       "source": "BBC News",
+       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+       "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+      }
+     ],
      "category": "crime",
      "category_label": "Crime",
      "from_section": "National News",
      "figures": [
-      "3 Hours Before Murder, A Call"
+      "3 Nepalese UN Peacekeepers In Syria"
      ]
     },
     {
-     "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-     "summary": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
-     "published": "2026-12-16T16:20:50+00:00",
+     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+     "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+     "published": "2026-12-17T00:18:13+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+     "licence": "linkout",
+     "id": "193de4c2c4b1",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "Business"
+    },
+    {
+     "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+     "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+     "summary": "Bamako says the Chinese nationals working at mines in the country were targeted by outlaw groups.",
+     "published": "2026-12-16T23:52:44+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T173708Z_1154510504_RC249PA63NDW_RTRMADP_3_SYRIA-SECURITY-ISRAEL-UN-1797442876.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b23081788b97-1797457943.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "1706736af820",
+     "id": "6032a1f51960",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "Global News",
+     "figures": [
+      "18 Chinese hostages abducted from mines"
+     ]
+    },
+    {
+     "title": "Another miserable night in Gaza",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+     "summary": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+     "published": "2026-12-17T00:07:52+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797465988.jpg?resize=1746%2C1080&quality=80",
+     "licence": "linkout",
+     "id": "f7abb1d037a5",
+     "category": "conflict",
+     "category_label": "War & conflict",
+     "from_section": "Global News"
+    },
+    {
+     "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+     "summary": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+     "published": "2026-12-17T00:00:00+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261103__D69F8JF__v2__HighRes__TopshotYemenSaudiUsIsraelIranWar-1797460617.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "c7567ca66756",
+     "category": "conflict",
+     "category_label": "War & conflict",
+     "from_section": "Global News"
+    },
+    {
+     "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+     "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+     "published": "2026-12-16T14:22:58+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+     "licence": "linkout",
+     "id": "09926e652ab2",
+     "category": "conflict",
+     "category_label": "War & conflict",
+     "from_section": "Global News",
+     "figures": [
+      "2,000 prisoners -of-war were swapped between"
+     ]
+    },
+    {
+     "title": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
+     "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+     "summary": "Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.",
+     "published": "2026-12-16T23:58:38+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9FJ29E__v2__HighRes__TopshotPhilippinesPoliticsImpeachmentDuterte-1797464719_332876-1797465452.jpg?resize=1200%2C630&quality=80",
+     "licence": "linkout",
+     "id": "d84130de5c02",
      "also": [
       {
        "source": "BBC News",
-       "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-       "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility."
-      }
-     ],
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "from_section": "Global News"
-    },
-    {
-     "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
-     "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
-     "summary": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
-     "published": "2026-12-16T17:52:13+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26350397885877-1797442972.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "436aa59f4060",
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "from_section": "Global News"
-    },
-    {
-     "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-     "summary": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
-     "published": "2026-12-16T16:15:23+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797437673.jpg?resize=1920%2C1080&quality=80",
-     "licence": "linkout",
-     "id": "9d4c579ec032",
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "from_section": "Global News"
-    },
-    {
-     "title": "School assembly headlines for December 17: Check latest India, international, business and sports news",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOEpTZzQ1TkVIcDhQT09RclQxQ3o0TFRNaGNLU1JGbnpQQS02bWp5RXAtNTh6bWZWWG9CbUg5bl9wRVBNWFgzNjl5NVIyT3RCVU1xVl9TaEJNay1lZkRnYTRpSFItZzVxQmRTbndQMU1zZTZydHJhVzA5VG50Z3pBM19qaEJVRGU5X1JhQmZuQVoxWWxpM0VkRlF4ZGVJaTdMMTF4eHA4dnE3Y1BaeUtXRTB4XzdZRkZ3S0loUHpFUG5YUXFTUFk1RW1ESUpMWnBPTlltT1FjSE1UUzZ2Wm11TDRCTW93Tm1IeGVVWG1qQnJCMDNuRHNmQmpqN3lPcW_SAYQCQVVfeXFMTmJmSlFMTkZnTmpVSXJKd1RjaXFnR2VISWZ4ZmNHZzdhaEhCaTFKVWNBTTNuNUcxTzB2S2xxSzZ2b2d0aWdGT3VjUk04Vjh0U0puZjZ4U0txYTBoX2hVc001SHEzZWZpVVZIMkZTY0JqOVJnRjR1QmM5djlpSVlET3dXQmJndmhRdnBnbjlmdkNOc1NsbUhveFFQRElPWno1Nzh6dkhLY19iU3hvVmZUYUttS1VJM2RsbUxMalN5NzZwbUNCeG52SG1hQ2pmSnhIbUxtQkltWU1peXBlb2N5dncta3MwRkREOHloZXFnOHRZc25Qamc5Um1WYmN5Y0p0eEsxWUg?oc=5",
-     "summary": "School assembly headlines for December 17: Check latest India, international, business and sports news The Economic Times",
-     "published": "2026-12-16T11:51:58+00:00",
-     "source": "The Economic Times",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "f0b5bb649cbe",
-     "also": [
-      {
-       "source": "The Indian Express",
-       "title": "Today News Headlines for School Assembly, December 17, 2026: PM Modi pays tribute to soldiers on 55th Vijay Diwas anniversary",
-       "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPdl9fMHdMN1k1WWN5TTVGLUlMal9uRm1pcnNlSkVkWVl6YlJBdTlvREpkd1diRVozX24tT2dGLURJSUwtcW1jS0QxYlZXOGVZeGdPZmZzdmV3UDR4c3NTZDNLUjhZaVVyRWtCbkc0OFk4SHhHUzhqTWhTM0R4UlNRdjQ0S0toVEd1MWVkNjhaM3pERkJuaFNnS2tuT0NDY2kwd3l4X0hQMXk2UU5NdDRpbDhKODdqMl9vTFpsRkhqdUNFdjhXd0xJaWZEbTlreFdzX0FzRXYyQVV3eUhYejR4cjRjZWlIX09LMmxTN3ExNXBndXRlZ3ZnWnI2QTVweE5oUHJVdzVEZVhQY1RHcWQ1NDlVNElfU2QtRm9wcEVSYnJWR0lBVS1wMGliTExEQ2Z0VFd4QjhNVGplWmkzc3J3ckl4RnMtTXRZQk5XXzM2RzNRSS1mQUstQmRKQjQ5alYzaWI5eS1YcnNBS2wxRVkw0gH2AkFVX3lxTFBxelh4MHZGaTNpMUdOS3UyNWV2MEtuX2paM003WmJ2MTlIbHZ3bDVIYlNOQWt0ME9fZExxRldaNkhuM0NXWVRSX0xHbzlvYzNXQWNyQS1aY0NWOUYxWmFPSEVrRFVfemJnQ1VkOENHRi1YZ1hINU9GaGJrWHg1Rm91NGlKblFuVzgwZmhQLV83S0NtMjNKQ3dIU01MTUdibEppb1FCNnkxVkgwM25nX3hBRWtVUmF4X3pFTk1CWFJCazBma29kM2dmT08xQXBiRmtvY1hGSmJZVkpZOWhwcERSSVIzbkpBUVYxbGxlcU9rTTlNODFyWFp1M3NlR2ExOGU1cldJME1VTlNORUc2UHhSakI3QU8xcWh4dzdSTVlQU2RSUWVaNzltbkcwWWR5UDVJUmU0cTRHQmdfdHBVLWdYeWV4bWtNTVVWdTRlZ0dBXzZnRkU5bWpTY2lLTS1qY0t2dEg4alFweVlNeGdoZURUYURpanRn?oc=5",
-       "summary": "Today News Headlines for School Assembly, December 17, 2026: PM Modi pays tribute to soldiers on 55th Vijay Diwas anniversary The Indian Express"
+       "title": "Philippines vice-president Duterte faces a nail-biting impeachment vote. Will she survive?",
+       "url": "https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss",
+       "summary": "Vice-President Sara Duterte's hopes of becoming president will end if she is convicted."
       }
      ],
      "category": "politics",
      "category_label": "Political controversy",
-     "from_section": "National Hotlines"
+     "from_section": "Global News"
     },
     {
-     "title": "PM Modi four-nation tour LIVE: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
-     "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
-     "summary": "The India-EU FTA, which was described by European Commission President Ursula von der Leyen as the “mother of all deals”, will bring together about two billion people and a quarter of global GDP",
-     "published": "2026-12-16T18:09:08+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/udj9tw/article71824067.ece/alternates/LANDSCAPE_1200/2026-12-16T154933Z_1871430278_RC239PA8QQ4A_RTRMADP_3_EU-INDIA-TRADE.JPG",
-     "licence": "linkout",
-     "id": "a88ba465e83e",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "from_section": "National Hotlines"
-    },
-    {
-     "title": "Defending The Mandate: Opposition Unites As Nominated MLAs Narrow Majority In J&K",
-     "url": "https://www.ndtv.com/india-news/defending-the-mandate-opposition-unites-as-nominated-mlas-narrow-majority-in-j-k-12474671#publisher=newsstand",
-     "summary": "The National Conference has condemned the Lieutenant Governor's decision, calling it \"unconstitutional, undemocratic and deeply unethical\".",
-     "published": "2026-12-16T17:07:46+00:00",
+     "title": "India-EU Trade Deal: Here Are 6 Key Outcomes Of The Agreement",
+     "url": "https://www.ndtv.com/india-news/india-eu-trade-deal-here-are-6-key-outcomes-of-the-agreement-12475407#publisher=newsstand",
+     "summary": "The landmark India-EU FTA, signed on Wednesday in the presence of PM Modi, European Council President Antnio Costa and European Commission President Ursula von der Leyen, is among the major outcomes of the visit.",
+     "published": "2026-12-16T22:31:02+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/boxu2fqdt_jammu-and-kashmir-chief-minister-omar-abdullah-on-x_625x300_10_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/7eflt12p9_indiaeu-fta_625x300_17_December_26.jpeg",
      "licence": "linkout",
-     "id": "3be1ec7fed04",
+     "id": "27b7eaa234eb",
+     "also": [
+      {
+       "source": "BBC News",
+       "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+       "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+       "summary": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear."
+      }
+     ],
      "category": "politics",
      "category_label": "Political controversy",
      "from_section": "National News"
     },
     {
-     "title": "Karnataka government signs ₹2,500-crore MoU with Asian Development Bank for higher education sector",
-     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-signs-2500-crore-mou-with-asian-development-bank-for-higher-education-sector/article71823736.ece",
-     "summary": "",
-     "published": "2026-12-16T18:15:28+00:00",
-     "source": "The Hindu",
+     "title": "Today News Headlines for School Assembly, December 17, 2026: PM Modi pays tribute to soldiers on 55th Vijay Diwas anniversary",
+     "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPdl9fMHdMN1k1WWN5TTVGLUlMal9uRm1pcnNlSkVkWVl6YlJBdTlvREpkd1diRVozX24tT2dGLURJSUwtcW1jS0QxYlZXOGVZeGdPZmZzdmV3UDR4c3NTZDNLUjhZaVVyRWtCbkc0OFk4SHhHUzhqTWhTM0R4UlNRdjQ0S0toVEd1MWVkNjhaM3pERkJuaFNnS2tuT0NDY2kwd3l4X0hQMXk2UU5NdDRpbDhKODdqMl9vTFpsRkhqdUNFdjhXd0xJaWZEbTlreFdzX0FzRXYyQVV3eUhYejR4cjRjZWlIX09LMmxTN3ExNXBndXRlZ3ZnWnI2QTVweE5oUHJVdzVEZVhQY1RHcWQ1NDlVNElfU2QtRm9wcEVSYnJWR0lBVS1wMGliTExEQ2Z0VFd4QjhNVGplWmkzc3J3ckl4RnMtTXRZQk5XXzM2RzNRSS1mQUstQmRKQjQ5alYzaWI5eS1YcnNBS2wxRVkw0gH2AkFVX3lxTFBxelh4MHZGaTNpMUdOS3UyNWV2MEtuX2paM003WmJ2MTlIbHZ3bDVIYlNOQWt0ME9fZExxRldaNkhuM0NXWVRSX0xHbzlvYzNXQWNyQS1aY0NWOUYxWmFPSEVrRFVfemJnQ1VkOENHRi1YZ1hINU9GaGJrWHg1Rm91NGlKblFuVzgwZmhQLV83S0NtMjNKQ3dIU01MTUdibEppb1FCNnkxVkgwM25nX3hBRWtVUmF4X3pFTk1CWFJCazBma29kM2dmT08xQXBiRmtvY1hGSmJZVkpZOWhwcERSSVIzbkpBUVYxbGxlcU9rTTlNODFyWFp1M3NlR2ExOGU1cldJME1VTlNORUc2UHhSakI3QU8xcWh4dzdSTVlQU2RSUWVaNzltbkcwWWR5UDVJUmU0cTRHQmdfdHBVLWdYeWV4bWtNTVVWdTRlZ0dBXzZnRkU5bWpTY2lLTS1qY0t2dEg4alFweVlNeGdoZURUYURpanRn?oc=5",
+     "summary": "Today News Headlines for School Assembly, December 17, 2026: PM Modi pays tribute to soldiers on 55th Vijay Diwas anniversary The Indian Express",
+     "published": "2026-12-16T11:25:17+00:00",
+     "source": "The Indian Express",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/txf6tt/article71824441.ece/alternates/LANDSCAPE_1200/medical-engineer-using-dispenser-take-sample-blood-from-test-tube-lab.jpg",
+     "image": null,
      "licence": "linkout",
-     "id": "3b338092efba",
+     "id": "6d785ecc6c3d",
+     "also": [
+      {
+       "source": "The Economic Times",
+       "title": "School assembly headlines for December 17: Check latest India, international, business and sports news",
+       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOEpTZzQ1TkVIcDhQT09RclQxQ3o0TFRNaGNLU1JGbnpQQS02bWp5RXAtNTh6bWZWWG9CbUg5bl9wRVBNWFgzNjl5NVIyT3RCVU1xVl9TaEJNay1lZkRnYTRpSFItZzVxQmRTbndQMU1zZTZydHJhVzA5VG50Z3pBM19qaEJVRGU5X1JhQmZuQVoxWWxpM0VkRlF4ZGVJaTdMMTF4eHA4dnE3Y1BaeUtXRTB4XzdZRkZ3S0loUHpFUG5YUXFTUFk1RW1ESUpMWnBPTlltT1FjSE1UUzZ2Wm11TDRCTW93Tm1IeGVVWG1qQnJCMDNuRHNmQmpqN3lPcW_SAYQCQVVfeXFMTmJmSlFMTkZnTmpVSXJKd1RjaXFnR2VISWZ4ZmNHZzdhaEhCaTFKVWNBTTNuNUcxTzB2S2xxSzZ2b2d0aWdGT3VjUk04Vjh0U0puZjZ4U0txYTBoX2hVc001SHEzZWZpVVZIMkZTY0JqOVJnRjR1QmM5djlpSVlET3dXQmJndmhRdnBnbjlmdkNOc1NsbUhveFFQRElPWno1Nzh6dkhLY19iU3hvVmZUYUttS1VJM2RsbUxMalN5NzZwbUNCeG52SG1hQ2pmSnhIbUxtQkltWU1peXBlb2N5dncta3MwRkREOHloZXFnOHRZc25Qamc5Um1WYmN5Y0p0eEsxWUg?oc=5",
+       "summary": "School assembly headlines for December 17: Check latest India, international, business and sports news The Economic Times"
+      }
+     ],
+     "category": "politics",
+     "category_label": "Political controversy",
+     "from_section": "National Hotlines"
+    },
+    {
+     "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
+     "summary": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. The New York Times",
+     "published": "2026-12-16T20:56:02+00:00",
+     "source": "The New York Times",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "02464da0fec8",
      "category": "money",
      "category_label": "Money & scams",
-     "from_section": "National Hotlines",
+     "from_section": "Technology",
      "figures": [
-      "₹2,500 -crore MoU with Asian"
+      "$1 Billion and Let Students Search"
      ]
     },
     {
@@ -281,18 +304,22 @@
      ]
     },
     {
-     "title": "Israeli forces raid school, detain students in occupied West Bank",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
-     "summary": "Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school.",
-     "published": "2026-12-16T16:07:43+00:00",
-     "source": "Al Jazeera",
+     "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+     "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+     "summary": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear.",
+     "published": "2026-12-16T00:42:39+00:00",
+     "source": "BBC News",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797437248.jpg?resize=1200%2C675",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fd3/live/f128f0a0-f845-11f1-ac72-554f3b5b645a.jpg",
      "licence": "linkout",
-     "id": "d0972c5a9ed1",
+     "id": "f0b588e075b1",
      "category": "money",
      "category_label": "Money & scams",
-     "from_section": "Global News"
+     "from_section": "Global Hotline",
+     "figures": [
+      "$500bn pact?",
+      "$500bn trade deal, but key"
+     ]
     },
     {
      "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
@@ -337,10 +364,41 @@
      "from_section": "Global Hotline"
     },
     {
+     "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+     "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+     "published": "2026-12-16T21:15:58+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+     "licence": "linkout",
+     "id": "4494dbe0692a",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "Business",
+     "figures": [
+      "$1bn over 'pushing' AI tools"
+     ]
+    },
+    {
+     "title": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Stock Will Surge 120% in 2027 Thanks to a Major Shortage",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzdWWXNUV3FXUzhZRVl2N2xPdFlySkl0ZjJvN1NfSS12bzYycERpbTlpT0ZzZXpJbmljZk5YT3hQM3BvbEhHQnVaMlFfdWNHdVVmWVlsZk51U19OdXI3dUluSk1YQ0ZoM1htU0xKR0l0RTZkc2RTMTdCaTBZblU4X2dFZWlOZFU1VXBzcUdZTUZsbGY3TTV6R0hIbmt0UU5faWpTNlJCMnZvNDQ2UGZfZzRyT0RkcjVlNkRjdQ?oc=5",
+     "summary": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Stock Will Surge 120% in 2027 Thanks to a Major Shortage Nasdaq",
+     "published": "2026-12-16T20:35:00+00:00",
+     "source": "Nasdaq",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "8360e24ecc43",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "Technology"
+    },
+    {
      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-     "published": "2026-12-16T18:25:15+00:00",
+     "published": "2026-12-16T19:05:16+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
@@ -349,37 +407,6 @@
      "category": "tech",
      "category_label": "AI & technology",
      "from_section": "Technology"
-    },
-    {
-     "title": "Mega Parent-Teacher Meeting 5.0 to be held across Andhra Pradesh on December 22",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/mega-parent-teacher-meeting-50-to-be-held-across-andhra-pradesh-on-december-22/article71823563.ece",
-     "summary": "Awareness sessions to cover exam stress, bullying, child safety and dangers of drug abuse; students to explain responsible use of AI to their parents",
-     "published": "2026-12-16T18:17:39+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/nzpen0/article71823945.ece/alternates/LANDSCAPE_1200/Andhra-Pradesh-GKUGQKLFE.4.jpg.jpg",
-     "licence": "linkout",
-     "id": "c424e71bc13a",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "National News",
-     "figures": [
-      "22. Awareness sessions to cover exam"
-     ]
-    },
-    {
-     "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-     "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-     "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-     "published": "2026-12-16T12:01:59+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
-     "licence": "linkout",
-     "id": "dffa0447854a",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Business"
     },
     {
      "title": "Roman Reigns Reveals A New Business Venture Outside WWE With His Coach Burak King",
@@ -419,6 +446,14 @@
      "image": null,
      "licence": "linkout",
      "id": "300d7aa1bbd8",
+     "also": [
+      {
+       "source": "The Times of India",
+       "title": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanZjMEhncFJCNDg0UnpFQ0FxYnJ3NEFIVEJOblpQM1VidV9CV2IwcmdtZTY2ZUdaQkMyZ1JuMTF4NnpDS1VhU3ZvUjhsZFQ5aEtmUG5KcUMtTHczd1U4NGE0aXBJOGdJWU90SlNGVU1nWkU0QVEzM0JMN3RmbE94RFM5d3RoMjQxM0pHM1kxeW9tdkoxNUI2MGNCc0hBSFgxSVhia29uNFJ3bEpBRHctblc5SkU0YlUwY2s1cDRGTVJGb0I3aW1tZXZDNUluV190OUxyeUUwNmpBSGoxcU4zWFZqY1BZZ9IB6wFBVV95cUxPTzVBV3FNLXhRaHpSbDlidm1Eb1dqeUdsVi1VSGNLQmNGOFl5NnVQOThIQ3owX1NZcVVzLS1tNEdtVzZwanJyem9KcF9fZ1ZDZ3RGZXhjNzQ0TTNfVXIyUW5COURLc3dLLTlqelBvYkx4NlY4UnpfdlM1Vmh1ZVh5WW5RQW1EcWpGR3ZSZ3MyaWFTVTVMaVhoSE5xcFZLeGpwdEJOTW43QUpSc0tZUW1JQ2lUa3Z4OExjcDlpN1paRFVZOVIyTWktT05jb21WQWZDTzBmSlFmQUsxeUJKSGU4dzFrcllEeEFXaEdj?oc=5",
+       "summary": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia The Times of India"
+      }
+     ],
      "category": "mystery",
      "category_label": "Mystery & investigation",
      "from_section": "Scandals & Investigations",
@@ -427,38 +462,32 @@
      ]
     },
     {
-     "title": "Calls for public inquiry over new maternity hospital delays",
-     "url": "https://www.bbc.co.uk/news/articles/c6808zzn4n7xo?at_medium=RSS&at_campaign=rss",
-     "summary": "The project is now more than a decade overdue and will cost more than £100m.",
-     "published": "2026-12-16T17:22:41+00:00",
-     "source": "BBC News",
+     "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+     "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+     "summary": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
+     "published": "2026-12-16T23:57:32+00:00",
+     "source": "Al Jazeera",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ab3/live/1ba13520-4b97-11f0-8efc-193ffd471116.jpg",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26310617839351-1797460249.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "95b4520b41f8",
+     "id": "1a060f2aa017",
      "category": "mystery",
      "category_label": "Mystery & investigation",
-     "from_section": "Health & Science",
-     "figures": [
-      "£100 m"
-     ]
+     "from_section": "Global News"
     },
     {
-     "title": "IT Dept called ₹3.69 cr deposited by bangle traders in woman’s accounts ‘unexplained income’; why ITAT gave relief?",
-     "url": "https://www.livemint.com/money/it-dept-called-rs-3-69-cr-deposited-by-bangle-traders-in-woman-s-accounts-unexplained-income-why-itat-gave-relief-11797432582806.html",
-     "summary": "The ruling highlights that large deposits alone do not establish undisclosed income. However, taxpayers must still explain the nature and source of transactions and maintain adequate documentation.",
-     "published": "2026-12-16T15:14:04+00:00",
-     "source": "Mint",
+     "title": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanZjMEhncFJCNDg0UnpFQ0FxYnJ3NEFIVEJOblpQM1VidV9CV2IwcmdtZTY2ZUdaQkMyZ1JuMTF4NnpDS1VhU3ZvUjhsZFQ5aEtmUG5KcUMtTHczd1U4NGE0aXBJOGdJWU90SlNGVU1nWkU0QVEzM0JMN3RmbE94RFM5d3RoMjQxM0pHM1kxeW9tdkoxNUI2MGNCc0hBSFgxSVhia29uNFJ3bEpBRHctblc5SkU0YlUwY2s1cDRGTVJGb0I3aW1tZXZDNUluV190OUxyeUUwNmpBSGoxcU4zWFZqY1BZZ9IB6wFBVV95cUxPTzVBV3FNLXhRaHpSbDlidm1Eb1dqeUdsVi1VSGNLQmNGOFl5NnVQOThIQ3owX1NZcVVzLS1tNEdtVzZwanJyem9KcF9fZ1ZDZ3RGZXhjNzQ0TTNfVXIyUW5COURLc3dLLTlqelBvYkx4NlY4UnpfdlM1Vmh1ZVh5WW5RQW1EcWpGR3ZSZ3MyaWFTVTVMaVhoSE5xcFZLeGpwdEJOTW43QUpSc0tZUW1JQ2lUa3Z4OExjcDlpN1paRFVZOVIyTWktT05jb21WQWZDTzBmSlFmQUsxeUJKSGU4dzFrcllEeEFXaEdj?oc=5",
+     "summary": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia The Times of India",
+     "published": "2026-12-16T20:12:00+00:00",
+     "source": "The Times of India",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/16/600x338/ITAT_Relief_in_Unexplained_Income_1797433409290_Obp7_1797433409447_nyLF_e184daea-65c7-4a86-a116-d49ebd0356e6_6TU9.jpg",
+     "image": null,
      "licence": "linkout",
-     "id": "e37a8d434c0b",
+     "id": "5e74dda57ddf",
      "category": "mystery",
      "category_label": "Mystery & investigation",
-     "from_section": "Business",
-     "figures": [
-      "₹3.69  cr deposited by bangle"
-     ]
+     "from_section": "Scandals & Investigations"
     }
    ]
   },
@@ -474,7 +503,7 @@
      "url": "https://www.aljazeera.com/live/",
      "note": "24/7 world news",
      "summary": "24/7 world news",
-     "published": "2026-12-16T18:30:59.095287+00:00",
+     "published": "2026-12-17T00:29:10.967744+00:00",
      "image": "https://www.aljazeera.com/wp-content/uploads/2025/06/live-poster-aje-1750250701.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -485,7 +514,7 @@
      "url": "https://www.dw.com/en/live-tv/channel-english",
      "note": "Europe desk",
      "summary": "Europe desk",
-     "published": "2026-12-16T18:30:59.095304+00:00",
+     "published": "2026-12-17T00:29:10.967760+00:00",
      "image": "https://static.dw.com/image/65606691_6.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -496,7 +525,7 @@
      "url": "https://www.france24.com/en/live",
      "note": "World, from Paris",
      "summary": "World, from Paris",
-     "published": "2026-12-16T18:30:59.095307+00:00",
+     "published": "2026-12-17T00:29:10.967764+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -507,7 +536,7 @@
      "url": "https://www.ndtv.com/video/live/channel/ndtv24x7",
      "note": "India",
      "summary": "India",
-     "published": "2026-12-16T18:30:59.095309+00:00",
+     "published": "2026-12-17T00:29:10.967767+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -518,7 +547,7 @@
      "url": "https://sansadtv.nic.in/live-tv/",
      "note": "Lok Sabha & Rajya Sabha",
      "summary": "Lok Sabha & Rajya Sabha",
-     "published": "2026-12-16T18:30:59.095311+00:00",
+     "published": "2026-12-17T00:29:10.967770+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -529,10 +558,24 @@
      "url": "https://www.ddnews.gov.in/en/live-tv/",
      "note": "Public broadcaster",
      "summary": "Public broadcaster",
-     "published": "2026-12-16T18:30:59.095314+00:00",
+     "published": "2026-12-17T00:29:10.967773+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
+    },
+    {
+     "title": "PM Modi four-nation tour HIGHLIGHTS: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
+     "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+     "summary": "The India-EU FTA, which was described by European Commission President Ursula von der Leyen as the “mother of all deals”, will bring together about two billion people and a quarter of global GDP",
+     "published": "2026-12-16T22:39:31+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/udj9tw/article71824067.ece/alternates/LANDSCAPE_1200/2026-12-16T154933Z_1871430278_RC239PA8QQ4A_RTRMADP_3_EU-INDIA-TRADE.JPG",
+     "licence": "linkout",
+     "id": "a88ba465e83e",
+     "kind": "liveblog",
+     "category": "politics",
+     "category_label": "Political controversy"
     }
    ]
   },
@@ -552,6 +595,14 @@
      "image": null,
      "licence": "linkout",
      "id": "300d7aa1bbd8",
+     "also": [
+      {
+       "source": "The Times of India",
+       "title": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanZjMEhncFJCNDg0UnpFQ0FxYnJ3NEFIVEJOblpQM1VidV9CV2IwcmdtZTY2ZUdaQkMyZ1JuMTF4NnpDS1VhU3ZvUjhsZFQ5aEtmUG5KcUMtTHczd1U4NGE0aXBJOGdJWU90SlNGVU1nWkU0QVEzM0JMN3RmbE94RFM5d3RoMjQxM0pHM1kxeW9tdkoxNUI2MGNCc0hBSFgxSVhia29uNFJ3bEpBRHctblc5SkU0YlUwY2s1cDRGTVJGb0I3aW1tZXZDNUluV190OUxyeUUwNmpBSGoxcU4zWFZqY1BZZ9IB6wFBVV95cUxPTzVBV3FNLXhRaHpSbDlidm1Eb1dqeUdsVi1VSGNLQmNGOFl5NnVQOThIQ3owX1NZcVVzLS1tNEdtVzZwanJyem9KcF9fZ1ZDZ3RGZXhjNzQ0TTNfVXIyUW5COURLc3dLLTlqelBvYkx4NlY4UnpfdlM1Vmh1ZVh5WW5RQW1EcWpGR3ZSZ3MyaWFTVTVMaVhoSE5xcFZLeGpwdEJOTW43QUpSc0tZUW1JQ2lUa3Z4OExjcDlpN1paRFVZOVIyTWktT05jb21WQWZDTzBmSlFmQUsxeUJKSGU4dzFrcllEeEFXaEdj?oc=5",
+       "summary": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia The Times of India"
+      }
+     ],
      "category": "mystery",
      "category_label": "Mystery & investigation",
      "figures": [
@@ -559,17 +610,17 @@
      ]
     },
     {
-     "title": "Tribal women made to do squats in MP forest; Rahul Gandhi leads charge against govt",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONTBtQVBUNFZ1aFlvOGhMYUNuNW5mXzRfUnBhUWloVFVGZFo1Z0lsVXVmTWhBSXdvejZqUmFvTE9yZDh2V1daZm52Sk1iTkY0aUQ3a194NjdxUEdtQnZROEpNeU1JX1dfMVdPZWd2RmI2MEQ1b0xqdEFZdEdjVkhoZVRRNk4zanp4OEdSdWw1b0xBZmF3dm95Q1VoOVctSnVtSnBhR3dWMVMxNmFvRUdOMW54QXlwRXlUdEVhWldMRGJDVUFo0gHKAUFVX3lxTE53Y1ZuTmRRNGttY3lLazVNbWpaZGpaZjRmZUlLT2xpelBWdTJVOGVJMHZ6OFB5MUhfOHlrS1lmbDRVZUNEOFdXWlRlRkloMlcyVkc2SXgxOFhzbERwMEJoU19qRmpXQUVydkhTNld5T1RYRVpYZjMxZncxU1o0WXVaSy00M2k3V2NhaHhyelZiU1RtOEpLQW5LR241LTVzYllxMnoxeDFDVFRfOVpVSk1oUkJ1bGpvdWowMk1iYXhhTzZHcy15YnY1RkE?oc=5",
-     "summary": "Tribal women made to do squats in MP forest; Rahul Gandhi leads charge against govt India Today",
-     "published": "2026-12-16T12:54:03+00:00",
-     "source": "India Today",
+     "title": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanZjMEhncFJCNDg0UnpFQ0FxYnJ3NEFIVEJOblpQM1VidV9CV2IwcmdtZTY2ZUdaQkMyZ1JuMTF4NnpDS1VhU3ZvUjhsZFQ5aEtmUG5KcUMtTHczd1U4NGE0aXBJOGdJWU90SlNGVU1nWkU0QVEzM0JMN3RmbE94RFM5d3RoMjQxM0pHM1kxeW9tdkoxNUI2MGNCc0hBSFgxSVhia29uNFJ3bEpBRHctblc5SkU0YlUwY2s1cDRGTVJGb0I3aW1tZXZDNUluV190OUxyeUUwNmpBSGoxcU4zWFZqY1BZZ9IB6wFBVV95cUxPTzVBV3FNLXhRaHpSbDlidm1Eb1dqeUdsVi1VSGNLQmNGOFl5NnVQOThIQ3owX1NZcVVzLS1tNEdtVzZwanJyem9KcF9fZ1ZDZ3RGZXhjNzQ0TTNfVXIyUW5COURLc3dLLTlqelBvYkx4NlY4UnpfdlM1Vmh1ZVh5WW5RQW1EcWpGR3ZSZ3MyaWFTVTVMaVhoSE5xcFZLeGpwdEJOTW43QUpSc0tZUW1JQ2lUa3Z4OExjcDlpN1paRFVZOVIyTWktT05jb21WQWZDTzBmSlFmQUsxeUJKSGU4dzFrcllEeEFXaEdj?oc=5",
+     "summary": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia The Times of India",
+     "published": "2026-12-16T20:12:00+00:00",
+     "source": "The Times of India",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "ff5618e3c097",
-     "category": "general",
-     "category_label": "General"
+     "id": "5e74dda57ddf",
+     "category": "mystery",
+     "category_label": "Mystery & investigation"
     }
    ]
   },
@@ -580,100 +631,113 @@
    "upsc": false,
    "items": [
     {
-     "title": "APSRTC outsourced employees, on-call drivers threaten strike from January 11, 2027",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-outsourced-employees-on-call-drivers-threaten-strike-from-january-11-2027/article71824116.ece",
-     "summary": "APSRTC Outsourcing Employees’ Union submits strike notice and memorandum to the APSRTC Joint Managing Director M. Siva Prasad, outlining the 19 demands.",
-     "published": "2026-12-16T18:23:13+00:00",
+     "title": "Expulsion of 2 inductees within 24 hours exposes discord in Haryana BJP",
+     "url": "https://www.thehindu.com/news/national/haryana/expulsion-of-2-inductees-within-24-hours-exposes-discord-in-haryana-bjp/article71823480.ece",
+     "summary": "Showing the door to leaders welcomed by the CM raises questions over who calls the shots in the party unit; State BJP president constitutes two panels in a bid to streamline the induction process",
+     "published": "2026-12-16T22:43:58+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/s1bthy/article71824216.ece/alternates/LANDSCAPE_1200/DSC_3087.JPG",
+     "image": "https://th-i.thgim.com/public/news/cities/Delhi/sn1wyd/article71824517.ece/alternates/LANDSCAPE_1200/16_BM_BJP.jpg",
      "licence": "linkout",
-     "id": "8e4ea3d63f89",
-     "category": "general",
-     "category_label": "General",
+     "id": "ead98995bf0d",
+     "category": "politics",
+     "category_label": "Political controversy",
      "figures": [
-      "19 demands"
+      "2 inductees within 24 hours exposes",
+      "24 hours exposes discord in Haryana"
      ]
     },
     {
-     "title": "Andhra Pradesh govt. explores ways to increase Floor Space Index in Amaravati",
-     "url": "https://www.thehindu.com/news/cities/Vijayawada/andhra-pradesh-govt-explores-ways-to-increase-floor-space-index-in-amaravati/article71823594.ece",
-     "summary": "",
-     "published": "2026-12-16T18:20:57+00:00",
+     "title": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
+     "url": "https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece",
+     "summary": "Union government plans to scale up addiction treatment facilities by more than five-fold over the next three years",
+     "published": "2026-12-16T22:42:42+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/7tqjgx/article71824083.ece/alternates/LANDSCAPE_1200/APCRDA-approvesG88GI2FLV.3.jpg.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/yijkwr/article71824525.ece/alternates/LANDSCAPE_1200/iStock-2227560688.jpg",
      "licence": "linkout",
-     "id": "11e767cc1175",
+     "id": "617017a30273",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "PM Modi four-nation tour HIGHLIGHTS: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
+     "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+     "summary": "The India-EU FTA, which was described by European Commission President Ursula von der Leyen as the “mother of all deals”, will bring together about two billion people and a quarter of global GDP",
+     "published": "2026-12-16T22:39:31+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/udj9tw/article71824067.ece/alternates/LANDSCAPE_1200/2026-12-16T154933Z_1871430278_RC239PA8QQ4A_RTRMADP_3_EU-INDIA-TRADE.JPG",
+     "licence": "linkout",
+     "id": "a88ba465e83e",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "The Hindu Sustainability Dialogues ends with call to make education equitable and accessible",
+     "url": "https://www.thehindu.com/news/cities/chennai/the-hindu-sustainability-dialogues-ends-with-call-to-make-education-equitable-and-accessible/article71822674.ece",
+     "summary": "",
+     "published": "2026-12-16T22:30:51+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/eg2pld/article71824678.ece/alternates/LANDSCAPE_1200/_DSC2142.JPG",
+     "licence": "linkout",
+     "id": "ce58679a93ac",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Andhra Pradesh plans integrated education pathway from vocational training to degree education",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-plans-integrated-education-pathway-from-vocational-training-to-degree-education/article71823447.ece",
-     "summary": "Universities to serve as central hubs, polytechnics as sub-centres and ITIs as linked institutions, enabling students to access labs and faculty resources across institutions",
-     "published": "2026-12-16T18:19:30+00:00",
+     "title": "Panellists stress need for practical, hands-on contextual learning with a futuristic approach",
+     "url": "https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece",
+     "summary": "It’s high time the school education system in India is changed, they say at a The Hindu Sustainability Dialogues 2026 in Chennai",
+     "published": "2026-12-16T22:27:37+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/gllhdd/article71824056.ece/alternates/LANDSCAPE_1200/Ty09WRI6.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/7c4qge/article71824677.ece/alternates/LANDSCAPE_1200/_DSC2474.JPG",
      "licence": "linkout",
-     "id": "9993713f82ef",
+     "id": "a1866bd5fbe0",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "A.P. govt. committed to ending bonded labour, says official",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-govt-committed-to-ending-bonded-labour-says-official/article71823059.ece",
-     "summary": "Media professionals urged to publicise helpline numbers to create public awareness, including Childline 1098, Women Helpline 181, Emergency Response Support System 112 and free legal aid 15100",
-     "published": "2026-12-16T18:15:49+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/e1hkx4/article71823715.ece/alternates/LANDSCAPE_1200/vjkvg-bonded%203.JPG",
-     "licence": "linkout",
-     "id": "e8aa63b54cf7",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "1098, Women Helpline 181, Emergency Response",
-      "181, Emergency Response Support System 112"
-     ]
-    },
-    {
-     "title": "Opinion: Beyond Representation: The Unfinished Quest For Justice In Kashmir",
-     "url": "https://www.ndtv.com/opinion/beyond-representation-the-unfinished-quest-for-justice-in-kashmir-12474780#publisher=newsstand",
-     "summary": "",
-     "published": "2026-12-16T17:34:23+00:00",
+     "title": "Nitish Kumar Never Played Caste Politics: Sanjay Jha On His \"Mandal Party\"",
+     "url": "https://www.ndtv.com/india-news/nitish-kumar-never-played-caste-politics-sanjay-jha-on-his-mandal-party-12475010#publisher=newsstand",
+     "summary": "\"Nitish Kumar never played caste politics, he has worked for everyone,\" Sanjay Jha said",
+     "published": "2026-12-16T18:57:39+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2019-10/qg39gk78_kashmir-generic-journey-basket_625x300_13_October_19.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/axf77vw7t_sanjay-jha_625x300_16_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "3a006e1efdc5",
+     "id": "76036664f7c9",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Day Before Murder, Punjab Congress Leader Was Informed About Alto Tailing Him",
-     "url": "https://www.ndtv.com/india-news/punjab-congress-kamal-kishore-sharma-day-before-murder-congress-leader-was-informed-about-alto-bike-tailing-him-12472818#publisher=newsstand",
-     "summary": "Sources said police had warned Sharma's son a few days ago about a possible threat from men travelling in an Alto car.",
-     "published": "2026-12-16T17:09:42+00:00",
+     "title": "7 Arrested In Madhya Pradesh For Assaulting Woman, Leaking Private Video",
+     "url": "https://www.ndtv.com/india-news/woman-in-inter-faith-relation-assaulted-private-video-circulated-mosque-functionary-among-7-held-12474830#publisher=newsstand",
+     "summary": "The accused were produced before a local court, which sent them to jail under judicial custody.",
+     "published": "2026-12-16T18:51:16+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/a111z8pcv_kamal-kishire_625x300_16_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2024-05/qms8uhig_madhya-pradesh-police-generic-_625x300_19_May_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "a049c1c041b7",
+     "id": "76d7886dfb9c",
      "category": "crime",
-     "category_label": "Crime"
+     "category_label": "Crime",
+     "figures": [
+      "7 Arrested In Madhya Pradesh"
+     ]
     },
     {
-     "title": "Man Jailed For Life For Raping Stepdaughter In Maharashtra",
-     "url": "https://www.ndtv.com/india-news/man-jailed-for-life-for-raping-stepdaughter-in-maharashtra-12474145#publisher=newsstand",
-     "summary": "The crime came to the fore after the girl became pregnant, following which her mother lodged a complaint with the Gondia City police station in April 2023.",
-     "published": "2026-12-16T16:50:51+00:00",
+     "title": "Rahul Gandhi Expresses Grief Over Murder of Punjab Congress District Chief, Says Will Meet Family",
+     "url": "https://www.ndtv.com/india-news/congress-leader-kamal-kishore-sharma-murder-updates-chandigarh-police-mohali-punjab-congress-office-punjab-elections-12472727#publisher=newsstand",
+     "summary": "Congress Leader Murdered, Updates: Kamal Kishore Sharma was travelling in his Toyota Fortuner when an Alto car followed him from the Congress Bhawan before two men got out and fired at the vehicle.",
+     "published": "2026-12-16T18:51:06+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2025-03/6becqis_court-generic_625x300_05_March_25.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/473lwc3l9_congress-leader-murder_625x300_16_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "fa4162a24567",
+     "id": "146e32998628",
      "category": "crime",
      "category_label": "Crime"
     }
@@ -686,89 +750,70 @@
    "upsc": false,
    "items": [
     {
-     "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
-     "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
-     "summary": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
-     "published": "2026-12-16T17:52:13+00:00",
+     "title": "Another miserable night in Gaza",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+     "summary": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+     "published": "2026-12-17T00:07:52+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26350397885877-1797442972.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797465988.jpg?resize=1746%2C1080&quality=80",
      "licence": "linkout",
-     "id": "436aa59f4060",
+     "id": "f7abb1d037a5",
      "category": "conflict",
      "category_label": "War & conflict"
     },
     {
-     "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-     "summary": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
-     "published": "2026-12-16T16:20:50+00:00",
+     "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+     "summary": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+     "published": "2026-12-17T00:00:00+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T173708Z_1154510504_RC249PA63NDW_RTRMADP_3_SYRIA-SECURITY-ISRAEL-UN-1797442876.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261103__D69F8JF__v2__HighRes__TopshotYemenSaudiUsIsraelIranWar-1797460617.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "1706736af820",
+     "id": "c7567ca66756",
+     "category": "conflict",
+     "category_label": "War & conflict"
+    },
+    {
+     "title": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
+     "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+     "summary": "Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.",
+     "published": "2026-12-16T23:58:38+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9FJ29E__v2__HighRes__TopshotPhilippinesPoliticsImpeachmentDuterte-1797464719_332876-1797465452.jpg?resize=1200%2C630&quality=80",
+     "licence": "linkout",
+     "id": "d84130de5c02",
      "also": [
       {
        "source": "BBC News",
-       "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-       "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility."
+       "title": "Philippines vice-president Duterte faces a nail-biting impeachment vote. Will she survive?",
+       "url": "https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss",
+       "summary": "Vice-President Sara Duterte's hopes of becoming president will end if she is convicted."
       }
      ],
-     "category": "conflict",
-     "category_label": "War & conflict"
+     "category": "politics",
+     "category_label": "Political controversy"
     },
     {
-     "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-     "summary": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
-     "published": "2026-12-16T16:15:23+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797437673.jpg?resize=1920%2C1080&quality=80",
-     "licence": "linkout",
-     "id": "9d4c579ec032",
-     "category": "conflict",
-     "category_label": "War & conflict"
-    },
-    {
-     "title": "International coalition appeals to church leaders to act on Palestine",
-     "url": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-     "summary": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
-     "published": "2026-12-16T16:14:11+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-01T061208Z_924015202_RC2TYOAOHUXP_RTRMADP_3_ISRAEL-PALESTINIANS-SETTLERS-CHURCH-ATTACK-1797429081.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "aad7830d080d",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "2,600 Catholic priests, has called"
-     ]
-    },
-    {
-     "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-     "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-     "published": "2026-12-16T14:22:58+00:00",
+     "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+     "published": "2026-12-16T20:46:34+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
      "licence": "linkout",
-     "id": "09926e652ab2",
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "figures": [
-      "2,000 prisoners -of-war were swapped between"
-     ]
+     "id": "85d62c0eb5e4",
+     "category": "crime",
+     "category_label": "Crime"
     },
     {
-     "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+     "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-     "published": "2026-12-16T16:54:50+00:00",
+     "published": "2026-12-16T21:50:42+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
@@ -780,6 +825,19 @@
       "$83 m (£66m) to writer",
       "£66 m) to writer E"
      ]
+    },
+    {
+     "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+     "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+     "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+     "published": "2026-12-16T19:26:16+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
+     "licence": "linkout",
+     "id": "570e49bd132b",
+     "category": "crime",
+     "category_label": "Crime"
     }
    ]
   },
@@ -789,6 +847,19 @@
    "title": "Global Hotline",
    "upsc": false,
    "items": [
+    {
+     "title": "Philippines vice-president Duterte faces a nail-biting impeachment vote. Will she survive?",
+     "url": "https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss",
+     "summary": "Vice-President Sara Duterte's hopes of becoming president will end if she is convicted.",
+     "published": "2026-12-16T23:02:05+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bba/live/7c0d5970-f839-11f1-9b27-a536e19b45b0.jpg",
+     "licence": "linkout",
+     "id": "b0fbee5b755b",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
     {
      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
      "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
@@ -834,19 +905,6 @@
      "figures": [
       "29 manslaughter charges"
      ]
-    },
-    {
-     "title": "Watch: Trying out South Korea's free official AI chatbot",
-     "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-     "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-     "published": "2026-12-15T23:08:57+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a46e/live/04846050-f920-11f1-a177-cdd300155b36.jpg",
-     "licence": "linkout",
-     "id": "5815e680c09f",
-     "category": "tech",
-     "category_label": "AI & technology"
     }
    ]
   },
@@ -857,70 +915,100 @@
    "upsc": false,
    "items": [
     {
-     "title": "APSRTC outsourced employees, on-call drivers threaten strike from January 11, 2027",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-outsourced-employees-on-call-drivers-threaten-strike-from-january-11-2027/article71824116.ece",
-     "summary": "APSRTC Outsourcing Employees’ Union submits strike notice and memorandum to the APSRTC Joint Managing Director M. Siva Prasad, outlining the 19 demands.",
-     "published": "2026-12-16T18:23:13+00:00",
+     "title": "Expulsion of 2 inductees within 24 hours exposes discord in Haryana BJP",
+     "url": "https://www.thehindu.com/news/national/haryana/expulsion-of-2-inductees-within-24-hours-exposes-discord-in-haryana-bjp/article71823480.ece",
+     "summary": "Showing the door to leaders welcomed by the CM raises questions over who calls the shots in the party unit; State BJP president constitutes two panels in a bid to streamline the induction process",
+     "published": "2026-12-16T22:43:58+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/s1bthy/article71824216.ece/alternates/LANDSCAPE_1200/DSC_3087.JPG",
+     "image": "https://th-i.thgim.com/public/news/cities/Delhi/sn1wyd/article71824517.ece/alternates/LANDSCAPE_1200/16_BM_BJP.jpg",
      "licence": "linkout",
-     "id": "8e4ea3d63f89",
-     "category": "general",
-     "category_label": "General",
+     "id": "ead98995bf0d",
+     "category": "politics",
+     "category_label": "Political controversy",
      "figures": [
-      "19 demands"
+      "2 inductees within 24 hours exposes",
+      "24 hours exposes discord in Haryana"
      ]
     },
     {
-     "title": "Andhra Pradesh govt. explores ways to increase Floor Space Index in Amaravati",
-     "url": "https://www.thehindu.com/news/cities/Vijayawada/andhra-pradesh-govt-explores-ways-to-increase-floor-space-index-in-amaravati/article71823594.ece",
-     "summary": "",
-     "published": "2026-12-16T18:20:57+00:00",
+     "title": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
+     "url": "https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece",
+     "summary": "Union government plans to scale up addiction treatment facilities by more than five-fold over the next three years",
+     "published": "2026-12-16T22:42:42+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/7tqjgx/article71824083.ece/alternates/LANDSCAPE_1200/APCRDA-approvesG88GI2FLV.3.jpg.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/yijkwr/article71824525.ece/alternates/LANDSCAPE_1200/iStock-2227560688.jpg",
      "licence": "linkout",
-     "id": "11e767cc1175",
+     "id": "617017a30273",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "PM Modi four-nation tour HIGHLIGHTS: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
+     "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+     "summary": "The India-EU FTA, which was described by European Commission President Ursula von der Leyen as the “mother of all deals”, will bring together about two billion people and a quarter of global GDP",
+     "published": "2026-12-16T22:39:31+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/udj9tw/article71824067.ece/alternates/LANDSCAPE_1200/2026-12-16T154933Z_1871430278_RC239PA8QQ4A_RTRMADP_3_EU-INDIA-TRADE.JPG",
+     "licence": "linkout",
+     "id": "a88ba465e83e",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "Integration of direct instruction, review and movement needed while teaching inclusive classroom, says expert",
+     "url": "https://www.thehindu.com/news/cities/chennai/integration-of-direct-instruction-review-and-movement-needed-while-teaching-inclusive-classroom-says-expert/article71822358.ece",
+     "summary": "Vasudha Prakash was speaking at a fireside chat on ‘Beyond the classroom: empowering every child, enabling every dream’, at The Hindu Sustainability Dialogues 2026",
+     "published": "2026-12-16T22:23:16+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/45a3k5/article71824676.ece/alternates/LANDSCAPE_1200/_DSC2300%20copy.jpg",
+     "licence": "linkout",
+     "id": "3b67db4b98ef",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Andhra Pradesh plans integrated education pathway from vocational training to degree education",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-plans-integrated-education-pathway-from-vocational-training-to-degree-education/article71823447.ece",
-     "summary": "Universities to serve as central hubs, polytechnics as sub-centres and ITIs as linked institutions, enabling students to access labs and faculty resources across institutions",
-     "published": "2026-12-16T18:19:30+00:00",
+     "title": "SC says ‘air slightly better this time’, Delhi government affidavit shows 77.5% hospital admission surge in Deepavali month",
+     "url": "https://www.thehindu.com/news/cities/Delhi/sc-says-air-slightly-better-this-time-delhi-government-affidavit-shows-775-hospital-admission-surge-in-deepavali-month/article71822394.ece",
+     "summary": "Field teams constituted by District Deputy Commissioners of the Delhi Police confiscated 8,391.279 kg of illegal crackers",
+     "published": "2026-12-16T22:19:01+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/gllhdd/article71824056.ece/alternates/LANDSCAPE_1200/Ty09WRI6.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/1cv6mh/article71824530.ece/alternates/LANDSCAPE_1200/WEATHER%20STANDALONE%2014.JPG",
      "licence": "linkout",
-     "id": "9993713f82ef",
+     "id": "bee3f9a97947",
+     "category": "crime",
+     "category_label": "Crime",
+     "figures": [
+      "8,391.279 kg of illegal crackers"
+     ]
+    },
+    {
+     "title": "Mere enrollment doesn’t ensure true inclusion in education, systemic overhaul necessary: Panel",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/mere-enrollment-doesnt-ensure-true-inclusion-in-education-systemic-overhaul-necessary-panel/article71823125.ece",
+     "summary": "Experts call for a systemic redesign of country’s education system, arguing that traditional one-size-fits-all models fail to accommodate diverse learning capabilities",
+     "published": "2026-12-16T22:14:35+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/65st1y/article71824674.ece/alternates/LANDSCAPE_1200/_DSC2377%20copy.jpg",
+     "licence": "linkout",
+     "id": "96f5dc6fa048",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
-     "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-ottanjaavalmaram-movie-review-a-moving-drama-that-effectively-moves-beyond-its-dementia-theme/article71818695.ece",
-     "summary": "",
-     "published": "2026-12-16T18:10:43+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/news/national/kerala/8lmzul/article71818657.ece/alternates/LANDSCAPE_1200/ottanjaval%20maram%202.jpg",
-     "licence": "linkout",
-     "id": "7924baa9af52",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Today News Headlines for School Assembly, December 17, 2026: PM Modi pays tribute to soldiers on 55th Vijay Diwas anniversary",
-     "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPdl9fMHdMN1k1WWN5TTVGLUlMal9uRm1pcnNlSkVkWVl6YlJBdTlvREpkd1diRVozX24tT2dGLURJSUwtcW1jS0QxYlZXOGVZeGdPZmZzdmV3UDR4c3NTZDNLUjhZaVVyRWtCbkc0OFk4SHhHUzhqTWhTM0R4UlNRdjQ0S0toVEd1MWVkNjhaM3pERkJuaFNnS2tuT0NDY2kwd3l4X0hQMXk2UU5NdDRpbDhKODdqMl9vTFpsRkhqdUNFdjhXd0xJaWZEbTlreFdzX0FzRXYyQVV3eUhYejR4cjRjZWlIX09LMmxTN3ExNXBndXRlZ3ZnWnI2QTVweE5oUHJVdzVEZVhQY1RHcWQ1NDlVNElfU2QtRm9wcEVSYnJWR0lBVS1wMGliTExEQ2Z0VFd4QjhNVGplWmkzc3J3ckl4RnMtTXRZQk5XXzM2RzNRSS1mQUstQmRKQjQ5alYzaWI5eS1YcnNBS2wxRVkw0gH2AkFVX3lxTFBxelh4MHZGaTNpMUdOS3UyNWV2MEtuX2paM003WmJ2MTlIbHZ3bDVIYlNOQWt0ME9fZExxRldaNkhuM0NXWVRSX0xHbzlvYzNXQWNyQS1aY0NWOUYxWmFPSEVrRFVfemJnQ1VkOENHRi1YZ1hINU9GaGJrWHg1Rm91NGlKblFuVzgwZmhQLV83S0NtMjNKQ3dIU01MTUdibEppb1FCNnkxVkgwM25nX3hBRWtVUmF4X3pFTk1CWFJCazBma29kM2dmT08xQXBiRmtvY1hGSmJZVkpZOWhwcERSSVIzbkpBUVYxbGxlcU9rTTlNODFyWFp1M3NlR2ExOGU1cldJME1VTlNORUc2UHhSakI3QU8xcWh4dzdSTVlQU2RSUWVaNzltbkcwWWR5UDVJUmU0cTRHQmdfdHBVLWdYeWV4bWtNTVVWdTRlZ0dBXzZnRkU5bWpTY2lLTS1qY0t2dEg4alFweVlNeGdoZURUYURpanRn?oc=5",
-     "summary": "Today News Headlines for School Assembly, December 17, 2026: PM Modi pays tribute to soldiers on 55th Vijay Diwas anniversary The Indian Express",
-     "published": "2026-12-16T11:25:17+00:00",
-     "source": "The Indian Express",
+     "title": "School assembly headlines for December 17: Check latest India, international, business and sports news",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOEpTZzQ1TkVIcDhQT09RclQxQ3o0TFRNaGNLU1JGbnpQQS02bWp5RXAtNTh6bWZWWG9CbUg5bl9wRVBNWFgzNjl5NVIyT3RCVU1xVl9TaEJNay1lZkRnYTRpSFItZzVxQmRTbndQMU1zZTZydHJhVzA5VG50Z3pBM19qaEJVRGU5X1JhQmZuQVoxWWxpM0VkRlF4ZGVJaTdMMTF4eHA4dnE3Y1BaeUtXRTB4XzdZRkZ3S0loUHpFUG5YUXFTUFk1RW1ESUpMWnBPTlltT1FjSE1UUzZ2Wm11TDRCTW93Tm1IeGVVWG1qQnJCMDNuRHNmQmpqN3lPcW_SAYQCQVVfeXFMTmJmSlFMTkZnTmpVSXJKd1RjaXFnR2VISWZ4ZmNHZzdhaEhCaTFKVWNBTTNuNUcxTzB2S2xxSzZ2b2d0aWdGT3VjUk04Vjh0U0puZjZ4U0txYTBoX2hVc001SHEzZWZpVVZIMkZTY0JqOVJnRjR1QmM5djlpSVlET3dXQmJndmhRdnBnbjlmdkNOc1NsbUhveFFQRElPWno1Nzh6dkhLY19iU3hvVmZUYUttS1VJM2RsbUxMalN5NzZwbUNCeG52SG1hQ2pmSnhIbUxtQkltWU1peXBlb2N5dncta3MwRkREOHloZXFnOHRZc25Qamc5Um1WYmN5Y0p0eEsxWUg?oc=5",
+     "summary": "School assembly headlines for December 17: Check latest India, international, business and sports news The Economic Times",
+     "published": "2026-12-16T11:51:58+00:00",
+     "source": "The Economic Times",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "6d785ecc6c3d",
+     "id": "f0b5bb649cbe",
      "category": "politics",
      "category_label": "Political controversy"
     }
@@ -1029,7 +1117,8 @@
      "category": "money",
      "category_label": "Money & scams"
     }
-   ]
+   ],
+   "stale": true
   },
   {
    "id": "editorial",
@@ -1076,6 +1165,146 @@
      "id": "23252798e3da",
      "category": "money",
      "category_label": "Money & scams"
+    },
+    {
+     "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
+     "url": "https://globalvoices.org/2026/12/16/hong-kong-press-freedom-index-hits-record-low-among-public-journalist-group-finds/",
+     "summary": "Journalists also reported higher degrees of self-censorship and difficulty in obtaining information.",
+     "published": "2026-12-16T20:11:50+00:00",
+     "source": "Global Voices",
+     "byline": "Hong Kong Free Press",
+     "image": "https://globalvoices.org/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-15.20.00-Copy-800x450.webp",
+     "licence": "cc-by",
+     "body": [
+      {
+       "kind": "p",
+       "text": "The public perception is that the media was hesitant to criticize the government"
+      },
+      {
+       "kind": "p",
+       "text": "Originally published on Global Voices"
+      },
+      {
+       "kind": "p",
+       "text": "Hong Kong Journalists Association chairperson Selina Cheng delivering the results of the group’s latest press freedom survey on December 12, 2026. Photo: Hillary Leung/HKFP."
+      },
+      {
+       "kind": "p",
+       "text": "This article was originally written by Hillary Leung and published by Hong Kong Free Press on December 10, 2026. The following version has been edited and republished on Global Voices under a content partnership agreement."
+      },
+      {
+       "kind": "p",
+       "text": "Public perceptions of press freedom in Hong Kong have fallen to a record low, with a survey finding that residents believe media self-censorship and reluctance to criticize the government have increased."
+      },
+      {
+       "kind": "p",
+       "text": "The Hong Kong Journalists Association published the results of its press freedom survey on Thursday, December 10, 2026, splitting its findings into two ratings — one based on the views of the general public, and the other reflecting the views of journalists."
+      },
+      {
+       "kind": "p",
+       "text": "The public score of 40.2 is the lowest since the index began, down two percentage points from the previous survey in 2024. The decrease marks the first statistically significant drop in seven years."
+      },
+      {
+       "kind": "p",
+       "text": "The public survey was not conducted last year due to “environmental and budget factors,” the group said."
+      },
+      {
+       "kind": "h",
+       "text": "Press freedom index as surveyed by the Hong Kong Journalists Association (HKJA)"
+      },
+      {
+       "kind": "p",
+       "text": "Hong Kong’s press freedom index has plummeted over the years, reaching a record low in the 2025 public index survey."
+      },
+      {
+       "kind": "p",
+       "text": "No public survey was conducted for 2024. Source: Hong Kong Journalists Association. Get the data. Created with Datawrapper. Image via HKFP. Used with permission."
+      },
+      {
+       "kind": "p",
+       "text": "A total of 506 people were interviewed over the phone in September by the Hong Kong Public Opinion Research Institute, a polling organization commissioned by the HKJA. Respondents were asked about various factors affecting press freedom."
+      },
+      {
+       "kind": "p",
+       "text": "The steepest increase was in the perception that the media was hesitant to criticize the government, according to the survey."
+      },
+      {
+       "kind": "p",
+       "text": "Respondents also gave higher ratings to perceptions of self-censorship among reporters and editors, as well as the prevalence of harassment, threats or violence against journalists."
+      },
+      {
+       "kind": "h",
+       "text": "Now TV censorship"
+      },
+      {
+       "kind": "p",
+       "text": "Selina Cheng, chairperson of the HKJA, said during a press conference on December 10 that the survey was conducted before reports that a news director from NOW News axed an episode marking the one-year anniversary of the Wang Fuk Court fire."
+      },
+      {
+       "kind": "p",
+       "text": "Late last month, a leaked recording of media veteran Chan Tit-piu telling reporters that he pulled the episode because he considered the fire a “national security matter” and that he did not want to “give off negativity” went viral."
+      },
+      {
+       "kind": "p",
+       "text": "Censorship in media organizations happens often but is almost never made known, Cheng said."
+      },
+      {
+       "kind": "p",
+       "text": "“This is one of the many incidents throughout the years of internal censorship that finally broke… [into] the public eye,” she said."
+      },
+      {
+       "kind": "p",
+       "text": "“We sort of always know that there has been some form of media control in Hong Kong in the past couple years, but we don’t know what’s been left out in the news,” she said."
+      },
+      {
+       "kind": "p",
+       "text": "Cheng added that the incident could increase the public’s distrust in the media industry, especially the TV station involved."
+      },
+      {
+       "kind": "h",
+       "text": "Journalists’ survey"
+      },
+      {
+       "kind": "p",
+       "text": "The press freedom index, based on the survey conducted among journalists, was 28.1 — down from 28.9."
+      },
+      {
+       "kind": "p",
+       "text": "A total of 199 responses were collected between September 9 and October 14 from journalists across different types of media, including television, newspapers and online outlets."
+      },
+      {
+       "kind": "p",
+       "text": "Scores for two factors — self-censorship and difficulty in obtaining information — increased."
+      },
+      {
+       "kind": "p",
+       "text": "Asked whether their media organizations faced official pressure over specific news coverage or editorial stances, 51.3 percent of respondents answered “occasionally” or “frequently.”"
+      },
+      {
+       "kind": "p",
+       "text": "Over 60 percent of reporters said it was difficult to conduct critical reporting “occasionally” or “frequently” under current laws."
+      },
+      {
+       "kind": "p",
+       "text": "Press freedom in Hong Kong has faced growing pressure since the passing of the Beijing-imposed national security law in 2020. Independent news outlets Apple Daily and Stand News closed following raids and arrests, and senior management have been charged and jailed under the security law."
+      },
+      {
+       "kind": "p",
+       "text": "Journalists have also reported being followed by unknown individuals or harassed online."
+      },
+      {
+       "kind": "p",
+       "text": "Authorities, however, have maintained that press freedom is intact."
+      },
+      {
+       "kind": "p",
+       "text": "“The media enjoy the freedom to comment on and criticize government policies, meanwhile, like everyone else, must abide by all the laws; as long as this is not in violation of the law, their right to exercise the freedom is entirely unrestricted,” the government said on December 6, in response to a joint statement by the US, Australia, Japan and other countries raising concerns about human rights in Hong Kong and mainland China."
+      }
+     ],
+     "publisher": "Global Voices",
+     "id": "d676de39dff4",
+     "category": "general",
+     "category_label": "General"
     },
     {
      "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
@@ -1188,133 +1417,6 @@
      "id": "667c75a1078b",
      "category": "human",
      "category_label": "Human interest"
-    },
-    {
-     "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya",
-     "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/",
-     "summary": "From legal battles against restrictive cybercrime laws to disputes over content moderation, Kenya’s online activists are finding new ways to hold authorities accountable and protect digital participation.",
-     "published": "2026-12-15T20:48:47+00:00",
-     "source": "Global Voices",
-     "byline": "Jean Sovon",
-     "image": "https://globalvoices.org/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-14.18.30-800x450.webp",
-     "licence": "cc-by",
-     "body": [
-      {
-       "kind": "p",
-       "text": "Kenya’s digital communities face growing challenges in defending online freedom, digital rights, and inclusive civic spaces"
-      },
-      {
-       "kind": "p",
-       "text": "Originally published on Global Voices"
-      },
-      {
-       "kind": "p",
-       "text": "Angela Minayo, Kenyan human rights lawyer and Digital Rights and Policy Programs Officer at Article 19 Eastern Africa. Image from Jean Sovon. Used with permission."
-      },
-      {
-       "kind": "p",
-       "text": "This post is part of Global Voices’ December 2026 Spotlight series, “Digital communities.” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights, will explore the multiverse of digital communities — starting with our own. You can support this coverage by donating here."
-      },
-      {
-       "kind": "p",
-       "text": "As digital spaces increasingly become platforms for freedom of expression, civic engagement and social mobilization, protecting these spaces has become a major concern for human rights defenders. In Kenya, where digital communities play an active role in public debate and regularly hold authorities accountable, online freedom continues to face significant challenges, including censorship, surveillance, restrictive laws and unequal access to the internet."
-      },
-      {
-       "kind": "p",
-       "text": "It is against this backdrop that Global Voices met Angela Minayo, Kenyan human rights lawyer and Digital Rights and Policy Programs Officer at Article 19 Eastern Africa, on the sidelines of the Internet Governance Forum (IGF), taking place from December 14 to 18, 2026, in Nairobi, Kenya. She also works on freedom of expression online, accessibility of the internet, and data protection"
-      },
-      {
-       "kind": "p",
-       "text": "In this interview, she discusses the challenges facing digital communities in Kenya, the resilience strategies they are developing, and the role of civil society in defending a free, open, and inclusive digital space."
-      },
-      {
-       "kind": "p",
-       "text": "Jean Sovon (JS): What are the main challenges facing digital communities in Kenya today?"
-      },
-      {
-       "kind": "p",
-       "text": "Angela Minayo (AM): Sure, it’s a thriving community. We’re very active online. You might know of Kenyans on Twitter. We call out the government for excesses. We try to innovate and make the community our own as much as possible."
-      },
-      {
-       "kind": "p",
-       "text": "But we do face challenges. Some of the challenges include laws such as the Computer Misuse and Cybercrimes Act (2018), which has some very retrogressive laws. Albeit we were successful."
-      },
-      {
-       "kind": "p",
-       "text": "We went to the High Court and then the Court of Appeal to challenge some sections of that law. Two of those sections were declared to be unconstitutional. One was on publication of false information, and the other one was on publication of false information about someone’s character."
-      },
-      {
-       "kind": "p",
-       "text": "So we still continue to have issues around how governments see online communities as threats. They see bloggers and influencers as people they want to control, rather than people who are necessary for a thriving digital community."
-      },
-      {
-       "kind": "p",
-       "text": "The main challenges facing digital communities are censorship, surveillance, and we still have issues around connectivity. There are still parts of the country that are not connected to the internet. So these are things that maybe you might take for granted. But we don’t experience the online environment the same, just because connectivity can change."
-      },
-      {
-       "kind": "p",
-       "text": "JS: How are online activities and digital communities dealing with censorship, surveillance and online harassment?"
-      },
-      {
-       "kind": "p",
-       "text": "AM: We’re a very resilient community. I would say we continue to hold the government accountable whenever we feel that repression has gone a bit overboard beyond international human rights standards on free expression. We’ve gone to court. We’ve gone to the streets to protest. We’ve done interviews with both local and international media saying how important it is to have open digital spaces and asking that the government not go beyond necessary and lawful limitations on freedom of expression."
-      },
-      {
-       "kind": "p",
-       "text": "JS: Does the government hear your advocacy?"
-      },
-      {
-       "kind": "p",
-       "text": "AM: They do hear our advocacy. Sometimes they disagree with us. But the most important thing is to continue the engagement, not to close those doors. We still need governments to make better laws. And that means we cannot just shut them down because they have failed in one legal attempt or the other."
-      },
-      {
-       "kind": "p",
-       "text": "We continue to engage government agencies like the Communications Authority of Kenya and the Media Council of Kenya, because these are necessary sectors, our players that we need partnerships with to make the freedom online a reality for the majority of Kenyans who are online."
-      },
-      {
-       "kind": "p",
-       "text": "JS: What are you (Article 19) doing to protect freedom of expression and ensure a safe and inclusive digital space for everyone in Kenya?"
-      },
-      {
-       "kind": "p",
-       "text": "AM: We do a lot of research, especially on new and emerging technologies and how they impact freedom of expression. We also go to court."
-      },
-      {
-       "kind": "p",
-       "text": "As I’ve told you in the case that we just won at the Court of Appeal on Sections 22 and 23 of the Computer Misuse and Cybercrimes Act, we engage the government, through trainings, meetings, events like this, just to explain to them the importance of freedom of expression for people."
-      },
-      {
-       "kind": "p",
-       "text": "I know that governments have their own priorities, but as civil society, we continue to remind them of their human rights obligations to safeguard freedom of expression and access to information for all Kenyans. In terms of inclusion, we try to talk to other stakeholder groups, but for the digital rights program, we are very much interested in the online community, who we think are most affected by content moderation actions, platform policies and operations that sometimes would lead to suspension of accounts, removal of comment posts, and things like that."
-      },
-      {
-       "kind": "p",
-       "text": "Last year, we made a submission to the Oversight Board, which is META’s complaints handling body, on a post that was removed in Kenya containing the word tugege. Tugege is a vernacular language here, meaning “imbecile” or “zombie.” But the context in which it was used was actually in a political context."
-      },
-      {
-       "kind": "p",
-       "text": "Tugege refers to people who follow the government blindly, without questioning or critical thoughts. And so we explained to the board that such a comment should not be removed just because it contains that word. This shows the importance of engaging local communities when regulating content online, because we have more context than some AI systems might have, for instance."
-      },
-      {
-       "kind": "p",
-       "text": "JS: Do you think an event like this IGF can change something in your country or in our region?"
-      },
-      {
-       "kind": "p",
-       "text": "AM: Yes, it does. The IGF provides a unique platform where governments, tech companies, and civil society organizations can sit together and talk about problems that happen when we’re trying to govern the internet."
-      },
-      {
-       "kind": "p",
-       "text": "Sometimes the governments need such forums to hear different diverse opinions beyond cabinet meetings and legislative proposals that have been drafted. This is an important forum to hold the government accountable as well, to tell them that what you did is wrong, like the session we just had on Zambia canceling RightsCon. We are able to speak freely and tell them that this was wrong, that this sends a bad message to other governments regarding human rights convenings like this one. So the IGF remains a necessary multistakeholder process."
-      }
-     ],
-     "publisher": "Global Voices",
-     "id": "a14a7a242d66",
-     "category": "crime",
-     "category_label": "Crime",
-     "figures": [
-      "19 Eastern Africa"
-     ]
     }
    ]
   },
@@ -1473,59 +1575,45 @@
    "upsc": false,
    "items": [
     {
-     "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-     "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-     "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-     "published": "2026-12-16T09:11:30+00:00",
+     "title": "Interest rate vote on knife-edge ahead of decision",
+     "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+     "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+     "published": "2026-12-17T00:07:29+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48d9/live/09b95f80-f966-11f1-aa4a-73337801dd7a.jpg",
      "licence": "linkout",
-     "id": "cd62463176ce",
-     "category": "money",
-     "category_label": "Money & scams"
-    },
-    {
-     "title": "What is happening to UK prices?",
-     "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-     "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-     "published": "2026-12-16T12:28:25+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg",
-     "licence": "linkout",
-     "id": "40bdd26225dc",
-     "category": "money",
-     "category_label": "Money & scams"
-    },
-    {
-     "title": "Travelodge criticised for ending bookings for rough sleepers",
-     "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-     "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-     "published": "2026-12-16T14:12:01+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
-     "licence": "linkout",
-     "id": "89cbf796ca0e",
+     "id": "7ac715073952",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Government to propose £150 fee on all households to fund BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-     "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-     "published": "2026-12-16T09:09:25+00:00",
+     "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+     "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+     "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+     "published": "2026-12-16T22:31:12+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/088e/live/22f01170-f97e-11f1-be5f-ddde268a644a.png",
      "licence": "linkout",
-     "id": "a240c7fd0f8b",
+     "id": "de417350c8ff",
      "category": "politics",
-     "category_label": "Political controversy",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+     "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+     "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+     "published": "2026-12-17T00:10:30+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
+     "licence": "linkout",
+     "id": "61f399e23649",
+     "category": "general",
+     "category_label": "General",
      "figures": [
-      "£150  fee on all households",
-      "£180."
+      "£83  a year pension forecast"
      ]
     },
     {
@@ -1546,6 +1634,22 @@
       "13 hours due to CNG stops",
       "₹10,545  and pay ₹35,000",
       "₹35,000  in compensation and litigation"
+     ]
+    },
+    {
+     "title": "IT Dept called ₹3.69 cr deposited by bangle traders in woman’s accounts ‘unexplained income’; why ITAT gave relief?",
+     "url": "https://www.livemint.com/money/it-dept-called-rs-3-69-cr-deposited-by-bangle-traders-in-woman-s-accounts-unexplained-income-why-itat-gave-relief-11797432582806.html",
+     "summary": "The ruling highlights that large deposits alone do not establish undisclosed income. However, taxpayers must still explain the nature and source of transactions and maintain adequate documentation.",
+     "published": "2026-12-16T15:14:04+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/16/600x338/ITAT_Relief_in_Unexplained_Income_1797433409290_Obp7_1797433409447_nyLF_e184daea-65c7-4a86-a116-d49ebd0356e6_6TU9.jpg",
+     "licence": "linkout",
+     "id": "e37a8d434c0b",
+     "category": "mystery",
+     "category_label": "Mystery & investigation",
+     "figures": [
+      "₹3.69  cr deposited by bangle"
      ]
     },
     {
@@ -1592,10 +1696,39 @@
    "upsc": false,
    "items": [
     {
+     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+     "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+     "published": "2026-12-17T00:18:13+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+     "licence": "linkout",
+     "id": "193de4c2c4b1",
+     "category": "crime",
+     "category_label": "Crime"
+    },
+    {
+     "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+     "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+     "published": "2026-12-16T21:15:58+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+     "licence": "linkout",
+     "id": "4494dbe0692a",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "figures": [
+      "$1bn over 'pushing' AI tools"
+     ]
+    },
+    {
      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-     "published": "2026-12-16T18:25:15+00:00",
+     "published": "2026-12-16T19:05:16+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
@@ -1634,33 +1767,17 @@
      ]
     },
     {
-     "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-     "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-     "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
-     "published": "2026-12-16T07:42:40+00:00",
-     "source": "BBC News",
+     "title": "Artificial intelligence drives divergent emission futures",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5",
+     "summary": "Artificial intelligence drives divergent emission futures Nature",
+     "published": "2026-12-16T13:38:34+00:00",
+     "source": "Nature",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
+     "image": null,
      "licence": "linkout",
-     "id": "0c95bc33b9e5",
+     "id": "f7e9b45ef29c",
      "category": "tech",
      "category_label": "AI & technology"
-    },
-    {
-     "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-     "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-     "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-     "published": "2026-12-16T06:21:05+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
-     "licence": "linkout",
-     "id": "a9d60f6bbd76",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "figures": [
-      "100 artificial intelligence terms in British"
-     ]
     },
     {
      "title": "Artificial Intelligence and Cybersecurity: From Protecting Data to Protecting Autonomous Systems",
@@ -1690,45 +1807,6 @@
      "figures": [
       "15 nations , beats US, China"
      ]
-    },
-    {
-     "title": "McDonaldisation of creativity in the age of artificial intelligence",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdWpiY3pzYkZiUnY5QWZZeUc2cEJscEl0NDF6MFFuUjdaWVZDUVVuVC1peTg5SWJ4NVZHWDJJWGR6RXd2OFN6dEdpTlZHbkYybExfWDQtaXZoX3dkYWttdXk2ejZGS0F0TFRTNXVhZlQ5SmdHdGJqcnhWMFBnc3owSjdHejRrdjFEZlRlMGk3eEwxUGVPNVJaWDZONkh4d2NJNGFnTklXb3JzZENJd296bTZZQU9MNTg2eDBPMGozZjJKaUFveEdXNC15R1jSAdMBQVVfeXFMTnppdXJMSnhmNDJRUHdYanhBdEtSbGRTa1U4WkE1R0hfZGlSWklORUwwMTVkUTdQTzVCR3B3b2FpNHYxLTlWVDQ0alF2TVdUQ0xoRlMwMm1kTDAzQUd3OVhldDVRUlI3b3B2LW9CbWJ0U3ZNd25mRGpMdjVEc0RrUXFYbnpNcHQ3b0ZTVUdRZzJETHBWdXkwbXoxMGxEUWM3eEpUcHRzN3p3WThEV2s1TWNjdVFHdXMxeVdOM3ZsYUNsaWdWbHk5ellrc0NHUXBveGpMOA?oc=5",
-     "summary": "McDonaldisation of creativity in the age of artificial intelligence The Hindu",
-     "published": "2026-12-16T02:00:00+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "6449acd9dccd",
-     "category": "tech",
-     "category_label": "AI & technology"
-    },
-    {
-     "title": "Hyundai Motor spin-off Dtonic eyes wider market for high-speed AI data processing",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92cjJBZERyVDJmT2RTcGE2bTZCeGlCeWJscWpGM3FIdzY5NzRHc2liWVFVM0I0ZzFta0hVMEFOQnpndEN1ekxWNGhtdGgtaTRTMTktOWhaeEhWdU9XYXBwek1PcklGTDdwdl9jQnZzQ1JJQlhYQllMNm9McVdyU3M?oc=5",
-     "summary": "Hyundai Motor spin-off Dtonic eyes wider market for high-speed AI data processing KED Global",
-     "published": "2026-12-16T08:16:00+00:00",
-     "source": "KED Global",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "14d9b7014393",
-     "category": "money",
-     "category_label": "Money & scams"
-    },
-    {
-     "title": "G20 declaration calls AI \"Super Intelligence\" out of \"respect for US presidency\"",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSm5DZDZlOXNrbW8zT0lEdWIxNks3ZUdadUxQVkVBYTMwYkQ0WG1XR2dtUWtyd2NrS1JMQ1FHWnhLdll1QUlreEQwMlhodTNSeHU1RGVpRmF6TWRVWE9mTDl0UXpBSWw4NXlwMXhLdUVpMDk2R2hOT1dMdUZTZlVWVER3Yk1yblZ4ZktCdGJlYjdnSVc5V0wxQnBZdEdoSGVhQUNsZFB2NHFfUmtGSkJiUjB6aGJtOGp4bC10WHY5VjZRSkRqZkY4?oc=5",
-     "summary": "G20 declaration calls AI \"Super Intelligence\" out of \"respect for US presidency\" ANI News",
-     "published": "2026-12-16T02:41:00+00:00",
-     "source": "ANI News",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "138bbd4e6d7e",
-     "category": "tech",
-     "category_label": "AI & technology"
     }
    ]
   },
@@ -1799,19 +1877,6 @@
    "upsc": false,
    "items": [
     {
-     "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
-     "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
-     "summary": "The artwork, which Banksy has named \"the office party\", has appeared in Skinner Street in Newport.",
-     "published": "2026-12-16T15:33:19+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d13b/live/50361540-f969-11f1-8195-9b194497d3ab.jpg",
-     "licence": "linkout",
-     "id": "fa363f4a8dbf",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
      "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
      "url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
      "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
@@ -1828,17 +1893,43 @@
      ]
     },
     {
-     "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
-     "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
-     "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
-     "published": "2026-12-16T04:54:22+00:00",
+     "title": "New BBC licence fee plan for every household set out by culture secretary",
+     "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+     "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+     "published": "2026-12-16T21:27:42+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9831/live/634ec630-f8fc-11f1-8195-9b194497d3ab.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
      "licence": "linkout",
-     "id": "f6d6fc289602",
-     "category": "celebrity",
-     "category_label": "Celebrity"
+     "id": "1b6cd94ff30d",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+     "url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
+     "summary": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
+     "published": "2026-12-16T19:41:08+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4112/live/7958fb70-f984-11f1-8ec8-a5714a53bc30.jpg",
+     "licence": "linkout",
+     "id": "d908165eb421",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
+     "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
+     "summary": "The artwork, which Banksy has named \"the office party\", has appeared in Skinner Street in Newport.",
+     "published": "2026-12-16T15:33:19+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d13b/live/50361540-f969-11f1-8195-9b194497d3ab.jpg",
+     "licence": "linkout",
+     "id": "fa363f4a8dbf",
+     "category": "general",
+     "category_label": "General"
     },
     {
      "title": "How much will the new BBC licence fee cost and who will pay?",
@@ -1852,39 +1943,6 @@
      "id": "8613fb47af0a",
      "category": "general",
      "category_label": "General"
-    },
-    {
-     "title": "Messy politics of funding the BBC far from over",
-     "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
-     "summary": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
-     "published": "2026-12-16T16:01:41+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81fe/live/2b2a8f10-f92d-11f1-8195-9b194497d3ab.jpg",
-     "licence": "linkout",
-     "id": "97d512147d77",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "figures": [
-      "£150  funding plan",
-      "£30  less than the current"
-     ]
-    },
-    {
-     "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-     "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-     "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-     "published": "2026-12-16T03:00:46+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0b2/live/a351f390-f921-11f1-8195-9b194497d3ab.jpg",
-     "licence": "linkout",
-     "id": "26aa662aa5af",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "$1bn deal"
-     ]
     }
    ]
   },
@@ -1904,6 +1962,35 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a243/live/5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg",
      "licence": "linkout",
      "id": "4368c96e03ec",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
+     "url": "https://www.bbc.co.uk/news/articles/c69w9zgpkq18o?at_medium=RSS&at_campaign=rss",
+     "summary": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
+     "published": "2026-12-16T23:02:07+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fd6/live/68bcaff0-f8a3-11f1-bf9a-b5a2f62eb40e.jpg",
+     "licence": "linkout",
+     "id": "40a6308f11ce",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "9, asks mum after leukaemia diagnosis"
+     ]
+    },
+    {
+     "title": "'We're essentially still kids': The young Scots facing homelessness",
+     "url": "https://www.bbc.co.uk/news/articles/cmzx9npn0l52o?at_medium=RSS&at_campaign=rss",
+     "summary": "Youth homelessness in Scotland continues to rise. Two young people who experienced homelessness as teenagers shared how it affected their lives, relationships and futures.",
+     "published": "2026-12-16T22:49:31+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018e/live/fd3f9610-ed77-11f1-85fa-2f5ea19ff05f.jpg",
+     "licence": "linkout",
+     "id": "450ce00f4a43",
      "category": "general",
      "category_label": "General"
     },
@@ -1938,32 +2025,6 @@
      "figures": [
       "20 years could have caused her"
      ]
-    },
-    {
-     "title": "Pregnancy sickness campaigners call for more support",
-     "url": "https://www.bbc.co.uk/news/videos/ck9q8zrl8y23o?at_medium=RSS&at_campaign=rss",
-     "summary": "Campaigners calling for more support for women who experience extreme sickness during pregnancy have been backed by an MP.",
-     "published": "2026-12-16T13:41:12+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e1a/live/bf7b9d60-f952-11f1-8195-9b194497d3ab.jpg",
-     "licence": "linkout",
-     "id": "b4a39176ea59",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Birmingham named as UK's 'most generous' city",
-     "url": "https://www.bbc.co.uk/news/videos/cm4gn1ypvgl1o?at_medium=RSS&at_campaign=rss",
-     "summary": "Vinnie was born with half a heart and needs to be in a downstairs classroom, but faced being taught away from his friends.",
-     "published": "2026-12-16T10:54:52+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ff6/live/2700d700-f937-11f1-a6e4-e9bb739c70df.jpg",
-     "licence": "linkout",
-     "id": "7e27695deef9",
-     "category": "general",
-     "category_label": "General"
     }
    ]
   }
