@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:43:54.885974+00:00",
+ "generated_at": "2026-12-17T22:36:48.038404+00:00",
  "podcasts_fetched_at": "2026-12-17T18:43:41.475114+00:00",
  "markets": [
   {
@@ -39,7 +39,8 @@
    "value": 104265.0,
    "change": 1063.0,
    "changePct": 1.03,
-   "decimals": 0
+   "decimals": 0,
+   "stale": true
   },
   {
    "key": "silver",
@@ -83,16 +84,16 @@
   }
  ],
  "topics": [
-  "Venezuelan",
-  "Strike Israeli",
+  "Jazeera Hind",
+  "Bengal HIGHLIGHTS",
   "Jazeera English",
   "News",
   "Every Rahul",
-  "Chhattisgarh Assembly",
-  "Andhra Pradesh",
-  "Pallium India",
-  "Qatar Gaza",
-  "Donald Trump"
+  "Chinakuri Mine",
+  "Congress Kargil",
+  "Trump Congress",
+  "Sara Duterte",
+  "Philippines Sara"
  ],
  "sections": [
   {
@@ -102,60 +103,56 @@
    "upsc": false,
    "items": [
     {
-     "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-     "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-     "summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
-     "published": "2026-12-17T16:51:48+00:00",
+     "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+     "summary": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+     "published": "2026-12-17T22:31:11+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2406a3-1797523107.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797546649.jpg?resize=1200%2C675",
      "licence": "linkout",
-     "id": "70d3da0da36a",
+     "id": "f4261a808291",
      "category": "crime",
      "category_label": "Crime",
      "from_section": "Global News"
     },
     {
-     "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-     "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-     "published": "2026-12-17T17:37:09+00:00",
-     "source": "Al Jazeera",
+     "title": "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
+     "summary": "“Police issued lookout notices against two absconding directors of a private company, which had been operating the Chinakuri coal mine,” an officer said",
+     "published": "2026-12-17T20:43:19+00:00",
+     "source": "The Hindu",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797528717.jpg?resize=1620%2C1080&quality=80",
+     "image": "https://th-i.thgim.com/public/news/national/jcnv3s/article71825881.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-17%20at%2010.56.38%20AM.jpeg",
      "licence": "linkout",
-     "id": "010770001882",
-     "also": [
-      {
-       "source": "BBC Global News Podcast",
-       "title": "UN peacekeepers killed by Israeli artillery in Syria",
-       "url": "http://www.bbc.co.uk/programmes/p0ptp7xg",
-       "summary": "Israel apologises after a military strike hits a UN post in southern Syria, killing four Nepali peacekeepers and injuring at least ten others. Both Nepal and Syria have criticised the attack. Also: In the wake of a…"
-      }
-     ],
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "from_section": "Global News"
-    },
-    {
-     "title": "Qatar grant aims to ease Gaza’s fuel crisis",
-     "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-     "summary": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
-     "published": "2026-12-17T18:17:15+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26346491564037-1797530281.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "3f8ce03a83ae",
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "from_section": "Global News",
+     "id": "94c76ff7ded6",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "National News",
      "figures": [
-      "2.7 million litres of fuel"
+      "18 more bodies recovered, death toll"
      ]
     },
     {
-     "title": "Keith Richards letter to Tony Blair over Iraq war released in declassified papers",
+     "title": "Seven arrested in Odisha-to-Hyderabad marijuana supply network",
+     "url": "https://www.thehindu.com/news/national/telangana/seven-arrested-in-odisha-to-hyderabad-marijuana-supply-network/article71828085.ece",
+     "summary": "Police seize 21 kg of marijuana, ₹2.95 lakh, two cars, a two-wheeler and seven mobile phones",
+     "published": "2026-12-17T19:38:29+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://www.thehindu.com/theme/images/og-image.png",
+     "licence": "linkout",
+     "id": "5dfe96f937b1",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "National Hotlines",
+     "figures": [
+      "21 kg of marijuana, ₹2",
+      "₹2.95 lakh , two cars"
+     ]
+    },
+    {
+     "title": "Keith Richards' letter to Tony Blair over Iraq war released in declassified papers",
      "url": "https://www.bbc.co.uk/news/articles/crn80qvw9dneo?at_medium=RSS&at_campaign=rss",
      "summary": "Newly-released papers also show ex-Welsh MP Ann Clwyd playing a key role helping make the case for war.",
      "published": "2026-12-17T16:05:04+00:00",
@@ -169,21 +166,21 @@
      "from_section": "Culture"
     },
     {
-     "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-     "summary": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
-     "published": "2026-12-17T18:09:44+00:00",
+     "title": "Trump blasts Congress for overriding his Epstein files bill",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+     "summary": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
+     "published": "2026-12-17T22:16:29+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797530974.jpg?resize=1920%2C1080&quality=80",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797545784.jpg?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "68f145be4c33",
+     "id": "c4e9e528913e",
      "also": [
       {
-       "source": "BBC Global News Podcast",
-       "title": "US Congress defies Trump veto on Epstein files",
-       "url": "http://www.bbc.co.uk/programmes/p0pttr5p",
-       "summary": "The US House of Representatives votes by 415 to 5 to push through a bill compelling the Trump administration to release more files about the late sex offender Jeffrey Epstein. President Trump has blocked the move…"
+       "source": "BBC News",
+       "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
       }
      ],
      "category": "politics",
@@ -191,84 +188,77 @@
      "from_section": "Global News"
     },
     {
-     "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-     "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-     "summary": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
-     "published": "2026-12-17T18:07:28+00:00",
-     "source": "Al Jazeera",
+     "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+     "published": "2026-12-17T22:21:37+00:00",
+     "source": "BBC News",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23fe1a3130-1797520922.jpg?resize=1920%2C1440",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
      "licence": "linkout",
-     "id": "c9bdc5eadc82",
+     "id": "e53ffe2366d7",
      "category": "politics",
      "category_label": "Political controversy",
      "from_section": "Global News"
     },
     {
-     "title": "Sanjay Jha's Real Job As JDU Chief: Preparing The Ground For Nishant Kumar",
-     "url": "https://www.ndtv.com/india-news/sanjay-jhas-real-job-as-jdu-chief-preparing-the-ground-for-nishant-kumar-12479731#publisher=newsstand",
-     "summary": "Nishant Kumar is expected to be sworn in as deputy chief minister after January 14, in a period after Makar Sankranti when auspicious beginnings are traditionally carried out in Bihar.",
-     "published": "2026-12-17T16:36:08+00:00",
-     "source": "NDTV",
+     "title": "NISHAD party ends protest after assurance from U.P. government",
+     "url": "https://www.thehindu.com/news/national/uttar-pradesh/nishad-party-ends-protest-after-assurance-from-up-government/article71828107.ece",
+     "summary": "",
+     "published": "2026-12-17T19:23:15+00:00",
+     "source": "The Hindu",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/9ilp80buc_sanjay-jha-with-nishant-kumar-as-the-latters-father-looks-on-at-the-jdu-national-body-meet-xnishantjdu81_625x300_17_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://th-i.thgim.com/public/incoming/49nn8q/article71828620.ece/alternates/LANDSCAPE_1200/20261217318L.jpg",
      "licence": "linkout",
-     "id": "6d25a0b4cedd",
+     "id": "5d4c9b341556",
      "category": "politics",
      "category_label": "Political controversy",
-     "from_section": "National News"
-    },
-    {
-     "title": "Andhra Pradesh CM Naidu calls tourism a growth engine for State economy",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-naidu-calls-tourism-a-growth-engine-for-state-economy/article71828317.ece",
-     "summary": "The government has set targets to set up 50,000 star-category hotel rooms, 10,000 homestays, 25 world-class tourist destinations and 100 tourism experience centres across the State, says CM",
-     "published": "2026-12-17T18:29:51+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/oxbe79/article71828559.ece/alternates/LANDSCAPE_1200/10745_17_12_2026_23_8_6_2_IMG_20261217_WA0080.JPG",
-     "licence": "linkout",
-     "id": "4b73f7e6466c",
-     "category": "money",
-     "category_label": "Money & scams",
-     "from_section": "National News",
-     "figures": [
-      "50,000 star -category hotel rooms, 10,000",
-      "10,000 homestays , 25 world-class tourist",
-      "25 world -class tourist destinations",
-      "100 tourism experience centres across"
-     ]
-    },
-    {
-     "title": "GST taxpayer outreach programme in Thrissur",
-     "url": "https://www.thehindu.com/news/national/kerala/gst-taxpayer-outreach-programme-in-thrissur/article71827402.ece",
-     "summary": "",
-     "published": "2026-12-17T17:59:55+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://www.thehindu.com/theme/images/og-image.png",
-     "licence": "linkout",
-     "id": "505fcf94d0fc",
-     "category": "money",
-     "category_label": "Money & scams",
      "from_section": "National Hotlines"
     },
     {
-     "title": "\"Surprised At The Final Amount\": SRH's Rs 15.25 Crore Star B Yeswanth On IPL Auction Buy",
-     "url": "https://sports.ndtv.com/ipl-2027/surprised-at-the-final-amount-srhs-rs-15-25-crore-star-b-yeswanth-on-ipl-auction-buy-12479329#publisher=newsstand",
-     "summary": "Every good superhero story needs a twist in the third act. Bailapudi Yeswanth, who writes them whenever he is not on the ground, got his superhero-like story on Wednesday when Sunrisers Hyderabad paid a whopping Rs 15.25 crore for the leg-spinner at the IPL 2027 auction.",
-     "published": "2026-12-17T17:40:21+00:00",
-     "source": "NDTV Sports",
+     "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+     "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+     "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+     "published": "2026-12-17T15:34:08+00:00",
+     "source": "BBC News",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/nvo7lb6f0_b-yeswanth_625x300_16_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
      "licence": "linkout",
-     "id": "035f165e5d8d",
+     "id": "7ac715073952",
      "category": "money",
      "category_label": "Money & scams",
-     "from_section": "Sports",
+     "from_section": "Business"
+    },
+    {
+     "title": "Tamil Nadu forest minister Ranjith Kumar appears in Erode court in Rs 5 crore cheque fraud case, denies a",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPaGk2bl9kM1BoemlaSlNDQmZ3X0d0Wlh0UEV1eVhFQlo4dW9Jc1V6TWhZS0ZDQWxJMHBJODBZeVdtcU5ET0VJYnVkMVgteTBOZ1BSRDZUczV1SjlRdU5VbEMxTWtVdHEwc3d4RXlaYzUzWl9JQVl4eW90OVNpZThxXy13dXI5WGhISDNhYkdMd3U4WUxaR0NocmtuSmZUTjlwMTF6WmdEMDh4T09CbWFfV3BMZElvRzZWNVpfT1A2eEJ6ek5ia0NmcmJud0tKLXNWT3d1NE0taXhZYnZSX2FtQnp6MlgzT3J3cVZ1a1ZJUzVCV3lvVTZ3b21KdUxSM1pabV9Lc3ZsR0hxWXB3NHoyMFgwUnFYNU4zXzBXZ9IBogJBVV95cUxPZkFZZGtjRzJGSVdZMGtjN3RkMWRURjhFcjhFQTVwWjJKeTlnbDdSVDlISFRkaGJRRmlUSkRRdnhiZlRVQXc1OF9DWWtLNDNtQjZCR3hPc1dzNzBPdnBTY3paY2V1VmROV1owNzlFdEtnQ0pVR0d4WlNyQy1ZaHBpdURuV3BWamhmaXZid0ZkS0U3UVU4VE14ald5cnk1Q2hTOFR2TDhjVEdxcG4tcXlIZnBSblg2THFmckNsRFVib3FETlUwRlBIdXpGcHl3MVZfNklrRTV0YzJBUWFGMzNqdUZSb0gwTXZrSm9uS2I1d08wVHJ2YVVVOHV1T081RXBHVmE0UmhwcWcxcmx5M0ZHbkp2M1UtYjlrMGY5V3RFekxBZw?oc=5",
+     "summary": "Tamil Nadu forest minister Ranjith Kumar appears in Erode court in Rs 5 crore cheque fraud case, denies a The Times of India",
+     "published": "2026-12-17T13:29:00+00:00",
+     "source": "The Times of India",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "bcfef625b4a8",
+     "category": "money",
+     "category_label": "Money & scams",
+     "from_section": "Scandals & Investigations",
      "figures": [
-      "Rs 15.25 Crore Star B Yeswanth",
-      "Rs 15.25 crore for the leg-spinner"
+      "Rs 5 crore cheque fraud case, denies"
      ]
+    },
+    {
+     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+     "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+     "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+     "published": "2026-12-17T06:22:05+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+     "licence": "linkout",
+     "id": "a601ed24888b",
+     "category": "money",
+     "category_label": "Money & scams",
+     "from_section": "Global Hotline"
     },
     {
      "title": "Robert Pattinson will be 'a rock star James Bond', director says",
@@ -283,23 +273,6 @@
      "category": "celebrity",
      "category_label": "Celebrity",
      "from_section": "Culture"
-    },
-    {
-     "title": "5 More Bodies Found, Second Blast Possible At Asansol Mine, Warn Experts",
-     "url": "https://www.ndtv.com/india-news/second-blast-possible-at-asansol-mine-warn-experts-12479727#publisher=newsstand",
-     "summary": "A member of the ECL rescue team said when an explosion occurs, \"survival is extremely difficult because the initial blast is often followed by a secondary explosion involving coal dust, which complicates the situation\".",
-     "published": "2026-12-17T16:34:39+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/piv59kopt_asansol_625x300_16_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "013077f86408",
-     "category": "human",
-     "category_label": "Human interest",
-     "from_section": "National News",
-     "figures": [
-      "5 More Bodies Found, Second Blast"
-     ]
     },
     {
      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
@@ -360,82 +333,91 @@
      "from_section": "Technology"
     },
     {
-     "title": "Artificial Intelligence Technology Solutions Inc. Subsidiary Robotic Assistance Devices Receives First Paid Order for RAIA",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2hlZm1EVkN3TjJSVnV1MzBRZTIyb2piX0NuSklqY0hDNHFyUVhhMzFnbmhNa1NrR1pjZ1hxRUR1RDlnbjhTSmQzNmdYSXpiVnFPRmFuUlpqb1NfcmRlR1EwVVFadWZneElOTVdsWThqSTEwVlp6RXpMaEFyamQ3RmE4MUVZcTIweGU4UFE4TWQxQzE4YUdyc0pEOUZsLVB3R01zUmVPZDNFSE5SdUI2OS16d2xzV1MxN1dqUA?oc=5",
-     "summary": "Artificial Intelligence Technology Solutions Inc. Subsidiary Robotic Assistance Devices Receives First Paid Order for RAIA Nasdaq",
-     "published": "2026-12-17T12:38:00+00:00",
-     "source": "Nasdaq",
+     "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+     "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+     "published": "2026-12-17T21:46:18+00:00",
+     "source": "Al Jazeera",
      "byline": "",
-     "image": null,
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP10050512031-1797539732.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "3ece895b9c92",
+     "id": "e9f54a5dd115",
      "category": "tech",
      "category_label": "AI & technology",
-     "from_section": "Technology"
+     "from_section": "Global News"
     },
     {
-     "title": "From technology users to digital leaders: Uzbekistan’s teachers embrace AI for better learning",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXpoY2tYdUNZRlFSWUNvckU0MzJ3NC1Lb3MwbERTeThyai03WGh4aUg3VW8tb1BVdmRpNU13WWRDNFBjcVdPT3JNbnRkYXNQYkpIR2FIWVQ5YkVodDQxYURGaExyYXlxVzVnU1ZvbmJVZTJPOF9GZ0tILTlrc3VSbDNsRXl1dWFMWU1zd0tfT1FlV0ZrZnBGVU9fbkVqXzJob1JuanNVS1BxVTV0c0xtNmtJV3NOQQ?oc=5",
-     "summary": "From technology users to digital leaders: Uzbekistan’s teachers embrace AI for better learning UNESCO",
-     "published": "2026-12-17T12:35:51+00:00",
-     "source": "UNESCO",
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+     "published": "2026-12-17T21:20:29+00:00",
+     "source": "BBC News",
      "byline": "",
-     "image": null,
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
      "licence": "linkout",
-     "id": "e430a7cb33a2",
+     "id": "40c3cf6b0ec3",
      "category": "tech",
      "category_label": "AI & technology",
-     "from_section": "Technology"
+     "from_section": "Business"
     },
     {
-     "title": "South Africa vs England Highlights, 1st Test Day 1: Anrich Nortje Scalps 6 Wickets, Halts England Charge",
-     "url": "https://sports.ndtv.com/cricket/south-africa-vs-england-live-score-1st-test-day-1-live-updates-sa-vs-eng-joe-root-marco-jansen-ryan-rickelton-cricket-12477030#publisher=newsstand",
-     "summary": "South Africa vs England Updates: Fiery fast bowling by Anrich Nortje sparked an England collapse on the first day of the first Test against South Africa at Johannesburg on Thursday.",
-     "published": "2026-12-17T17:33:09+00:00",
+     "title": "Aditya Birla Group-Led Consortium Completes Acquisition Of RCB; Aryaman Birla Named Chairman",
+     "url": "https://sports.ndtv.com/ipl-2027/aditya-birla-group-led-consortium-completes-acquisition-of-rcb-aryaman-birla-named-chairman-12480112#publisher=newsstand",
+     "summary": "The acquisition includes RCB's men's team in the Indian Premier League (IPL) and its women's team in the Women's Premier League (WPL).",
+     "published": "2026-12-17T18:34:34+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/cwcnndz5k_team-south-africa-getty_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/1shvq6c14_rcb-afp_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "8147e4681e96",
+     "id": "9ef301633c66",
      "category": "sports",
      "category_label": "Sports",
-     "from_section": "Sports",
-     "figures": [
-      "6 Wickets , Halts England Charge"
-     ]
+     "from_section": "Sports"
     },
     {
-     "title": "\"Will Learn A Lot From Vaibhav Sooryavanshi\": Rajasthan Royals' 17-Year-Old Star Vikalp Tiwari On IPL Auction Buy",
-     "url": "https://sports.ndtv.com/ipl-2027/will-learn-a-lot-from-vaibhav-sooryavanshi-rajasthan-royals-17-year-old-star-vikalp-tiwari-on-ipl-auction-buy-12479513#publisher=newsstand",
-     "summary": "Newly-signed Rajasthan Royals (RR) batting all-rounder Vikalp Tiwari, 17, spoke on his acquisition by the pink franchise, playing alongside rising Indian batting prodigy Vaibhav Sooryavanshi and his cricketing idols.",
-     "published": "2026-12-17T17:29:38+00:00",
+     "title": "Coco Gauff’s Former Coach Brad Gilbert Takes Aim At LeBron James With Bold Steph Curry And Kobe Bryant Claim",
+     "url": "https://sports.ndtv.com/us/nba/coco-gauff-s-former-coach-brad-gilbert-takes-aim-at-lebron-james-with-bold-steph-curry-and-kobe-bryant-claim-12480217#publisher=newsstand",
+     "summary": "Brad Gilbert backed Joe Shasky's criticism of LeBron James, questioned his influence on team decisions and agreed that Stephen Curry and Kobe Bryant were better players.",
+     "published": "2026-12-17T18:29:11+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/n5tpoer4i_vikalp-tiwari_625x300_17_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/8rfha8uqr_lebron-james_625x300_15_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "8709e8e6266d",
+     "id": "966ba09f4f2c",
      "category": "sports",
      "category_label": "Sports",
-     "from_section": "Sports",
-     "figures": [
-      "17, spoke on his acquisition"
-     ]
+     "from_section": "Sports"
     },
     {
-     "title": "India Make History In Squash, Beat Switzerland To Reach First-Ever Semi-Final In World Squash Team Championships",
-     "url": "https://sports.ndtv.com/squash/india-make-history-in-squash-beat-switzerland-to-reach-first-ever-semi-final-in-world-squash-team-championships-12479310#publisher=newsstand",
-     "summary": "The Indian men's team made history on Thursday, reaching a maiden semifinal in the World Squash Team Championships 2026 after scoring an impressive 20 victory over Switzerland in Cheongju, South Korea.",
-     "published": "2026-12-17T17:23:11+00:00",
+     "title": "Why Is Marco Sturm Hesitant To Bring David Pastrnak Back Into The Boston Bruins’ Lineup?",
+     "url": "https://sports.ndtv.com/us/nhl/why-is-marco-sturm-hesitant-to-bring-david-pastrnak-back-into-the-boston-bruins-lineup-12480107#publisher=newsstand",
+     "summary": "David Pastrnak admits he may have rushed his initial comeback, while Boston Bruins head coach Marco Sturm weighs his return and workload ahead of a demanding schedule.",
+     "published": "2026-12-17T18:17:14+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/uglpqo36d_sqaush_625x300_17_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/jpvtr7uul_david-pastrnak_625x300_17_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "3428515b0981",
+     "id": "6d359b1f10e6",
      "category": "sports",
      "category_label": "Sports",
+     "from_section": "Sports"
+    },
+    {
+     "title": "Ja Morant Exposes Real Trigger Behind $25,000-Fined Bench Scuffle With Nikola Jokic",
+     "url": "https://sports.ndtv.com/us/nba/ja-morant-exposes-real-trigger-behind-25-000-fined-bench-scuffle-with-nikola-jokic-12480104#publisher=newsstand",
+     "summary": "The NBA fined Nikola Jokic and Ja Morant $25,000 each after their fourth-quarter bench scuffle and ejections in Denver's 120-111 win over Portland. Morant later explained what sparked the heated clash, while Jokic questioned why he was tossed.",
+     "published": "2026-12-17T18:17:49+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/mzvelclnl_ja-morant_625x300_06_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "811bb252318d",
+     "category": "mystery",
+     "category_label": "Mystery & investigation",
      "from_section": "Sports",
      "figures": [
-      "20 victory over Switzerland in Cheongju"
+      "$25,000 -Fined Bench Scuffle",
+      "$25,000  each after their fourth-quarter"
      ]
     },
     {
@@ -448,69 +430,9 @@
      "image": null,
      "licence": "linkout",
      "id": "5f53eb48fb61",
-     "also": [
-      {
-       "source": "India Today",
-       "title": "Asansol mine blast: West Bengal CM open to CBI probe as 44 remain trapped",
-       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZEJ1dTRHSjRsRldHeGRQZVRsWl9GV3FBUlFaLURDUmkwNjV5ODljQWFGMzJUN2ROT0RUUDNXc3pmVE84Q0RaTTI3X0QyRVlkR0hJUXRZWEEyZzNnV2hETWFUTFNnY285b0JteVpEMFppdnAxR2I0VDBLeVpvOHQzWWNlM1FVTmlYalhBb2lWMkphZzhpTGNLLXpJZGpfS016OTYwWXpLN3h5cHFjMXQweENKM3JTQUtBRVBfSGsxWndFbk1HUzZJaWhEZlJRNDJSZ2JncE1oYkhsNnpCTGpRNlBkWjctYTJDNEN1THM2UkdGUdIB9wFBVV95cUxOcUN0NzNqME1USHJoSEVickN6T24xVVNKVndwdGdhdnZfdi02c3gxNUF2X1BCUHcySU00Uktrc3ZjdmZLcXFqVi1lWGJUcHRPYUUxaTNPRHB6ODZfdXRyRUU3UkZpWjV4QzNZNklOU01Jd1c1ZTBmdlZVNDFQSkpjTE0wS0N3LXJXTDlKWG5wV0I3RHFnZXdwN3padE5sMUtmMnVMTklUSXJrZkFLb1ltT2J6aktJNTh0cVhMdEhPT3FaVGlheVBTWkZWOHpaRHI3NHpMOUd1dVZjTDNwQVpVWS1adlgxN3VPSy1ZX1hlMDFCOUNTYllR?oc=5",
-       "summary": "Asansol mine blast: West Bengal CM open to CBI probe as 44 remain trapped India Today"
-      },
-      {
-       "source": "The Times of India",
-       "title": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia",
-       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanZjMEhncFJCNDg0UnpFQ0FxYnJ3NEFIVEJOblpQM1VidV9CV2IwcmdtZTY2ZUdaQkMyZ1JuMTF4NnpDS1VhU3ZvUjhsZFQ5aEtmUG5KcUMtTHczd1U4NGE0aXBJOGdJWU90SlNGVU1nWkU0QVEzM0JMN3RmbE94RFM5d3RoMjQxM0pHM1kxeW9tdkoxNUI2MGNCc0hBSFgxSVhia29uNFJ3bEpBRHctblc5SkU0YlUwY2s1cDRGTVJGb0I3aW1tZXZDNUluV190OUxyeUUwNmpBSGoxcU4zWFZqY1BZZ9IB6wFBVV95cUxPTzVBV3FNLXhRaHpSbDlidm1Eb1dqeUdsVi1VSGNLQmNGOFl5NnVQOThIQ3owX1NZcVVzLS1tNEdtVzZwanJyem9KcF9fZ1ZDZ3RGZXhjNzQ0TTNfVXIyUW5COURLc3dLLTlqelBvYkx4NlY4UnpfdlM1Vmh1ZVh5WW5RQW1EcWpGR3ZSZ3MyaWFTVTVMaVhoSE5xcFZLeGpwdEJOTW43QUpSc0tZUW1JQ2lUa3Z4OExjcDlpN1paRFVZOVIyTWktT05jb21WQWZDTzBmSlFmQUsxeUJKSGU4dzFrcllEeEFXaEdj?oc=5",
-       "summary": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia The Times of India"
-      },
-      {
-       "source": "NDTV",
-       "title": "5 More Bodies Found, Second Blast Possible At Asansol Mine, Warn Experts",
-       "url": "https://www.ndtv.com/india-news/second-blast-possible-at-asansol-mine-warn-experts-12479727#publisher=newsstand",
-       "summary": "A member of the ECL rescue team said when an explosion occurs, \"survival is extremely difficult because the initial blast is often followed by a secondary explosion involving coal dust, which complicates the situation\"."
-      }
-     ],
      "category": "mystery",
      "category_label": "Mystery & investigation",
      "from_section": "Scandals & Investigations"
-    },
-    {
-     "title": "Son Missing After Asansol Mine Blast, Father Dies Of Shock",
-     "url": "https://www.ndtv.com/india-news/son-missing-in-asansol-coal-mine-blast-father-dies-of-shock-chinnakuri-west-bengal-12479749#publisher=newsstand",
-     "summary": "On the day the Chinakuri mine accident occurred, Sanjay had rejoined duty. Shortly after he reported for duty, the accident took place",
-     "published": "2026-12-17T16:32:19+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/9vn9hhvhs_asansol-son-father_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "75fe97529cbe",
-     "also": [
-      {
-       "source": "ANI News",
-       "title": "\"Every worker's life is precious\": Rahul Gandhi demands impartial probe, accountability over Asansol mine blast",
-       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNU3lhQkJ1Z1JwZmN3VEFFaEJoSWlKWEZ6T1pVM1I5MGN6c2EwRk1LTDJsUFMySmtkVmZVV3p4UWUxZlNMR3lqRl9nWURpTF9oUkZ4VjBxWVlzWEQ0akVuVndfRVRLbUtNcDl3a2ltRlNVcTZ3RmhCcDFzQV90X0xTbG01ZlhURDhUWFNqbzZrNlJ0a3VXSGZUeDJ3MWJlN2lHbFZ1OENTTERUYWtYSTN6ekZZTF8wRWdDV214R1BCR0w3RG8tc0M3Rks3TGhleUJkTktSX2tlQU1yZk5Rc3ZTc2hTZ2JFbG1ncG9DdG1ZbWRGaVNGRTJsT0pXUVo5Z2JS?oc=5",
-       "summary": "\"Every worker's life is precious\": Rahul Gandhi demands impartial probe, accountability over Asansol mine blast ANI News"
-      }
-     ],
-     "category": "mystery",
-     "category_label": "Mystery & investigation",
-     "from_section": "National News"
-    },
-    {
-     "title": "Asansol mine blast: West Bengal CM open to CBI probe as 44 remain trapped",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZEJ1dTRHSjRsRldHeGRQZVRsWl9GV3FBUlFaLURDUmkwNjV5ODljQWFGMzJUN2ROT0RUUDNXc3pmVE84Q0RaTTI3X0QyRVlkR0hJUXRZWEEyZzNnV2hETWFUTFNnY285b0JteVpEMFppdnAxR2I0VDBLeVpvOHQzWWNlM1FVTmlYalhBb2lWMkphZzhpTGNLLXpJZGpfS016OTYwWXpLN3h5cHFjMXQweENKM3JTQUtBRVBfSGsxWndFbk1HUzZJaWhEZlJRNDJSZ2JncE1oYkhsNnpCTGpRNlBkWjctYTJDNEN1THM2UkdGUdIB9wFBVV95cUxOcUN0NzNqME1USHJoSEVickN6T24xVVNKVndwdGdhdnZfdi02c3gxNUF2X1BCUHcySU00Uktrc3ZjdmZLcXFqVi1lWGJUcHRPYUUxaTNPRHB6ODZfdXRyRUU3UkZpWjV4QzNZNklOU01Jd1c1ZTBmdlZVNDFQSkpjTE0wS0N3LXJXTDlKWG5wV0I3RHFnZXdwN3padE5sMUtmMnVMTklUSXJrZkFLb1ltT2J6aktJNTh0cVhMdEhPT3FaVGlheVBTWkZWOHpaRHI3NHpMOUd1dVZjTDNwQVpVWS1adlgxN3VPSy1ZX1hlMDFCOUNTYllR?oc=5",
-     "summary": "Asansol mine blast: West Bengal CM open to CBI probe as 44 remain trapped India Today",
-     "published": "2026-12-16T21:58:55+00:00",
-     "source": "India Today",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "2f3bacbfb2dd",
-     "category": "mystery",
-     "category_label": "Mystery & investigation",
-     "from_section": "Scandals & Investigations",
-     "figures": [
-      "44 remain trapped",
-      "44 remain trapped India Today"
-     ]
     }
    ]
   },
@@ -526,7 +448,7 @@
      "url": "https://www.aljazeera.com/live/",
      "note": "24/7 world news",
      "summary": "24/7 world news",
-     "published": "2026-12-17T18:43:41.474672+00:00",
+     "published": "2026-12-17T22:36:35.327972+00:00",
      "image": "https://www.aljazeera.com/wp-content/uploads/2025/06/live-poster-aje-1750250701.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -537,7 +459,7 @@
      "url": "https://www.dw.com/en/live-tv/channel-english",
      "note": "Europe desk",
      "summary": "Europe desk",
-     "published": "2026-12-17T18:43:41.474683+00:00",
+     "published": "2026-12-17T22:36:35.327985+00:00",
      "image": "https://static.dw.com/image/65606691_6.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -548,7 +470,7 @@
      "url": "https://www.france24.com/en/live",
      "note": "World, from Paris",
      "summary": "World, from Paris",
-     "published": "2026-12-17T18:43:41.474687+00:00",
+     "published": "2026-12-17T22:36:35.327990+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -559,7 +481,7 @@
      "url": "https://www.ndtv.com/video/live/channel/ndtv24x7",
      "note": "India",
      "summary": "India",
-     "published": "2026-12-17T18:43:41.474690+00:00",
+     "published": "2026-12-17T22:36:35.327993+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -570,7 +492,7 @@
      "url": "https://sansadtv.nic.in/live-tv/",
      "note": "Lok Sabha & Rajya Sabha",
      "summary": "Lok Sabha & Rajya Sabha",
-     "published": "2026-12-17T18:43:41.474692+00:00",
+     "published": "2026-12-17T22:36:35.327996+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -581,7 +503,7 @@
      "url": "https://www.ddnews.gov.in/en/live-tv/",
      "note": "Public broadcaster",
      "summary": "Public broadcaster",
-     "published": "2026-12-17T18:43:41.474695+00:00",
+     "published": "2026-12-17T22:36:35.327999+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -618,28 +540,24 @@
      "image": null,
      "licence": "linkout",
      "id": "5f53eb48fb61",
-     "also": [
-      {
-       "source": "India Today",
-       "title": "Asansol mine blast: West Bengal CM open to CBI probe as 44 remain trapped",
-       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZEJ1dTRHSjRsRldHeGRQZVRsWl9GV3FBUlFaLURDUmkwNjV5ODljQWFGMzJUN2ROT0RUUDNXc3pmVE84Q0RaTTI3X0QyRVlkR0hJUXRZWEEyZzNnV2hETWFUTFNnY285b0JteVpEMFppdnAxR2I0VDBLeVpvOHQzWWNlM1FVTmlYalhBb2lWMkphZzhpTGNLLXpJZGpfS016OTYwWXpLN3h5cHFjMXQweENKM3JTQUtBRVBfSGsxWndFbk1HUzZJaWhEZlJRNDJSZ2JncE1oYkhsNnpCTGpRNlBkWjctYTJDNEN1THM2UkdGUdIB9wFBVV95cUxOcUN0NzNqME1USHJoSEVickN6T24xVVNKVndwdGdhdnZfdi02c3gxNUF2X1BCUHcySU00Uktrc3ZjdmZLcXFqVi1lWGJUcHRPYUUxaTNPRHB6ODZfdXRyRUU3UkZpWjV4QzNZNklOU01Jd1c1ZTBmdlZVNDFQSkpjTE0wS0N3LXJXTDlKWG5wV0I3RHFnZXdwN3padE5sMUtmMnVMTklUSXJrZkFLb1ltT2J6aktJNTh0cVhMdEhPT3FaVGlheVBTWkZWOHpaRHI3NHpMOUd1dVZjTDNwQVpVWS1adlgxN3VPSy1ZX1hlMDFCOUNTYllR?oc=5",
-       "summary": "Asansol mine blast: West Bengal CM open to CBI probe as 44 remain trapped India Today"
-      },
-      {
-       "source": "The Times of India",
-       "title": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia",
-       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanZjMEhncFJCNDg0UnpFQ0FxYnJ3NEFIVEJOblpQM1VidV9CV2IwcmdtZTY2ZUdaQkMyZ1JuMTF4NnpDS1VhU3ZvUjhsZFQ5aEtmUG5KcUMtTHczd1U4NGE0aXBJOGdJWU90SlNGVU1nWkU0QVEzM0JMN3RmbE94RFM5d3RoMjQxM0pHM1kxeW9tdkoxNUI2MGNCc0hBSFgxSVhia29uNFJ3bEpBRHctblc5SkU0YlUwY2s1cDRGTVJGb0I3aW1tZXZDNUluV190OUxyeUUwNmpBSGoxcU4zWFZqY1BZZ9IB6wFBVV95cUxPTzVBV3FNLXhRaHpSbDlidm1Eb1dqeUdsVi1VSGNLQmNGOFl5NnVQOThIQ3owX1NZcVVzLS1tNEdtVzZwanJyem9KcF9fZ1ZDZ3RGZXhjNzQ0TTNfVXIyUW5COURLc3dLLTlqelBvYkx4NlY4UnpfdlM1Vmh1ZVh5WW5RQW1EcWpGR3ZSZ3MyaWFTVTVMaVhoSE5xcFZLeGpwdEJOTW43QUpSc0tZUW1JQ2lUa3Z4OExjcDlpN1paRFVZOVIyTWktT05jb21WQWZDTzBmSlFmQUsxeUJKSGU4dzFrcllEeEFXaEdj?oc=5",
-       "summary": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia The Times of India"
-      },
-      {
-       "source": "NDTV",
-       "title": "5 More Bodies Found, Second Blast Possible At Asansol Mine, Warn Experts",
-       "url": "https://www.ndtv.com/india-news/second-blast-possible-at-asansol-mine-warn-experts-12479727#publisher=newsstand",
-       "summary": "A member of the ECL rescue team said when an explosion occurs, \"survival is extremely difficult because the initial blast is often followed by a secondary explosion involving coal dust, which complicates the situation\"."
-      }
-     ],
      "category": "mystery",
      "category_label": "Mystery & investigation"
+    },
+    {
+     "title": "Chinakuri Mine Tragedy: 36 Dead, Govt To Conduct Safety Audit Of All Mines Across India",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdUhSY3otZ0I1ZUl2VmtZeTJjemFfUlZ3UkhtRE9UemZFNGhuVTJrQkQ2SU1xamJaOXQzQ3RTenliLWM4ODlUcUdWVU5hNXlFVHUxdE1BNEVCZjNFNEVOengwTVUwZ2ZlVEdyampxSjc1SHQ2SHBscFI4WHVsQ1JNWWxSSG9vTThTNU1LeXZHZnZGNThqZTBZd2cyTjRpcGxncFZJRG1Ra0JMMDZrLW41UmFHN01yaUVNLVY5Sjh1TnRaQ3EzUXpTdVZVTmhZeEZhS0gxVU5HTzFoTFhzYXZoVmJCdzdtUXYxcUJpTDdIbUN0SGlQRnpFRURPTU5FN1ZiSGt0T2lyOHZVVWtBZEHSAZMCQVVfeXFMT1VJck9acEtSX1hHZHFaQlZKWGgwWDcwV1YtWkJPeVV6WDJXU3V4VU1iM2lXS193X2dKRFdteWlfNzR4M0tXb1BIbF9YRUFKbGRjZGR4d1FYeXljVDByX0sybTFKdTBBMXpESWNCM1NkbTQwbHVNTFBzdDNWbFNCZnM3S1U0aVVfV29TbEVfWV84Y2pPX180VDBNUXo0amtlektEVG9DbXNHaWswTzNBZ0ZqMXBsNzdsX1VYRjExdmItWnQyRzUtTDJBU1ZmOXJoX1o0ZzRZaUhoeTFlcS11ZGZDNmhqV04xUXRQbXNuMjE2MlpjbVo4Mll1VVVRRFVZSzRjb05FaUFHcXh5b00wY1R6YWc?oc=5",
+     "summary": "Chinakuri Mine Tragedy: 36 Dead, Govt To Conduct Safety Audit Of All Mines Across India ETV Bharat",
+     "published": "2026-12-17T12:56:32+00:00",
+     "source": "ETV Bharat",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "6620883c6a12",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "36 Dead , Govt To Conduct"
+     ]
     },
     {
      "title": "Chhattisgarh Assembly vandalism: Tribal body seeks impartial probe, claims govt ignored concerns",
@@ -655,61 +573,15 @@
      "category_label": "Political controversy"
     },
     {
-     "title": "Asansol mine blast: West Bengal CM open to CBI probe as 44 remain trapped",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZEJ1dTRHSjRsRldHeGRQZVRsWl9GV3FBUlFaLURDUmkwNjV5ODljQWFGMzJUN2ROT0RUUDNXc3pmVE84Q0RaTTI3X0QyRVlkR0hJUXRZWEEyZzNnV2hETWFUTFNnY285b0JteVpEMFppdnAxR2I0VDBLeVpvOHQzWWNlM1FVTmlYalhBb2lWMkphZzhpTGNLLXpJZGpfS016OTYwWXpLN3h5cHFjMXQweENKM3JTQUtBRVBfSGsxWndFbk1HUzZJaWhEZlJRNDJSZ2JncE1oYkhsNnpCTGpRNlBkWjctYTJDNEN1THM2UkdGUdIB9wFBVV95cUxOcUN0NzNqME1USHJoSEVickN6T24xVVNKVndwdGdhdnZfdi02c3gxNUF2X1BCUHcySU00Uktrc3ZjdmZLcXFqVi1lWGJUcHRPYUUxaTNPRHB6ODZfdXRyRUU3UkZpWjV4QzNZNklOU01Jd1c1ZTBmdlZVNDFQSkpjTE0wS0N3LXJXTDlKWG5wV0I3RHFnZXdwN3padE5sMUtmMnVMTklUSXJrZkFLb1ltT2J6aktJNTh0cVhMdEhPT3FaVGlheVBTWkZWOHpaRHI3NHpMOUd1dVZjTDNwQVpVWS1adlgxN3VPSy1ZX1hlMDFCOUNTYllR?oc=5",
-     "summary": "Asansol mine blast: West Bengal CM open to CBI probe as 44 remain trapped India Today",
-     "published": "2026-12-16T21:58:55+00:00",
-     "source": "India Today",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "2f3bacbfb2dd",
-     "category": "mystery",
-     "category_label": "Mystery & investigation",
-     "figures": [
-      "44 remain trapped",
-      "44 remain trapped India Today"
-     ]
-    },
-    {
-     "title": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanZjMEhncFJCNDg0UnpFQ0FxYnJ3NEFIVEJOblpQM1VidV9CV2IwcmdtZTY2ZUdaQkMyZ1JuMTF4NnpDS1VhU3ZvUjhsZFQ5aEtmUG5KcUMtTHczd1U4NGE0aXBJOGdJWU90SlNGVU1nWkU0QVEzM0JMN3RmbE94RFM5d3RoMjQxM0pHM1kxeW9tdkoxNUI2MGNCc0hBSFgxSVhia29uNFJ3bEpBRHctblc5SkU0YlUwY2s1cDRGTVJGb0I3aW1tZXZDNUluV190OUxyeUUwNmpBSGoxcU4zWFZqY1BZZ9IB6wFBVV95cUxPTzVBV3FNLXhRaHpSbDlidm1Eb1dqeUdsVi1VSGNLQmNGOFl5NnVQOThIQ3owX1NZcVVzLS1tNEdtVzZwanJyem9KcF9fZ1ZDZ3RGZXhjNzQ0TTNfVXIyUW5COURLc3dLLTlqelBvYkx4NlY4UnpfdlM1Vmh1ZVh5WW5RQW1EcWpGR3ZSZ3MyaWFTVTVMaVhoSE5xcFZLeGpwdEJOTW43QUpSc0tZUW1JQ2lUa3Z4OExjcDlpN1paRFVZOVIyTWktT05jb21WQWZDTzBmSlFmQUsxeUJKSGU4dzFrcllEeEFXaEdj?oc=5",
-     "summary": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia The Times of India",
-     "published": "2026-12-16T20:12:00+00:00",
-     "source": "The Times of India",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "5e74dda57ddf",
-     "category": "mystery",
-     "category_label": "Mystery & investigation"
-    },
-    {
-     "title": "Tamil Nadu forest minister Ranjith Kumar appears in Erode court in Rs 5 crore cheque fraud case, denies a",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPaGk2bl9kM1BoemlaSlNDQmZ3X0d0Wlh0UEV1eVhFQlo4dW9Jc1V6TWhZS0ZDQWxJMHBJODBZeVdtcU5ET0VJYnVkMVgteTBOZ1BSRDZUczV1SjlRdU5VbEMxTWtVdHEwc3d4RXlaYzUzWl9JQVl4eW90OVNpZThxXy13dXI5WGhISDNhYkdMd3U4WUxaR0NocmtuSmZUTjlwMTF6WmdEMDh4T09CbWFfV3BMZElvRzZWNVpfT1A2eEJ6ek5ia0NmcmJud0tKLXNWT3d1NE0taXhZYnZSX2FtQnp6MlgzT3J3cVZ1a1ZJUzVCV3lvVTZ3b21KdUxSM1pabV9Lc3ZsR0hxWXB3NHoyMFgwUnFYNU4zXzBXZ9IBogJBVV95cUxPZkFZZGtjRzJGSVdZMGtjN3RkMWRURjhFcjhFQTVwWjJKeTlnbDdSVDlISFRkaGJRRmlUSkRRdnhiZlRVQXc1OF9DWWtLNDNtQjZCR3hPc1dzNzBPdnBTY3paY2V1VmROV1owNzlFdEtnQ0pVR0d4WlNyQy1ZaHBpdURuV3BWamhmaXZid0ZkS0U3UVU4VE14ald5cnk1Q2hTOFR2TDhjVEdxcG4tcXlIZnBSblg2THFmckNsRFVib3FETlUwRlBIdXpGcHl3MVZfNklrRTV0YzJBUWFGMzNqdUZSb0gwTXZrSm9uS2I1d08wVHJ2YVVVOHV1T081RXBHVmE0UmhwcWcxcmx5M0ZHbkp2M1UtYjlrMGY5V3RFekxBZw?oc=5",
-     "summary": "Tamil Nadu forest minister Ranjith Kumar appears in Erode court in Rs 5 crore cheque fraud case, denies a The Times of India",
-     "published": "2026-12-17T13:29:00+00:00",
-     "source": "The Times of India",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "bcfef625b4a8",
-     "category": "money",
-     "category_label": "Money & scams",
-     "figures": [
-      "Rs 5 crore cheque fraud case, denies"
-     ]
-    },
-    {
      "title": "Keralam orders joint probe into fraud in 251 cooperative societies",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTW1sLU9SWk1hS2F6RUd3cWduNFlMZWZiWTFIMUE4dnBwbjcyX0NIOGVENmg0NUJIRTRfVVdHZUc5ams0UVEyUUNYdnJrYXhfMU41NWxjTHFGLTNUQjlfWTlsN3I1UERUbTlDSERHRElaY25LY1RIZTVSM0FpcE9KbUl0NU94Sm1UZ09HQkQ1Nm1BdVVOOHBoS2swekhQdDl4WEtWTTljMk1WZENadFJMUl9xei13WG5zUUdPanBha1U4TWphMS1oanFrYw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTW1sLU9SWk1hS2F6RUd3cWduNFlMZWZiWTFIMUE4dnBwbjcyX0NIOGVENmg0NUJIRTRfVVdHZUc5ams0UVEyUUNYdnJrYXhfMU41NWxjTHFGLTNUQjlfWTlsN3I1UERUbTlDSERHRElaY25LY1RIZTVSM0FpcE9KbUl0NU94Sm1UZ09HQkQ1Nm1BdVVOOHBoS2swekhQdDl4WEtWTTljMk1WZENadFJMUl9xei13WG5zUUdPanBha1U4TWphMS1oanFrY9IB0AFBVV95cUxNXzUweU5wclFiVmVqRHB6MGpCa3FNd3ZPd2E1Y2R0VU9oMXBYQXB1bUhZenZMTjFuajNhak5FdEU4SWxnOXkzdUZuVHBqaEhWQWVvS1dQMnpPbGVqRUc2ZDdGZTVHUjBDdGd5QzBieHhlN0hXVU9Ma05fUGU2RW5BS2Y3d0ZMb3l6RTE3UDhmZ0F5R1UxejFhcHhfTG9LcjFjQ3NwLW8xUzJIb1A1aUF3TmdVODhnZ1Z3VUlXb2hTb202UUx6amVxb2l4MVlyYnFN?oc=5",
      "summary": "Keralam orders joint probe into fraud in 251 cooperative societies India Today",
      "published": "2026-12-17T05:14:56+00:00",
      "source": "India Today",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "25f77f9693bd",
+     "id": "7eec17cdbf78",
      "category": "money",
      "category_label": "Money & scams",
      "figures": [
@@ -726,105 +598,147 @@
    "upsc": false,
    "items": [
     {
-     "title": "Andhra Pradesh CM Naidu calls tourism a growth engine for State economy",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-naidu-calls-tourism-a-growth-engine-for-state-economy/article71828317.ece",
-     "summary": "The government has set targets to set up 50,000 star-category hotel rooms, 10,000 homestays, 25 world-class tourist destinations and 100 tourism experience centres across the State, says CM",
-     "published": "2026-12-17T18:29:51+00:00",
+     "title": "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
+     "summary": "“Police issued lookout notices against two absconding directors of a private company, which had been operating the Chinakuri coal mine,” an officer said",
+     "published": "2026-12-17T20:43:19+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/oxbe79/article71828559.ece/alternates/LANDSCAPE_1200/10745_17_12_2026_23_8_6_2_IMG_20261217_WA0080.JPG",
+     "image": "https://th-i.thgim.com/public/news/national/jcnv3s/article71825881.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-17%20at%2010.56.38%20AM.jpeg",
      "licence": "linkout",
-     "id": "4b73f7e6466c",
-     "category": "money",
-     "category_label": "Money & scams",
+     "id": "94c76ff7ded6",
+     "category": "crime",
+     "category_label": "Crime",
      "figures": [
-      "50,000 star -category hotel rooms, 10,000",
-      "10,000 homestays , 25 world-class tourist",
-      "25 world -class tourist destinations",
-      "100 tourism experience centres across"
+      "18 more bodies recovered, death toll"
      ]
     },
     {
-     "title": "Pallium India to hosts Christmas and New Year celebrations",
-     "url": "https://www.thehindu.com/news/national/kerala/pallium-india-to-hosts-christmas-and-new-year-celebrations/article71827535.ece",
-     "summary": "",
-     "published": "2026-12-17T18:15:31+00:00",
+     "title": "Congress spars with Kargil seminary as BJP councillors attend ‘united hill council’ meet",
+     "url": "https://www.thehindu.com/news/national/ladakh/congress-spars-with-kargil-seminary-as-bjp-councillors-attend-united-hill-council-meet/article71827887.ece",
+     "summary": "The JUIAK, which holds sway among the Shia population in Kargil, held a meeting of the elected councillors in the district. It has proposed the idea of forming what it called United Kargil Council",
+     "published": "2026-12-17T20:09:55+00:00",
      "source": "The Hindu",
      "byline": "",
      "image": "https://www.thehindu.com/theme/images/og-image.png",
      "licence": "linkout",
-     "id": "51a18baca815",
+     "id": "88083ce3f154",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Water entering underground petrol storage tank in Vijayawada was accidental, say Dealers’ Association",
-     "url": "https://www.thehindu.com/news/cities/Vijayawada/water-entering-underground-petrol-storage-tank-in-vijayawada-was-accidental-say-dealers-association/article71828122.ece",
-     "summary": "It is the responsibility of the oil companies to ensure that water does not enter underground petrol tanks, says Krishna District Petrol and Diesel Dealers Association",
-     "published": "2026-12-17T18:12:42+00:00",
+     "title": "Rahul Gandhi slams Madhya Pradesh government over women being made to sit-ups",
+     "url": "https://www.thehindu.com/news/national/madhya-pradesh/rahul-gandhi-slams-madhya-pradesh-government-over-women-being-made-to-sit-ups/article71827900.ece",
+     "summary": "A video, reportedly about two months old, has gone viral on on the internet showing five women being made to do uthak-baithak (sit-ups while holding their ears) as punishment for collecting green wood",
+     "published": "2026-12-17T20:00:34+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/g5kmps/article71828540.ece/alternates/LANDSCAPE_1200/10215_17_12_2026_21_57_53_1_IMG_20261217_210858.JPG",
+     "image": "https://th-i.thgim.com/public/incoming/cbfcvu/article71828631.ece/alternates/LANDSCAPE_1200/20261217623L.jpg",
      "licence": "linkout",
-     "id": "7523e6026ccd",
+     "id": "32c0542cca5f",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Pinarayi flays State move to hold a fresh feasibility study for West Coast waterway",
-     "url": "https://www.thehindu.com/news/national/kerala/pinarayi-flays-state-move-to-hold-a-fresh-feasibility-study-for-west-coast-waterway/article71827394.ece",
-     "summary": "",
-     "published": "2026-12-17T18:05:17+00:00",
+     "title": "U.P. carry out crackdown on counterfeit medicines, busts supply networks",
+     "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-carry-out-crackdown-on-counterfeit-medicines-busts-supply-networks/article71827998.ece",
+     "summary": "Uttar Pradesh Food Safety and Drug Administration said the crackdown has covered nine districts of Uttar Pradesh, including Agra, Lucknow, Raebareli, Varanasi, Saharanpur, Gonda, Meerut, Moradabad and Kanpur",
+     "published": "2026-12-17T19:53:06+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://www.thehindu.com/theme/images/og-image.png",
+     "image": "https://th-i.thgim.com/public/incoming/6tx74a/article71828630.ece/alternates/LANDSCAPE_1200/IMG_BL0709_Pulse_Lead_2_1_2PGGC0AI.jpg",
      "licence": "linkout",
-     "id": "e35bd2e8ff2e",
+     "id": "9629e665b1c1",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "NASA recognises VIT-A.P. students for reporting critical security risks",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/nasa-recognises-vit-ap-students-for-reporting-critical-security-risks/article71828003.ece",
-     "summary": "Second-year student Krishnab Sarkar and third-year student Swarnim Bandekar, both members of VIT-AP’s Centres of Excellence, report Remote Code Execution vulnerabilities in the NASA system",
-     "published": "2026-12-17T18:02:29+00:00",
+     "title": "Delhi SIR: Excluded electors get more time to seek inclusion; no door-to-door visits by BLOs in the extended window",
+     "url": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-excluded-electors-get-more-time-to-seek-inclusion-no-door-to-door-visits-by-blos-in-the-extended-window/article71828064.ece",
+     "summary": "Over concerns of restoration of old EPIC numbers for ASDD electors who had applied for re-inclusion through Form 6, Delhi officials said proposal was sent but not accepted by ECI.",
+     "published": "2026-12-17T19:45:02+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/v917e2/article71828519.ece/alternates/LANDSCAPE_1200/10745_17_12_2026_22_1_10_1_IMG_20261217_WA0043.JPG",
+     "image": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-newdelhi/xddy5b/article71763323.ece/alternates/LANDSCAPE_1200/SIR-LEAD_GPEGSAGPEGSC0C3.3.jpg.jpg",
      "licence": "linkout",
-     "id": "82750602c59e",
+     "id": "e98f1d8b158a",
      "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Flight Cancellations Impacted 6.57 Lakh In India In 2026, Rs 9 Crore Refunded",
-     "url": "https://www.ndtv.com/india-news/flight-cancellations-impacted-6-57-lakh-in-india-in-2026-rs-9-crore-refunded-12479609#publisher=newsstand",
-     "summary": "Passengers facing long delays may also be entitled to meals, refreshments, alternative flights, refunds or hotel accommodation, subject to DGCA conditions.",
-     "published": "2026-12-17T15:59:08+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/1fn9rvaey_datafy_625x300_17_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "4e6a6103b242",
-     "category": "money",
-     "category_label": "Money & scams",
+     "category_label": "General",
      "figures": [
-      "6.57 Lakh In India In 2026",
-      "Rs 9 Crore Refunded"
+      "6, Delhi officials said proposal was"
      ]
     },
     {
-     "title": "After Z-Plus Cover, Lalu Yadav May Get VVIP Zone Bungalow In Patna: Sources",
-     "url": "https://www.ndtv.com/india-news/after-z-plus-cover-lalu-yadav-may-get-vvip-zone-bungalow-in-patna-sources-12479477#publisher=newsstand",
-     "summary": "Security agencies and the building construction department are now weighing whether a government home in a 'VVIP zone' should be provided Lalu Yadav, sources said",
-     "published": "2026-12-17T15:39:01+00:00",
+     "title": "Mumbai Hospital Dean Facing Corruption Allegations Dies By Suicide In Nagpur",
+     "url": "https://www.ndtv.com/india-news/mumbai-hospital-dean-dies-by-suicide-in-nagpur-amid-corruption-allegations-12480200#publisher=newsstand",
+     "summary": "Sources said that Dr Phalke had been under severe mental stress for several days following Rs 8-crore corruption allegations levelled against him.",
+     "published": "2026-12-17T19:06:50+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2022-10/mjohpuv8_lalu-yadav_625x300_11_October_22.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/yejm8tmuc_dean-college_625x300_18_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "6b530f780832",
-     "category": "general",
-     "category_label": "General"
+     "id": "55d668eea892",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "figures": [
+      "Rs 8 -crore corruption allegations levelled"
+     ]
+    },
+    {
+     "title": "Rs 23 Crore Paid In 66 Days: No Bail For Accused In Granite Baron's POCSO Case",
+     "url": "https://www.ndtv.com/india-news/rs-23-crore-paid-in-66-days-no-bail-for-accused-in-granite-barons-pocso-case-12480284#publisher=newsstand",
+     "summary": "Seeking anticipatory bail, Prakash had argued that his relationship with Veeramani was purely business-related, involving granite exports",
+     "published": "2026-12-17T19:06:06+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-09/td3hajm8_veeramani_625x300_26_September_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "cbbd91e3e460",
+     "category": "crime",
+     "category_label": "Crime",
+     "figures": [
+      "Rs 23 Crore Paid In 66 Days",
+      "66 Days : No Bail"
+     ]
+    },
+    {
+     "title": "Punjab Assembly Speaker Disqualifies Two AAP MLAs",
+     "url": "https://www.ndtv.com/india-news/punjab-assembly-speaker-disqualifies-two-aap-mlas-jasbir-sandhu-dalbir-tong-12480287#publisher=newsstand",
+     "summary": "Speaker Kultar Singh Sandhwan disqualified Jasbir Singh Sandhu, MLA from Amritsar West, and Dalbir Singh Tong, representing Baba Bakala seat, from the Punjab Vidhan Sabha.",
+     "published": "2026-12-17T19:03:55+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/9l9dda2rd_aap-mlas_625x300_18_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "2305f599ec2f",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "Rape Laws Protect Transgender Women Too: Kerala High Court Denies Bail To Cop",
+     "url": "https://www.ndtv.com/india-news/rape-laws-protect-transgender-women-too-kerala-high-court-denies-bail-to-cop-12480230#publisher=newsstand",
+     "summary": "The court rejected the officer's argument that sexual offences against women could not be invoked because the complainant was a transgender woman.",
+     "published": "2026-12-17T18:56:44+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-07/nf3j84hg_kerala-high-court_625x300_11_July_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "7617b7dbca2d",
+     "category": "crime",
+     "category_label": "Crime"
+    },
+    {
+     "title": "Mamata Banerjee Denied Asansol Visit, Suvendu Adhikari Cites Prohibitory Order",
+     "url": "https://www.ndtv.com/india-news/mamata-banerjee-denied-asansol-visit-suvendu-adhikari-cites-prohibitory-order-12480261#publisher=newsstand",
+     "summary": "Adhikari's remarks came after former Chief Minister alleged that state officials had denied her permission to visit the blast site",
+     "published": "2026-12-17T18:55:59+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2025-10/ij88oqs4_suvendu-adhikari_160x120_25_October_25.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "5f7cff1eadb5",
+     "category": "politics",
+     "category_label": "Political controversy"
     }
    ]
   },
@@ -835,54 +749,80 @@
    "upsc": false,
    "items": [
     {
-     "title": "Qatar grant aims to ease Gaza’s fuel crisis",
-     "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-     "summary": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
-     "published": "2026-12-17T18:17:15+00:00",
+     "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+     "summary": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+     "published": "2026-12-17T22:31:11+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26346491564037-1797530281.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797546649.jpg?resize=1200%2C675",
      "licence": "linkout",
-     "id": "3f8ce03a83ae",
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "figures": [
-      "2.7 million litres of fuel"
-     ]
+     "id": "f4261a808291",
+     "category": "crime",
+     "category_label": "Crime"
     },
     {
-     "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-     "summary": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
-     "published": "2026-12-17T18:09:44+00:00",
+     "title": "Trump blasts Congress for overriding his Epstein files bill",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+     "summary": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
+     "published": "2026-12-17T22:16:29+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797530974.jpg?resize=1920%2C1080&quality=80",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797545784.jpg?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "68f145be4c33",
+     "id": "c4e9e528913e",
      "also": [
       {
-       "source": "BBC Global News Podcast",
-       "title": "US Congress defies Trump veto on Epstein files",
-       "url": "http://www.bbc.co.uk/programmes/p0pttr5p",
-       "summary": "The US House of Representatives votes by 415 to 5 to push through a bill compelling the Trump administration to release more files about the late sex offender Jeffrey Epstein. President Trump has blocked the move…"
+       "source": "BBC News",
+       "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
       }
      ],
      "category": "politics",
      "category_label": "Political controversy"
     },
     {
-     "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-     "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-     "summary": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
-     "published": "2026-12-17T18:07:28+00:00",
+     "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+     "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+     "published": "2026-12-17T21:46:18+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23fe1a3130-1797520922.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP10050512031-1797539732.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "c9bdc5eadc82",
-     "category": "politics",
-     "category_label": "Political controversy"
+     "id": "e9f54a5dd115",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
+     "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+     "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+     "summary": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+     "published": "2026-12-17T21:18:33+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26351655215579-1797540298.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "ef68c3cb1ccc",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "72 years amid deportation blitz"
+     ]
+    },
+    {
+     "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+     "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+     "summary": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
+     "published": "2026-12-17T20:44:18+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b243721-1797535521.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "ecc2693decd4",
+     "category": "general",
+     "category_label": "General"
     },
     {
      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
@@ -914,35 +854,6 @@
      ]
     },
     {
-     "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-     "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-     "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-     "published": "2026-12-17T14:55:05+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-     "licence": "linkout",
-     "id": "c10984618c59",
-     "category": "conflict",
-     "category_label": "War & conflict"
-    },
-    {
-     "title": "Sicily to offer €500 a month to stop young people leaving",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-     "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-     "published": "2026-12-17T15:54:00+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg",
-     "licence": "linkout",
-     "id": "5e5f07106023",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "€500  a month to stop"
-     ]
-    },
-    {
      "title": "Five countries first to receive cash from UN loss and damage climate fund",
      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
@@ -957,6 +868,19 @@
      "figures": [
       "119 countries by a UN fund"
      ]
+    },
+    {
+     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+     "published": "2026-12-17T21:20:29+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+     "licence": "linkout",
+     "id": "40c3cf6b0ec3",
+     "category": "general",
+     "category_label": "General"
     }
    ]
   },
@@ -1006,19 +930,6 @@
      "category_label": "Political controversy"
     },
     {
-     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-     "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-     "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-     "published": "2026-12-17T06:22:05+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
-     "licence": "linkout",
-     "id": "a601ed24888b",
-     "category": "money",
-     "category_label": "Money & scams"
-    },
-    {
      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
      "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
@@ -1040,73 +951,57 @@
    "upsc": false,
    "items": [
     {
-     "title": "Andhra Pradesh CM Naidu calls tourism a growth engine for State economy",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-naidu-calls-tourism-a-growth-engine-for-state-economy/article71828317.ece",
-     "summary": "The government has set targets to set up 50,000 star-category hotel rooms, 10,000 homestays, 25 world-class tourist destinations and 100 tourism experience centres across the State, says CM",
-     "published": "2026-12-17T18:29:51+00:00",
+     "title": "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
+     "summary": "“Police issued lookout notices against two absconding directors of a private company, which had been operating the Chinakuri coal mine,” an officer said",
+     "published": "2026-12-17T20:43:19+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/oxbe79/article71828559.ece/alternates/LANDSCAPE_1200/10745_17_12_2026_23_8_6_2_IMG_20261217_WA0080.JPG",
+     "image": "https://th-i.thgim.com/public/news/national/jcnv3s/article71825881.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-17%20at%2010.56.38%20AM.jpeg",
      "licence": "linkout",
-     "id": "4b73f7e6466c",
-     "category": "money",
-     "category_label": "Money & scams",
+     "id": "94c76ff7ded6",
+     "category": "crime",
+     "category_label": "Crime",
      "figures": [
-      "50,000 star -category hotel rooms, 10,000",
-      "10,000 homestays , 25 world-class tourist",
-      "25 world -class tourist destinations",
-      "100 tourism experience centres across"
+      "18 more bodies recovered, death toll"
      ]
     },
     {
-     "title": "Pallium India to hosts Christmas and New Year celebrations",
-     "url": "https://www.thehindu.com/news/national/kerala/pallium-india-to-hosts-christmas-and-new-year-celebrations/article71827535.ece",
-     "summary": "",
-     "published": "2026-12-17T18:15:31+00:00",
+     "title": "Congress spars with Kargil seminary as BJP councillors attend ‘united hill council’ meet",
+     "url": "https://www.thehindu.com/news/national/ladakh/congress-spars-with-kargil-seminary-as-bjp-councillors-attend-united-hill-council-meet/article71827887.ece",
+     "summary": "The JUIAK, which holds sway among the Shia population in Kargil, held a meeting of the elected councillors in the district. It has proposed the idea of forming what it called United Kargil Council",
+     "published": "2026-12-17T20:09:55+00:00",
      "source": "The Hindu",
      "byline": "",
      "image": "https://www.thehindu.com/theme/images/og-image.png",
      "licence": "linkout",
-     "id": "51a18baca815",
+     "id": "88083ce3f154",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Water entering underground petrol storage tank in Vijayawada was accidental, say Dealers’ Association",
-     "url": "https://www.thehindu.com/news/cities/Vijayawada/water-entering-underground-petrol-storage-tank-in-vijayawada-was-accidental-say-dealers-association/article71828122.ece",
-     "summary": "It is the responsibility of the oil companies to ensure that water does not enter underground petrol tanks, says Krishna District Petrol and Diesel Dealers Association",
-     "published": "2026-12-17T18:12:42+00:00",
+     "title": "Rahul Gandhi slams Madhya Pradesh government over women being made to sit-ups",
+     "url": "https://www.thehindu.com/news/national/madhya-pradesh/rahul-gandhi-slams-madhya-pradesh-government-over-women-being-made-to-sit-ups/article71827900.ece",
+     "summary": "A video, reportedly about two months old, has gone viral on on the internet showing five women being made to do uthak-baithak (sit-ups while holding their ears) as punishment for collecting green wood",
+     "published": "2026-12-17T20:00:34+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/g5kmps/article71828540.ece/alternates/LANDSCAPE_1200/10215_17_12_2026_21_57_53_1_IMG_20261217_210858.JPG",
+     "image": "https://th-i.thgim.com/public/incoming/cbfcvu/article71828631.ece/alternates/LANDSCAPE_1200/20261217623L.jpg",
      "licence": "linkout",
-     "id": "7523e6026ccd",
+     "id": "32c0542cca5f",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "House panel slams govt. for continued dependence of CGHS on private chemists for medicines",
-     "url": "https://www.thehindu.com/sci-tech/health/house-panel-slams-govt-for-continued-dependence-of-cghs-on-private-chemists-for-medicines/article71827846.ece",
-     "summary": "Brief prepared for Public Accounts Committee flags continued shortages in bulk drug supply, substandard medicines and delays in hospital payments; procurement policy introduced after a decade failed to address key deficiencies",
-     "published": "2026-12-17T18:01:25+00:00",
+     "title": "AIADMK members move Madras High Court questioning Palaniswami’s actions",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-members-move-madras-high-court-questioning-palaniswamis-actions/article71827387.ece",
+     "summary": "They urge the court to declare as null and void Rule 20A of the party bylaws which prescribes stringent qualifications to contest for the post of general secretary",
+     "published": "2026-12-17T19:23:42+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/3p0k2n/article71828516.ece/alternates/LANDSCAPE_1200/iStock-1135284188.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/5i660w/article71828619.ece/alternates/LANDSCAPE_1200/Edappadi-PalaniGB7GU6MJ2.3.jpg.jpg",
      "licence": "linkout",
-     "id": "4ade9ad49a89",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "India-EU Investment Protection Agreement Negotiations in ‘Final Stages’: Goyal",
-     "url": "https://www.thehindu.com/news/national/india-eu-investment-protection-agreement-negotiations-in-final-stages-goyal/article71827694.ece",
-     "summary": "On the movement of people to deliver services, under the liberalised service trade between India and the E.U., Mr. Goyal said business visas would be facilitated for professionals to temporarily move across borders",
-     "published": "2026-12-17T17:52:05+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/9tmfuk/article71827771.ece/alternates/LANDSCAPE_1200/20261215114L.jpg",
-     "licence": "linkout",
-     "id": "5742686e9230",
+     "id": "98f695a9800f",
      "category": "general",
      "category_label": "General"
     },
@@ -1443,146 +1338,6 @@
      "id": "25bf3541112c",
      "category": "general",
      "category_label": "General"
-    },
-    {
-     "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
-     "url": "https://globalvoices.org/2026/12/16/hong-kong-press-freedom-index-hits-record-low-among-public-journalist-group-finds/",
-     "summary": "Journalists also reported higher degrees of self-censorship and difficulty in obtaining information.",
-     "published": "2026-12-16T20:11:50+00:00",
-     "source": "Global Voices",
-     "byline": "Hong Kong Free Press",
-     "image": "https://globalvoices.org/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-15.20.00-Copy-800x450.webp",
-     "licence": "cc-by",
-     "body": [
-      {
-       "kind": "p",
-       "text": "The public perception is that the media was hesitant to criticize the government"
-      },
-      {
-       "kind": "p",
-       "text": "Originally published on Global Voices"
-      },
-      {
-       "kind": "p",
-       "text": "Hong Kong Journalists Association chairperson Selina Cheng delivering the results of the group’s latest press freedom survey on December 12, 2026. Photo: Hillary Leung/HKFP."
-      },
-      {
-       "kind": "p",
-       "text": "This article was originally written by Hillary Leung and published by Hong Kong Free Press on December 10, 2026. The following version has been edited and republished on Global Voices under a content partnership agreement."
-      },
-      {
-       "kind": "p",
-       "text": "Public perceptions of press freedom in Hong Kong have fallen to a record low, with a survey finding that residents believe media self-censorship and reluctance to criticize the government have increased."
-      },
-      {
-       "kind": "p",
-       "text": "The Hong Kong Journalists Association published the results of its press freedom survey on Thursday, December 10, 2026, splitting its findings into two ratings — one based on the views of the general public, and the other reflecting the views of journalists."
-      },
-      {
-       "kind": "p",
-       "text": "The public score of 40.2 is the lowest since the index began, down two percentage points from the previous survey in 2024. The decrease marks the first statistically significant drop in seven years."
-      },
-      {
-       "kind": "p",
-       "text": "The public survey was not conducted last year due to “environmental and budget factors,” the group said."
-      },
-      {
-       "kind": "h",
-       "text": "Press freedom index as surveyed by the Hong Kong Journalists Association (HKJA)"
-      },
-      {
-       "kind": "p",
-       "text": "Hong Kong’s press freedom index has plummeted over the years, reaching a record low in the 2025 public index survey."
-      },
-      {
-       "kind": "p",
-       "text": "No public survey was conducted for 2024. Source: Hong Kong Journalists Association. Get the data. Created with Datawrapper. Image via HKFP. Used with permission."
-      },
-      {
-       "kind": "p",
-       "text": "A total of 506 people were interviewed over the phone in September by the Hong Kong Public Opinion Research Institute, a polling organization commissioned by the HKJA. Respondents were asked about various factors affecting press freedom."
-      },
-      {
-       "kind": "p",
-       "text": "The steepest increase was in the perception that the media was hesitant to criticize the government, according to the survey."
-      },
-      {
-       "kind": "p",
-       "text": "Respondents also gave higher ratings to perceptions of self-censorship among reporters and editors, as well as the prevalence of harassment, threats or violence against journalists."
-      },
-      {
-       "kind": "h",
-       "text": "Now TV censorship"
-      },
-      {
-       "kind": "p",
-       "text": "Selina Cheng, chairperson of the HKJA, said during a press conference on December 10 that the survey was conducted before reports that a news director from NOW News axed an episode marking the one-year anniversary of the Wang Fuk Court fire."
-      },
-      {
-       "kind": "p",
-       "text": "Late last month, a leaked recording of media veteran Chan Tit-piu telling reporters that he pulled the episode because he considered the fire a “national security matter” and that he did not want to “give off negativity” went viral."
-      },
-      {
-       "kind": "p",
-       "text": "Censorship in media organizations happens often but is almost never made known, Cheng said."
-      },
-      {
-       "kind": "p",
-       "text": "“This is one of the many incidents throughout the years of internal censorship that finally broke… [into] the public eye,” she said."
-      },
-      {
-       "kind": "p",
-       "text": "“We sort of always know that there has been some form of media control in Hong Kong in the past couple years, but we don’t know what’s been left out in the news,” she said."
-      },
-      {
-       "kind": "p",
-       "text": "Cheng added that the incident could increase the public’s distrust in the media industry, especially the TV station involved."
-      },
-      {
-       "kind": "h",
-       "text": "Journalists’ survey"
-      },
-      {
-       "kind": "p",
-       "text": "The press freedom index, based on the survey conducted among journalists, was 28.1 — down from 28.9."
-      },
-      {
-       "kind": "p",
-       "text": "A total of 199 responses were collected between September 9 and October 14 from journalists across different types of media, including television, newspapers and online outlets."
-      },
-      {
-       "kind": "p",
-       "text": "Scores for two factors — self-censorship and difficulty in obtaining information — increased."
-      },
-      {
-       "kind": "p",
-       "text": "Asked whether their media organizations faced official pressure over specific news coverage or editorial stances, 51.3 percent of respondents answered “occasionally” or “frequently.”"
-      },
-      {
-       "kind": "p",
-       "text": "Over 60 percent of reporters said it was difficult to conduct critical reporting “occasionally” or “frequently” under current laws."
-      },
-      {
-       "kind": "p",
-       "text": "Press freedom in Hong Kong has faced growing pressure since the passing of the Beijing-imposed national security law in 2020. Independent news outlets Apple Daily and Stand News closed following raids and arrests, and senior management have been charged and jailed under the security law."
-      },
-      {
-       "kind": "p",
-       "text": "Journalists have also reported being followed by unknown individuals or harassed online."
-      },
-      {
-       "kind": "p",
-       "text": "Authorities, however, have maintained that press freedom is intact."
-      },
-      {
-       "kind": "p",
-       "text": "“The media enjoy the freedom to comment on and criticize government policies, meanwhile, like everyone else, must abide by all the laws; as long as this is not in violation of the law, their right to exercise the freedom is entirely unrestricted,” the government said on December 6, in response to a joint statement by the US, Australia, Japan and other countries raising concerns about human rights in Hong Kong and mainland China."
-      }
-     ],
-     "publisher": "Global Voices",
-     "id": "d676de39dff4",
-     "category": "general",
-     "category_label": "General"
     }
    ]
   },
@@ -1754,6 +1509,19 @@
      "category_label": "Money & scams"
     },
     {
+     "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+     "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+     "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+     "published": "2026-12-17T20:47:12+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+     "licence": "linkout",
+     "id": "62b8b2ab5862",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
@@ -1785,35 +1553,6 @@
      "figures": [
       "£83  a year pension forecast"
      ]
-    },
-    {
-     "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-     "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-     "published": "2026-12-17T14:03:48+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
-     "licence": "linkout",
-     "id": "a8cde5b0fd0c",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "€1.9bn and told to stop"
-     ]
-    },
-    {
-     "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-     "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-     "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-     "published": "2026-12-17T13:43:08+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfe8/live/54e10600-3e38-11f1-929e-dd2b5d4dae7a.jpg",
-     "licence": "linkout",
-     "id": "b57d83f77c9c",
-     "category": "money",
-     "category_label": "Money & scams"
     },
     {
      "title": "Aditya Birla Health rejects man’s claim despite medical reports; consumer commission orders ₹1.74 lakh payout",
@@ -1906,6 +1645,19 @@
    "upsc": false,
    "items": [
     {
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+     "published": "2026-12-17T21:20:29+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+     "licence": "linkout",
+     "id": "40c3cf6b0ec3",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
@@ -1961,19 +1713,6 @@
      "category_label": "AI & technology"
     },
     {
-     "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-     "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-     "published": "2026-12-17T02:23:09+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-     "licence": "linkout",
-     "id": "eb887cb657e3",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
      "title": "Should We Be Afraid of Artificial Intelligence? Cybersecurity: The Key to Moving Forward with Confidence",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUjJSX3BPX0hTbzlqWXAtOUNHdHBSSTN5NGZobXVjUDNISnZzZEVDOG1VRVJMM1ZxNGZfSjNFU01FcUd5b05acHRTYlVxNnBST2QzRlhKeFNRcXRrb3VWS2VSZGRlZFdoWjhTa0YtcDRlR2RKa25MTExiZE5aN2JkZHRTQ3BXUFdBdmp1TDRTNWpXY2YwTkhzbVJib0lWUThEaDRjSXJCSQ?oc=5",
      "summary": "Should We Be Afraid of Artificial Intelligence? Cybersecurity: The Key to Moving Forward with Confidence Telefónica",
@@ -1987,15 +1726,41 @@
      "category_label": "AI & technology"
     },
     {
-     "title": "Super Intelligence",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LNDdCUDJLUjJFbjJuNXNwbWgyMjFJRkg0a2MzR25XNFBWb1U2WUh6QWRNMXRWd1JqXy1RVzhhSTVIVlNCOWhCSGVzdFVOcUw1bnc?oc=5",
-     "summary": "Super Intelligence NASA (.gov)",
-     "published": "2026-12-16T19:41:02+00:00",
-     "source": "NASA (.gov)",
+     "title": "From technology users to digital leaders: Uzbekistan’s teachers embrace AI for better learning",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXpoY2tYdUNZRlFSWUNvckU0MzJ3NC1Lb3MwbERTeThyai03WGh4aUg3VW8tb1BVdmRpNU13WWRDNFBjcVdPT3JNbnRkYXNQYkpIR2FIWVQ5YkVodDQxYURGaExyYXlxVzVnU1ZvbmJVZTJPOF9GZ0tILTlrc3VSbDNsRXl1dWFMWU1zd0tfT1FlV0ZrZnBGVU9fbkVqXzJob1JuanNVS1BxVTV0c0xtNmtJV3NOQQ?oc=5",
+     "summary": "From technology users to digital leaders: Uzbekistan’s teachers embrace AI for better learning UNESCO",
+     "published": "2026-12-17T12:35:51+00:00",
+     "source": "UNESCO",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "5ee2e2eec52e",
+     "id": "e430a7cb33a2",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
+     "title": "Artificial Intelligence Technology Solutions Inc. Subsidiary Robotic Assistance Devices Receives First Paid Order for RAIA",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2hlZm1EVkN3TjJSVnV1MzBRZTIyb2piX0NuSklqY0hDNHFyUVhhMzFnbmhNa1NrR1pjZ1hxRUR1RDlnbjhTSmQzNmdYSXpiVnFPRmFuUlpqb1NfcmRlR1EwVVFadWZneElOTVdsWThqSTEwVlp6RXpMaEFyamQ3RmE4MUVZcTIweGU4UFE4TWQxQzE4YUdyc0pEOUZsLVB3R01zUmVPZDNFSE5SdUI2OS16d2xzV1MxN1dqUA?oc=5",
+     "summary": "Artificial Intelligence Technology Solutions Inc. Subsidiary Robotic Assistance Devices Receives First Paid Order for RAIA Nasdaq",
+     "published": "2026-12-17T12:38:00+00:00",
+     "source": "Nasdaq",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "3ece895b9c92",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
+     "title": "The tech that can see through walls - using just a wi-fi router",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLXZBNDE2eXFQa3dvcjNNS3lmVnBDMEtERG1BMUVuTWhOUG9aaFF1RjJaWE1QMEhTSEJoV1ltSW5kaF9vQjduTUU1R0xRa1p1Ti1TUlVya21MLW9ST0dteGM3NFVTcW9adUdMdEdjcjVCNzR2NU9wa01wMUhHUWltQURjOFp5U19jeEtpT2gyYV9mbFJa?oc=5",
+     "summary": "The tech that can see through walls - using just a wi-fi router BBC",
+     "published": "2026-12-17T10:00:00+00:00",
+     "source": "BBC",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "de7493c69808",
      "category": "general",
      "category_label": "General"
     }
@@ -2008,67 +1773,75 @@
    "upsc": false,
    "items": [
     {
-     "title": "Kartik Chadha's Road To IPL 2027: Dream Of Batting With Virat Kohli, Making His Mark As A Leggie",
-     "url": "https://sports.ndtv.com/ipl-2027/kartik-chadhas-road-to-ipl-2027-dream-of-batting-with-virat-kohli-making-his-mark-as-a-leggie-12479503#publisher=newsstand",
-     "summary": "As a boy batting in the lanes of Jalandhar, Kartik Chadha had one dream: to walk out for batting alongside Virat Kohli. Bowling did not feature anywhere in it.",
-     "published": "2026-12-17T17:46:33+00:00",
+     "title": "Aditya Birla Group-Led Consortium Completes Acquisition Of RCB; Aryaman Birla Named Chairman",
+     "url": "https://sports.ndtv.com/ipl-2027/aditya-birla-group-led-consortium-completes-acquisition-of-rcb-aryaman-birla-named-chairman-12480112#publisher=newsstand",
+     "summary": "The acquisition includes RCB's men's team in the Indian Premier League (IPL) and its women's team in the Women's Premier League (WPL).",
+     "published": "2026-12-17T18:34:34+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/dkqahaekg_kartik-chadha_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/1shvq6c14_rcb-afp_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "da60d8233035",
+     "id": "9ef301633c66",
+     "category": "sports",
+     "category_label": "Sports"
+    },
+    {
+     "title": "Coco Gauff’s Former Coach Brad Gilbert Takes Aim At LeBron James With Bold Steph Curry And Kobe Bryant Claim",
+     "url": "https://sports.ndtv.com/us/nba/coco-gauff-s-former-coach-brad-gilbert-takes-aim-at-lebron-james-with-bold-steph-curry-and-kobe-bryant-claim-12480217#publisher=newsstand",
+     "summary": "Brad Gilbert backed Joe Shasky's criticism of LeBron James, questioned his influence on team decisions and agreed that Stephen Curry and Kobe Bryant were better players.",
+     "published": "2026-12-17T18:29:11+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/8rfha8uqr_lebron-james_625x300_15_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "966ba09f4f2c",
+     "category": "sports",
+     "category_label": "Sports"
+    },
+    {
+     "title": "Ja Morant Exposes Real Trigger Behind $25,000-Fined Bench Scuffle With Nikola Jokic",
+     "url": "https://sports.ndtv.com/us/nba/ja-morant-exposes-real-trigger-behind-25-000-fined-bench-scuffle-with-nikola-jokic-12480104#publisher=newsstand",
+     "summary": "The NBA fined Nikola Jokic and Ja Morant $25,000 each after their fourth-quarter bench scuffle and ejections in Denver's 120-111 win over Portland. Morant later explained what sparked the heated clash, while Jokic questioned why he was tossed.",
+     "published": "2026-12-17T18:17:49+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/mzvelclnl_ja-morant_625x300_06_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "811bb252318d",
+     "category": "mystery",
+     "category_label": "Mystery & investigation",
+     "figures": [
+      "$25,000 -Fined Bench Scuffle",
+      "$25,000  each after their fourth-quarter"
+     ]
+    },
+    {
+     "title": "Kendrick Perkins Hints LeBron James Gets Players Traded If They Miss His Passes",
+     "url": "https://sports.ndtv.com/us/nba/kendrick-perkins-hints-lebron-james-gets-players-traded-if-they-miss-his-passes-12480130#publisher=newsstand",
+     "summary": "Kendrick Perkins shared a blunt joke about playing alongside LeBron James, suggesting that teammates who fail to finish his passes could find themselves traded.",
+     "published": "2026-12-17T18:16:48+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/8rfha8uqr_lebron-james_625x300_15_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "7562ccb83888",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "\"Surprised At The Final Amount\": SRH's Rs 15.25 Crore Star B Yeswanth On IPL Auction Buy",
-     "url": "https://sports.ndtv.com/ipl-2027/surprised-at-the-final-amount-srhs-rs-15-25-crore-star-b-yeswanth-on-ipl-auction-buy-12479329#publisher=newsstand",
-     "summary": "Every good superhero story needs a twist in the third act. Bailapudi Yeswanth, who writes them whenever he is not on the ground, got his superhero-like story on Wednesday when Sunrisers Hyderabad paid a whopping Rs 15.25 crore for the leg-spinner at the IPL 2027 auction.",
-     "published": "2026-12-17T17:40:21+00:00",
+     "title": "Kelly Oubre Jr.’s 33-Point Night Takes Backseat As Caitlin Cooper Reveals Pacers Star’s 'Hidden’ Weapon",
+     "url": "https://sports.ndtv.com/us/nba/kelly-oubre-jr-s-33-point-night-takes-backseat-as-caitlin-cooper-reveals-pacers-star-s-hidden-weapon-12480043#publisher=newsstand",
+     "summary": "Kelly Oubre Jr. scored 33 points in the Pacers’ win over the Warriors, but Caitlin Cooper highlighted the off-ball skill that makes him valuable to Indiana's offense.",
+     "published": "2026-12-17T18:10:37+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/nvo7lb6f0_b-yeswanth_625x300_16_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/mnx4rh6to_nba_625x300_27_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "035f165e5d8d",
-     "category": "money",
-     "category_label": "Money & scams",
+     "id": "cdc09205aa5b",
+     "category": "general",
+     "category_label": "General",
      "figures": [
-      "Rs 15.25 Crore Star B Yeswanth",
-      "Rs 15.25 crore for the leg-spinner"
-     ]
-    },
-    {
-     "title": "South Africa vs England Highlights, 1st Test Day 1: Anrich Nortje Scalps 6 Wickets, Halts England Charge",
-     "url": "https://sports.ndtv.com/cricket/south-africa-vs-england-live-score-1st-test-day-1-live-updates-sa-vs-eng-joe-root-marco-jansen-ryan-rickelton-cricket-12477030#publisher=newsstand",
-     "summary": "South Africa vs England Updates: Fiery fast bowling by Anrich Nortje sparked an England collapse on the first day of the first Test against South Africa at Johannesburg on Thursday.",
-     "published": "2026-12-17T17:33:09+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/cwcnndz5k_team-south-africa-getty_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "8147e4681e96",
-     "category": "sports",
-     "category_label": "Sports",
-     "figures": [
-      "6 Wickets , Halts England Charge"
-     ]
-    },
-    {
-     "title": "'He Might Run Away': SRH Issued Stunning Warning After Shimron Hetmyer's Rs 2 Crore IPL Deal",
-     "url": "https://sports.ndtv.com/ipl-2027/he-might-run-away-srh-issued-stunning-warning-after-shimron-hetmyers-rs-2-crore-ipl-deal-12479962#publisher=newsstand",
-     "summary": "The first hour of the IPL 2027 auction on Wednesday saw Sunrisers Hyderabad make two smart buys. First, they picked up Shimron Hetmyer for Rs 2 crore and then Shai Hope for Rs 3.8 crore",
-     "published": "2026-12-17T17:07:49+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/utoplv7kn_shimron-hetmyer_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "dbdcb1fb90f0",
-     "category": "money",
-     "category_label": "Money & scams",
-     "figures": [
-      "Rs 2 Crore IPL Deal",
-      "Rs 2 crore and then Shai Hope",
-      "Rs 3.8 crore"
+      "33 points in the Pacers’ win"
      ]
     }
    ]
@@ -2189,7 +1962,7 @@
      "published": "2026-12-17T18:31:52+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ba/live/437d3570-f9fc-11f1-83aa-1be806eb3ef7.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7be/live/03dd0170-fa4c-11f1-b462-6bbda1ac84cb.png",
      "licence": "linkout",
      "id": "af8252ffa7e1",
      "category": "general",
