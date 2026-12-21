@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:03:34.729916+00:00",
+ "generated_at": "2026-12-21T01:23:59.176021+00:00",
  "podcasts_fetched_at": "2026-12-19T20:38:49.215538+00:00",
  "markets": [
   {
@@ -69,7 +69,8 @@
    "value": 87.8,
    "change": 4.63,
    "changePct": 5.57,
-   "decimals": 2
+   "decimals": 2,
+   "stale": true
   },
   {
    "key": "btc",
@@ -78,20 +79,21 @@
    "value": 46407.0,
    "change": 2418.0,
    "changePct": 5.5,
-   "decimals": 0
+   "decimals": 0,
+   "stale": true
   }
  ],
  "topics": [
-  "Punjab Police",
+  "Hezbollah Naim",
   "Fresh Putin",
   "Jazeera English",
   "News",
   "Bank Maharashtra",
-  "Surat Gujarat",
+  "Former Government",
   "AMPRS",
   "Haryana Congress",
-  "What Lebanon",
-  "Jerusalem Latin"
+  "Cyberattack Libya",
+  "Toddler Australia"
  ],
  "sections": [
   {
@@ -100,6 +102,39 @@
    "title": "Front Page",
    "upsc": false,
    "items": [
+    {
+     "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+     "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+     "published": "2026-12-21T00:51:23+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797814253.jpg?resize=1920%2C1080&quality=80",
+     "licence": "linkout",
+     "id": "03ff89c4aab0",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "Global News",
+     "figures": [
+      "10,000 killed by Israel",
+      "10,000 people have been killed",
+      "30,000 wounded in less than two"
+     ]
+    },
+    {
+     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+     "published": "2026-12-20T22:19:15+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+     "licence": "linkout",
+     "id": "daffa6237b6b",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "Global News"
+    },
     {
      "title": "Punjab Police Bust Terror Modules, Arrest 25 Operatives In 50-Day Crackdown",
      "url": "https://www.ndtv.com/india-news/punjab-police-bust-terror-modules-arrest-25-operatives-in-50-day-crackdown-12491641#publisher=newsstand",
@@ -118,80 +153,18 @@
      ]
     },
     {
-     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-     "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-     "published": "2026-12-20T15:50:30+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-     "licence": "linkout",
-     "id": "daffa6237b6b",
-     "category": "crime",
-     "category_label": "Crime",
-     "from_section": "Global News"
-    },
-    {
-     "title": "Serbia seeks international help to investigate factory explosion",
-     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-     "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-     "published": "2026-12-20T02:00:53+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
-     "licence": "linkout",
-     "id": "bf4e51de5e42",
-     "category": "crime",
-     "category_label": "Crime",
-     "from_section": "Global News",
-     "figures": [
-      "16 people , while it is"
-     ]
-    },
-    {
-     "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-     "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
-     "published": "2026-12-20T20:47:08+00:00",
+     "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+     "summary": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+     "published": "2026-12-21T00:00:00+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797799606.jpg?resize=1620%2C1080&quality=80",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349578334672-1797810176.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "757914606eff",
+     "id": "31721115eaa4",
      "category": "conflict",
      "category_label": "War & conflict",
      "from_section": "Global News"
-    },
-    {
-     "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-     "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-     "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-     "published": "2026-12-20T20:19:08+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b280fda-1797787610.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "ece37fa2bf52",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "from_section": "Global News"
-    },
-    {
-     "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-     "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-     "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
-     "published": "2026-12-20T20:01:23+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b282334-1797792564.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "3262a91c4288",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "from_section": "Global News",
-     "figures": [
-      "$1.15 trillion defence bill, marking its"
-     ]
     },
     {
      "title": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
@@ -208,46 +181,51 @@
      "from_section": "National News"
     },
     {
-     "title": "Bank of Maharashtra fraud: Bank restores ₹90 crore to govt, BCCI; police probe insider role",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaG9jUm9SZGhfQmlrUWlrT08wc0tLOUZZaTg1b2NxWVZVakwtU1FfcElNejVkakh5NGFtbmZpZGNFYlRtM2hzMlRtOEp4MjdvbnBOQ3FPbE5lTm9WSHlSY04yR28yUmlQZkR3a0EtZXg1WWJzVG5sbFp2cHFrSTRWN1dUdnFOX0Z2Q2Ziak5GYlBaY1dwano2UzFVT2FVTklCWXM5dGRmN1Bwcm5hUnIzWWFrTlBsYWlzUUhmM1ppWlM0c2hGZm5ocHpvNktfTzRSN0lLZ0M0TlVFRlcxOFhV0gHsAUFVX3lxTFBhWm83RWVfTnV2a29IN0JKZ0RwNzBHb0F1LXVUMWJOcUpIZG54YmN0QlFrLUV3WGdiTFB1NzBuVkpOekpTZ3R0ZmRDLUR2TnJsdzVYdkI0cEFkeW9rcXBTaUQtRTFnekVkUVhfWjREZkNwMF9ubG9CYy1idkxzc0lFMjVNNlJJOGFpamthZ2VLRUl1SU9MdFF4d21ySTBXREc2SnNXUzhGdXBRY1RCbUlWR29WS21tWUU3SHFfQnhkS29vakpSZHpNSTdTZnJhU1k1ZE5Hekw5anNEWW5lbUt1WE1YQVgxcGd6dHJB?oc=5",
-     "summary": "Bank of Maharashtra fraud: Bank restores ₹90 crore to govt, BCCI; police probe insider role Fortune India",
-     "published": "2026-12-20T14:15:39+00:00",
-     "source": "Fortune India",
+     "title": "PM Modi targets Congress for not appointing a woman Minister in Karnataka Cabinet",
+     "url": "https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece",
+     "summary": "In a recorded video address to the Janata Dal (Secular)’s women’s convention, ‘Matru Shakti Abhivandana’, held at Maruru Hand Post in Magadi on the outskirts of Bengaluru city, Mr. Modi said the Congress was attacking women MPs who had supported the Bills in Parliament.",
+     "published": "2026-12-20T18:51:32+00:00",
+     "source": "The Hindu",
      "byline": "",
-     "image": null,
+     "image": "https://th-i.thgim.com/public/incoming/4g5hos/article71838268.ece/alternates/LANDSCAPE_1200/PTI12_20_2026_000229B.jpg",
      "licence": "linkout",
-     "id": "f2e2765395d7",
-     "also": [
-      {
-       "source": "The Hindu",
-       "title": "Bank of Maharashtra cyber fraud: ₹9 crore traced-frozen, ₹2.5 crore back into original accounts",
-       "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece",
-       "summary": "The police are examining the technical aspects of the cyber intrusion, including its source, with the assistance of ethical hackers and technical experts."
-      }
-     ],
-     "category": "money",
-     "category_label": "Money & scams",
-     "from_section": "Scandals & Investigations",
+     "id": "c280c1ab36b5",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "from_section": "National Hotlines"
+    },
+    {
+     "title": "Karnataka: JD(S) leader H.D Kumaraswamy urges women to prepare to contest 112 Assembly seats in 2028",
+     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-jds-leader-hd-kumaraswamy-urges-women-to-prepare-to-contest-112-assembly-seats-in-2028/article71838530.ece",
+     "summary": "He said the public should begin working now towards a “Rama Rajya” administration envisioned by Mahatma Gandhi, calling for relief from the hardships confronting women, youth, and low-income families, alongside stronger backing for women.",
+     "published": "2026-12-20T18:51:04+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/p8rdmh/article71838672.ece/alternates/LANDSCAPE_1200/_JAI5546.JPG",
+     "licence": "linkout",
+     "id": "b964f519d971",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "from_section": "National Hotlines",
      "figures": [
-      "₹90 crore to govt, BCCI; police"
+      "112 Assembly seats in 2028"
      ]
     },
     {
-     "title": "Bank of Maharashtra cyber fraud: ₹9 crore traced-frozen, ₹2.5 crore back into original accounts",
-     "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece",
-     "summary": "The police are examining the technical aspects of the cyber intrusion, including its source, with the assistance of ethical hackers and technical experts.",
-     "published": "2026-12-20T18:46:46+00:00",
-     "source": "The Hindu",
+     "title": "Cocaine addiction recovery like 'wakening from the dead'",
+     "url": "https://www.bbc.co.uk/news/articles/cm9300d9gdjqo?at_medium=RSS&at_campaign=rss",
+     "summary": "Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.",
+     "published": "2026-12-21T00:00:06+00:00",
+     "source": "BBC News",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/l0whw1/article71819117.ece/alternates/LANDSCAPE_1200/iStock-1312488680.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87ae/live/45ce8130-fa38-11f1-9bf3-3358e77b22d3.jpg",
      "licence": "linkout",
-     "id": "c5d6a0509b03",
+     "id": "9bd479158d4d",
      "category": "money",
      "category_label": "Money & scams",
-     "from_section": "National Hotlines",
+     "from_section": "Health & Science",
      "figures": [
-      "₹9 crore traced-frozen, ₹2",
-      "₹2.5 crore back into original accounts"
+      "15, shares his journey by posting"
      ]
     },
     {
@@ -265,6 +243,39 @@
      "from_section": "Sports"
     },
     {
+     "title": "RBI VRR Auction: RBI to inject ₹1 lakh crore into banking system on December 21 to ease cash shortage",
+     "url": "https://www.livemint.com/money/rbi-vrr-auction-rbi-to-inject-1-lakh-crore-into-banking-system-on-december-21-to-ease-cash-shortage-11797778196676.html",
+     "summary": "RBI will inject ₹1 lakh crore through a 28-day VRR auction on December 21 as banks face a ₹3.06 lakh crore liquidity deficit.",
+     "published": "2026-12-20T15:20:52+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/20/600x338/RBI_1797779732363_Z4yo_1797779732484_tFXi_01efeb1a-9e0c-4af9-b51b-366e9431828b_ASHK.png",
+     "licence": "linkout",
+     "id": "044b5ad472ae",
+     "category": "money",
+     "category_label": "Money & scams",
+     "from_section": "Business",
+     "figures": [
+      "₹1 lakh crore into banking system",
+      "₹1 lakh crore through a 28-day",
+      "₹3.06 lakh crore liquidity deficit"
+     ]
+    },
+    {
+     "title": "Slow Horses actor calls for better dementia support",
+     "url": "https://www.bbc.co.uk/news/videos/cw23jj3kxyd9o?at_medium=RSS&at_campaign=rss",
+     "summary": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+     "published": "2026-12-20T22:37:03+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fef4/live/3eec6b30-fad7-11f1-b462-6bbda1ac84cb.jpg",
+     "licence": "linkout",
+     "id": "bd8d192b7ca7",
+     "category": "celebrity",
+     "category_label": "Celebrity",
+     "from_section": "Health & Science"
+    },
+    {
      "title": "'Dunesday' helps smash US box office record with $465m weekend",
      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
@@ -280,20 +291,6 @@
      "figures": [
       "$465 m weekend"
      ]
-    },
-    {
-     "title": "Surat factory fire: Gujarat govt orders probe into permissions, fire safety after nine workers die - India Tribune",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObzhrWTE3UVRmd1poYUp4RkNLV2VwR0pEMG5MY0hVT0NsZzdDUUd0TFF0VXFraWZ6QTFpbVprOUFJdDEwc2J0QnhoVVdkcUhOWjcwZXhuRzdUcXpXWnZWVjRIWE9KUUtUdTRIUDFOSjMwZ3R1VEVpTkdxaXNtUHpwRGw0YjgxTTdSZksxcHBCYmlvX1RhS2t0SG02aVVrNVZZTDFaWDJYYlBGOV95eGsxeUxHZk1LcTdkZ2RYaG9udlgzQktiVXJERnc3VTA?oc=5",
-     "summary": "Surat factory fire: Gujarat govt orders probe into permissions, fire safety after nine workers die India Tribune - Chicago",
-     "published": "2026-12-20T19:06:26+00:00",
-     "source": "Chicago",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "bf319fff351d",
-     "category": "celebrity",
-     "category_label": "Celebrity",
-     "from_section": "Scandals & Investigations"
     },
     {
      "title": "8th Pay Commission: Fitment factor projections range from 1.83 to 3.83; how much could govt employees' salaries rise?",
@@ -324,7 +321,7 @@
      "id": "e06bd30525f2",
      "category": "human",
      "category_label": "Human interest",
-     "from_section": "National News"
+     "from_section": "National Hotlines"
     },
     {
      "title": "Chicago Blackhawks Mourn The Death Of Former Goaltender And Stanley Cup Champion Antti Niemi At 43",
@@ -341,6 +338,34 @@
      "from_section": "Sports"
     },
     {
+     "title": "Cyberattack targets Libya’s government websites, disrupts services",
+     "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+     "summary": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
+     "published": "2026-12-21T00:37:47+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "8123446599a4",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "Global News"
+    },
+    {
+     "title": "Mathematics sits between the sciences and humanities, says Fields Medal recipient Akshay Venkatesh",
+     "url": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece",
+     "summary": "In the wake of AI companies being credited with solving major open problems, the professor emphasises the importance of understanding the purpose of a mathematical proof. He will be the featured speaker at the second edition of the TNQ Distinguished Lectures in Mathematics at IIT Madras on December 22.",
+     "published": "2026-12-20T19:20:46+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/71n9b0/article71838709.ece/alternates/LANDSCAPE_1200/DSC_4134.jpg",
+     "licence": "linkout",
+     "id": "7940347ae9ad",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "National News"
+    },
+    {
      "title": "\"We must remain in control\": RSS chief Mohan Bhagwat on AI",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObG9CMWtoeXN1OGhIZkxoQmc0YUtPb05rY0g4QnpoS0FPX01SNVc3Rk80QzBwSlJ0ZXcxWlYzLXVxY2hqVFM2VG9nR0E1Y0lSU1RlWFlLa0Z4Qi04MndWVUliZW9zMFB4cEdyUllGRlhYQWg1WFlTY3l2Tms4eEY0Z3NUOWdzaXRaQjZTTFFPM2QtbXRTM2RBcFU2Vmp0MG14Ym56c2M5anFWRE5EU29zVkRBMDRILXc5WHMwNQ?oc=5",
      "summary": "\"We must remain in control\": RSS chief Mohan Bhagwat on AI ANI News",
@@ -350,34 +375,6 @@
      "image": null,
      "licence": "linkout",
      "id": "16a698c50550",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Technology"
-    },
-    {
-     "title": "AI needs measured regulation, not heavy-handed rules: Zscaler CEO",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNk9uRjdaSzhxTjcxX3hPSjZhMS03UHJkSUtDLTdaZFYzYmt0NVZHeVByLUx0aEFTdHF4RGdXXzBtZFRWWTFKTXd1U3AybGVXN0E2MFZTaHdVd1N2a2ZRSDg3cUZaMEZEMEhBSHgzU2hZS01Bd1cxc3dzYkZybTR6NEFCOXU4NGtpTzZUM1BNck96V2ZQQ1Y2R2NQTGQzdG1iWmxpdW5VYWI2TW9Ga3FyVEhGZkVsdVZ3UUlHQnplS1pObGE2ejV2Vkt5d242a1RGX0owUjdrTUFlM1ZTUFQydmw1cHdRTGfSAewBQVVfeXFMT0hvczRldEU5VEUxc3VaS1JRNEo3eUV4TXdPTDdyTU1YZDgwUHJmaFFRZHA3aTZPdnZZTEpfSkN1VXVneG5RMGpJbzlOWjk0M3VnNmwycGFvbjNDUDJQVEN6Vnh6TnZWdGtrSWxLRWFiRm94YWJLdmZXeFRiZU1uaGFyV3FlWWFVRm9iRzdoWkk0TFNSVWFQVWdqLXpQQzFWdWRMblFVMTVFdWd1TXhBTEppZVd2VU5NWTJCemJrR1JGYWJDcWJaSWJlbF81a2ZlOW1qTjNJNkEtWE1zQVpvdFhOb0pGZXBSY1hiNTg?oc=5",
-     "summary": "AI needs measured regulation, not heavy-handed rules: Zscaler CEO Business Standard",
-     "published": "2026-12-20T08:51:52+00:00",
-     "source": "Business Standard",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "1ff390effc82",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Technology"
-    },
-    {
-     "title": "What is Rattle, Anthropic’s new programming language to verify AI-written code?",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY1ptZzBKb2VWNGFaTjhfSlViek5FTkdVZTdTZVM1ZTV3alkxWllkNkRjTVJDZnNIa0QweTZZVEpBM2dhRkZhS0V3ZEJmek5MTHRjMHRUMEY4TDlCSEoydEExajl5cDd2WmJXUHdOdTk0TUVEVVp5ekpPN2dpM3dlYkl1T21KOGFzVHpRbHBHWHFiNlprUXZWekR2eVVLY2N5OExDSzdSck41VHhaQmV2ZUdQTU5WZVBFNGp2b1NCQjFfVGM30gHLAUFVX3lxTE9Mb01rRURrWHI5bWtsZjItcEVwWmR6MDQyR29IcHN0NnFwV0gtaTFiNVU1V0xhNnVjMVBjdXI1ZGt2WTZVTzNuUEpHVHpjMnJRdUhObTEzNUliZ1JGekJCcy1GNndEU21OT0dlR0pXRHlPSGFRTElwTGpVQngtcF9BejI0STVlWUYtNHJhRXc5WkFWbUZvUTRsOG1vSTRwZUIzOUJDaVdBcTcyQmxLWmdxd0xOUVhIUW5BcGNYZDFOWlVaWG5GTFoxc2RF?oc=5",
-     "summary": "What is Rattle, Anthropic’s new programming language to verify AI-written code? The Indian Express",
-     "published": "2026-12-20T08:28:51+00:00",
-     "source": "The Indian Express",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "b7a054bb0399",
      "category": "tech",
      "category_label": "AI & technology",
      "from_section": "Technology"
@@ -430,7 +427,7 @@
      "url": "https://www.aljazeera.com/live/",
      "note": "24/7 world news",
      "summary": "24/7 world news",
-     "published": "2026-12-20T22:03:24.931268+00:00",
+     "published": "2026-12-21T01:23:46.381616+00:00",
      "image": "https://www.aljazeera.com/wp-content/uploads/2025/06/live-poster-aje-1750250701.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -441,7 +438,7 @@
      "url": "https://www.dw.com/en/live-tv/channel-english",
      "note": "Europe desk",
      "summary": "Europe desk",
-     "published": "2026-12-20T22:03:24.931281+00:00",
+     "published": "2026-12-21T01:23:46.381637+00:00",
      "image": "https://static.dw.com/image/65606691_6.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -452,7 +449,7 @@
      "url": "https://www.france24.com/en/live",
      "note": "World, from Paris",
      "summary": "World, from Paris",
-     "published": "2026-12-20T22:03:24.931287+00:00",
+     "published": "2026-12-21T01:23:46.381641+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -463,7 +460,7 @@
      "url": "https://www.ndtv.com/video/live/channel/ndtv24x7",
      "note": "India",
      "summary": "India",
-     "published": "2026-12-20T22:03:24.931291+00:00",
+     "published": "2026-12-21T01:23:46.381645+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -474,7 +471,7 @@
      "url": "https://sansadtv.nic.in/live-tv/",
      "note": "Lok Sabha & Rajya Sabha",
      "summary": "Lok Sabha & Rajya Sabha",
-     "published": "2026-12-20T22:03:24.931295+00:00",
+     "published": "2026-12-21T01:23:46.381648+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -485,7 +482,7 @@
      "url": "https://www.ddnews.gov.in/en/live-tv/",
      "note": "Public broadcaster",
      "summary": "Public broadcaster",
-     "published": "2026-12-20T22:03:24.931299+00:00",
+     "published": "2026-12-21T01:23:46.381651+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -547,14 +544,6 @@
      "image": null,
      "licence": "linkout",
      "id": "f2e2765395d7",
-     "also": [
-      {
-       "source": "The Hindu",
-       "title": "Bank of Maharashtra cyber fraud: ₹9 crore traced-frozen, ₹2.5 crore back into original accounts",
-       "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece",
-       "summary": "The police are examining the technical aspects of the cyber intrusion, including its source, with the assistance of ethical hackers and technical experts."
-      }
-     ],
      "category": "money",
      "category_label": "Money & scams",
      "figures": [
@@ -562,17 +551,17 @@
      ]
     },
     {
-     "title": "Surat factory fire: Gujarat govt orders probe into permissions, fire safety after nine workers die - India Tribune",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObzhrWTE3UVRmd1poYUp4RkNLV2VwR0pEMG5MY0hVT0NsZzdDUUd0TFF0VXFraWZ6QTFpbVprOUFJdDEwc2J0QnhoVVdkcUhOWjcwZXhuRzdUcXpXWnZWVjRIWE9KUUtUdTRIUDFOSjMwZ3R1VEVpTkdxaXNtUHpwRGw0YjgxTTdSZksxcHBCYmlvX1RhS2t0SG02aVVrNVZZTDFaWDJYYlBGOV95eGsxeUxHZk1LcTdkZ2RYaG9udlgzQktiVXJERnc3VTA?oc=5",
-     "summary": "Surat factory fire: Gujarat govt orders probe into permissions, fire safety after nine workers die India Tribune - Chicago",
-     "published": "2026-12-20T19:06:26+00:00",
-     "source": "Chicago",
+     "title": "Former Government Secretary E.A.S. Sarma Urges SEBI to Probe Possible Manipulation of IDBI Bank Share Prices",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeFBOZnNVaUhCOHMyOUd0OVEwU01IUU1TNzVDcERJX0daVk84Tm00VXl4d1ItcmZSWXVTNzlEaTZyR1pncnB0MG1VYUpSZ2Zxbk5yQWJnU1o1ZkFaNGl5MHB0WEtMcE5MUGpmUm1Tck1JLU9oUFktM3BvM0Q0aFpUcjBRbWpER1R4TzVwY1VfSDhJeWFObVhDS3hDM0xmMEt6VlhVMjZoQWZYSVczZUFFdDNLUHFKUDY1MWhVZ3A0YXN2OXdDM0hxdndNRGJNNnhPYmxCejUtdzlyR01xV3c?oc=5",
+     "summary": "Former Government Secretary E.A.S. Sarma Urges SEBI to Probe Possible Manipulation of IDBI Bank Share Prices Thekanal",
+     "published": "2026-12-20T12:09:36+00:00",
+     "source": "Thekanal",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "bf319fff351d",
-     "category": "celebrity",
-     "category_label": "Celebrity"
+     "id": "813c378e9da8",
+     "category": "money",
+     "category_label": "Money & scams"
     }
    ]
   },
@@ -669,41 +658,59 @@
    "upsc": false,
    "items": [
     {
-     "title": "What will the end of the UN mission in Lebanon mean?",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-     "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
-     "published": "2026-12-20T21:16:55+00:00",
+     "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+     "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+     "published": "2026-12-21T00:51:23+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797799997.jpg?resize=1920%2C1080&quality=80",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797814253.jpg?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "de89c6f608fb",
+     "id": "03ff89c4aab0",
+     "category": "crime",
+     "category_label": "Crime",
+     "figures": [
+      "10,000 killed by Israel",
+      "10,000 people have been killed",
+      "30,000 wounded in less than two"
+     ]
+    },
+    {
+     "title": "Cyberattack targets Libya’s government websites, disrupts services",
+     "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+     "summary": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
+     "published": "2026-12-21T00:37:47+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "8123446599a4",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
+     "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+     "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+     "summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+     "published": "2026-12-21T00:10:26+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG-20261217-WA0045-1-1797694685.jpg?resize=1200%2C630",
+     "licence": "linkout",
+     "id": "3ebbc269a099",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-     "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
-     "published": "2026-12-20T20:47:08+00:00",
+     "title": "Students narrowly escape university fire in Hama, Syria",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+     "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+     "published": "2026-12-20T23:46:22+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797799606.jpg?resize=1620%2C1080&quality=80",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797810023.jpg?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "757914606eff",
-     "category": "conflict",
-     "category_label": "War & conflict"
-    },
-    {
-     "title": "Local New York governments sue Trump over Lake Ontario name change",
-     "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-     "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
-     "published": "2026-12-20T20:40:02+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/2026-08-27T175305Z_46341437_RC257NAS5839_RTRMADP_3_USA-TRUMP-1787922176.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "e0ed8673d540",
+     "id": "fb1d7aad9a8e",
      "category": "general",
      "category_label": "General"
     },
@@ -734,6 +741,22 @@
      "category_label": "Political controversy"
     },
     {
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+     "published": "2026-12-20T02:00:53+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+     "licence": "linkout",
+     "id": "bf4e51de5e42",
+     "category": "crime",
+     "category_label": "Crime",
+     "figures": [
+      "16 people , while it is"
+     ]
+    },
+    {
      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
@@ -755,17 +778,17 @@
    "upsc": false,
    "items": [
     {
-     "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-     "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-     "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-     "published": "2026-12-19T23:05:29+00:00",
+     "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+     "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+     "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+     "published": "2026-12-21T00:13:01+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg",
      "licence": "linkout",
-     "id": "85b987025d77",
-     "category": "tech",
-     "category_label": "AI & technology"
+     "id": "133f4f7fe269",
+     "category": "general",
+     "category_label": "General"
     }
    ]
   },
@@ -813,35 +836,6 @@
      "id": "a8414df14c2f",
      "category": "general",
      "category_label": "General"
-    },
-    {
-     "title": "PM Modi targets Congress for not appointing a woman Minister in Karnataka Cabinet",
-     "url": "https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece",
-     "summary": "In a recorded video address to the Janata Dal (Secular)’s women’s convention, ‘Matru Shakti Abhivandana’, held at Maruru Hand Post in Magadi on the outskirts of Bengaluru city, Mr. Modi said the Congress was attacking women MPs who had supported the Bills in Parliament.",
-     "published": "2026-12-20T18:51:32+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/4g5hos/article71838268.ece/alternates/LANDSCAPE_1200/PTI12_20_2026_000229B.jpg",
-     "licence": "linkout",
-     "id": "c280c1ab36b5",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "Karnataka: JD(S) leader H.D Kumaraswamy urges women to prepare to contest 112 Assembly seats in 2028",
-     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-jds-leader-hd-kumaraswamy-urges-women-to-prepare-to-contest-112-assembly-seats-in-2028/article71838530.ece",
-     "summary": "He said the public should begin working now towards a “Rama Rajya” administration envisioned by Mahatma Gandhi, calling for relief from the hardships confronting women, youth, and low-income families, alongside stronger backing for women.",
-     "published": "2026-12-20T18:51:04+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/p8rdmh/article71838672.ece/alternates/LANDSCAPE_1200/_JAI5546.JPG",
-     "licence": "linkout",
-     "id": "b964f519d971",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "figures": [
-      "112 Assembly seats in 2028"
-     ]
     },
     {
      "title": "Today News Headlines for School Assembly, December 21, 2026: India, Pakistan summon envoys over intruder killing in Ferozepur; Travis Head gets record Rs 138-crore PSL offer",
@@ -1288,19 +1282,6 @@
    "upsc": false,
    "items": [
     {
-     "title": "I asked an AI bot to make my phone calls. Here's what happened",
-     "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-     "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-     "published": "2026-12-20T00:40:33+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-     "licence": "linkout",
-     "id": "75b354342bd1",
-     "category": "tech",
-     "category_label": "AI & technology"
-    },
-    {
      "title": "Iran bans sale of GTA 6 over violence and nudity",
      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
@@ -1379,24 +1360,6 @@
      ]
     },
     {
-     "title": "RBI VRR Auction: RBI to inject ₹1 lakh crore into banking system on December 21 to ease cash shortage",
-     "url": "https://www.livemint.com/money/rbi-vrr-auction-rbi-to-inject-1-lakh-crore-into-banking-system-on-december-21-to-ease-cash-shortage-11797778196676.html",
-     "summary": "RBI will inject ₹1 lakh crore through a 28-day VRR auction on December 21 as banks face a ₹3.06 lakh crore liquidity deficit.",
-     "published": "2026-12-20T15:20:52+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/20/600x338/RBI_1797779732363_Z4yo_1797779732484_tFXi_01efeb1a-9e0c-4af9-b51b-366e9431828b_ASHK.png",
-     "licence": "linkout",
-     "id": "044b5ad472ae",
-     "category": "money",
-     "category_label": "Money & scams",
-     "figures": [
-      "₹1 lakh crore into banking system",
-      "₹1 lakh crore through a 28-day",
-      "₹3.06 lakh crore liquidity deficit"
-     ]
-    },
-    {
      "title": "Moved back to India? Here's how your US stock gains will be taxed",
      "url": "https://www.livemint.com/money/personal-finance/moved-back-to-india-heres-how-your-us-stock-gains-will-be-taxed-11796964574581.html",
      "summary": "Vested restricted stock units (RSUs) held in the US after returning to India may be subject to Indian capital gains tax, depending on residential status and holding period.",
@@ -1418,32 +1381,6 @@
    "upsc": false,
    "items": [
     {
-     "title": "I asked an AI bot to make my phone calls. Here's what happened",
-     "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-     "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-     "published": "2026-12-20T00:40:33+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-     "licence": "linkout",
-     "id": "75b354342bd1",
-     "category": "tech",
-     "category_label": "AI & technology"
-    },
-    {
-     "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-     "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-     "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-     "published": "2026-12-19T23:05:29+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
-     "licence": "linkout",
-     "id": "85b987025d77",
-     "category": "tech",
-     "category_label": "AI & technology"
-    },
-    {
      "title": "AI needs measured regulation, not heavy-handed rules: Zscaler CEO",
      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNk9uRjdaSzhxTjcxX3hPSjZhMS03UHJkSUtDLTdaZFYzYmt0NVZHeVByLUx0aEFTdHF4RGdXXzBtZFRWWTFKTXd1U3AybGVXN0E2MFZTaHdVd1N2a2ZRSDg3cUZaMEZEMEhBSHgzU2hZS01Bd1cxc3dzYkZybTR6NEFCOXU4NGtpTzZUM1BNck96V2ZQQ1Y2R2NQTGQzdG1iWmxpdW5VYWI2TW9Ga3FyVEhGZkVsdVZ3UUlHQnplS1pObGE2ejV2Vkt5d242a1RGX0owUjdrTUFlM1ZTUFQydmw1cHdRTGfSAewBQVVfeXFMT0hvczRldEU5VEUxc3VaS1JRNEo3eUV4TXdPTDdyTU1YZDgwUHJmaFFRZHA3aTZPdnZZTEpfSkN1VXVneG5RMGpJbzlOWjk0M3VnNmwycGFvbjNDUDJQVEN6Vnh6TnZWdGtrSWxLRWFiRm94YWJLdmZXeFRiZU1uaGFyV3FlWWFVRm9iRzdoWkk0TFNSVWFQVWdqLXpQQzFWdWRMblFVMTVFdWd1TXhBTEppZVd2VU5NWTJCemJrR1JGYWJDcWJaSWJlbF81a2ZlOW1qTjNJNkEtWE1zQVpvdFhOb0pGZXBSY1hiNTg?oc=5",
      "summary": "AI needs measured regulation, not heavy-handed rules: Zscaler CEO Business Standard",
@@ -1457,15 +1394,28 @@
      "category_label": "AI & technology"
     },
     {
-     "title": "How Is Artificial Intelligence Changing My Classroom as a Teacher?",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWs2cndrSEI1bXR5YlE1aEJXUERKajVtamdYemhqWWM1Y2Q2RXlfM3BaY3JuQVhVN2JkRTJKV2FLWGhZS1hEeGtrXzRQVS1HN3NxWHQtX25zU182d24zZE9GcEg0cHF2VFlhZ0licGF5dUlDS2NDand4bHVrX2JkMTlsbw?oc=5",
-     "summary": "How Is Artificial Intelligence Changing My Classroom as a Teacher? Notre Dame de Namur University",
-     "published": "2026-12-20T01:47:46+00:00",
-     "source": "Notre Dame de Namur University",
+     "title": "\"We must remain in control\": RSS chief Mohan Bhagwat on AI",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObG9CMWtoeXN1OGhIZkxoQmc0YUtPb05rY0g4QnpoS0FPX01SNVc3Rk80QzBwSlJ0ZXcxWlYzLXVxY2hqVFM2VG9nR0E1Y0lSU1RlWFlLa0Z4Qi04MndWVUliZW9zMFB4cEdyUllGRlhYQWg1WFlTY3l2Tms4eEY0Z3NUOWdzaXRaQjZTTFFPM2QtbXRTM2RBcFU2Vmp0MG14Ym56c2M5anFWRE5EU29zVkRBMDRILXc5WHMwNQ?oc=5",
+     "summary": "\"We must remain in control\": RSS chief Mohan Bhagwat on AI ANI News",
+     "published": "2026-12-20T17:02:00+00:00",
+     "source": "ANI News",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "33b850013019",
+     "id": "16a698c50550",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
+     "title": "What is Rattle, Anthropic’s new programming language to verify AI-written code?",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY1ptZzBKb2VWNGFaTjhfSlViek5FTkdVZTdTZVM1ZTV3alkxWllkNkRjTVJDZnNIa0QweTZZVEpBM2dhRkZhS0V3ZEJmek5MTHRjMHRUMEY4TDlCSEoydEExajl5cDd2WmJXUHdOdTk0TUVEVVp5ekpPN2dpM3dlYkl1T21KOGFzVHpRbHBHWHFiNlprUXZWekR2eVVLY2N5OExDSzdSck41VHhaQmV2ZUdQTU5WZVBFNGp2b1NCQjFfVGM30gHLAUFVX3lxTE9Mb01rRURrWHI5bWtsZjItcEVwWmR6MDQyR29IcHN0NnFwV0gtaTFiNVU1V0xhNnVjMVBjdXI1ZGt2WTZVTzNuUEpHVHpjMnJRdUhObTEzNUliZ1JGekJCcy1GNndEU21OT0dlR0pXRHlPSGFRTElwTGpVQngtcF9BejI0STVlWUYtNHJhRXc5WkFWbUZvUTRsOG1vSTRwZUIzOUJDaVdBcTcyQmxLWmdxd0xOUVhIUW5BcGNYZDFOWlVaWG5GTFoxc2RF?oc=5",
+     "summary": "What is Rattle, Anthropic’s new programming language to verify AI-written code? The Indian Express",
+     "published": "2026-12-20T08:28:51+00:00",
+     "source": "The Indian Express",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "b7a054bb0399",
      "category": "tech",
      "category_label": "AI & technology"
     },
@@ -1485,6 +1435,19 @@
       "10 performers",
       "10 performers The Economic Times"
      ]
+    },
+    {
+     "title": "When artificial intelligence enters the toy box",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWG9SYVBwU1ZuTnVuU19EZFU2bXBrZmd4R3pSdms5WWZRYUxsRS1yVHRhcERRZmc5T1BmYzNzemV2cWstd3k5anoyVHQxR2hJOGNkbWsyU29iMUhRSkFHb09LbUU1Y1FjWFBpQWtkRHJQWC1uU25xRmJaalZWczU3ak1n?oc=5",
+     "summary": "When artificial intelligence enters the toy box Tomorrow's Affairs",
+     "published": "2026-12-20T09:58:35+00:00",
+     "source": "Tomorrow's Affairs",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "566b23ca65b5",
+     "category": "tech",
+     "category_label": "AI & technology"
     }
    ]
   },
@@ -1580,6 +1543,19 @@
      ]
     },
     {
+     "title": "Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet",
+     "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+     "summary": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+     "published": "2026-12-20T22:03:12+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9384/live/c1ad3c90-fad5-11f1-b462-6bbda1ac84cb.jpg",
+     "licence": "linkout",
+     "id": "7bf2e8c67c48",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
      "title": "Chinese premiere of Dune: Part Three cancelled",
      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
@@ -1613,6 +1589,48 @@
    "title": "Health & Science",
    "upsc": false,
    "items": [
+    {
+     "title": "Cocaine addiction recovery like 'wakening from the dead'",
+     "url": "https://www.bbc.co.uk/news/articles/cm9300d9gdjqo?at_medium=RSS&at_campaign=rss",
+     "summary": "Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.",
+     "published": "2026-12-21T00:00:06+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87ae/live/45ce8130-fa38-11f1-9bf3-3358e77b22d3.jpg",
+     "licence": "linkout",
+     "id": "9bd479158d4d",
+     "category": "money",
+     "category_label": "Money & scams",
+     "figures": [
+      "15, shares his journey by posting"
+     ]
+    },
+    {
+     "title": "Slow Horses actor calls for better dementia support",
+     "url": "https://www.bbc.co.uk/news/videos/cw23jj3kxyd9o?at_medium=RSS&at_campaign=rss",
+     "summary": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+     "published": "2026-12-20T22:37:03+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fef4/live/3eec6b30-fad7-11f1-b462-6bbda1ac84cb.jpg",
+     "licence": "linkout",
+     "id": "bd8d192b7ca7",
+     "category": "celebrity",
+     "category_label": "Celebrity"
+    },
+    {
+     "title": "Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet",
+     "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+     "summary": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+     "published": "2026-12-20T22:03:12+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9384/live/c1ad3c90-fad5-11f1-b462-6bbda1ac84cb.jpg",
+     "licence": "linkout",
+     "id": "7bf2e8c67c48",
+     "category": "general",
+     "category_label": "General"
+    },
     {
      "title": "Doctors could have saved my husband's life - but they let him die",
      "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
