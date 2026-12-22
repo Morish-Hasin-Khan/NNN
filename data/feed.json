@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:03:04.792007+00:00",
+ "generated_at": "2026-12-22T11:55:08.174966+00:00",
  "podcasts_fetched_at": "2026-12-21T23:28:54.068790+00:00",
  "markets": [
   {
@@ -19,7 +19,8 @@
    "value": 25440.6,
    "change": -226.1,
    "changePct": -0.88,
-   "decimals": 2
+   "decimals": 2,
+   "stale": true
   },
   {
    "key": "banknifty",
@@ -83,16 +84,16 @@
   }
  ],
  "topics": [
-  "York",
-  "Delimitation Bill",
+  "Iran Iraq",
+  "Woman YouTuber",
   "Jazeera English",
   "News",
+  "QUICK TAKE",
   "India",
-  "India Government",
-  "Fake Adani",
-  "Fields Medalist",
-  "Anthropic Claude",
-  "Japan"
+  "Lambasingi Andhra",
+  "Kochi",
+  "India Lanka",
+  "Singapore"
  ],
  "sections": [
   {
@@ -102,56 +103,68 @@
    "upsc": false,
    "items": [
     {
-     "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-     "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-     "summary": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
-     "published": "2026-12-22T03:40:06+00:00",
+     "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+     "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+     "summary": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq's prime minister orders an investigation.",
+     "published": "2026-12-22T10:54:11+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b29d31a8a9f8-1797903130.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "a1070f80637e",
+     "id": "6d43bbd0907e",
      "category": "crime",
      "category_label": "Crime",
-     "from_section": "Global News",
-     "figures": [
-      "10 Black people in the 2022"
-     ]
+     "from_section": "Global News"
     },
     {
-     "title": "Delimitation Bill passed to rule India for 100 years: Dr. Farooq Abdullah",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-bill-passed-to-rule-india-for-100-years-dr-farooq-abdullah/article71841872.ece",
-     "summary": "Mr. Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”",
-     "published": "2026-12-22T03:32:02+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/8h2fel/article71843759.ece/alternates/LANDSCAPE_1200/20261101256L.jpg",
-     "licence": "linkout",
-     "id": "9e3fca34ef19",
-     "category": "crime",
-     "category_label": "Crime",
-     "from_section": "National Hotlines",
-     "figures": [
-      "100 years : Dr"
-     ]
-    },
-    {
-     "title": "Police Rescue 33 Buffaloes Hidden Inside Sleeper Bus In Bengal",
-     "url": "https://www.ndtv.com/india-news/police-rescue-33-buffaloes-hidden-inside-sleeper-bus-in-west-bengal-12496874#publisher=newsstand",
-     "summary": "During the search, police discovered 33 buffaloes hidden in different sections of the bus, including the spaces between passenger seats and sleeper berths, the side bunk compartments and the rear luggage area.",
-     "published": "2026-12-22T01:34:26+00:00",
+     "title": "Woman YouTuber Allegedly Assaulted With Shoe By Man In UP's Siddharthnagar, Police Probe Underway",
+     "url": "https://www.ndtv.com/india-news/woman-youtuber-allegedly-assaulted-with-shoe-by-man-in-ups-siddharthnagar-police-probe-underway-12498696#publisher=newsstand",
+     "summary": "The two reportedly got into an argument over an issue, which soon escalated into a physical altercation. During the confrontation, Avinash allegedly took off his shoe and began hitting Pooja with it.",
+     "published": "2026-12-22T10:12:03+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/7tcqszc51_buffaloes-smuggling_625x300_22_December_26.jpeg",
+     "image": "https://c.ndtvimg.com/2026-12/17nge9v2f_woman-youtuber-allegedly-assaulted_625x300_22_December_26.jpeg",
      "licence": "linkout",
-     "id": "bf4268ffa79a",
+     "id": "641adb1a2aef",
      "category": "crime",
      "category_label": "Crime",
-     "from_section": "National News",
-     "figures": [
-      "33 Buffaloes Hidden Inside Sleeper Bus",
-      "33 buffaloes hidden in different sections"
-     ]
+     "from_section": "National News"
+    },
+    {
+     "title": "Main Accused In Firing Outside Ekta Kapoor's Office In Mumbai Arrested",
+     "url": "https://www.ndtv.com/india-news/main-accused-in-firing-outside-ekta-kapoors-office-in-mumbai-arrested-12497677#publisher=newsstand",
+     "summary": "According to preliminary information shared by the Rajasthan Police, the firing was allegedly carried out on December 15 at the behest of Rithik Boxer, who is linked to the Lawrence Bishnoi gang",
+     "published": "2026-12-22T09:55:15+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/qqnyn9bsq_himanshu-ekta-kapoors-mumbai-office-shooting_625x300_22_December_26.jpg",
+     "licence": "linkout",
+     "id": "1840e202cdd8",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "National News"
+    },
+    {
+     "title": "Opinion: A '331-0' Warning: America's New Chip War On China Can Seriously Hurt India",
+     "url": "https://www.ndtv.com/opinion/a-331-0-warning-americas-new-chip-war-on-china-can-seriously-hurt-india-12498738#publisher=newsstand",
+     "summary": "The US House of Representatives voted 331-0 on Monday to enforce sweeping chip restrictions. China is the target, but India's tech industry could end up paying the price.",
+     "published": "2026-12-22T10:03:27+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/1yx39z9be_donald-trump-and-xi-jinping_625x300_17_December_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "9f51fe2f6303",
+     "also": [
+      {
+       "source": "ANI News",
+       "title": "\"China will resolutely take countermeasures\": Beijing warns US over export curbs on advanced AI chips",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVVhTUEszTVpvb1JuejJDSFVqR2RyOVRHNG9QTGJvLVdlaUJGYmhjQUdPVmk3ODFCRmNGSHhLQVpoTlc2NWhCWW9tdlFtUDdlR3g3ZGtEY285MHNKWUxQMWV6ampySWJMQTlGVXhJVmc0b1YycW5hdWZ5bGxFM1pqa1lTUFJsS01VZUJERE9XOE5DVGV4SF9oYkhZNkozRW1ad2ZKTE9KTktDMnl2NWVxZnIyN0Q5aUJ6XzRfMFQ4NVQtRUJ4YVQxNnVMSmNETVV3QU5ReWRZd1ZjWmxXUUZ5YjF1bGY?oc=5",
+       "summary": "\"China will resolutely take countermeasures\": Beijing warns US over export curbs on advanced AI chips ANI News"
+      }
+     ],
+     "category": "conflict",
+     "category_label": "War & conflict",
+     "from_section": "National News"
     },
     {
      "title": "US passes bill to ban prediction market bets on death and war",
@@ -168,126 +181,118 @@
      "from_section": "Business"
     },
     {
-     "title": "Parliament Winter Session LIVE: Lok Sabha to take up Corporate Laws Bill; Goyal to make statement on trade agreements",
+     "title": "I did not say elephant was shot with pellets: Karnataka Forest Minister Ramalinga Reddy",
+     "url": "https://www.thehindu.com/news/national/karnataka/i-did-not-say-elephant-was-shot-with-pellets-karnataka-forest-minister-ramalinga-reddy/article71844599.ece",
+     "summary": "Minister tells Legislative Council that investigation is under way into Kodagu elephant attack that claimed four lives; ₹5 lakh compensation given to each victim’s family",
+     "published": "2026-12-22T11:34:47+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/ofdmcb/article71844779.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-21%20at%2018.41.08.JPEG",
+     "licence": "linkout",
+     "id": "a12e356faeb0",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "from_section": "National News",
+     "figures": [
+      "₹5 lakh compensation given to each"
+     ]
+    },
+    {
+     "title": "Parliament Winter Session LIVE: 83 teams, including foreigners, working on Asansol mining workers rescue operation, says Minister",
      "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
-     "summary": "The Opposition MPs resorted to loud protests, demanding a discussion on notices submitted by them over issues such as the rights of the Scheduled Tribes communities in light of the recent protests in Chhattisgarh",
-     "published": "2026-12-22T03:42:19+00:00",
+     "summary": "Kharge accuses V-P of acting like 'volunteer of RSS' in Rajya Sabha; Jaishankar hails 'hat-trick of trade deals', calls it 'most consequential economic decision'",
+     "published": "2026-12-22T11:22:38+00:00",
      "source": "The Hindu",
      "byline": "",
      "image": "https://th-i.thgim.com/public/incoming/2j7d0m/article71843744.ece/alternates/LANDSCAPE_1200/TH21-Sreeparna-GQ7GVCFV8.3.jpg.jpg",
      "licence": "linkout",
      "id": "30fa5f449030",
-     "also": [
-      {
-       "source": "NDTV",
-       "title": "Parliament Winter Session 2026 LIVE Updates: Trade Deals To PM Modi's Foreign Visits: What's On Parliament's Agenda Today",
-       "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-updates-gst-bills-banking-reforms-lok-sabha-rajya-sabha-from-trade-deals-to-pm-modis-foreign-visits-parliaments-agenda-12496887#publisher=newsstand",
-       "summary": "Parliament Winter Session 2026 LIVE Updates: In the Lok Sabha, Union Minister Piyush Goyal will make a statement regarding trade agreements. The House will also take up the Supplementary Demands for Grants (First Batch…"
-      }
-     ],
      "category": "politics",
      "category_label": "Political controversy",
-     "from_section": "National News"
-    },
-    {
-     "title": "Today News Headlines for School Assembly, December 22, 2026: CLAT counselling on hold, New Zealand defeats Australia by 77 runs",
-     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNa3NLOW4tMExsVDg3dnZMSkdNN3lNMlQzZFI2TURSMlNVYTJEei0yWGdFc1ZLOE1udnJiQ2ZWbWhnSDB0ekRjeVlOajlPUHQyR2twbG5ROEpqbVpoTVNrWmN2QTE0bkV4aEVZRnVkbXJyUlJCVFd6eV9DRjJUZzF1LTNIU08tWUJ5MFRQRGZWUWg4Qmo4TXA3Qmh6Q2EyMDhPSG9LOVRyamdxZWZzd2FTMjJQRHNSWXVOc0pRZ2VRMXBvZkI4R2NZbmw4VWVMQTBDbWxibGFkdXpib0hFM25XZ3FDbS1GaTZrRlhXNzFMMmh2dDZkQ3J4clFBbk5oWDZYWDN6MEd6ZEVpd2dTbG90OEFtSlBWRTVYU1NxeXNKOHY3dmdIOGpqX1N2c9IBsgJBVV95cUxNV3YwNXpibTJDOGNndk5OOGNHbmQxXzFnQVQtNDgtdlo0cHlrUVdrUDN1RjRkREtPaldfY0UyN1Nmdks4UWxjczhpNmRuVjdiSnd4M1BFLXFtdTRlSkRRLVE4Z2NaaVNBeVhfSUZzQThLNFIxNV9hRHZrVjkyMlR5emdIZmFYak05ZHE1VVk4bWFpZXZWRHdOMGpTUGxvV2tNemxPaWNXaXQ4N2NDOFk1WlVWblV5YTB4eEY4ektxWVk3VVppcVZjaGpfdHQ5N3pPQk05QmFZM0Z0a25PcS0xajJ1ZUFMNDJKQi1aZ3FGdjd0aHRreEJVNFA5cFhyTTdHN0NGMWZ4VThrWktWcEdjWUpITU9oR1F6ZDVpSlNaSUZEWUZnOTUzOXhTbjUydlJ1Wmc?oc=5",
-     "summary": "Today News Headlines for School Assembly, December 22, 2026: CLAT counselling on hold, New Zealand defeats Australia by 77 runs The Indian Express",
-     "published": "2026-12-21T12:00:08+00:00",
-     "source": "The Indian Express",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "1709cdc98dbc",
-     "also": [
-      {
-       "source": "India Today",
-       "title": "School assembly news headlines today- December 22: Top national, sports and world news curated for you",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTEw3Y09ObE9sNjl4eVdVeEdYRmdybjJYVEVxbEFrQ3pJTjFQTlJQSms1WHY1ek9oWGtZVThnUXBscEhxWk56QTZpNFI2cE9VOGlkUDBsNWpNUzktV25uZTRLYjBWNnVCZ1RTUnlUYVpqdVFhOUZOQXBuNFU1WXplbVVXaDJZTDVnYmFuR3UxbXRmemU2QUVkOG43R3c3ZlJiMjZLOXljUWtRNFkxRjBLa0RBaTQyMjYtcmgwaXRXcUl3SE1OUC1ybHpzYU5TejFnckpVR013enZCNWN1SDJ5MF9YeWx6aUU?oc=5",
-       "summary": "School assembly news headlines today- December 22: Top national, sports and world news curated for you India Today"
-      }
-     ],
-     "category": "politics",
-     "category_label": "Political controversy",
-     "from_section": "National Hotlines",
+     "from_section": "National News",
      "figures": [
-      "77 runs",
-      "77 runs The Indian Express"
+      "83 teams , including foreigners, working"
      ]
     },
     {
-     "title": "Eisenkot leaves for first meeting with President Trump",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
-     "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
-     "published": "2026-12-22T02:26:20+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797906352.jpg?resize=1920%2C1080&quality=80",
-     "licence": "linkout",
-     "id": "dffef203d477",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "from_section": "Global News"
-    },
-    {
-     "title": "UPI fraud: Cases surge eightfold to 19.45 lakh, amount involved crosses Rs 1,700 crore in FY27",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTzc5bUMzMm5hOVdfUkEydXFTWldRcGpYZ1BtRmh3RkZnaDYxNDlkc3lKQjJja3hZLUZWN2JWX0hXdENrQ21aUFBKaWlqNFN2VElaZndLQkZ1ZEc0aXlfRUpsankxbHduRlQ0cXVheHFSUFllaTZ5U1hfZE1hblFKU1RWRVlaazBOMzVGNWZHdXZiSjhGQkVKbl82Z1JIVjc0bUJoNGZVZUNOT3pjamlqZmFoUEd5Y20xcnFnNzlRMURlQ2s4dkVBVS1Sb2NMVXVTam8wQ3BkWUJ4UdIB3wFBVV95cUxQaExYcDNNVS1tUy1YRi1MQUR2eUx2YTVsMExHUXk5QXNJVEgtLVJlOE9uT3Fxcjl3UnVkbk9yNUpiblo4Z3VXd2ZWVzlaSUNaSlN0a3AwenFzVXBqbHM4djFKcW5JQlBkSFhjMF8ydmFUYklHR0swazQ2MGhmdk9YbjVsOVpaUmRSNmZJcDJ4bWliQlFULXo3dTdyUmN4dXhJTDBJR3NGQzdwVWxfbnkxT2FWZjRVR0VBbW1hU2VBaWpVUmZxV0o3OGlqQl85eGtEVlJaQ1dqSDB6b0V1ZDdr?oc=5",
-     "summary": "UPI fraud: Cases surge eightfold to 19.45 lakh, amount involved crosses Rs 1,700 crore in FY27 The Statesman",
-     "published": "2026-12-21T09:42:00+00:00",
-     "source": "The Statesman",
+     "title": "School assembly news headlines today- December 23: Top national, sports and world news curated for you",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdllmRUFNTXJ0SXA0Z1RnMDMzdk5lWXl3a0FqeWFxOEs4ek81ajhYMXotS0E0SGVSRExfLWlqOVppX2VyNUlMcFh4YVFEY2dkalNRT01jbkdHbW9FUTJSX1I0ak0wLUpfRUx6TnVNNjdkaHhyQVZuWUJwakhOb2M1QWtBNmRhTTJaMjF6UlU4N2hZcVZXZ3BSMzd0YjFNVzJOdE5scXRpSzg2UUJTN1ZRamtTZVJfamstUWNTUUs4ekFMTXBSaWVRZ0MwaFJJTlRiNmhPSlMzRVltcWJweWxsdnZBdFBEcmM?oc=5",
+     "summary": "School assembly news headlines today- December 23: Top national, sports and world news curated for you India Today",
+     "published": "2026-12-22T11:21:54+00:00",
+     "source": "India Today",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "d75ba616638a",
-     "also": [
-      {
-       "source": "The Hindu",
-       "title": "Fake Adani CNG dealership racket busted, West Bengal man held; 16 fraud cases worth ₹1 crore traced",
-       "url": "https://www.thehindu.com/news/cities/Delhi/fake-adani-cng-dealership-racket-busted-west-bengal-man-held-16-fraud-cases-worth-1-crore-traced/article71843764.ece",
-       "summary": "Delhi Police say fraudsters used fake websites, email IDs and Google advertisements to target dealership aspirants across India; Delhi complainant duped of ₹21.09 lakh"
-      }
-     ],
-     "category": "money",
-     "category_label": "Money & scams",
-     "from_section": "Scandals & Investigations",
-     "figures": [
-      "19.45 lakh , amount involved crosses",
-      "Rs 1,700 crore in FY27",
-      "Rs 1,700 crore in FY27 The Statesman"
-     ]
+     "id": "0b24444caa3f",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "from_section": "National Hotlines"
     },
     {
-     "title": "Fake Adani CNG dealership racket busted, West Bengal man held; 16 fraud cases worth ₹1 crore traced",
-     "url": "https://www.thehindu.com/news/cities/Delhi/fake-adani-cng-dealership-racket-busted-west-bengal-man-held-16-fraud-cases-worth-1-crore-traced/article71843764.ece",
-     "summary": "Delhi Police say fraudsters used fake websites, email IDs and Google advertisements to target dealership aspirants across India; Delhi complainant duped of ₹21.09 lakh",
-     "published": "2026-12-22T03:51:16+00:00",
+     "title": "Lambasingi gets 15 geodesic dome retreats for overnight tourists in Andhra Pradesh",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/lambasingi-gets-15-geodesic-dome-retreats-for-overnight-tourists-in-andhra-pradesh/article71844578.ece",
+     "summary": "The ₹6.30-crore Cloud Nest Domes stand on steel platforms above a hillside, each with a viewing deck",
+     "published": "2026-12-22T11:43:20+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/bdt7hx/article71843781.ece/alternates/LANDSCAPE_1200/IMG_iStock-1466350416_2_1_GVD7GRTL.jpg",
+     "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/afzpex/article71844787.ece/alternates/LANDSCAPE_1200/Dome.jpeg",
      "licence": "linkout",
-     "id": "ab997ecfbc09",
+     "id": "0464fa6a0fc6",
      "category": "money",
      "category_label": "Money & scams",
      "from_section": "National News",
      "figures": [
-      "16 fraud cases worth ₹1 crore",
-      "₹1 crore traced",
-      "₹21.09 lakh"
+      "15 geodesic dome retreats for overnight",
+      "₹6.30 -crore Cloud Nest Domes"
      ]
     },
     {
-     "title": "RBI updates government securities rules: What changes for retail investors and bond market participants? 6 key points",
-     "url": "https://www.livemint.com/money/personal-finance/rbi-updates-government-securities-rules-what-changes-for-retail-investors-and-bond-market-participants-6-key-points-11797905980547.html",
-     "summary": "The RBI has issued final directions consolidating rules for secondary market trading in government securities. The framework clarifies retail investors’ access, minimum transaction amounts and settlement timelines.",
-     "published": "2026-12-22T03:30:24+00:00",
+     "title": "Bank holidays in 2027: Check full list of RBI holidays next year; see dates and cities wherein branches will be closed",
+     "url": "https://www.livemint.com/money/bank-holidays-in-2027-check-full-list-of-rbi-holidays-next-year-see-dates-and-cities-wherein-branches-will-be-closed-11797930581518.html",
+     "summary": "Bank holidays in 2026: RBI has announced over 100 bank holidays for 2027, covering national, religious, and regional events. Key holidays include Republic Day, Holi, Independence Day, and Diwali, with specific observances varying by region.",
+     "published": "2026-12-22T10:39:05+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/22/600x338/RBI_Bonds_and_Market_Growth_Infographic_1797907700_1797907712628_gKan_1797907712750_RegA_678cfd01-9ac5-49c4-a05d-c17509741aa6_aQr3.png",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/22/600x338/b40f3a8d-c1e2-4b33-a81a-2b5d8876c86b_1790387412263_1797935864174_KkkZ_1797935864279_WRmu_2ec69486-04fb-414c-adb4-b47d2e3f778e_SFEq.png",
      "licence": "linkout",
-     "id": "23ea1b8323e7",
+     "id": "2eefe8141d4c",
      "category": "money",
      "category_label": "Money & scams",
-     "from_section": "Business"
+     "from_section": "Business",
+     "figures": [
+      "100 bank holidays for 2027, covering"
+     ]
+    },
+    {
+     "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
+     "summary": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
+     "published": "2026-12-22T10:24:45+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2566d107-1797613265.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "7ac0765c0607",
+     "category": "money",
+     "category_label": "Money & scams",
+     "from_section": "Global News",
+     "figures": [
+      "$410bn defence overhaul aimed"
+     ]
+    },
+    {
+     "title": "India bans foreigners from joining anti-government protests",
+     "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+     "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+     "published": "2026-12-22T07:46:08+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
+     "licence": "linkout",
+     "id": "0c399b49a98a",
+     "category": "celebrity",
+     "category_label": "Celebrity",
+     "from_section": "Global News"
     },
     {
      "title": "Four Seasons singer Frankie Valli dies aged 92",
@@ -302,23 +307,6 @@
      "category": "celebrity",
      "category_label": "Celebrity",
      "from_section": "Culture"
-    },
-    {
-     "title": "Asansol coal mine blast and rescue: Day-by-day update",
-     "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
-     "summary": "Former Indian Navy divers joined the rescue operations on Day 10 since the deadly blast in in the Chinakuri mine in West Bengal’s Asansol.",
-     "published": "2026-12-22T03:43:02+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/7v5xvl/article71820914.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000027B.jpg",
-     "licence": "linkout",
-     "id": "222884ff4382",
-     "category": "human",
-     "category_label": "Human interest",
-     "from_section": "National News",
-     "figures": [
-      "10 since the deadly blast"
-     ]
     },
     {
      "title": "Warning over reduced Christmas pharmacy cover",
@@ -349,41 +337,13 @@
      "from_section": "Health & Science"
     },
     {
-     "title": "Fields Medalist Akshay Venkatesh on the history and future of mathematics and AI",
-     "url": "https://www.thehindu.com/videos/fields-medalist-akshay-venkatesh-on-the-history-and-future-of-mathematics-and-ai/article71843783.ece",
-     "summary": "Fields Medallist Akshay Venkatesh joins an in-depth conversation on what artificial intelligence means for the practice of mathematics, exploring how natural-language AI is changing proofs, what mathematicians should value when machines solve conjectures, and why math remains a deeply human endeavour.",
-     "published": "2026-12-22T03:49:29+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/2cr38f/article71843763.ece/alternates/LANDSCAPE_1200/Math%20thumb.png",
-     "licence": "linkout",
-     "id": "6cb550c0f957",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "National News"
-    },
-    {
-     "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-     "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-     "summary": "Revised document sets out rules for Claude when working with other AI systems.",
-     "published": "2026-12-22T03:24:09+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-15T011841Z_991886815_RC22ROAENKRJ_RTRMADP_3_AI-MACQUARIE-TECH-ANTHROPIC-PBC-1797908092.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "a6eea8749e0e",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Global News"
-    },
-    {
      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-     "published": "2026-12-22T01:35:15+00:00",
+     "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+     "published": "2026-12-22T11:42:30+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
      "licence": "linkout",
      "id": "1ee2b4c97a5c",
      "category": "tech",
@@ -391,95 +351,116 @@
      "from_section": "Global News"
     },
     {
-     "title": "Manchester City's Financial Rules Appeal Concludes, Verdict Expected In January",
-     "url": "https://sports.ndtv.com/english-premier-league/manchester-citys-financial-rules-appeal-concludes-verdict-expected-in-january-12496715#publisher=newsstand",
-     "summary": "Manchester City's appeal against a ruling finding them guilty of multiple breaches of Premier League financial rules has ended, with a verdict expected in January, according to a report in the Times late Monday.",
-     "published": "2026-12-22T02:46:59+00:00",
+     "title": "\"He’s Bastardizing Every Game\"- Jynxzi Blasts Lacy For Using OpenAI’s Skydive AI To Cheat In GeoGuessr",
+     "url": "https://sports.ndtv.com/us/us-streamers/he-s-bastardizing-every-game-jynxzi-blasts-lacy-for-using-openai-s-skydive-ai-to-cheat-in-geoguessr-12498458#publisher=newsstand",
+     "summary": "Jynxzi was left furious after watching Lacy use OpenAI’s Skydive AI to identify locations in GeoGuessr, accusing the streamer of ruining yet another game with AI assistance.",
+     "published": "2026-12-22T10:10:58+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/aedr3j5gw_team-manchester-city_625x300_16_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/tbjb62i44_jynxzi_625x300_02_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "00c2e88f2e00",
+     "id": "eefc89ac83b7",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "Sports"
+    },
+    {
+     "title": "How are people with Parkinson’s using AI technology?",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhVVEzcl9HbUl6cWJhempfS2puT21lel84Y2lWUmVlUjlrNGk1NUczZDYtNm1iX2tiY1AwRFRucndIYmpiWDhQNzNXTFJLOEpTSEx1UmxlalRjUS1uYlB2NTZhMDJRZGFVdW52OFBrVEQzSE4zUzliYWRn?oc=5",
+     "summary": "How are people with Parkinson’s using AI technology? Parkinson's Europe",
+     "published": "2026-12-22T09:44:42+00:00",
+     "source": "Parkinson's Europe",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "b52d75694c13",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "Technology"
+    },
+    {
+     "title": "India vs Sri Lanka LIVE: First T20 cricket international",
+     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
+     "summary": "Follow updates with live build-up, toss and team news coverage in our text commentary stream; Sooryavanshi headlines.",
+     "published": "2026-12-22T11:17:23+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-07-07T184552Z_436303082_UP1EM771G4F6L_RTRMADP_3_CRICKET-T20-ENG-IND-1797939939.jpg?resize=1703%2C1080",
+     "licence": "linkout",
+     "id": "3380d82139c7",
+     "category": "sports",
+     "category_label": "Sports",
+     "from_section": "Global News"
+    },
+    {
+     "title": "India Squad vs Zimbabwe ODIs LIVE Updates: Rohit Sharma's Opening Partner For Zimbabwe ODIs Set, But Will BCCI Be Brave To Name Vaibhav Sooryavanshi In Squad?",
+     "url": "https://sports.ndtv.com/cricket/india-squad-vs-zimbabwe-odi-series-live-updates-ind-vs-zim-team-india-squad-announcement-bcci-selection-rohit-sharma-virat-kohli-12497149#publisher=newsstand",
+     "summary": "India Squad vs Zimbabwe ODIs LIVE Updates: There is much intrigue surrounding the squad for the Zimbabwe ODI series - India's first assignement in the New Year. It is one of the few ODI series that India will play as the side begins the final preparation phase for the ODI World Cup in Africa in 2027",
+     "published": "2026-12-22T10:51:14+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-07/6sfoms7k_sooryavanshi-and-rohit-ians_625x300_27_July_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "ab2f7d4efdbc",
      "category": "sports",
      "category_label": "Sports",
      "from_section": "Sports"
     },
     {
-     "title": "\"Didn't Need Any Cardio\": Sunil Gavaskar Recalls His Most 'Animated Celebration'. It Involved Virat Kohli And Pakistan",
-     "url": "https://sports.ndtv.com/cricket/didnt-need-any-cardio-sunil-gavaskar-recalls-his-most-animated-celebration-it-involved-virat-kohli-and-pakistan-12495903#publisher=newsstand",
-     "summary": "Sunil Gavaskar recalled Virat Kohli's memorable knock against Pakistan at the Melbourne Cricket Ground (MCG) during the 2022 T20 World Cup.",
-     "published": "2026-12-22T02:43:04+00:00",
+     "title": "New Balance Unveils Big Bash League Jerseys In Chennai Ahead Of Historic Season Opener",
+     "url": "https://sports.ndtv.com/cricket/new-balance-unveils-big-bash-league-jerseys-in-chennai-ahead-of-historic-season-opener-12498835#publisher=newsstand",
+     "summary": "Alistair Dobson, Executive General Manager, Big Bash Leagues, Cricket Australia, said: \"Bringing the KFC BBL|16 season opener to Chennai is an important milestone in the league's global journey.",
+     "published": "2026-12-22T10:17:18+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/yvnx7teqd_sunil-gavaskar-and-virat-kohli_625x300_22_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/ygpn6ascs_bbl_625x300_22_December_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "ca1acccd53a7",
-     "category": "sports",
-     "category_label": "Sports",
-     "from_section": "Sports"
-    },
-    {
-     "title": "Alysson Scores Twice As 10-Man Aston Villa Beat Chelsea 2-0",
-     "url": "https://sports.ndtv.com/english-premier-league/alysson-scores-twice-as-10-man-aston-villa-beat-chelsea-2-0-12496730#publisher=newsstand",
-     "summary": "Brazilian winger Alysson scored twice and had a red card overturned as 10-man Aston Villa beat Chelsea 2-0 in a chaotic clash on Monday to extend their unbeaten Premier League run to 12 games.",
-     "published": "2026-12-22T02:41:27+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/l2nx45au8_alysson_625x300_22_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "4a4abcce9252",
+     "id": "95dbe7aa608a",
      "category": "sports",
      "category_label": "Sports",
      "from_section": "Sports",
      "figures": [
-      "0. Brazilian winger Alysson scored twice",
-      "12 games"
+      "16 season opener to Chennai is"
      ]
     },
     {
-     "title": "Air India crash report will be made public once probe is complete, government says",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMC1FS2FqQVdIWDV6X2xyZzJkUFNuRUVpbnZqdlFCSlN6UWpYQVo5ZUdwSkdsN0c0ZUl1VFV5dDhzMDZ5S3NORWpfMExNZGdfVk03Vk4wUUdGaDlTdzFDVHNGRGdtTHV1RlFVMkFBS19US0FKRzYzcTJIazZJdDZOUEoyR095am9VRURmdmUzYk9NM2tyZUw1NDZZNWo2aHlZZ2g2Z0FFRDA3MGhHblVMZkFzNXZaTnZWc3VENGdDWHk2Zw?oc=5",
-     "summary": "Air India crash report will be made public once probe is complete, government says Reuters",
-     "published": "2026-12-21T11:55:35+00:00",
-     "source": "Reuters",
+     "title": "Govt to publish Air India crash report after investigation, gives no release timeline",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFBLWm54b2NNR1ZvTWRsNTE4WnlZNlRBUGZKZzFjLU1ySFc5ZjI5WjVKeW56ZV81WG1zeEVtTlpxM3FDNHJzTWctbS1LOWdYMFQ2NUYxRFFMcUNKUGRuUDlfekVocWtTN2tlaURfTklVRjlrdEk3OE44X1FTVkhkSHozNHJZVXU0TXp6MndYc3lERk1nbEo2Vm9uMGRIUWNkcXZqd014UlVBX0FZR0NFSGNCcnJKMHJGdlE?oc=5",
+     "summary": "Govt to publish Air India crash report after investigation, gives no release timeline Indian Television Dot Com",
+     "published": "2026-12-22T06:50:54+00:00",
+     "source": "Indian Television Dot Com",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "6513f34d12c9",
-     "also": [
-      {
-       "source": "India Today",
-       "title": "No interim safety recommendations yet in AI crash probe, final report awaited: Govt",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNjloUWFXemZFaVFBcDAtam9Lby1NYktCejhTUUR6eVlLMjNEX1BPbmtQOW9FLWNLdXNZTjRMUW5ETmlrOGUtYmN6Nzc4QW1zMnlKQWoxdnFOY1RfSFRWY19fYm1JV3JZSjFvSzBYQS1HT0tXR2hxSl9JOGxTTWhDV0RmcWZ4aVVkTGRfUVYwZHlvdk5xb0FrZVNmNnhTbTdnZ2pzaDU3WWFKbGpPYk5jRUZDeUdMQjJ4U2VOSS1fNTFFY3FNdlVXdTM5aC1yMEdTTGFhQUEtRdIB3AFBVV95cUxPTmxFNDdWY1RzLUxWRkVJRjE0N1o0cVMxY1dNVmNuOFc3RllfZFFRVmI3YjZ6UExQRVMyelc3VjhxaFJvbVVSVkJTQkJlLXlhZE1jZUFRelJ0cXNZYzVPc2U4YmdzcHhLRzhpdEdaX2xUUXFjSlJpR3pfTEFtYUdzSDA5RnFfSERLM3MyNjRnXzE1VzhacDRLYURILTBlWjRINWVWVzR3TExjbC01b0lUeGt1dmpyNnNWSjAtY2NqOVEwMGs0Zkk2NXA5MTNVb3Rxc25mNVJWRFNFOWNV?oc=5",
-       "summary": "No interim safety recommendations yet in AI crash probe, final report awaited: Govt India Today"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Air India crash report will be made public once probe is complete, says civil aviation ministry | India News",
-       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOUpNVE1pcUowaG1SMXBVTEltb2RPWkR5RmpIUHVnMXgyaDFvMWRkZFpPV0UzSzVTeE5VTjFXeTRqd3lqcmJoWkJsUkFNRC03ZzhxWEZXbW1lYTVkcDBxOWw2cnJHVkVDTzM5WVZXYTdib2dmaDdUblYtU1VUTlJweWNWNURfNThFS2E0NDdlcFJONVJXZ3VBVG42OGJReDhqWEI2NV80Z2NleE0yNTUyb2R4ejhhS09JVml6aF9aZ1hiVkc5UUhFSzgtbF9yZTJOemNhS183SzFjTG1V0gHiAUFVX3lxTE55TjdtUExzcWZGcVRXbW1zMWRRZEpsZC12VXpFQVJZeFRxT1NscmhrLWFHY0JuQWlCQjU0UENrLWNmbVpfempVWElsZnB3M2F2cmY5QUV0LUJlbTlTcVZuc25Rd0ZnV2R1UkIzT3VYNmVHbHdEZ1lJb2dkYXhrU2R1aG01TXZyTldpZ0ZIR2dDaXRvYk9TX2ZMeXdWLVFEWEFiYXgteVJYQk9yNkZ3OTNfYVVfU2ZSeUNtYkdNZGhuYlpYLUEwdEgtT2Q5bEo5T2ZmVXA2WGlYc0tMX0ZaUHd3NkE?oc=5",
-       "summary": "Air India crash report will be made public once probe is complete, says civil aviation ministry | India News Hindustan Times"
-      },
-      {
-       "source": "CNBC TV18",
-       "title": "Air India crash report to be made public after investigation is complete, government tells Parliament",
-       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRG5vM2kwbDZIb2dQbnpYVFVXanM4YlB6djhERFJsX2lFSVNJdEJCZkJSaXRORnlEb0RFaUlxMmVQMjFUOEVNWDE0YW5GM0MtcmdObmFfaGdzX1QwT3BIN0sxTUJ6NlI4MWlGUWJiXzA0MnZwdmowWnhvZ3VTWlNVWFJQa1R0ekpLUmx6bDI1VDFGMDJRQ0t4UHR3ekROd0ZnSXRKbThMaVo2dGxYQjNPa2lfRjE3bEY1eFRwZ0twalJHSEdGc3pxQVlsZ1FpR1JoYnR1NXVpTDNZWE9qSW0waUQ0T0tUMVA5SmFoQtIB8gFBVV95cUxPNWVpX0l3M1MyUU5PQlBiM1doaEpUMnlXeV9DSEQ4UlU4RldIM2xaeTBTR1hhTmpIdXBvNjdBdWVROE1INTJXMkxLcS1WWW5vbmtjenpHbnBYTlJTMDMzRC14TFhhSjg5Q2owNVJ6VXNvNm9lb3NNV2hWR2g5RkFzdnNpcVB3RERxNHVsZ3RncFZGU0RmRnU0ZTQyNm91M0pQNTBxb0NXNzRRX2o5NG1Hd09TQjhfLUhESVdDZ01zU2dwWmZ2SmpsdzZCTVpYR1FWVF9LTGlzT3pWdlhKM3dsODVUd3pjR3ZWSjJWajg0enMzZw?oc=5",
-       "summary": "Air India crash report to be made public after investigation is complete, government tells Parliament CNBC TV18"
-      }
-     ],
+     "id": "4c13e0cdcee0",
      "category": "mystery",
      "category_label": "Mystery & investigation",
      "from_section": "Scandals & Investigations"
     },
     {
-     "title": "Air India crash report will be made public once probe is complete, says civil aviation ministry | India News",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOUpNVE1pcUowaG1SMXBVTEltb2RPWkR5RmpIUHVnMXgyaDFvMWRkZFpPV0UzSzVTeE5VTjFXeTRqd3lqcmJoWkJsUkFNRC03ZzhxWEZXbW1lYTVkcDBxOWw2cnJHVkVDTzM5WVZXYTdib2dmaDdUblYtU1VUTlJweWNWNURfNThFS2E0NDdlcFJONVJXZ3VBVG42OGJReDhqWEI2NV80Z2NleE0yNTUyb2R4ejhhS09JVml6aF9aZ1hiVkc5UUhFSzgtbF9yZTJOemNhS183SzFjTG1V0gHiAUFVX3lxTE55TjdtUExzcWZGcVRXbW1zMWRRZEpsZC12VXpFQVJZeFRxT1NscmhrLWFHY0JuQWlCQjU0UENrLWNmbVpfempVWElsZnB3M2F2cmY5QUV0LUJlbTlTcVZuc25Rd0ZnV2R1UkIzT3VYNmVHbHdEZ1lJb2dkYXhrU2R1aG01TXZyTldpZ0ZIR2dDaXRvYk9TX2ZMeXdWLVFEWEFiYXgteVJYQk9yNkZ3OTNfYVVfU2ZSeUNtYkdNZGhuYlpYLUEwdEgtT2Q5bEo5T2ZmVXA2WGlYc0tMX0ZaUHd3NkE?oc=5",
-     "summary": "Air India crash report will be made public once probe is complete, says civil aviation ministry | India News Hindustan Times",
-     "published": "2026-12-21T11:41:53+00:00",
-     "source": "Hindustan Times",
+     "title": "Activists urge govt to continue Dharmasthala probe",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdGszLW9jVGpDMG5pSmRUOXhMMkZGakp3S3FYSE9jSlMwRjZTdG9EQXJSanI4UFBXcWttY0JBcnktV2VheDN6SGhkZ1Z6Vm1OR183WlRna2t2Z3MxRXN1ZVhUZGtVSkdOWTEzcmxRZXVacWs1MFFsN1pwYXNMTDZseHNUeGtiOG1iOUtMVnNJWEUtdFRaM3ltOUNnRjEtdk83blZCcHpHdXJVT3R0S09BWmJyWlpSVnVpdkFyZXdEXzN1d1Vyc0HSAcsBQVVfeXFMT2VuUzV2UjJOMXE2UHlzR25sS0VTUnZPMTRXRFlvT0lOR1pkN25ESFp0YTY2ZXVfRU44TmdkTk9pRzN3MUYyRDNLaXFubFlZdm5XVUY1b1NXVk83bUtiY2V2MS1KZXhIcW50TXNvZ3VBTm1RbndPMFNpUUREU05ZcFVYT3IxZDlfRE9CRXpxTk1DU09PYURvVzdCRklnWUZBeDBoSGdIOF95ZlEtWEZrOHg1ckVpc2dja2dnRVpCY3UxSnBwejZoS0tNZ1U?oc=5",
+     "summary": "Activists urge govt to continue Dharmasthala probe The Times of India",
+     "published": "2026-12-21T20:12:00+00:00",
+     "source": "The Times of India",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "199b346d2de5",
+     "id": "97b56dcd6a03",
+     "category": "mystery",
+     "category_label": "Mystery & investigation",
+     "from_section": "Scandals & Investigations"
+    },
+    {
+     "title": "India Government Tells Lawmakers Final Report Into Air India Crash To Be Made Public After Completion Of Investigation",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORWRyN3R2QzJpeVFPZmpseEswLXdKcHFnSXVrVENGRDdUYXpwd29VLU4xN3Z4eTUxSHVyTFU2U1RtSUtGeFVuTTNpTFZPaTRKTGtfWGhaZUZXcU9acm9UaHppcmtlcE5oZExWbkZrQVZ4aTdCMHllcUcxektGSDlYSWtNRmwtM3NBaVFsbHYxZmJFcE8xUlp3ZFdmekMwLTl5TkV3OTQtdGFRamRfd1g0cVZoVDJWNklLc0xtVmMwOFFWTUVXRVpfdmhSZEc4VUV1WFRjYVRiMllJMU1KSUh6OVJZQlFDc2ZuMDlGZDBRemdiNHAxNjhaNW9FVW5MSHRseG9OUkRYaVhrX3paVnhZQTM2blZ6RG8?oc=5",
+     "summary": "India Government Tells Lawmakers Final Report Into Air India Crash To Be Made Public After Completion Of Investigation TradingView",
+     "published": "2026-12-21T12:16:11+00:00",
+     "source": "TradingView",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "5c1c42b57638",
      "category": "mystery",
      "category_label": "Mystery & investigation",
      "from_section": "Scandals & Investigations"
@@ -498,7 +479,7 @@
      "url": "https://www.aljazeera.com/live/",
      "note": "24/7 world news",
      "summary": "24/7 world news",
-     "published": "2026-12-22T04:02:52.616291+00:00",
+     "published": "2026-12-22T11:54:52.513030+00:00",
      "image": "https://www.aljazeera.com/wp-content/uploads/2025/06/live-poster-aje-1750250701.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -509,7 +490,7 @@
      "url": "https://www.dw.com/en/live-tv/channel-english",
      "note": "Europe desk",
      "summary": "Europe desk",
-     "published": "2026-12-22T04:02:52.616301+00:00",
+     "published": "2026-12-22T11:54:52.513047+00:00",
      "image": "https://static.dw.com/image/65606691_6.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -520,7 +501,7 @@
      "url": "https://www.france24.com/en/live",
      "note": "World, from Paris",
      "summary": "World, from Paris",
-     "published": "2026-12-22T04:02:52.616303+00:00",
+     "published": "2026-12-22T11:54:52.513050+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -531,7 +512,7 @@
      "url": "https://www.ndtv.com/video/live/channel/ndtv24x7",
      "note": "India",
      "summary": "India",
-     "published": "2026-12-22T04:02:52.616306+00:00",
+     "published": "2026-12-22T11:54:52.513052+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -542,7 +523,7 @@
      "url": "https://sansadtv.nic.in/live-tv/",
      "note": "Lok Sabha & Rajya Sabha",
      "summary": "Lok Sabha & Rajya Sabha",
-     "published": "2026-12-22T04:02:52.616307+00:00",
+     "published": "2026-12-22T11:54:52.513054+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -553,38 +534,24 @@
      "url": "https://www.ddnews.gov.in/en/live-tv/",
      "note": "Public broadcaster",
      "summary": "Public broadcaster",
-     "published": "2026-12-22T04:02:52.616309+00:00",
+     "published": "2026-12-22T11:54:52.513057+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
     },
     {
-     "title": "Parliament Winter Session 2026 LIVE Updates: Trade Deals To PM Modi's Foreign Visits: What's On Parliament's Agenda Today",
-     "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-updates-gst-bills-banking-reforms-lok-sabha-rajya-sabha-from-trade-deals-to-pm-modis-foreign-visits-parliaments-agenda-12496887#publisher=newsstand",
-     "summary": "Parliament Winter Session 2026 LIVE Updates: In the Lok Sabha, Union Minister Piyush Goyal will make a statement regarding trade agreements. The House will also take up the Supplementary Demands for Grants (First Batch for 2026-2027) for discussion and voting.",
-     "published": "2026-12-22T01:52:27+00:00",
+     "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
+     "summary": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News NDTV",
+     "published": "2026-12-22T07:43:07+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/wr1ge4jxu_lok-sabha_625x300_21_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": null,
      "licence": "linkout",
-     "id": "e694937bb20d",
+     "id": "94b7155dc077",
      "kind": "liveblog",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "CM Kamal Yojana First Instalment LIVE: Why is Aadhaar-linked bank account important? All you need to know",
-     "url": "https://www.livemint.com/money/uttar-pradesh-cm-kamal-yojana-pm-modi-yogi-adityanath-first-instalment-date-time-december-22-varanasi-11797899858500.html",
-     "summary": "CM Kamal Yojana First Instalment LIVE: The scheme's financial aid will be credited directly to beneficiaries' bank accounts through the Direct Benefit Transfer (DBT) system. Applicants must have an operational bank account linked to their Aadhaar number to receive the payment",
-     "published": "2026-12-22T01:10:41+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/22/600x338/Kamal_scheme_1797834520961_QGKP_1797834521392_QXwV_1797905922121_g7MA_1797905922256_kXz8_ac7ed6c0-35bb-4b56-9ec6-4b032dc6fa15_iMlR.png",
-     "licence": "linkout",
-     "id": "37cbb369b9f4",
-     "kind": "liveblog",
-     "category": "money",
-     "category_label": "Money & scams"
+     "category": "general",
+     "category_label": "General"
     }
    ]
   },
@@ -595,6 +562,45 @@
    "upsc": false,
    "items": [
     {
+     "title": "QUICK TAKE | Air India AI171 Crash: When Will the Final Report Be Public? Seven Things to Know",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeWlfNUhCMnF1MXBtVkxRZy1EMUhJR0hMallBUUlpT3Etb0dWbjQ3ckdFZnd5SkFyVjlLUTUwUWJ1cjBxbWx3clJUdi1fdWdyMHhWVkUyYzR4X1BOSjJVamhFeEhPd29fcHBsRG9TQTM5Y0h0NTYtM3ZtN2NpdUtqYm44amY3NWl3MFZycldDTUpTZlBRQ2ItdWthWFAyTHBKTXVwQjdoTHBuc3haN2I2M2MzZkxXc2dZOHVocjVKQ1dBZw?oc=5",
+     "summary": "QUICK TAKE | Air India AI171 Crash: When Will the Final Report Be Public? Seven Things to Know Open Magazine",
+     "published": "2026-12-22T06:39:25+00:00",
+     "source": "Open Magazine",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "edd239f7e43f",
+     "also": [
+      {
+       "source": "Reuters",
+       "title": "Air India crash report will be made public once probe is complete, government says",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMC1FS2FqQVdIWDV6X2xyZzJkUFNuRUVpbnZqdlFCSlN6UWpYQVo5ZUdwSkdsN0c0ZUl1VFV5dDhzMDZ5S3NORWpfMExNZGdfVk03Vk4wUUdGaDlTdzFDVHNGRGdtTHV1RlFVMkFBS19US0FKRzYzcTJIazZJdDZOUEoyR095am9VRURmdmUzYk9NM2tyZUw1NDZZNWo2aHlZZ2g2Z0FFRDA3MGhHblVMZkFzNXZaTnZWc3VENGdDWHk2Zw?oc=5",
+       "summary": "Air India crash report will be made public once probe is complete, government says Reuters"
+      },
+      {
+       "source": "Indian Television Dot Com",
+       "title": "Govt to publish Air India crash report after investigation, gives no release timeline",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFBLWm54b2NNR1ZvTWRsNTE4WnlZNlRBUGZKZzFjLU1ySFc5ZjI5WjVKeW56ZV81WG1zeEVtTlpxM3FDNHJzTWctbS1LOWdYMFQ2NUYxRFFMcUNKUGRuUDlfekVocWtTN2tlaURfTklVRjlrdEk3OE44X1FTVkhkSHozNHJZVXU0TXp6MndYc3lERk1nbEo2Vm9uMGRIUWNkcXZqd014UlVBX0FZR0NFSGNCcnJKMHJGdlE?oc=5",
+       "summary": "Govt to publish Air India crash report after investigation, gives no release timeline Indian Television Dot Com"
+      },
+      {
+       "source": "India Today",
+       "title": "No interim safety recommendations yet in AI crash probe, final report awaited: Govt",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNjloUWFXemZFaVFBcDAtam9Lby1NYktCejhTUUR6eVlLMjNEX1BPbmtQOW9FLWNLdXNZTjRMUW5ETmlrOGUtYmN6Nzc4QW1zMnlKQWoxdnFOY1RfSFRWY19fYm1JV3JZSjFvSzBYQS1HT0tXR2hxSl9JOGxTTWhDV0RmcWZ4aVVkTGRfUVYwZHlvdk5xb0FrZVNmNnhTbTdnZ2pzaDU3WWFKbGpPYk5jRUZDeUdMQjJ4U2VOSS1fNTFFY3FNdlVXdTM5aC1yMEdTTGFhQUEtRdIB3AFBVV95cUxPTmxFNDdWY1RzLUxWRkVJRjE0N1o0cVMxY1dNVmNuOFc3RllfZFFRVmI3YjZ6UExQRVMyelc3VjhxaFJvbVVSVkJTQkJlLXlhZE1jZUFRelJ0cXNZYzVPc2U4YmdzcHhLRzhpdEdaX2xUUXFjSlJpR3pfTEFtYUdzSDA5RnFfSERLM3MyNjRnXzE1VzhacDRLYURILTBlWjRINWVWVzR3TExjbC01b0lUeGt1dmpyNnNWSjAtY2NqOVEwMGs0Zkk2NXA5MTNVb3Rxc25mNVJWRFNFOWNV?oc=5",
+       "summary": "No interim safety recommendations yet in AI crash probe, final report awaited: Govt India Today"
+      },
+      {
+       "source": "TradingView",
+       "title": "India Government Tells Lawmakers Final Report Into Air India Crash To Be Made Public After Completion Of Investigation",
+       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORWRyN3R2QzJpeVFPZmpseEswLXdKcHFnSXVrVENGRDdUYXpwd29VLU4xN3Z4eTUxSHVyTFU2U1RtSUtGeFVuTTNpTFZPaTRKTGtfWGhaZUZXcU9acm9UaHppcmtlcE5oZExWbkZrQVZ4aTdCMHllcUcxektGSDlYSWtNRmwtM3NBaVFsbHYxZmJFcE8xUlp3ZFdmekMwLTl5TkV3OTQtdGFRamRfd1g0cVZoVDJWNklLc0xtVmMwOFFWTUVXRVpfdmhSZEc4VUV1WFRjYVRiMllJMU1KSUh6OVJZQlFDc2ZuMDlGZDBRemdiNHAxNjhaNW9FVW5MSHRseG9OUkRYaVhrX3paVnhZQTM2blZ6RG8?oc=5",
+       "summary": "India Government Tells Lawmakers Final Report Into Air India Crash To Be Made Public After Completion Of Investigation TradingView"
+      }
+     ],
+     "category": "general",
+     "category_label": "General"
+    },
+    {
      "title": "Air India crash report will be made public once probe is complete, government says",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMC1FS2FqQVdIWDV6X2xyZzJkUFNuRUVpbnZqdlFCSlN6UWpYQVo5ZUdwSkdsN0c0ZUl1VFV5dDhzMDZ5S3NORWpfMExNZGdfVk03Vk4wUUdGaDlTdzFDVHNGRGdtTHV1RlFVMkFBS19US0FKRzYzcTJIazZJdDZOUEoyR095am9VRURmdmUzYk9NM2tyZUw1NDZZNWo2aHlZZ2g2Z0FFRDA3MGhHblVMZkFzNXZaTnZWc3VENGdDWHk2Zw?oc=5",
      "summary": "Air India crash report will be made public once probe is complete, government says Reuters",
@@ -604,45 +610,21 @@
      "image": null,
      "licence": "linkout",
      "id": "6513f34d12c9",
-     "also": [
-      {
-       "source": "India Today",
-       "title": "No interim safety recommendations yet in AI crash probe, final report awaited: Govt",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNjloUWFXemZFaVFBcDAtam9Lby1NYktCejhTUUR6eVlLMjNEX1BPbmtQOW9FLWNLdXNZTjRMUW5ETmlrOGUtYmN6Nzc4QW1zMnlKQWoxdnFOY1RfSFRWY19fYm1JV3JZSjFvSzBYQS1HT0tXR2hxSl9JOGxTTWhDV0RmcWZ4aVVkTGRfUVYwZHlvdk5xb0FrZVNmNnhTbTdnZ2pzaDU3WWFKbGpPYk5jRUZDeUdMQjJ4U2VOSS1fNTFFY3FNdlVXdTM5aC1yMEdTTGFhQUEtRdIB3AFBVV95cUxPTmxFNDdWY1RzLUxWRkVJRjE0N1o0cVMxY1dNVmNuOFc3RllfZFFRVmI3YjZ6UExQRVMyelc3VjhxaFJvbVVSVkJTQkJlLXlhZE1jZUFRelJ0cXNZYzVPc2U4YmdzcHhLRzhpdEdaX2xUUXFjSlJpR3pfTEFtYUdzSDA5RnFfSERLM3MyNjRnXzE1VzhacDRLYURILTBlWjRINWVWVzR3TExjbC01b0lUeGt1dmpyNnNWSjAtY2NqOVEwMGs0Zkk2NXA5MTNVb3Rxc25mNVJWRFNFOWNV?oc=5",
-       "summary": "No interim safety recommendations yet in AI crash probe, final report awaited: Govt India Today"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Air India crash report will be made public once probe is complete, says civil aviation ministry | India News",
-       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOUpNVE1pcUowaG1SMXBVTEltb2RPWkR5RmpIUHVnMXgyaDFvMWRkZFpPV0UzSzVTeE5VTjFXeTRqd3lqcmJoWkJsUkFNRC03ZzhxWEZXbW1lYTVkcDBxOWw2cnJHVkVDTzM5WVZXYTdib2dmaDdUblYtU1VUTlJweWNWNURfNThFS2E0NDdlcFJONVJXZ3VBVG42OGJReDhqWEI2NV80Z2NleE0yNTUyb2R4ejhhS09JVml6aF9aZ1hiVkc5UUhFSzgtbF9yZTJOemNhS183SzFjTG1V0gHiAUFVX3lxTE55TjdtUExzcWZGcVRXbW1zMWRRZEpsZC12VXpFQVJZeFRxT1NscmhrLWFHY0JuQWlCQjU0UENrLWNmbVpfempVWElsZnB3M2F2cmY5QUV0LUJlbTlTcVZuc25Rd0ZnV2R1UkIzT3VYNmVHbHdEZ1lJb2dkYXhrU2R1aG01TXZyTldpZ0ZIR2dDaXRvYk9TX2ZMeXdWLVFEWEFiYXgteVJYQk9yNkZ3OTNfYVVfU2ZSeUNtYkdNZGhuYlpYLUEwdEgtT2Q5bEo5T2ZmVXA2WGlYc0tMX0ZaUHd3NkE?oc=5",
-       "summary": "Air India crash report will be made public once probe is complete, says civil aviation ministry | India News Hindustan Times"
-      },
-      {
-       "source": "CNBC TV18",
-       "title": "Air India crash report to be made public after investigation is complete, government tells Parliament",
-       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRG5vM2kwbDZIb2dQbnpYVFVXanM4YlB6djhERFJsX2lFSVNJdEJCZkJSaXRORnlEb0RFaUlxMmVQMjFUOEVNWDE0YW5GM0MtcmdObmFfaGdzX1QwT3BIN0sxTUJ6NlI4MWlGUWJiXzA0MnZwdmowWnhvZ3VTWlNVWFJQa1R0ekpLUmx6bDI1VDFGMDJRQ0t4UHR3ekROd0ZnSXRKbThMaVo2dGxYQjNPa2lfRjE3bEY1eFRwZ0twalJHSEdGc3pxQVlsZ1FpR1JoYnR1NXVpTDNZWE9qSW0waUQ0T0tUMVA5SmFoQtIB8gFBVV95cUxPNWVpX0l3M1MyUU5PQlBiM1doaEpUMnlXeV9DSEQ4UlU4RldIM2xaeTBTR1hhTmpIdXBvNjdBdWVROE1INTJXMkxLcS1WWW5vbmtjenpHbnBYTlJTMDMzRC14TFhhSjg5Q2owNVJ6VXNvNm9lb3NNV2hWR2g5RkFzdnNpcVB3RERxNHVsZ3RncFZGU0RmRnU0ZTQyNm91M0pQNTBxb0NXNzRRX2o5NG1Hd09TQjhfLUhESVdDZ01zU2dwWmZ2SmpsdzZCTVpYR1FWVF9LTGlzT3pWdlhKM3dsODVUd3pjR3ZWSjJWajg0enMzZw?oc=5",
-       "summary": "Air India crash report to be made public after investigation is complete, government tells Parliament CNBC TV18"
-      }
-     ],
      "category": "mystery",
      "category_label": "Mystery & investigation"
     },
     {
-     "title": "India Government Tells Lawmakers Aviation Regulator Carried Out Audit Of SpiceJet From Dec 7-10",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZURsekRtS2pBRzhrQUJabC1vM3lBVENXQWF2RmhMcUQ4WmRoekZqTDdMZ3RuaEg0Njk0M3dVMTBJTFpLWEYzOUdRZEdsSXhjakFDZ0gzLUdNem9DOHNrZUt5amh5NlRfc0RzZU5RVTRhUUlWZWVNazl3UU03TWJkNFNZMlh4c0JnR3Vzc2xLUVVPWHJiWWxfTDVUZzlJWU1QMmdXZFh2STFfbkZiS2lEMldLLV9JOGxpdnJ0cXVCY01hNjVUbzlWZFJ4TWdfUzFEVDcxZjJHTE5EdmFxaVBKUTZveEJFcHVfOFZzVVZqM1NZRE84ZUxlcg?oc=5",
-     "summary": "India Government Tells Lawmakers Aviation Regulator Carried Out Audit Of SpiceJet From Dec 7-10 TradingView",
-     "published": "2026-12-21T10:33:25+00:00",
-     "source": "TradingView",
+     "title": "Govt to publish Air India crash report after investigation, gives no release timeline",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFBLWm54b2NNR1ZvTWRsNTE4WnlZNlRBUGZKZzFjLU1ySFc5ZjI5WjVKeW56ZV81WG1zeEVtTlpxM3FDNHJzTWctbS1LOWdYMFQ2NUYxRFFMcUNKUGRuUDlfekVocWtTN2tlaURfTklVRjlrdEk3OE44X1FTVkhkSHozNHJZVXU0TXp6MndYc3lERk1nbEo2Vm9uMGRIUWNkcXZqd014UlVBX0FZR0NFSGNCcnJKMHJGdlE?oc=5",
+     "summary": "Govt to publish Air India crash report after investigation, gives no release timeline Indian Television Dot Com",
+     "published": "2026-12-22T06:50:54+00:00",
+     "source": "Indian Television Dot Com",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "5912f9837580",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "10. India Government Tells Lawmakers Aviation",
-      "10 TradingView"
-     ]
+     "id": "4c13e0cdcee0",
+     "category": "mystery",
+     "category_label": "Mystery & investigation"
     },
     {
      "title": "No interim safety recommendations yet in AI crash probe, final report awaited: Govt",
@@ -658,30 +640,17 @@
      "category_label": "AI & technology"
     },
     {
-     "title": "Air India crash report to be made public after investigation is complete, government tells Parliament",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRG5vM2kwbDZIb2dQbnpYVFVXanM4YlB6djhERFJsX2lFSVNJdEJCZkJSaXRORnlEb0RFaUlxMmVQMjFUOEVNWDE0YW5GM0MtcmdObmFfaGdzX1QwT3BIN0sxTUJ6NlI4MWlGUWJiXzA0MnZwdmowWnhvZ3VTWlNVWFJQa1R0ekpLUmx6bDI1VDFGMDJRQ0t4UHR3ekROd0ZnSXRKbThMaVo2dGxYQjNPa2lfRjE3bEY1eFRwZ0twalJHSEdGc3pxQVlsZ1FpR1JoYnR1NXVpTDNZWE9qSW0waUQ0T0tUMVA5SmFoQtIB8gFBVV95cUxPNWVpX0l3M1MyUU5PQlBiM1doaEpUMnlXeV9DSEQ4UlU4RldIM2xaeTBTR1hhTmpIdXBvNjdBdWVROE1INTJXMkxLcS1WWW5vbmtjenpHbnBYTlJTMDMzRC14TFhhSjg5Q2owNVJ6VXNvNm9lb3NNV2hWR2g5RkFzdnNpcVB3RERxNHVsZ3RncFZGU0RmRnU0ZTQyNm91M0pQNTBxb0NXNzRRX2o5NG1Hd09TQjhfLUhESVdDZ01zU2dwWmZ2SmpsdzZCTVpYR1FWVF9LTGlzT3pWdlhKM3dsODVUd3pjR3ZWSjJWajg0enMzZw?oc=5",
-     "summary": "Air India crash report to be made public after investigation is complete, government tells Parliament CNBC TV18",
-     "published": "2026-12-21T10:57:56+00:00",
-     "source": "CNBC TV18",
+     "title": "Money laundering charges framed against Rabri Devi, Tejashwi in IRCTC scam",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQakdnRnVoR2lzOEdZbFR4SVYxNnNLZWl0b0VtdW5LVjQwUWh0cEZYOEJueTdENTZwQ0VuUjRvVFNtOFh2ZUdMZHFyRkRCZ0ttTEM5TDNkWWlrZ2ZWbFBINGx0TlhySVlQNzc3OVJ1SmZzeEJVU05PRGJGWFdWQ0VzZzE4bFZFYXdnaVN4R3Z0OHo2a280enJJTUdWOWFxWktxQmJoUWtEUGZlU1h6RVhTTVVMS3RvZm1ISWpEM1B3Y0dVOHB5YTBJeF9yUk5QY2VTZUFLR3BlT1LSAd4BQVVfeXFMT3I5RVJGb21UNlA1Q0ZvZXA0RUJhdTFVbXZCU3hTSVN2aVRoUEtYNXlBMkE4QTUwbXpyaURPWFFpMVN3VU9ianZEWnJLNWtNV3FWMmRoR0pYdnFuSzVzLUQ4M1VtS29DLVJkUVhZcjI1QktiUU15dGkzYWhpdGg3OFNlN0E1TUxpOHVWbC1TeGdPeHFrN0dWbkluOVlXZUVlNnFiRlNNX3N3V2dLOTJmMGJmVDJCMW5VNkhVNGNUMUNKbkhFbUZSd0NMYmJaRFcxeTR2bEdCeld3MWJ3V09R?oc=5",
+     "summary": "Money laundering charges framed against Rabri Devi, Tejashwi in IRCTC scam The Times of India",
+     "published": "2026-12-21T23:06:00+00:00",
+     "source": "The Times of India",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "c1bd4468d1d7",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "Chhattisgarh govt orders security audit, warns collectors/SPs of action after Assembly vandalism",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQckhyTDFlZ1ZDTXBzVFdhMmgzM2lyWjA2OE0yQWhkOGg3em15LWlyUHBmTkhQZ3pQSERLMktSRnBLLXRsWFl1UndvUFRlbzZmTHRmbVR0VURXV0hlQ3k2NnZkOWQ5OEFKWjFhUElEdkZJcjFlNG9ZbFE0MHVWQ0VRSkh4WWd4UnRwSWxNM3h2QkZDZGMtTTNUZ2ZCYld3QmJkTXMzVHIxX1Y1RzR1RmZHUWZQdnV3M2N1WF8zTk5JNDBhZ19kdFp2MjVDVllSYlF3RGJOcG1BNDAwajd6WWfSAesBQVVfeXFMUDMySS00cWUtNGM0ZTd0d2FPa0JPRTdMd1I5WjBNdGZjWEtBOWhJb2F6Ym55dzhFU2dHRGJCMGJSbW5vc0ZjazBYVmFDQmNWWjc5S2N6NmpzZ0dUXzc1YmpwMWktZ05OdlpZODF3OUNFSzNaYVRQNFVBbmxrdGNIYnZsQWNOb3UzLUtBeTFJZWR1ZXlwSnNNeFBZWi1PbUhnZ1NoZ0ltZWxBSEtzOWFmbVZqMW5nNkdDV2RyaFg2a2VreURuQWFqSExBZFFvRWJZU3k5TnlRLThRZExRUll3NGZSZzJPcWZPM2hsNA?oc=5",
-     "summary": "Chhattisgarh govt orders security audit, warns collectors/SPs of action after Assembly vandalism The New Indian Express",
-     "published": "2026-12-21T06:42:47+00:00",
-     "source": "The New Indian Express",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "15af222cd354",
-     "category": "politics",
-     "category_label": "Political controversy"
+     "id": "11989063b783",
+     "category": "money",
+     "category_label": "Money & scams"
     },
     {
      "title": "RBI moves to protect customers in online fraud cases, seeks public feedback",
@@ -697,28 +666,28 @@
      "category_label": "Money & scams"
     },
     {
-     "title": "Money laundering charges framed against Rabri Devi, Tejashwi in IRCTC scam",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQakdnRnVoR2lzOEdZbFR4SVYxNnNLZWl0b0VtdW5LVjQwUWh0cEZYOEJueTdENTZwQ0VuUjRvVFNtOFh2ZUdMZHFyRkRCZ0ttTEM5TDNkWWlrZ2ZWbFBINGx0TlhySVlQNzc3OVJ1SmZzeEJVU05PRGJGWFdWQ0VzZzE4bFZFYXdnaVN4R3Z0OHo2a280enJJTUdWOWFxWktxQmJoUWtEUGZlU1h6RVhTTVVMS3RvZm1ISWpEM1B3Y0dVOHB5YTBJeF9yUk5QY2VTZUFLR3BlT1LSAd4BQVVfeXFMT3I5RVJGb21UNlA1Q0ZvZXA0RUJhdTFVbXZCU3hTSVN2aVRoUEtYNXlBMkE4QTUwbXpyaURPWFFpMVN3VU9ianZEWnJLNWtNV3FWMmRoR0pYdnFuSzVzLUQ4M1VtS29DLVJkUVhZcjI1QktiUU15dGkzYWhpdGg3OFNlN0E1TUxpOHVWbC1TeGdPeHFrN0dWbkluOVlXZUVlNnFiRlNNX3N3V2dLOTJmMGJmVDJCMW5VNkhVNGNUMUNKbkhFbUZSd0NMYmJaRFcxeTR2bEdCeld3MWJ3V09R?oc=5",
-     "summary": "Money laundering charges framed against Rabri Devi, Tejashwi in IRCTC scam The Times of India",
-     "published": "2026-12-21T23:06:00+00:00",
-     "source": "The Times of India",
+     "title": "Bengaluru Flags 610 ATM and Cheque Fraud Cases",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjdBXzZ5UVV3eWtyNFh5V29IVzdkeVk0ZVBRMGVyS1JVcnhRcW9paFJqeUdpV19la014b242d3EwcWJJUnJOVVNKMi1lLTZDTUNpdHJobjhnVmJwMFd5bk9CbkdEOElGUllocTdrUUhVdTc5Z0RaR2Q5eW9VclM0WHFn?oc=5",
+     "summary": "Bengaluru Flags 610 ATM and Cheque Fraud Cases varindia",
+     "published": "2026-12-22T06:19:34+00:00",
+     "source": "varindia",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "11989063b783",
+     "id": "62bf54f5663c",
      "category": "money",
      "category_label": "Money & scams"
     },
     {
-     "title": "ED Files Chargesheet In Gorakhpur Fake Call Centre Scam",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWm1kdFFLR0hWbW5UX0NvdHFFYXUxblFqOWctQzN3SzBuSU5SZDJnMzNRWDVMa0MwVUhydk5RSzAwR0JxUkZsMkRNdEtMekd3SExmV1hDQzVfVGwyTGlLcFFDTUlQUW81YlBDR19qOXRJUENsTVQwQjRxMnlfc185RGE0Uml6aFMxNjZ4c1laSUJhVkNPbVhnSVhkZno1UdIBoAFBVV95cUxPa3I2cUxFSGJDSWxWaERaUXFrMDItQ3JzZ01nLVNxNFIxU2M3aV94b1VJQlI2UDZJQURHUjNmaXFsMVZUSTNjRlB5UjRmYlZFa05seVp4WGFnVkVxdTl6elFIcFpCcWxHLVJPTE1WekFtczc2SG93X2xBUTVoVnRKQUNwaXM3cWk4djZjNWJGeWNsZDBfM2RBb0lGN0FLTzNL?oc=5",
-     "summary": "ED Files Chargesheet In Gorakhpur Fake Call Centre Scam Rediff.com",
-     "published": "2026-12-21T16:09:50+00:00",
-     "source": "Rediff.com",
+     "title": "ED files charge-sheet against 12 in Gorakhpur call centre fraud targeting UK citizens",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdnl3U2FJZkZwcnNya2lOdVZWN1FYMmxpY3llMldiUWo4YlpLSTJhY2JrWHZYZzVXeV9RY1BJTDA1QWs5VnpyTWxsNzBNMnZLRGZIVjQtTW1faUZEQUphN21na0pJTl9aZDhBR1N4QUdiSWNKakVPem92RWFWdXBNQlZ4dGNfTEVwVXFMckNVdy1rWTVHZUhGT0Rtd1BNRDUySkIyX2szMWJVQUNuSWhQaUgwWWVmTFRmT3pWOHZiVXNYaXp0Rk01UDF0eDB2S3lzMWfSAdcBQVVfeXFMTVpCQVIxbnYzdGpfTGY4NmxpYmZhLVRSOG54YVhoWHlKS09JNHRoSTA4cm05Nm9rZ09LU3ZHS1hDLVZla3Zmbndnc1BkcXVsY1IySnR2a0xkLXM3WDI1aFNzam5wc2lYdzZoWGlyR2Y0Y0tfdFduX3JQVUNKSG1HT3pfZXhUU3JnbnctNkNIbl8xQ0N5a0lXS0FJNnc2aTRQZEs5X2VhY1ptUnQteTR5eWlSR05XYjZ1WVExcGo2WnJqZTN3d3dJNWhTVDd2QzRaZWJONE90R2c?oc=5",
+     "summary": "ED files charge-sheet against 12 in Gorakhpur call centre fraud targeting UK citizens The Statesman",
+     "published": "2026-12-21T13:02:00+00:00",
+     "source": "The Statesman",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "f7101e27ad33",
+     "id": "1be4b129a5be",
      "category": "money",
      "category_label": "Money & scams"
     }
@@ -731,115 +700,92 @@
    "upsc": false,
    "items": [
     {
-     "title": "Fake Adani CNG dealership racket busted, West Bengal man held; 16 fraud cases worth ₹1 crore traced",
-     "url": "https://www.thehindu.com/news/cities/Delhi/fake-adani-cng-dealership-racket-busted-west-bengal-man-held-16-fraud-cases-worth-1-crore-traced/article71843764.ece",
-     "summary": "Delhi Police say fraudsters used fake websites, email IDs and Google advertisements to target dealership aspirants across India; Delhi complainant duped of ₹21.09 lakh",
-     "published": "2026-12-22T03:51:16+00:00",
+     "title": "Lambasingi gets 15 geodesic dome retreats for overnight tourists in Andhra Pradesh",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/lambasingi-gets-15-geodesic-dome-retreats-for-overnight-tourists-in-andhra-pradesh/article71844578.ece",
+     "summary": "The ₹6.30-crore Cloud Nest Domes stand on steel platforms above a hillside, each with a viewing deck",
+     "published": "2026-12-22T11:43:20+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/bdt7hx/article71843781.ece/alternates/LANDSCAPE_1200/IMG_iStock-1466350416_2_1_GVD7GRTL.jpg",
+     "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/afzpex/article71844787.ece/alternates/LANDSCAPE_1200/Dome.jpeg",
      "licence": "linkout",
-     "id": "ab997ecfbc09",
+     "id": "0464fa6a0fc6",
      "category": "money",
      "category_label": "Money & scams",
      "figures": [
-      "16 fraud cases worth ₹1 crore",
-      "₹1 crore traced",
-      "₹21.09 lakh"
+      "15 geodesic dome retreats for overnight",
+      "₹6.30 -crore Cloud Nest Domes"
      ]
     },
     {
-     "title": "Fields Medalist Akshay Venkatesh on the history and future of mathematics and AI",
-     "url": "https://www.thehindu.com/videos/fields-medalist-akshay-venkatesh-on-the-history-and-future-of-mathematics-and-ai/article71843783.ece",
-     "summary": "Fields Medallist Akshay Venkatesh joins an in-depth conversation on what artificial intelligence means for the practice of mathematics, exploring how natural-language AI is changing proofs, what mathematicians should value when machines solve conjectures, and why math remains a deeply human endeavour.",
-     "published": "2026-12-22T03:49:29+00:00",
+     "title": "KWA gears up for summer preparedness in Kochi",
+     "url": "https://www.thehindu.com/news/national/kerala/kwa-gears-up-for-summer-preparedness-in-kochi/article71844376.ece",
+     "summary": "The water utility anticipates a 10–15% rise in drinking water consumption during the summer months",
+     "published": "2026-12-22T11:41:11+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/2cr38f/article71843763.ece/alternates/LANDSCAPE_1200/Math%20thumb.png",
+     "image": "https://th-i.thgim.com/public/incoming/9dcjt2/article71844817.ece/alternates/LANDSCAPE_1200/treatment_plant02.jpg",
      "licence": "linkout",
-     "id": "6cb550c0f957",
-     "category": "tech",
-     "category_label": "AI & technology"
-    },
-    {
-     "title": "Asansol coal mine blast and rescue: Day-by-day update",
-     "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
-     "summary": "Former Indian Navy divers joined the rescue operations on Day 10 since the deadly blast in in the Chinakuri mine in West Bengal’s Asansol.",
-     "published": "2026-12-22T03:43:02+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/7v5xvl/article71820914.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000027B.jpg",
-     "licence": "linkout",
-     "id": "222884ff4382",
-     "category": "human",
-     "category_label": "Human interest",
-     "figures": [
-      "10 since the deadly blast"
-     ]
-    },
-    {
-     "title": "Chinakuri mine blast: ECL agrees to offer permanent jobs to kin of 6 deceased workers",
-     "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-mine-blast-ecl-agrees-to-offer-permanent-jobs-to-kin-of-6-deceased-workers/article71843755.ece",
-     "summary": "The decision to provide jobs on compassionate grounds within ECL was taken after several rounds of negotiations with the families, who had refused to accept the bodies despite DNA profiling confirming the identities of the deceased",
-     "published": "2026-12-22T03:39:57+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/gq3s3c/article71843769.ece/alternates/LANDSCAPE_1200/2026-12-20T200319Z_493815050_RC2OBPA2WIG7_RTRMADP_3_INDIA-BLAST-MINE.JPG",
-     "licence": "linkout",
-     "id": "0698c261e38a",
+     "id": "5c103983f016",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Tamil Nadu Public Service Commission Group 1 Result 2026 Out: Check Steps To Access, Main Exam Date",
-     "url": "https://www.ndtv.com/education/tamil-nadu-public-service-commission-group-1-result-2026-out-check-steps-to-access-main-exam-date-12496905#publisher=newsstand",
-     "summary": "A total of 1,025 candidates have been shortlisted for the main examination, which is set to be conducted from April 2 to 5, 2027 at Chennai exam centres only.",
-     "published": "2026-12-22T01:56:44+00:00",
-     "source": "NDTV",
+     "title": "I did not say elephant was shot with pellets: Karnataka Forest Minister Ramalinga Reddy",
+     "url": "https://www.thehindu.com/news/national/karnataka/i-did-not-say-elephant-was-shot-with-pellets-karnataka-forest-minister-ramalinga-reddy/article71844599.ece",
+     "summary": "Minister tells Legislative Council that investigation is under way into Kodagu elephant attack that claimed four lives; ₹5 lakh compensation given to each victim’s family",
+     "published": "2026-12-22T11:34:47+00:00",
+     "source": "The Hindu",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-05/11cs60tg_up_625x300_22_May_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://th-i.thgim.com/public/incoming/ofdmcb/article71844779.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-21%20at%2018.41.08.JPEG",
      "licence": "linkout",
-     "id": "217971865ef4",
-     "category": "general",
-     "category_label": "General",
+     "id": "a12e356faeb0",
+     "category": "politics",
+     "category_label": "Political controversy",
      "figures": [
-      "1 Result 2026 Out: Check Steps",
-      "1,025 candidates have been shortlisted"
+      "₹5 lakh compensation given to each"
      ]
     },
     {
-     "title": "69 Medical Students Suspended For Ragging Juniors In UP",
-     "url": "https://www.ndtv.com/india-news/69-medical-students-suspended-for-ragging-juniors-in-up-12496894#publisher=newsstand",
-     "summary": "College principal said that some junior medical students had lodged a complaint regarding ragging with the National Medical Commission (NMC).",
-     "published": "2026-12-22T01:46:17+00:00",
+     "title": "NIA says attempts made to revive LTTE, other banned outfits in Tamil Nadu; conducts searches at multiple locations",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/nia-searches-multiple-locations-in-tamil-nadu-in-probe-into-alleged-ltte-links/article71844275.ece",
+     "summary": "Incriminating materials linking efforts to revive LTTE and TNLA seized",
+     "published": "2026-12-22T11:23:16+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://www.thehindu.com/theme/images/th-online/account-page-arrow.svg",
+     "licence": "linkout",
+     "id": "78f904978824",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "GIFT City's Top 10 Global Capability Centres See 5X Jump In Workforce",
+     "url": "https://www.ndtv.com/india-news/gujarats-gift-citys-top-10-global-capability-centres-see-5x-jump-in-workforce-12498834#publisher=newsstand",
+     "summary": "The surge comes as India consolidates its position as one of the world's foremost GCC destinations.",
+     "published": "2026-12-22T10:44:49+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/z4p139xly_maharani-laxmibai-medical-college_625x300_22_December_26.jpeg",
+     "image": "https://c.ndtvimg.com/2026-12/ern6fj9tg_gift-city_625x300_22_December_26.jpeg",
      "licence": "linkout",
-     "id": "fcf775ff1a2a",
+     "id": "8f466627945e",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "69 Medical Students Suspended For Ragging"
+      "10 Global Capability Centres See 5X"
      ]
     },
     {
-     "title": "Bank Of Maharashtra Cyber Fraud: 6 Detained, Rs 15 Crore Frozen So Far",
-     "url": "https://www.ndtv.com/india-news/bank-of-maharashtra-cyber-fraud-6-detained-rs-15-crore-frozen-so-far-12496811#publisher=newsstand",
-     "summary": "The cyberattack, in which fraudsters siphoned off over Rs 90 crore from three institutional accounts, including those of the BCCI and a Maharashtra government rural road development scheme, allegedly took place between December 14 and 17.",
-     "published": "2026-12-22T00:45:56+00:00",
+     "title": "Private Coaching Centres Barred From Holding Classes During School Hours In Bihar",
+     "url": "https://www.ndtv.com/education/private-coaching-centres-barred-from-holding-classes-during-school-hours-in-bihar-12498813#publisher=newsstand",
+     "summary": "He asked officials to take steps in this direction to ensure better utilisation of available land and improve school facilities.",
+     "published": "2026-12-22T10:12:56+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/ozoh78m7s_bank-of-maharashtra-reports-cybersecurity-incident-says-business-operations-unlikely-to-be-affected_625x300_19_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://i.ndtvimg.com/i/2017-05/students-bihar-board_650x400_71494915559.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "218ae5ca3a34",
-     "category": "money",
-     "category_label": "Money & scams",
-     "figures": [
-      "6 Detained , Rs 15 Crore",
-      "Rs 15 Crore Frozen So Far",
-      "Rs 90 crore from three institutional accounts"
-     ]
+     "id": "9f2e91c600d0",
+     "category": "general",
+     "category_label": "General"
     }
    ]
   },
@@ -850,57 +796,83 @@
    "upsc": false,
    "items": [
     {
-     "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-     "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-     "summary": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
-     "published": "2026-12-22T03:40:06+00:00",
+     "title": "India vs Sri Lanka LIVE: First T20 cricket international",
+     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
+     "summary": "Follow updates with live build-up, toss and team news coverage in our text commentary stream; Sooryavanshi headlines.",
+     "published": "2026-12-22T11:17:23+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b29d31a8a9f8-1797903130.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-07-07T184552Z_436303082_UP1EM771G4F6L_RTRMADP_3_CRICKET-T20-ENG-IND-1797939939.jpg?resize=1703%2C1080",
      "licence": "linkout",
-     "id": "a1070f80637e",
+     "id": "3380d82139c7",
+     "category": "sports",
+     "category_label": "Sports"
+    },
+    {
+     "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+     "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+     "summary": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq's prime minister orders an investigation.",
+     "published": "2026-12-22T10:54:11+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "6d43bbd0907e",
      "category": "crime",
-     "category_label": "Crime",
+     "category_label": "Crime"
+    },
+    {
+     "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
+     "summary": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
+     "published": "2026-12-22T10:24:45+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2566d107-1797613265.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "7ac0765c0607",
+     "category": "money",
+     "category_label": "Money & scams",
      "figures": [
-      "10 Black people in the 2022"
+      "$410bn defence overhaul aimed"
      ]
     },
     {
-     "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-     "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-     "summary": "Revised document sets out rules for Claude when working with other AI systems.",
-     "published": "2026-12-22T03:24:09+00:00",
+     "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+     "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+     "summary": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
+     "published": "2026-12-22T10:18:30+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-15T011841Z_991886815_RC22ROAENKRJ_RTRMADP_3_AI-MACQUARIE-TECH-ANTHROPIC-PBC-1797908092.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/ap_6a4247f9624e2-1782728697.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "a6eea8749e0e",
-     "category": "tech",
-     "category_label": "AI & technology"
+     "id": "78f09e7ae7de",
+     "category": "politics",
+     "category_label": "Political controversy"
     },
     {
-     "title": "UN Security Council recommends Catherine Pollard as interim chief",
-     "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-     "summary": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
-     "published": "2026-12-22T03:03:14+00:00",
+     "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+     "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
+     "summary": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
+     "published": "2026-12-22T09:56:59+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1797902718.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2905c5bc7da-1797850565.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "8338246394fb",
+     "id": "9dcbd4168138",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "SpaceX catches Starship booster, part one of double catch",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
-     "summary": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
-     "published": "2026-12-22T02:33:04+00:00",
-     "source": "Al Jazeera",
+     "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+     "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+     "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+     "published": "2026-12-22T06:00:17+00:00",
+     "source": "BBC News",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797906770.jpg?resize=1920%2C1080&quality=80",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
      "licence": "linkout",
-     "id": "500bd1c5096d",
+     "id": "e798ff816214",
      "category": "general",
      "category_label": "General"
     },
@@ -918,19 +890,6 @@
      "category_label": "General"
     },
     {
-     "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-     "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-     "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-     "published": "2026-12-21T17:59:27+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
-     "licence": "linkout",
-     "id": "4981f0d137f3",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
@@ -942,19 +901,6 @@
      "id": "7f0886fbf020",
      "category": "crime",
      "category_label": "Crime"
-    },
-    {
-     "title": "Two polar bears killed in Iceland after rare sighting in country",
-     "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-     "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-     "published": "2026-12-21T18:58:37+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
-     "licence": "linkout",
-     "id": "da43421a0250",
-     "category": "crime",
-     "category_label": "Crime"
     }
    ]
   },
@@ -964,6 +910,32 @@
    "title": "Global Hotline",
    "upsc": false,
    "items": [
+    {
+     "title": "India bans foreigners from joining anti-government protests",
+     "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+     "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+     "published": "2026-12-22T07:46:08+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
+     "licence": "linkout",
+     "id": "0c399b49a98a",
+     "category": "celebrity",
+     "category_label": "Celebrity"
+    },
+    {
+     "title": "Singapore jails man who punched passenger for reclining seat on flight",
+     "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+     "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+     "published": "2026-12-22T09:11:43+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg",
+     "licence": "linkout",
+     "id": "6286455f5f80",
+     "category": "general",
+     "category_label": "General"
+    },
     {
      "title": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
      "url": "https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo?at_medium=RSS&at_campaign=rss",
@@ -979,67 +951,6 @@
      "figures": [
       "55 hamsters in hotel rooms"
      ]
-    },
-    {
-     "title": "Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people",
-     "url": "https://www.bbc.co.uk/news/articles/c3ewwln090q5o?at_medium=RSS&at_campaign=rss",
-     "summary": "Victoria's newly elected Liberal government campaigned on a promise to repeal the treaty within its first 100 days.",
-     "published": "2026-12-21T09:00:45+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ac7/live/e5c44880-fcf1-11f1-b462-6bbda1ac84cb.jpg",
-     "licence": "linkout",
-     "id": "5994821888bd",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "figures": [
-      "100 days"
-     ]
-    },
-    {
-     "title": "China detains 60 people in diseased pork scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-     "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
-     "published": "2026-12-21T05:06:46+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1017/live/1c5314f0-fcf5-11f1-ab88-6f67d407c509.jpg",
-     "licence": "linkout",
-     "id": "cb61b20e8aa3",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "60 people in diseased pork scandal"
-     ]
-    },
-    {
-     "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-     "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-     "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-     "published": "2026-12-21T04:56:57+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
-     "licence": "linkout",
-     "id": "02133ddefbb7",
-     "category": "crime",
-     "category_label": "Crime",
-     "figures": [
-      "240 foreigners found on islands"
-     ]
-    },
-    {
-     "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-     "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-     "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-     "published": "2026-12-21T07:25:04+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg",
-     "licence": "linkout",
-     "id": "133f4f7fe269",
-     "category": "general",
-     "category_label": "General"
     },
     {
      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
@@ -1063,98 +974,89 @@
    "upsc": false,
    "items": [
     {
-     "title": "Fake Adani CNG dealership racket busted, West Bengal man held; 16 fraud cases worth ₹1 crore traced",
-     "url": "https://www.thehindu.com/news/cities/Delhi/fake-adani-cng-dealership-racket-busted-west-bengal-man-held-16-fraud-cases-worth-1-crore-traced/article71843764.ece",
-     "summary": "Delhi Police say fraudsters used fake websites, email IDs and Google advertisements to target dealership aspirants across India; Delhi complainant duped of ₹21.09 lakh",
-     "published": "2026-12-22T03:51:16+00:00",
+     "title": "Lambasingi gets 15 geodesic dome retreats for overnight tourists in Andhra Pradesh",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/lambasingi-gets-15-geodesic-dome-retreats-for-overnight-tourists-in-andhra-pradesh/article71844578.ece",
+     "summary": "The ₹6.30-crore Cloud Nest Domes stand on steel platforms above a hillside, each with a viewing deck",
+     "published": "2026-12-22T11:43:20+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/bdt7hx/article71843781.ece/alternates/LANDSCAPE_1200/IMG_iStock-1466350416_2_1_GVD7GRTL.jpg",
+     "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/afzpex/article71844787.ece/alternates/LANDSCAPE_1200/Dome.jpeg",
      "licence": "linkout",
-     "id": "ab997ecfbc09",
-     "also": [
-      {
-       "source": "The Statesman",
-       "title": "UPI fraud: Cases surge eightfold to 19.45 lakh, amount involved crosses Rs 1,700 crore in FY27",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTzc5bUMzMm5hOVdfUkEydXFTWldRcGpYZ1BtRmh3RkZnaDYxNDlkc3lKQjJja3hZLUZWN2JWX0hXdENrQ21aUFBKaWlqNFN2VElaZndLQkZ1ZEc0aXlfRUpsankxbHduRlQ0cXVheHFSUFllaTZ5U1hfZE1hblFKU1RWRVlaazBOMzVGNWZHdXZiSjhGQkVKbl82Z1JIVjc0bUJoNGZVZUNOT3pjamlqZmFoUEd5Y20xcnFnNzlRMURlQ2s4dkVBVS1Sb2NMVXVTam8wQ3BkWUJ4UdIB3wFBVV95cUxQaExYcDNNVS1tUy1YRi1MQUR2eUx2YTVsMExHUXk5QXNJVEgtLVJlOE9uT3Fxcjl3UnVkbk9yNUpiblo4Z3VXd2ZWVzlaSUNaSlN0a3AwenFzVXBqbHM4djFKcW5JQlBkSFhjMF8ydmFUYklHR0swazQ2MGhmdk9YbjVsOVpaUmRSNmZJcDJ4bWliQlFULXo3dTdyUmN4dXhJTDBJR3NGQzdwVWxfbnkxT2FWZjRVR0VBbW1hU2VBaWpVUmZxV0o3OGlqQl85eGtEVlJaQ1dqSDB6b0V1ZDdr?oc=5",
-       "summary": "UPI fraud: Cases surge eightfold to 19.45 lakh, amount involved crosses Rs 1,700 crore in FY27 The Statesman"
-      }
-     ],
+     "id": "0464fa6a0fc6",
      "category": "money",
      "category_label": "Money & scams",
      "figures": [
-      "16 fraud cases worth ₹1 crore",
-      "₹1 crore traced",
-      "₹21.09 lakh"
+      "15 geodesic dome retreats for overnight",
+      "₹6.30 -crore Cloud Nest Domes"
      ]
     },
     {
-     "title": "Fields Medalist Akshay Venkatesh on the history and future of mathematics and AI",
-     "url": "https://www.thehindu.com/videos/fields-medalist-akshay-venkatesh-on-the-history-and-future-of-mathematics-and-ai/article71843783.ece",
-     "summary": "Fields Medallist Akshay Venkatesh joins an in-depth conversation on what artificial intelligence means for the practice of mathematics, exploring how natural-language AI is changing proofs, what mathematicians should value when machines solve conjectures, and why math remains a deeply human endeavour.",
-     "published": "2026-12-22T03:49:29+00:00",
+     "title": "KWA gears up for summer preparedness in Kochi",
+     "url": "https://www.thehindu.com/news/national/kerala/kwa-gears-up-for-summer-preparedness-in-kochi/article71844376.ece",
+     "summary": "The water utility anticipates a 10–15% rise in drinking water consumption during the summer months",
+     "published": "2026-12-22T11:41:11+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/2cr38f/article71843763.ece/alternates/LANDSCAPE_1200/Math%20thumb.png",
+     "image": "https://th-i.thgim.com/public/incoming/9dcjt2/article71844817.ece/alternates/LANDSCAPE_1200/treatment_plant02.jpg",
      "licence": "linkout",
-     "id": "6cb550c0f957",
-     "category": "tech",
-     "category_label": "AI & technology"
+     "id": "5c103983f016",
+     "category": "general",
+     "category_label": "General"
     },
     {
-     "title": "Asansol coal mine blast and rescue: Day-by-day update",
-     "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
-     "summary": "Former Indian Navy divers joined the rescue operations on Day 10 since the deadly blast in in the Chinakuri mine in West Bengal’s Asansol.",
-     "published": "2026-12-22T03:43:02+00:00",
+     "title": "I did not say elephant was shot with pellets: Karnataka Forest Minister Ramalinga Reddy",
+     "url": "https://www.thehindu.com/news/national/karnataka/i-did-not-say-elephant-was-shot-with-pellets-karnataka-forest-minister-ramalinga-reddy/article71844599.ece",
+     "summary": "Minister tells Legislative Council that investigation is under way into Kodagu elephant attack that claimed four lives; ₹5 lakh compensation given to each victim’s family",
+     "published": "2026-12-22T11:34:47+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/7v5xvl/article71820914.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000027B.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/ofdmcb/article71844779.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-21%20at%2018.41.08.JPEG",
      "licence": "linkout",
-     "id": "222884ff4382",
-     "category": "human",
-     "category_label": "Human interest",
+     "id": "a12e356faeb0",
+     "category": "politics",
+     "category_label": "Political controversy",
      "figures": [
-      "10 since the deadly blast"
+      "₹5 lakh compensation given to each"
      ]
     },
     {
-     "title": "A defining week for India’s global trade ambitions",
-     "url": "https://www.thehindu.com/opinion/op-ed/a-defining-week-for-indias-global-trade-ambitions/article71842217.ece",
-     "summary": "India’s major trade developments over five days signal a new approach, but the real work begins now",
-     "published": "2026-12-22T03:28:26+00:00",
+     "title": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests",
+     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
+     "summary": "The resolution welcomed the reservation of 33% of seats for women in the Lok Sabha and State Assemblies, but rejected the 132nd Constitution Amendment Bill, 2026",
+     "published": "2026-12-22T11:18:33+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/opinion/op-ed/6d7ij0/article71842216.ece/alternates/LANDSCAPE_1200/iStock-685663274.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/emgwnz/article71844738.ece/alternates/LANDSCAPE_1200/Taken---AssemblG2DGVD51T.3.jpg.jpg",
      "licence": "linkout",
-     "id": "a68156edb460",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Tremors in Sakleshpur Mudigere",
-     "url": "https://www.thehindu.com/news/national/karnataka/tremors-earthquake-in-sakleshpur-mudigere-karnataka-december-22/article71843702.ece",
-     "summary": "Residents, who were busy with morning chores and engaged in work in agricultural fields, felt the tremors for a couple of seconds",
-     "published": "2026-12-22T03:16:09+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/ajhczs/article71843740.ece/alternates/LANDSCAPE_1200/Sagar-farmers-sG7RGF15L3.3.jpg.jpg",
-     "licence": "linkout",
-     "id": "08603d7fff82",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "School assembly news headlines today- December 22: Top national, sports and world news curated for you",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTEw3Y09ObE9sNjl4eVdVeEdYRmdybjJYVEVxbEFrQ3pJTjFQTlJQSms1WHY1ek9oWGtZVThnUXBscEhxWk56QTZpNFI2cE9VOGlkUDBsNWpNUzktV25uZTRLYjBWNnVCZ1RTUnlUYVpqdVFhOUZOQXBuNFU1WXplbVVXaDJZTDVnYmFuR3UxbXRmemU2QUVkOG43R3c3ZlJiMjZLOXljUWtRNFkxRjBLa0RBaTQyMjYtcmgwaXRXcUl3SE1OUC1ybHpzYU5TejFnckpVR013enZCNWN1SDJ5MF9YeWx6aUU?oc=5",
-     "summary": "School assembly news headlines today- December 22: Top national, sports and world news curated for you India Today",
-     "published": "2026-12-21T11:28:08+00:00",
-     "source": "India Today",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "eb7c529591a5",
+     "id": "a9e668024395",
      "category": "politics",
      "category_label": "Political controversy"
+    },
+    {
+     "title": "Here are the big stories from Karnataka today",
+     "url": "https://www.thehindu.com/newsletter/karnataka-today/here-are-the-big-stories-from-karnataka-today/article71844528.ece",
+     "summary": "Welcome to the Karnataka Today newsletter, your guide from The Hindu on the major news stories to follow today. Curated and written by Dhiraj Shetty.",
+     "published": "2026-12-22T11:18:14+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/9x3rue/article71844456.ece/alternates/LANDSCAPE_1200/IIMB-scores-9.7GKTG5LLON.3.jpg.jpg",
+     "licence": "linkout",
+     "id": "0d1973475b40",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "APSRTC starts daily buses from Bhogapuram airport to Srikakulam and Vizianagaram",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-starts-daily-buses-from-bhogapuram-airport-to-srikakulam-and-vizianagaram/article71844461.ece",
+     "summary": "Two round trips a day will run on each route from the airport’s Aero Express bus bay",
+     "published": "2026-12-22T11:07:11+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-andhrapradesh/k2ytjz/article71367394.ece/alternates/LANDSCAPE_1200/Aero-Express-e-GSRGDUEAO.3.jpg.jpg",
+     "licence": "linkout",
+     "id": "7ea1a0c393c4",
+     "category": "general",
+     "category_label": "General"
     }
    ]
   },
@@ -1164,6 +1066,87 @@
    "title": "UPSC Current Affairs",
    "upsc": true,
    "items": [
+    {
+     "title": "State Government Securities - Full Auction Result",
+     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64238",
+     "summary": "",
+     "published": "2026-12-22T00:00:00+00:00",
+     "source": "Reserve Bank of India",
+     "image": "https://rbi.org.in/images/Twitter_New.png",
+     "licence": "linkout",
+     "id": "2d1016c71411",
+     "upsc": {
+      "papers": [
+       "GS-II — Governance"
+      ],
+      "terms": [],
+      "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
+     },
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Result of Yield/Price Based Auction of State Government Securities",
+     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64237",
+     "summary": "",
+     "published": "2026-12-22T00:00:00+00:00",
+     "source": "Reserve Bank of India",
+     "image": "https://rbi.org.in/images/Twitter_New.png",
+     "licence": "linkout",
+     "id": "af70a06c7ab2",
+     "upsc": {
+      "papers": [
+       "GS-II — Governance"
+      ],
+      "terms": [],
+      "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
+     },
+     "category": "money",
+     "category_label": "Money & scams"
+    },
+    {
+     "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
+     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64236",
+     "summary": "",
+     "published": "2026-12-22T00:00:00+00:00",
+     "source": "Reserve Bank of India",
+     "image": "https://rbi.org.in/images/Twitter_New.png",
+     "licence": "linkout",
+     "id": "3a1b3429588d",
+     "upsc": {
+      "papers": [
+       "GS-II — Polity & Governance",
+       "GS-III — Economy"
+      ],
+      "terms": [
+       "RBI"
+      ],
+      "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
+     },
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Result of the 28-day Variable Rate Repo (VRR) auction held on December 22, 2026",
+     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64235",
+     "summary": "",
+     "published": "2026-12-22T00:00:00+00:00",
+     "source": "Reserve Bank of India",
+     "image": "https://rbi.org.in/images/Twitter_New.png",
+     "licence": "linkout",
+     "id": "09b059a73cca",
+     "upsc": {
+      "papers": [
+       "GS-III — Economy"
+      ],
+      "terms": [
+       "VRR"
+      ],
+      "prompt": "Note the what, the who-issues-it and the date — GS-III answers score on specifics, not adjectives."
+     },
+     "category": "general",
+     "category_label": "General"
+    },
     {
      "title": "Money Market Operations as on December 21, 2026",
      "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64234",
@@ -1180,98 +1163,6 @@
       "terms": [],
       "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
      },
-     "category": "money",
-     "category_label": "Money & scams"
-    },
-    {
-     "title": "34th Meeting of the FSDC Sub-Committee",
-     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64233",
-     "summary": "",
-     "published": "2026-12-22T00:00:00+00:00",
-     "source": "Reserve Bank of India",
-     "image": "https://rbi.org.in/images/Twitter_New.png",
-     "licence": "linkout",
-     "id": "69149ba05b4a",
-     "upsc": {
-      "papers": [
-       "GS-II — Governance"
-      ],
-      "terms": [
-       "FSDC"
-      ],
-      "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
-     },
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 22, 2026",
-     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64232",
-     "summary": "",
-     "published": "2026-12-22T00:00:00+00:00",
-     "source": "Reserve Bank of India",
-     "image": "https://rbi.org.in/images/Twitter_New.png",
-     "licence": "linkout",
-     "id": "17716b89a2fd",
-     "upsc": {
-      "papers": [
-       "GS-III — Economy"
-      ],
-      "terms": [
-       "RBI",
-       "VRR",
-       "LAF"
-      ],
-      "prompt": "Note the what, the who-issues-it and the date — GS-III answers score on specifics, not adjectives."
-     },
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Auction of Government of India Dated Securities",
-     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64231",
-     "summary": "",
-     "published": "2026-12-22T00:00:00+00:00",
-     "source": "Reserve Bank of India",
-     "image": "https://rbi.org.in/images/Twitter_New.png",
-     "licence": "linkout",
-     "id": "8db9b04af9e7",
-     "upsc": {
-      "papers": [
-       "GS-II — Governance"
-      ],
-      "terms": [],
-      "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
-     },
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
-     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64230",
-     "summary": "",
-     "published": "2026-12-22T00:00:00+00:00",
-     "source": "Reserve Bank of India",
-     "image": "https://rbi.org.in/images/Twitter_New.png",
-     "licence": "linkout",
-     "id": "21f0774f66fe",
-     "upsc": {
-      "papers": [
-       "GS-III — Economy"
-      ],
-      "terms": [
-       "RBI"
-      ],
-      "prompt": "Note the what, the who-issues-it and the date — GS-III answers score on specifics, not adjectives."
-     },
-     "also": [
-      {
-       "source": "Mint",
-       "title": "RBI updates government securities rules: What changes for retail investors and bond market participants? 6 key points",
-       "url": "https://www.livemint.com/money/personal-finance/rbi-updates-government-securities-rules-what-changes-for-retail-investors-and-bond-market-participants-6-key-points-11797905980547.html",
-       "summary": "The RBI has issued final directions consolidating rules for secondary market trading in government securities. The framework clarifies retail investors’ access, minimum transaction amounts and settlement timelines."
-      }
-     ],
      "category": "money",
      "category_label": "Money & scams"
     }
@@ -1324,18 +1215,18 @@
      "category_label": "Money & scams"
     },
     {
-     "title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
-     "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
-     "summary": "A transnational project identified 239 legal challenges in six countries. In Brazil, a regulation for health warnings on food advertising has been blocked for 16 years.",
-     "published": "2026-12-21T08:45:32+00:00",
+     "title": "A human resource specialist in China admits men are prioritized in hiring decisions",
+     "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
+     "summary": "China wants families to have more children. A conversation with a human resources employee showed me why that push can make employers less willing to hire women.",
+     "published": "2026-12-22T08:19:18+00:00",
      "source": "Global Voices",
-     "byline": "O Joio E O Trigo",
-     "image": "https://globalvoices.org/wp-content/uploads/2026/12/header-rdc-1-800x450.webp",
+     "byline": "Lina Ma",
+     "image": "https://globalvoices.org/wp-content/uploads/2026/12/Interviewees_queueing_for_social_worker_interview_at_Xibeiwang_Town_20220914080525-800x450.webp",
      "licence": "cc-by",
      "body": [
       {
        "kind": "p",
-       "text": "An investigation found that companies do not need to win their cases to achieve favorable outcomes"
+       "text": "China wants women to have more babies. I heard firsthand how that can cost them jobs."
       },
       {
        "kind": "p",
@@ -1343,145 +1234,61 @@
       },
       {
        "kind": "p",
-       "text": "Image courtesy of O Joio e Joio and Lighthouse Reports. Used with permission."
+       "text": "Applicants line up for social worker job interviews in Xibeiwang, Beijing, in September 2022. Photo via Wikimedia Commons. CC BY-SA 4.0."
       },
       {
        "kind": "p",
-       "text": "This article was published on October 8, 2026, in O Joio e O Trigo. It was written and reported through a joint investigation by Thalita Pires Rodrigo Oliveira João Peres (O Joio e O Trigo), Andrea Rincón e Edier Buitrago (Cuestión Pública), Armando Talamantes e Kennia Velazquez (Quinto ElementoLAB), Ed Wanderley e Guilherme Cavalcanti (Agência Pública) with Lighthouse Reports. It is republished by Global Voices as part of a content partnership agreement, with minor edits to fit our style guide and length limits."
+       "text": "One evening over dinner, a family member who works in human resources at a public-sector organization in China told me about a hiring decision his team had made that day. His team was hiring several people. More women than men had advanced to the interview stage."
       },
       {
        "kind": "p",
-       "text": "The world’s largest food and beverage manufacturers, along with the trade associations that represent them, have turned to the courts to delay, weaken, or prevent policies aimed at promoting healthier eating. A joint international investigation involving Global Voices partner O Joio e O Trigo identified 239 legal challenges against public health measures in six countries between 2010 and 2025. The lawsuits were filed in Brazil, Colombia, the United States, India, Mexico, and the United Kingdom. They involved policies such as front-of-package nutrition labeling, restrictions on advertising unhealthy products to children, and taxes on sugary drinks and ultra-processed foods. Combined, the cases add up to 595 years of litigation."
+       "text": "“So we just took all the men and picked one woman from the group,” he said quite casually. I was stunned. “Why?” I asked. His answer was matter-of-fact. With China now encouraging families to have up to three children, he said, hiring a young woman means repeated pregnancies, maternity leave and childcare responsibilities. Women in China still shoulder much of the day-to-day care of children, which can affect their availability even after returning to work after giving birth. If she had several children, he reasoned, these disruptions could add up over five to ten years, while colleagues might have to absorb some of her workload."
       },
       {
        "kind": "p",
-       "text": "More than a third of the lawsuits filed by private companies whose identity could be determined were tied to just nine corporate groups. Among those with the largest number of cases are Coca-Cola, PepsiCo, and Mondelez."
+       "text": "He was describing what he saw as a rational business calculation: Hiring women is a risk. But that is precisely what makes the conversation so unsettling. The more China encourages women to have children, the more employers may come to see women of childbearing age as an economic risk. In other words, a policy designed to encourage childbirth can reinforce the economic insecurity that makes women reluctant to have children."
       },
       {
        "kind": "p",
-       "text": "The investigation found that companies do not necessarily need to win their cases to achieve favorable outcomes. In many instances, the time disputes take is enough to suspend a policy’s rollout, raise public-sector costs, and discourage governments from adopting new measures."
+       "text": "China introduced its Three-Child Policy in 2021 as the country confronted population aging, a shrinking workforce, and historically low fertility. But as the state has shifted from restricting births to encouraging them, it has not fundamentally changed who bears the economic costs of reproduction. The state wants more children. Employers still worry about maternity leave, workplace interruptions and childcare, while families — especially women — continue to shoulder much of the unpaid care work."
       },
       {
        "kind": "p",
-       "text": "Even though most of the concluded cases ended with rulings against corporate interests, this delay produces what experts call regulatory chill: governments with limited staff and resources may avoid new policies out of fear of facing long, costly legal battles."
-      },
-      {
-       "kind": "h",
-       "text": "Brazil: a regulation blocked for an entire generation"
+       "text": "Economists call this statistical discrimination: Employers judge applicants not only by their qualifications, but by assumptions about their future behavior. A young woman can become a proxy for anticipated pregnancy, maternity leave, childcare and reduced availability — even when none of those things are guaranteed to happen."
       },
       {
        "kind": "p",
-       "text": "The most emblematic Brazilian case identified by the investigation involves RDC 24, a resolution approved in 2010 by Brazil’s National Health Surveillance Agency (Anvisa), a regulatory agency for the sector."
+       "text": "China is now trying harder than ever to make having children more affordable. In 2025, China introduced a nationwide childcare subsidy of CNY 3,600 (USD 500) per child per year. This year, it has continued the subsidy while expanding access to subsidized childcare services. Yet employers can still see women of childbearing age as a liability."
       },
       {
        "kind": "p",
-       "text": "The regulation required that advertisements for foods and beverages high in sugar, sodium, and fat had to carry warnings about the risks of excessive consumption. The original proposal also included broader measures to protect children from advertising of unhealthy foods, but it was progressively weakened during the regulatory process."
+       "text": "For instance, one study by Peijie Wang of China University of Political Science and Law and Jing Chen of Shandong University found that childfree women of reproductive age received significantly fewer interview callbacks than comparable men and women who were already mothers. Another study by Xun Li of Wuhan University and Lin Ye of Central China Normal University found that after China introduced the three-child policy, married women with two children were 10.4 percent less likely to receive an interview callback. Even women who did not disclose their marital or parental status on their applications saw their callback rates fall by 6.6 percent after the policy took effect."
       },
       {
        "kind": "p",
-       "text": "Even in its more limited version, focused mainly on the consumer’s right to information, the resolution was challenged by organizations representing the food industry, the advertising sector, and media companies. Sixteen years later, it has never taken effect."
+       "text": "This expectation does not necessarily end once a woman gets the job. A recent study by Rose Xueqing Zhang at the University of British Columbia, based on interviews with 63 women working in China’s private sector, found that employers scrutinized women’s marital status and fertility intentions when considering promotions. Another study by Qian Huang and Ziang Fan at Nankai University found that after China relaxed its fertility policy, employers became more likely to offer women of childbearing age short-term rather than long-term employment, suggesting that concerns about the potential costs of childbearing can shape women’s employment conditions beyond the initial hiring decision."
       },
       {
        "kind": "p",
-       "text": "Children born the year the resolution was approved grew up without the protection Brazil’s health authority intended to create. Since Brazil’s minimum voting age is 16 years old, it means some of them would now be old enough to vote."
+       "text": "This discrimination occurs despite the fact that China has strengthened protections for women, including through the 2022 revision of the Law on the Protection of Women’s Rights and Interests. Yet laws cannot solve a problem whose underlying economic incentives remain unchanged. Employers can avoid openly prejudiced language while relying on harder-to-prove criteria such as “flexibility,” “stability,” or “availability.” China’s female labor force participation rate has fallen from more than 73 percent in the early 1990s to less than 60 percent in 2025, according to World Bank data."
       },
       {
        "kind": "p",
-       "text": "In total, the investigation identified 17 legal disputes related to food policy in Brazil. In 16 of them, the plaintiffs were trade associations rather than individually identified companies. Experts interviewed for the report said this model lets companies show a united front while shielding well-known brands from the public exposure that comes with litigation."
+       "text": "China’s experience highlights a particular danger. After decades of limiting births, China is now encouraging families to have more children, while much of the cost of reproduction still falls on households, and, in practice, on women and their employers. The policy has changed faster than the economic incentives surrounding motherhood."
       },
       {
        "kind": "p",
-       "text": "Twelve of the Brazilian disputes were related to RDC 24. The case contributed to Brazil having the longest average time in the higher courts among the countries analyzed: approximately eight and a half years."
+       "text": "The answer is not to ask employers to absorb these costs. China needs affordable childcare, especially for children under three, stronger enforcement of anti-discrimination protections, and paid parental leave for both women and men so that the childcare burden does not fall disproportionately on women — employers will continue to see women as a greater risk if they assume women, rather than men, will be the ones stepping away from work for raising children."
       },
       {
        "kind": "p",
-       "text": "The dispute reached Brazil’s Supreme Federal Court (STF), the country’s highest court, without a definitive answer to the central question: whether Anvisa has the authority to require health warnings on advertising for products high in sugar, fat, and sodium."
-      },
-      {
-       "kind": "p",
-       "text": "The absence of a ruling created a regulatory vacuum. Different courts issued contradictory decisions, and while the dispute dragged on, RDC 24 remained suspended in practice. Food advertising continued to be regulated mainly through a private self-regulation system run by the industry itself."
-      },
-      {
-       "kind": "p",
-       "text": "Throughout this period, the controversy also appears to have had an effect inside Anvisa. Former agency officials and experts interviewed for this report said the risk of further lawsuits heightened institutional insecurity and contributed to the health authority avoiding more ambitious proposals on food advertising."
-      },
-      {
-       "kind": "h",
-       "text": "“Sowing doubt and obstructing regulation”"
-      },
-      {
-       "kind": "p",
-       "text": "After the investigation was published, World Health Organization (WHO) Director-General Tedros Adhanom Ghebreyesus said the findings were met with a “grim recognition.”"
-      },
-      {
-       "kind": "p",
-       "text": "“When harm and profit are tied to the same product, a familiar pattern of industry interference emerges: sowing doubt and obstructing regulation,” Tedros said, in comments sent to The Guardian."
-      },
-      {
-       "kind": "p",
-       "text": "According to him, the nearly 600 years of accumulated litigation documented by the investigation represent costly battles that drain countries’ legal and health resources. Tedros noted, however, that the outcomes of the lawsuits offer an encouraging conclusion: when governments hold firm on their policies, they win far more often than they lose, and public health measures tend to remain in force."
-      },
-      {
-       "kind": "p",
-       "text": "The WHO Director-General remembered that nearly one billion people — one out of seven people worldwide — were living with obesity in 2024. Unhealthy diets are also among the leading preventable drivers of chronic noncommunicable diseases, such as cardiovascular problems, diabetes, and cancer. These diseases caused at least 43 million deaths in 2021, more than 70 percent of them in low- and middle-income countries."
-      },
-      {
-       "kind": "p",
-       "text": "Among the measures recommended by the WHO are front-of-package nutrition warnings, restrictions on marketing unhealthy products, and taxes on sugary drinks. According to Tedros, these policies have already produced measurable results in different countries, but remain concentrated mainly in high- and upper-middle-income nations."
-      },
-      {
-       "kind": "p",
-       "text": "“This reflects a broader inequity, not only in the growing burden of disease but also in governments’ capacity to respond, an inequity that litigation compounds by delaying action where the need is greatest,” he said to The Guardian"
-      },
-      {
-       "kind": "p",
-       "text": "Tedros acknowledged the progress announced by some major companies in eliminating industrially produced trans fats, but noted these initiatives are not enough given the scale of the global health crisis."
-      },
-      {
-       "kind": "h",
-       "text": "A global strategy"
-      },
-      {
-       "kind": "p",
-       "text": "Although judicialization takes different forms in each country, the investigation identified a transnational pattern. Mexico accounted for 193 of the 239 mapped lawsuits, many of them against the country’s nutrition warning label system. Companies argued, among other things, that the rules violated constitutional rights or “demonized” their products. Many of these arguments were rejected by the courts."
-      },
-      {
-       "kind": "p",
-       "text": "In the United States, beverage manufacturers’ associations went to court against municipal soda taxes. In Europe, legal threats often emerge even before laws are passed, creating uncertainty about whether taxes and restrictions are compatible with European Union rules. In the United Kingdom, Kellogg’s tried to overturn rules limiting the promotion of certain products in supermarkets, but lost the case."
-      },
-      {
-       "kind": "p",
-       "text": "In India, the investigation tracked the delay in adopting a front-of-package nutrition labeling system and lawsuits filed by companies against influencers who publicly reviewed the listed ingredients in products such as instant noodles and children’s foods."
-      },
-      {
-       "kind": "h",
-       "text": "How the investigation was conducted"
-      },
-      {
-       "kind": "p",
-       "text": "The coalition built a database of legal challenges to laws and regulations aimed at improving the population’s diet between 2010 and 2025. Only cases that could be verified through official legal databases, court documents, or reliable secondary sources were included. The research excluded lawsuits related solely to fines or to rulings with no direct connection to public health policy."
-      },
-      {
-       "kind": "p",
-       "text": "The work was carried out in collaboration with researchers from the University of Caldas (Colombia); the Robert F. Kennedy Human Rights Center (USA); the University of São Paulo–USP (Brazil); and the University of Sydney (Australia)."
-      },
-      {
-       "kind": "p",
-       "text": "Brazil’s contribution combined analysis of the legal disputes with an in-depth investigation into RDC 24. The reporting reconstructed the process behind the regulation’s drafting, the pressure exerted by companies and trade associations, the contradictions within government, and the effects of 16 years of paralysis on Brazil’s capacity to regulate food advertising."
-      },
-      {
-       "kind": "p",
-       "text": "The case shows that disputes over public health policy don’t happen only when a law is debated or passed. They can continue for decades inside the courts and produce effects even when companies never win a definitive victory."
+       "text": "If China wants women to have more children, it must make motherhood less costly — not only at home, but also in the workplace."
       }
      ],
      "publisher": "Global Voices",
-     "id": "a416820ededa",
+     "id": "be8e7f578ea3",
      "category": "general",
-     "category_label": "General",
-     "figures": [
-      "239 legal challenges in six countries",
-      "16 years"
-     ]
+     "category_label": "General"
     }
    ]
   },
@@ -1640,30 +1447,49 @@
    "upsc": false,
    "items": [
     {
-     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-     "published": "2026-12-22T01:35:15+00:00",
+     "title": "UK government borrows less than expected in November",
+     "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+     "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+     "published": "2026-12-22T10:32:49+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+     "licence": "linkout",
+     "id": "a4b2bd6d0a31",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "£8.7bn last month, while economic"
+     ]
+    },
+    {
+     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+     "published": "2026-12-22T11:42:30+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
      "licence": "linkout",
      "id": "1ee2b4c97a5c",
      "category": "tech",
      "category_label": "AI & technology"
     },
     {
-     "title": "US passes bill to ban prediction market bets on death and war",
-     "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-     "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-     "published": "2026-12-22T02:55:57+00:00",
+     "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+     "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+     "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+     "published": "2026-12-22T10:12:07+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
      "licence": "linkout",
-     "id": "e24bfe292296",
-     "category": "conflict",
-     "category_label": "War & conflict"
+     "id": "52c5493dea3f",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "8.5 million people's data"
+     ]
     },
     {
      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
@@ -1679,78 +1505,67 @@
      "category_label": "General"
     },
     {
-     "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-     "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-     "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-     "published": "2026-12-21T20:46:23+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
-     "licence": "linkout",
-     "id": "424ce04dec09",
-     "category": "tech",
-     "category_label": "AI & technology"
-    },
-    {
-     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-     "published": "2026-12-21T22:46:57+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-     "licence": "linkout",
-     "id": "1d5a3701ea47",
-     "category": "tech",
-     "category_label": "AI & technology"
-    },
-    {
-     "title": "Social security: Rajasthan increases monthly pension by ₹100 from Jan, check how much you get; CM urges wider access",
-     "url": "https://www.livemint.com/money/social-security-rajasthan-increases-monthly-pension-rs-100-from-january-check-how-much-get-rs-1450-cm-urges-wider-access-11797901604306.html",
-     "summary": "Rajasthan has increased monthly state pensions by ₹100 for more than 91 lakh retirees, effective next year. At an event, CM Bhajanlal Sharma also urged beneficiaries to help others access welfare schemes.",
-     "published": "2026-12-22T03:51:00+00:00",
+     "title": "New NFO alert! Motilal Oswal Mutual Fund launches Nifty Energy Index—Check offer period, minimum investment and more",
+     "url": "https://www.livemint.com/money/new-nfo-alert-motilal-oswal-mutual-fund-launches-nifty-energy-index-check-offer-period-minimum-investment-and-more-11797936115086.html",
+     "summary": "New NFO alert! Offer period for the Motilal Oswal Nifty Energy Index Fund, a very-high risk, open-ended fund tracking the Nifty Energy Total Return Index, by Motilal Oswal Mutual Fund closes on 31 December 2026.&nbsp;",
+     "published": "2026-12-22T11:04:27+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/22/600x338/Untitled_design_-_2026-12-21T160455666_17978493089_1797911313128_LExj_1797911313241_jQVQ_7eac0ead-2b24-4854-8f38-a7f85810cd20_B88E.png",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/22/600x338/murual_fund_nfo_1785771811341_1785771840069_2805d9ed-262e-4373-8fef-5e5d02997c19_1797937251178_hE7e_358ca12c-a9d2-4895-b0f8-2037ae2b56b1_z1I1.png",
      "licence": "linkout",
-     "id": "e509628fd98d",
+     "id": "af9c5fcf791c",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "CM KAMAL Yojana: How to check if you applied and are eligible, and whether your form was accepted or rejected",
+     "url": "https://www.livemint.com/money/personal-finance/cm-kamal-yojana-how-to-check-if-you-applied-and-are-eligible-and-whether-your-form-was-accepted-or-rejected-11797935137211.html",
+     "summary": "Women registered under UP's CM Kamal Yojana can check their application status, eligibility and approval details. Here's how to track submitted, pending or rejected forms and what to do if verification reveals errors.",
+     "published": "2026-12-22T10:51:12+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/22/600x338/Gemini_Generated_Image_b8a501d654faf9f_17979352607_1797935268433_nOOQ_1797935268844_JN6J_3f6bdb02-fe1a-459e-b42b-abe62fa6fc1e_CnR4.png",
+     "licence": "linkout",
+     "id": "0b02cdedead7",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "After ₹20,000 for women, poll-bound Uttar Pradesh’s BJP govt plans ₹5,000 aid for farmers; check eligibility and details",
+     "url": "https://www.livemint.com/money/after-20-000-for-women-poll-bound-uttar-pradesh-s-bjp-govt-plans-5-000-aid-for-farmers-check-eligibility-and-details-11797935637090.html",
+     "summary": "The UP government has also allocated ₹12,702.43 crore to the Agriculture Department and ₹200 crore for a revolving fund to promote the production of pulses and oilseed crops.",
+     "published": "2026-12-22T10:49:46+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/22/600x338/Untitled_design_-_2026-12-22T161508.399_1797936317016_X6YH_1797936324042_j7bF_02f378a8-d0d3-4236-a9e8-aafabb0e034b_8XIG.png",
+     "licence": "linkout",
+     "id": "9b2ea96b89ee",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "figures": [
+      "₹20,000  for women, poll-bound Uttar",
+      "₹5,000  aid for farmers; check",
+      "₹12,702.43 crore to the Agriculture Department",
+      "₹200 crore for a revolving fund"
+     ]
+    },
+    {
+     "title": "Trump is giving $1,000 to every child born in America during this period - Eligibility; how parents can claim amount",
+     "url": "https://www.livemint.com/money/personal-finance/trump-is-giving-1-000-to-every-child-born-in-america-during-this-period-eligibility-how-parents-can-claim-amount-11797935582510.html",
+     "summary": "Trump Accounts for kids explained: While all eligible US children below 18 with a valid Social Security Number can open a Trump Account, the one-time $1,000 government contribution is restricted to those born between January 1, 2025, and December 31, 2028.",
+     "published": "2026-12-22T10:46:36+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/22/600x338/Trump_Accounts_1797935980473_rIFa_1797936111595_go5p_67a09ca3-0da1-45c3-8066-f5b91d8ba8d7_OaFK.png",
+     "licence": "linkout",
+     "id": "2cf758919a3c",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "₹100  from Jan, check how",
-      "₹100  for more than 91",
-      "91 lakh retirees, effective next year"
+      "$1,000  to every child born",
+      "18 with a valid Social Security",
+      "$1,000  government contribution is restricted"
      ]
-    },
-    {
-     "title": "Gold, silver prices today, 22 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi",
-     "url": "https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-22-dec-retail-rates-city-chennai-delhi-mumbai-bangalore-coimbatore-kolkata-11797901963225.html",
-     "summary": "Gold, silver prices today, 22 December 2026: Check retail prices of 18K, 22K and 24K gold and 999 Fine silver in your cities — Delhi, Chennai, Ahmedabad, Mumbai, Bengaluru, Hyderabad, Kolkata and Coimbatore on Tuesday.&nbsp;",
-     "published": "2026-12-22T02:30:34+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/22/600x338/gold_pred_1797844392011_iI4z_1797844392186_Hyzq_52_1797906541532_SDIO_1797906541689_xiWB_9a9f50ad-b416-4fbd-95db-a14aa2e700d0_uciW.png",
-     "licence": "linkout",
-     "id": "0fe19da8eb20",
-     "category": "money",
-     "category_label": "Money & scams",
-     "figures": [
-      "999 fine silver—Chennai, Mumbai, Delhi",
-      "999 Fine silver in your cities"
-     ]
-    },
-    {
-     "title": "8th Pay Commission: Railway pensioners' society urges Nirmala Sitharaman to amend ToR to include pre-2026 retirees",
-     "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-railway-pensioners-society-urges-nirmala-sitharaman-to-amend-tor-to-include-pre-2026-retirees-11797900089163.html",
-     "summary": "The Railway Senior Citizens Welfare Society (RSCWS) has written to Finance Minister Nirmala Sitharaman, seeking an amendment to the 8th Pay Commission's Terms of Reference (ToR) to explicitly include pension revision for pre-2026 retirees.&nbsp;",
-     "published": "2026-12-22T02:12:55+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/22/600x338/pay_comsret_1797903781522_ty5K_1797903791054_8IOo_b23f4f30-7391-4544-a219-efce612cd718_uXDg.png",
-     "licence": "linkout",
-     "id": "b9070f91e5e8",
-     "category": "politics",
-     "category_label": "Political controversy"
     }
    ]
   },
@@ -1816,7 +1631,7 @@
      "title": "Super Intelligence",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LNDdCUDJLUjJFbjJuNXNwbWgyMjFJRkg0a2MzR25XNFBWb1U2WUh6QWRNMXRWd1JqXy1RVzhhSTVIVlNCOWhCSGVzdFVOcUw1bnc?oc=5",
      "summary": "Super Intelligence NASA (.gov)",
-     "published": "2026-12-21T14:30:41+00:00",
+     "published": "2026-12-21T13:43:28+00:00",
      "source": "NASA (.gov)",
      "byline": "",
      "image": null,
@@ -1826,54 +1641,41 @@
      "category_label": "General"
     },
     {
-     "title": "From The Printing Press To Artificial Intelligence: How Muslims Navigate Technological Change",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ1h6S0M3clJNa0RqSkk1MUdZd3JjQlp0cTYwSWRtM0VWdVpYNHFlVVhOS0tWWlNwTExCSllTbm5tczh3SjZQY1JRdVpsSlZTUHZ0MzdnUXdsNy13bm9hSUQyVENXaWtucWQ1MUsxOU5jaWt5b3lpUGdTYTB6djliZG5PbnM3SEFCR2hDdlBkSVF6bGk2ZmhBZVA4UW1QN2h3b3NvT2owT2JXMmp2SXRIYjUxTElxOC1nSzZ3eXcxWnNOOHROcjRvTVN3?oc=5",
-     "summary": "From The Printing Press To Artificial Intelligence: How Muslims Navigate Technological Change MuslimMatters.org",
-     "published": "2026-12-21T17:00:33+00:00",
-     "source": "MuslimMatters.org",
+     "title": "OpenAI launches invite-only Voyager program to build custom AI with enterprises",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTZySWhXRmswWnI3VFpIcGNOZ0RNeEEzVndxV1hWNE5aYXZPc0I0VDBwczdfOGhQd2laclpPdTNVS3VfOWRXSWZxdmFHWFc1MFJSR0lTSDE2STl1bk5PYU1UenVwdFlSeUtqSWJjMFIyNWk1dmZncW9Ka3F0UC1na2pUQXNySERvMXBpaEFoY1dhdEpmMzdlSktidFZVeVIwWHZ1V3E3ZFNEWkE1M1NWTGVHRmJnU09Xdl9UZg?oc=5",
+     "summary": "OpenAI launches invite-only Voyager program to build custom AI with enterprises CIO",
+     "published": "2026-12-22T09:02:56+00:00",
+     "source": "CIO",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "36d2506df4db",
+     "id": "f5d5fbf24fc4",
      "category": "tech",
      "category_label": "AI & technology"
     },
     {
-     "title": "Softrak Venture Plans Expansion into Artificial Intelligence and Technology Services",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWRaU05HQVZmQ29VcHg5aUZvZkpZU0ZCbU1QU2tlODNKX0FQZU5fb3VuRmhuQk5Nb0VkZmFjYWpRSmlPbjJSRDR3azFoaXJGaFg2a2N6TTNESlZOUFFDdXhwNW5Eamh2WG9SZDBNWlV0eWs1aUUya204eGtEWVBTa19MZmtmZUdZQlo5eF9lQU1GOENZMU9OQk85cWJsQU52TkhFZUZBdFphcE9CQkhhdU9scGtOMkJk?oc=5",
-     "summary": "Softrak Venture Plans Expansion into Artificial Intelligence and Technology Services CXO Digitalpulse",
-     "published": "2026-12-21T10:08:21+00:00",
-     "source": "CXO Digitalpulse",
+     "title": "China threatens 'countermeasures' over new US chip restrictions",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWlhMN25MejhHVVdhVlVsaFRzN3ktTEE5bDlURklSTmU3RjlBN2dJMEI4NkhlcGpfSzlGMGd4dXdBOVBzM0FWNDJHbExUYmVWa0tUV0hCenRPRW53bmEzVUxXRlhtUkFqem15US0zTklYWUlmUElqLWVONTg5eHVkOFRZdndZVXRKcUYtOA?oc=5",
+     "summary": "China threatens 'countermeasures' over new US chip restrictions AFP.com",
+     "published": "2026-12-22T07:52:30+00:00",
+     "source": "AFP.com",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "b31a1771635a",
+     "id": "efa759ed7b55",
      "category": "tech",
      "category_label": "AI & technology"
     },
     {
-     "title": "From Semiconductors to Quantum, six flagship seminars at VGGS 2027 will chart Gujarat's ambition to shape the global technology economy",
-     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPWFFHZkFkTlhmOGNuVHhuVVIxSnE3NlF2TEdDS1Q2YldrVXpxUS1Cb2haa1N3THcxQkJtcFZVZUcyNVl4VEYtd29fQ0lkejdCdzFZbEtjTEloeklISE56ZkpKSDFaS2tLR3pscUw3ZmRlME9MUlVobWdMdjRSaXpPT1NYdlF2dkNVSGdtQ0lVNG4zVlNzNmlOV1N6bm9QcWd2X1NadHJNeFJhQ1RFcHlRUlc4Z0pKVHlpN1JTOF95TlQ5YmJzb0doRGZsOVprNjBEalZZNUxfdGNHR1prVnBFNEhmaURDbVN2bXFqc3RUZnNPZHFYVUZaYmhocFhKcFFXUkYxYXVuZkgxOUNtbUNzT0huV0x1d2RCSkpwa19YVno3R3BQ?oc=5",
-     "summary": "From Semiconductors to Quantum, six flagship seminars at VGGS 2027 will chart Gujarat's ambition to shape the global technology economy ANI News",
-     "published": "2026-12-21T07:53:00+00:00",
+     "title": "\"China will resolutely take countermeasures\": Beijing warns US over export curbs on advanced AI chips",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVVhTUEszTVpvb1JuejJDSFVqR2RyOVRHNG9QTGJvLVdlaUJGYmhjQUdPVmk3ODFCRmNGSHhLQVpoTlc2NWhCWW9tdlFtUDdlR3g3ZGtEY285MHNKWUxQMWV6ampySWJMQTlGVXhJVmc0b1YycW5hdWZ5bGxFM1pqa1lTUFJsS01VZUJERE9XOE5DVGV4SF9oYkhZNkozRW1ad2ZKTE9KTktDMnl2NWVxZnIyN0Q5aUJ6XzRfMFQ4NVQtRUJ4YVQxNnVMSmNETVV3QU5ReWRZd1ZjWmxXUUZ5YjF1bGY?oc=5",
+     "summary": "\"China will resolutely take countermeasures\": Beijing warns US over export curbs on advanced AI chips ANI News",
+     "published": "2026-12-22T08:06:00+00:00",
      "source": "ANI News",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "ec99a9fc5788",
-     "category": "tech",
-     "category_label": "AI & technology"
-    },
-    {
-     "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration - The University of Alabama in Huntsville (UAH)",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHZ4WmV3WGt5YnBHRVY1MmY2YkJlUnY2Nk8tdWhpdlRYY3YweS1kT1c2SFc4VVU1b0ZJZXdZNDlKaTRFTHRrOEhiNXJwVmVWV1BUUlhkaUpHZUhZdnoxdHFxOGFaeDBjVnBFUVpmemlfUE1ZWF9GUk0ySng5X1Q2clNJd3ExUHlJQkpiWExQb1BscVNWYnZKWFZPNEZ5VTZBT2RtMnNQMEUwNWFRS2Nsd2JVT1g1YUE?oc=5",
-     "summary": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration The University of Alabama in Huntsville (UAH)",
-     "published": "2026-12-21T22:13:02+00:00",
-     "source": "Google News",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "697185134857",
+     "id": "2ad0f8c0290b",
      "category": "tech",
      "category_label": "AI & technology"
     }
@@ -1886,54 +1688,70 @@
    "upsc": false,
    "items": [
     {
-     "title": "New Zealand Get Mitchell Santner Boost Ahead Of Boxing Day Test Against Australia",
-     "url": "https://sports.ndtv.com/cricket/new-zealand-get-mitchell-santner-boost-ahead-of-boxing-day-test-against-australia-12496683#publisher=newsstand",
-     "summary": "Mitchell Santner was passed fit Tuesday to join the New Zealand squad for the third Test against Australia in Melbourne starting on Boxing Day.",
-     "published": "2026-12-22T02:57:28+00:00",
+     "title": "\"I Used To Sit In Dark Rooms\": R Ashwin Reveals Painful Phase After India Snub During Virat Kohli's Captaincy",
+     "url": "https://sports.ndtv.com/cricket/i-used-to-sit-in-dark-rooms-r-ashwin-reveals-painful-phase-after-india-snub-during-virat-kohlis-captaincy-12493983#publisher=newsstand",
+     "summary": "R Ashwin has revealed that being dropped from the national team's white-ball set-up after reaching the peak of his career left him so emotionally shattered that he spent more than six months in isolation.",
+     "published": "2026-12-22T10:52:37+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/reugf01o_mitchell-santner-icc_625x300_17_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2022-10/k069vd8g_ravichandran-ashwin-afp_625x300_26_October_22.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "7a065bf639e1",
+     "id": "775ebabeb1fc",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Injury-Hit Australia Overlook Nathan Lyon Again, Call Up Todd Murphy For Boxing Day Test",
-     "url": "https://sports.ndtv.com/cricket/australia-overlook-nathan-lyon-again-call-up-todd-murphy-for-boxing-day-test-12496913#publisher=newsstand",
-     "summary": "Veteran spinner Nathan Lyon was snubbed by injury-hit Australia again on Tuesday as Todd Murphy was added to the squad for the Boxing Day Test against New Zealand in Melbourne.",
-     "published": "2026-12-22T02:54:09+00:00",
+     "title": "India Squad vs Zimbabwe ODIs LIVE Updates: Rohit Sharma's Opening Partner For Zimbabwe ODIs Set, But Will BCCI Be Brave To Name Vaibhav Sooryavanshi In Squad?",
+     "url": "https://sports.ndtv.com/cricket/india-squad-vs-zimbabwe-odi-series-live-updates-ind-vs-zim-team-india-squad-announcement-bcci-selection-rohit-sharma-virat-kohli-12497149#publisher=newsstand",
+     "summary": "India Squad vs Zimbabwe ODIs LIVE Updates: There is much intrigue surrounding the squad for the Zimbabwe ODI series - India's first assignement in the New Year. It is one of the few ODI series that India will play as the side begins the final preparation phase for the ODI World Cup in Africa in 2027",
+     "published": "2026-12-22T10:51:14+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/ap7g342k7_todd-murphy_625x300_22_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-07/6sfoms7k_sooryavanshi-and-rohit-ians_625x300_27_July_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "b9915332ec72",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Manchester City's Financial Rules Appeal Concludes, Verdict Expected In January",
-     "url": "https://sports.ndtv.com/english-premier-league/manchester-citys-financial-rules-appeal-concludes-verdict-expected-in-january-12496715#publisher=newsstand",
-     "summary": "Manchester City's appeal against a ruling finding them guilty of multiple breaches of Premier League financial rules has ended, with a verdict expected in January, according to a report in the Times late Monday.",
-     "published": "2026-12-22T02:46:59+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/aedr3j5gw_team-manchester-city_625x300_16_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "00c2e88f2e00",
+     "id": "ab2f7d4efdbc",
      "category": "sports",
      "category_label": "Sports"
     },
     {
-     "title": "NFL Power Rankings: Who Is Actually Built For A Super Bowl Run, And Which Contenders Are Hiding Major Problems?",
-     "url": "https://sports.ndtv.com/us/nfl/nfl-power-rankings-who-is-actually-built-for-a-super-bowl-run-and-which-contenders-are-hiding-major-problems-12496889#publisher=newsstand",
-     "summary": "The San Francisco 49ers and Buffalo Bills are setting the pace, but the Detroit Lions, Denver Broncos and Carolina Panthers are making their own statements. With January approaching, which teams look ready for a Super Bowl run",
-     "published": "2026-12-22T02:31:53+00:00",
+     "title": "New Balance Unveils Big Bash League Jerseys In Chennai Ahead Of Historic Season Opener",
+     "url": "https://sports.ndtv.com/cricket/new-balance-unveils-big-bash-league-jerseys-in-chennai-ahead-of-historic-season-opener-12498835#publisher=newsstand",
+     "summary": "Alistair Dobson, Executive General Manager, Big Bash Leagues, Cricket Australia, said: \"Bringing the KFC BBL|16 season opener to Chennai is an important milestone in the league's global journey.",
+     "published": "2026-12-22T10:17:18+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/7pnbw7dh2_buffalo-bills_625x300_22_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/ygpn6ascs_bbl_625x300_22_December_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "627261dd9cf4",
+     "id": "95dbe7aa608a",
+     "category": "sports",
+     "category_label": "Sports",
+     "figures": [
+      "16 season opener to Chennai is"
+     ]
+    },
+    {
+     "title": "Former WWE Star Lana Reveals New Details About Her Pregnancy With Rusev",
+     "url": "https://sports.ndtv.com/us/wwe/former-wwe-star-lana-reveals-new-details-about-her-pregnancy-with-rusev-12498550#publisher=newsstand",
+     "summary": "Former WWE star Lana shares a new pregnancy update as she prepares to welcome her first child with Rusev. The couple are expecting a baby boy named Bear after an emotional IVF journey together.",
+     "published": "2026-12-22T10:10:43+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/g303mxf8v_lana_625x300_22_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "763b4c033f78",
+     "category": "money",
+     "category_label": "Money & scams"
+    },
+    {
+     "title": "Arky Says Yonna Jay's Security Guard Touched Him Twice, Then Refused To Let Him Leave The Event",
+     "url": "https://sports.ndtv.com/us/us-streamers/arky-says-yonna-jays-security-guard-touched-him-twice-then-refused-to-let-him-leave-the-event-12498636#publisher=newsstand",
+     "summary": "Arky said Yonna Jay's security guard touched him twice, then refused to let his group leave until Yonna finished an interview at the entrance. Here is what happened.",
+     "published": "2026-12-22T10:10:34+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/b9ksfr9gd_arky_625x300_22_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "f276d8d35357",
      "category": "general",
      "category_label": "General"
     }
@@ -1959,23 +1777,10 @@
      "category_label": "Celebrity"
     },
     {
-     "title": "Tina Daheley named as new BBC Breakfast host",
-     "url": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o?at_medium=RSS&at_campaign=rss",
-     "summary": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.",
-     "published": "2026-12-21T11:00:09+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b00c/live/66a7f3a0-fd2b-11f1-92be-130b135e015a.jpg",
-     "licence": "linkout",
-     "id": "193c55332e2a",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Banksy artwork covered by wooden box with portable toilet next to it",
+     "title": "Banksy artwork covered by wooden box next to a portable toilet",
      "url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
      "summary": "The wooden box with a rectangular window has received mixed reaction from locals in Newport.",
-     "published": "2026-12-21T19:33:03+00:00",
+     "published": "2026-12-22T11:39:14+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b12/live/343b5d30-fd76-11f1-857b-116d6e26972c.jpg",
@@ -1996,19 +1801,6 @@
      "id": "6e4386ddde0e",
      "category": "crime",
      "category_label": "Crime"
-    },
-    {
-     "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-     "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
-     "summary": "Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.",
-     "published": "2026-12-21T04:50:40+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9010/live/a0202a90-fd11-11f1-b462-6bbda1ac84cb.jpg",
-     "licence": "linkout",
-     "id": "183715484472",
-     "category": "general",
-     "category_label": "General"
     },
     {
      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
@@ -2032,7 +1824,7 @@
    "upsc": false,
    "items": [
     {
-     "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+     "title": "Key baby checks carried out by less qualified staff in parts of England, analysis finds",
      "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
      "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
      "published": "2026-12-22T00:08:36+00:00",
@@ -2058,26 +1850,23 @@
      "category_label": "Human interest"
     },
     {
-     "title": "China detains 60 people in diseased pork scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-     "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
-     "published": "2026-12-21T05:06:46+00:00",
+     "title": "A&E waiting times target missed ahead of busy festive period",
+     "url": "https://www.bbc.co.uk/news/articles/ckg556dypyyro?at_medium=RSS&at_campaign=rss",
+     "summary": "Figures for the week ending 13 December showed just 57.6% of patients were dealt with within four hours.",
+     "published": "2026-12-22T10:57:35+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1017/live/1c5314f0-fcf5-11f1-ab88-6f67d407c509.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3240/live/c8f25990-97c6-11f0-b8e5-4d1390a2a7e1.jpg",
      "licence": "linkout",
-     "id": "cb61b20e8aa3",
+     "id": "3dbc6e19c7d9",
      "category": "general",
-     "category_label": "General",
-     "figures": [
-      "60 people in diseased pork scandal"
-     ]
+     "category_label": "General"
     },
     {
-     "title": "Dad who beat cancer sails solo across the Atlantic less than a year after diagnosis",
+     "title": "Cancer treatment left me unable to get out of bed - I've now sailed the Atlantic solo",
      "url": "https://www.bbc.co.uk/news/articles/cq5y1j49lpjpo?at_medium=RSS&at_campaign=rss",
      "summary": "Luke Rossiter was diagnosed with Hodgkin lymphoma last Christmas, and has endured a tough 12 months.",
-     "published": "2026-12-21T23:02:58+00:00",
+     "published": "2026-12-22T06:17:20+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17d6/live/12941d60-f868-11f1-9530-a1ac7bb3bb16.jpg",
@@ -2093,7 +1882,7 @@
      "title": "Sleep warning to parents over winter spike in baby deaths",
      "url": "https://www.bbc.co.uk/news/articles/cq0kk4y76g1zo?at_medium=RSS&at_campaign=rss",
      "summary": "A five-year review found a spike in deaths of babies under a year old during the winter months, unrelated to seasonal viruses.",
-     "published": "2026-12-21T22:53:02+00:00",
+     "published": "2026-12-22T06:03:40+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34ac/live/6166d110-e36b-11f1-9f51-4bfc31543510.jpg",
