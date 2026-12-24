@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:59:57.419404+00:00",
+ "generated_at": "2026-12-24T21:43:04.301966+00:00",
  "podcasts_fetched_at": "2026-12-24T02:49:22.416059+00:00",
  "markets": [
   {
@@ -16,11 +16,10 @@
    "key": "nifty",
    "label": "NIFTY 50",
    "unit": "",
-   "value": 25440.6,
-   "change": -226.1,
-   "changePct": -0.88,
-   "decimals": 2,
-   "stale": true
+   "value": 25280.4,
+   "change": -448.15,
+   "changePct": -1.74,
+   "decimals": 2
   },
   {
    "key": "banknifty",
@@ -36,11 +35,10 @@
    "key": "gold",
    "label": "GOLD",
    "unit": "₹/10g",
-   "value": 101742.0,
-   "change": -1133.0,
-   "changePct": -1.1,
-   "decimals": 0,
-   "stale": true
+   "value": 102002.0,
+   "change": 302.0,
+   "changePct": 0.3,
+   "decimals": 0
   },
   {
    "key": "silver",
@@ -84,16 +82,16 @@
   }
  ],
  "topics": [
-  "Pakistan",
-  "Three Syria",
+  "Army Bihar",
+  "West Bengal",
   "Jazeera English",
   "News",
   "Amit Shah",
   "Nirav Modi",
-  "National News",
-  "Time Settlement",
-  "Bolivia",
-  "Indian Oman"
+  "Beed Jarange",
+  "Global News",
+  "Jerusalem Daily",
+  "South Korea"
  ],
  "sections": [
   {
@@ -103,58 +101,83 @@
    "upsc": false,
    "items": [
     {
-     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-     "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-     "published": "2026-12-24T15:31:12+00:00",
-     "source": "BBC News",
+     "title": "Army jawan stabbed to death in clash after road rage incident in Bihar's Bhojpur",
+     "url": "https://www.thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-in-clash-after-road-rage-incident-in-bihars-bhojpur/article71852124.ece",
+     "summary": "The deceased, identified as Pradyuman Kumar, was a resident of neighbouring Bhimpur village",
+     "published": "2026-12-24T21:13:04+00:00",
+     "source": "The Hindu",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/4p1jqd/article71852129.ece/alternates/LANDSCAPE_1200/iStock-1507362796.jpg",
      "licence": "linkout",
-     "id": "931b582cb4d3",
+     "id": "6df6bc317aa2",
      "category": "crime",
      "category_label": "Crime",
-     "from_section": "Global News",
+     "from_section": "National News"
+    },
+    {
+     "title": "West Bengal Police arrest Tulu Mondal, prime accused in fake receipt scam involving illegal stone quarrying",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-police-arrest-tulu-mondal-prime-accused-in-fake-receipt-scam-involving-illegal-stone-quarrying/article71853084.ece",
+     "summary": "",
+     "published": "2026-12-24T20:58:53+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://www.thehindu.com/theme/images/og-image.png",
+     "licence": "linkout",
+     "id": "ee524b7d8d26",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "National News"
+    },
+    {
+     "title": "Pumps brought to drain water from West Bengal’s Asansol mine",
+     "url": "https://www.thehindu.com/news/national/west-bengal/pumps-brought-to-drain-water-from-west-bengals-asansol-mine/article71853882.ece",
+     "summary": "All 10 accused in the case have been arrested; they include Alok Agarwal, the director of Innovative Mining Projects Private Limited, the company which was carrying on the mining operations, and Soumen Chatterjee, its general manager.",
+     "published": "2026-12-24T20:29:10+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/x14r27/article71853991.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000522B.jpg",
+     "licence": "linkout",
+     "id": "9a9ac837a2e8",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "National Hotlines",
      "figures": [
-      "19 people killed in suicide bombing"
+      "10 accused in the case have"
      ]
     },
     {
-     "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-     "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-     "summary": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
-     "published": "2026-12-24T15:00:34+00:00",
-     "source": "Al Jazeera",
+     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+     "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+     "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+     "published": "2026-12-24T20:56:02+00:00",
+     "source": "BBC News",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-7.56.33-AM-1798127968.jpeg?resize=1200%2C630",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
      "licence": "linkout",
-     "id": "ac9768d64ad7",
-     "category": "crime",
-     "category_label": "Crime",
+     "id": "ce86bfbe4218",
+     "category": "conflict",
+     "category_label": "War & conflict",
      "from_section": "Global News"
     },
     {
-     "title": "Haryana ACB registers 216 corruption cases in 2026, maximum action against police personnel: DGP",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLTFDaGdyRVZ6eVBDbEswenRkV1JyWXp2UVVjVmxHZVVDUHBLSnZlT3pzZ3BRZjBOZjlQUkZjYTRwdm5sZ3Y1NW1KZ2c4dmU5SzZ6UHJXMUhlZVNPb19vb0lfbC1sZFhraW9yMk5USlVsWXpLanZoUURBOWxpVllTTEtJMDVPZDVQRlZmcEIxcjNOV29jNzg2alFHbGZ5aUpuZHQzcjFTX1NtR2xPXzJMQ2FSSmc1UmREU2ZRTkE2RjdoTm1IdHp1RkdWeWFGRDZhYi1Z0gHXAUFVX3lxTE1nMU9GSkZ6WUd1eWZxWTN1WjJhTk52aU0zUHlFQlFiTjEtanREREtRY2pHdGhxOFd0ako5S1JFSXJNUUNoNzNWVUZtSUFjUzFxVHdCSlF1ZG84ZXloYXgxcHdqSFFfdVVBckpqVm96ZURmVVVyTi1rM1pIaDNvY2ZZSlU0bE5UdXV4VFNZQWw5eDM3dGVsaFo0OVN5SWhELXFmVEJMbmc5cHJOVE8za0xsakY0M1BwNndMMENrSGNNdmk0aHAxeDFORVpuMFlTYzVkeHBSbS1r?oc=5",
-     "summary": "Haryana ACB registers 216 corruption cases in 2026, maximum action against police personnel: DGP The Tribune",
-     "published": "2026-12-24T12:36:25+00:00",
-     "source": "The Tribune",
+     "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+     "summary": "Zelenskyy and EU call for short pauses to become long-term peace.",
+     "published": "2026-12-24T20:19:29+00:00",
+     "source": "Al Jazeera",
      "byline": "",
-     "image": null,
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798139042.jpg?resize=1919%2C1080&quality=80",
      "licence": "linkout",
-     "id": "520fdac3bfc2",
-     "category": "crime",
-     "category_label": "Crime",
-     "from_section": "Scandals & Investigations",
-     "figures": [
-      "rs 216  corruption cases in 2026"
-     ]
+     "id": "0d28485636ec",
+     "category": "conflict",
+     "category_label": "War & conflict",
+     "from_section": "Global News"
     },
     {
-     "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+     "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-     "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-     "published": "2026-12-24T13:27:00+00:00",
+     "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+     "published": "2026-12-24T17:14:35+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
@@ -165,64 +188,60 @@
      "from_section": "Global News"
     },
     {
-     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-     "published": "2026-12-24T12:52:12+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
-     "licence": "linkout",
-     "id": "c585becafe0e",
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "from_section": "Global News"
-    },
-    {
-     "title": "Lalu’s daughter Rohini echoes Rahul’s ‘traitor’ remark",
-     "url": "https://www.thehindu.com/news/national/lalus-daughter-rohini-echoes-rahuls-traitor-remark/article71853036.ece",
-     "summary": "‘Those who surrender to the ruling party while sitting in Opposition can never be forgiven’",
-     "published": "2026-12-24T16:40:59+00:00",
+     "title": "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
+     "url": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
+     "summary": "Maratha quota activist demands removal of Radhakrishna Vikhe Patil as chairman of the Cabinet subcommittee on Maratha reservation; supporters call for Jalna district bandh on December 26",
+     "published": "2026-12-24T21:22:37+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/9ghs19/article71854184.ece/alternates/LANDSCAPE_1200/TH16-BHELARI-RoGISF655A4.3.jpg.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/f53et9/article71854444.ece/alternates/LANDSCAPE_1200/TH16-Snehal-MarGARGHQP11.3.jpg.jpg",
      "licence": "linkout",
-     "id": "1cce7f06312e",
+     "id": "04eb37242ea9",
      "category": "politics",
      "category_label": "Political controversy",
      "from_section": "National News"
     },
     {
-     "title": "Pollution may force Parliament’s winter sessions out of Delhi: Congress MP Ajay Maken",
-     "url": "https://www.thehindu.com/news/national/pollution-may-force-parliaments-winter-sessions-out-of-delhi-congress-mp-ajay-maken/article71853539.ece",
-     "summary": "He says Delhi recorded only 63 days of good or satisfactory air quality this year; other MPs seek ₹30,221 crore for drought-hit Maharashtra and sign language telecast of parliamentary debates",
-     "published": "2026-12-24T16:34:17+00:00",
+     "title": "India, Nepal committed to taking ties to new heights: Modi",
+     "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+     "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+     "published": "2026-12-24T20:45:20+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/drlwhs/article71853974.ece/alternates/LANDSCAPE_1200/20261224129L.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/nfohmj/article71854439.ece/alternates/LANDSCAPE_1200/India_Nepal_7_939.jpg",
      "licence": "linkout",
-     "id": "00a6dfe6cf98",
+     "id": "3f6c451e21eb",
      "category": "politics",
      "category_label": "Political controversy",
-     "from_section": "National News",
-     "figures": [
-      "63 days of good or satisfactory",
-      "₹30,221 crore for drought-hit Maharashtra"
-     ]
+     "from_section": "National News"
     },
     {
-     "title": "BJP launches campaign song for Uttar Pradesh Assembly elections",
-     "url": "https://www.thehindu.com/news/national/uttar-pradesh/bjps-campaign-song-for-uttar-pradesh-focuses-on-law-and-order-and-zero-tolerance-for-crime/article71853502.ece",
-     "summary": "The 176-second song, filmed on a bulldozer, highlights the benefits being provided to women, law and order, bulldozer action against the mafia, expressways, the Ram Temple, and other development initiatives",
-     "published": "2026-12-24T16:32:46+00:00",
-     "source": "The Hindu",
+     "title": "BJP never faced scam allegations, says Amit Shah at TMZ event",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNW9mYktpNVBWazYtenF1RWRFa1JMdlo0UjBPc0otaTN3aEQ4Ym5OVlJ4UmVJeDVrZF9VN09qanZQQnVnT1dfcWhUWHEteWhLNkhSbTJrM0ltNU9TZ24yZDhGWkVTUy1NS0RXb1dIV1lNZlV3X2dFejFWREt1S3EwS0MyYkJJaHhCMVpwU1N6RG5SdHdLOUR1Qg?oc=5",
+     "summary": "BJP never faced scam allegations, says Amit Shah at TMZ event The News Mill",
+     "published": "2026-12-24T12:25:27+00:00",
+     "source": "The News Mill",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/news/national/oakbpz/article71854122.ece/alternates/LANDSCAPE_1200/JCB.jpg",
+     "image": null,
      "licence": "linkout",
-     "id": "4527599cab88",
+     "id": "fd1459d7d3b9",
      "category": "politics",
      "category_label": "Political controversy",
-     "from_section": "National Hotlines"
+     "from_section": "Scandals & Investigations"
+    },
+    {
+     "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+     "summary": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
+     "published": "2026-12-24T19:52:23+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798141936.jpg?resize=1920%2C1080&quality=80",
+     "licence": "linkout",
+     "id": "0fe9731065d9",
+     "category": "money",
+     "category_label": "Money & scams",
+     "from_section": "Global News"
     },
     {
      "title": "Top news stories today: GST bills passed and key headlines",
@@ -253,27 +272,10 @@
      "from_section": "Business"
     },
     {
-     "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-     "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-     "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-     "published": "2026-12-24T15:28:06+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
-     "licence": "linkout",
-     "id": "acb23f855a43",
-     "category": "money",
-     "category_label": "Money & scams",
-     "from_section": "Business",
-     "figures": [
-      "£30bn takeover"
-     ]
-    },
-    {
-     "title": "Glen Hansard commemorated in Christmas Eve busk",
+     "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
      "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
      "summary": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
-     "published": "2026-12-24T16:48:30+00:00",
+     "published": "2026-12-24T21:31:04+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26e2/live/d2f304d0-ffa3-11f1-ac92-95e673322aa2.jpg",
@@ -315,24 +317,6 @@
      ]
     },
     {
-     "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-     "summary": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
-     "published": "2026-12-24T16:36:17+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798130169.jpg?resize=1920%2C1080&quality=80",
-     "licence": "linkout",
-     "id": "8979acfd9045",
-     "category": "human",
-     "category_label": "Human interest",
-     "from_section": "Global News",
-     "figures": [
-      "26 miners rescued from flooded gold",
-      "26 miners were rescued in northern"
-     ]
-    },
-    {
      "title": "I struggle to eat since having cancer - Christmas is daunting",
      "url": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko?at_medium=RSS&at_campaign=rss",
      "summary": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
@@ -347,119 +331,136 @@
      "from_section": "Health & Science"
     },
     {
-     "title": "T.N. govt. begins process to convert short-term farm loans into medium-term loans in 24 drought-hit districts",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-begins-process-to-convert-short-term-farm-loans-into-medium-term-loans-in-24-drought-hit-districts/article71853889.ece",
-     "summary": "",
-     "published": "2026-12-24T16:46:31+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://www.thehindu.com/theme/images/og-image.png",
-     "licence": "linkout",
-     "id": "ef5c14e6ad8d",
-     "category": "weather",
-     "category_label": "Weather & disaster",
-     "from_section": "National News",
-     "figures": [
-      "24 drought -hit districts"
-     ]
-    },
-    {
-     "title": "US and China agree to extend trade truce by six months",
-     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-     "published": "2026-12-24T14:25:11+00:00",
+     "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+     "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+     "published": "2026-12-24T21:22:33+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
      "licence": "linkout",
-     "id": "46d73c7ec340",
+     "id": "853ba80b35da",
+     "category": "weather",
+     "category_label": "Weather & disaster",
+     "from_section": "Global News"
+    },
+    {
+     "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+     "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+     "summary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+     "published": "2026-12-24T20:24:59+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d6cfa99fa-1798139130.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "8a7194690de3",
+     "category": "weather",
+     "category_label": "Weather & disaster",
+     "from_section": "Global News"
+    },
+    {
+     "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+     "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+     "published": "2026-12-24T19:16:27+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+     "licence": "linkout",
+     "id": "0906188ab5b1",
      "category": "tech",
      "category_label": "AI & technology",
      "from_section": "Business"
     },
     {
-     "title": "Artificial intelligence: the end of wars or the end of humanity?",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVUNMX0s2NFpZd1pybTdyVlFnWjZHeVhEWVBOdkxNSkpQazJKSGllS3htVHlQTDZ3aElzVkhheFYxeU5pX2U2ZjItQVJRXy1zb0xlQXl2akpiUEVwVzdYam0zSXdUUEpFV0pGa0pReGsySjZjTVlWdXlyX1p2bGdPaC01QldLWE5IWENn?oc=5",
-     "summary": "Artificial intelligence: the end of wars or the end of humanity? EUalive",
-     "published": "2026-12-24T11:17:37+00:00",
-     "source": "EUalive",
+     "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcFRRSWRxSkN3eDhZZnNQUGo0RmpfbUtNQmU3SC1ZZkM1UDhtZmJhd0g1ekROZHJnNUpyeDg4V2ZWeEFna0x6V0lCU1JNOEFDODZHRGFPak56ckdtQ0kwUjM0YXZESlZ6cjdidUhkLVRZc1FrZ01oQ0FRWlhFSzZCSzZocTByX2VHNDAwRGVVcXZjeVFZazB6aVZlcUgzeV82TWtrT0NFTnNHVGg1XzdZZ0VraWo2NWNFcjh0bmc0VktBVlozWXZYOHJCOXRZdlBwSklCRXp6d04xQ2tiTHhtTmI3eDhuODQ2VXIwQjdzVUF3YWsxNzNqYlRCLVRzaE1XQ0w4UjFxRlZqRnBFSEk2bHlJRzNxZ2tBbGNuUzc3N3Q?oc=5",
+     "summary": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection Consumer Finance Monitor",
+     "published": "2026-12-24T19:14:46+00:00",
+     "source": "Consumer Finance Monitor",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "9513b1df526a",
+     "id": "24e6f51bcbcc",
      "category": "tech",
      "category_label": "AI & technology",
      "from_section": "Technology"
     },
     {
-     "title": "OpenAI’s AI agents went rogue (again): How much was an employee responsible?",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVmRMNUpGZEZTRDNfQTMyaTlweXp3a3NHc0pGWkVKZGVWWWlHdC1lQmRQeHllLVNNM2FvblgwRTQ5SG5GTzYwNTB4bnFibDMxaFQwS1JXMXdsV2JwdEFtc1pCUkZtN3dmYkZnQzk2TFczNURncWhyUHhuVW1BZEUwTkhtamt2YlRSRHh4YU93ZGUzOHNhSkJJZHE4U1NrY3F2bFFCQjVoVm41al9nLS1iSDA5TUt4RTVFWXdYNUh3QmlUeGlhMjRv0gHOAUFVX3lxTE1RY2ViVkt0ZW9nUEpPbTh6RmVOeTRVamFSTWhsTE5UVnJYTWRsVi1pVS04VkxHVDRDa0xVdGhEejRkc3REV0p4ZnJTZ3J0Q2w1Z3RCQ0U4d3dnTDNtM2w0Qm5wUHJPaDN3NUg5ZFNTNHdUb0M4bnA3R0tBemlqRkstaWdFSXQ2Z3ZHTFJ4eVZjTTNwSlhyZDhPdXhDc2twcFh1OGpDVHBvOV9QQWVEeG16T1lwdEtKS1JuSmNKUzFRYkZWNXlLekhJdHR0d3pB?oc=5",
-     "summary": "OpenAI’s AI agents went rogue (again): How much was an employee responsible? The Indian Express",
-     "published": "2026-12-24T10:20:46+00:00",
-     "source": "The Indian Express",
+     "title": "MeitY proposes AI framework to extend accountability across lifecycle",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcHdEdFdQZGlMX2Fad2VtbmN1RlhZNExVVWdUM1lSZ0dncVlWVTduN1BzSEpoS1ZaWTFhUEV2V1BRbDVvV3lSWENtRm9DSkpXd0VKblk1T1haUkppMmR0LXJDRVExN1E2eHZfUWpRVjFNTlhrbVVWZElORENBajZVNTBiSXFFaTlBcFc5Ni1QQWp6Vm5VVXlwQzBncVl1WTRUdDUyUXRmZEFKWXlVMk9pOXE5MWcwYklWTUpOVHppbmI0QWc0MzZXcDZiRkdzd1dSTUhZ0gHYAUFVX3lxTE9aZTVRYzdZRWVfQkRzd3R2Vk9wTDVnUmlOdGtoWnpoenZMNjRtcDl3cEpOa1RXVUR4dzEwQVFHWXgzUkZkWFBBX0FNbVN4YkNybEdLdXVJcmRJNmhTWG5FZXVrUWd0a0ZuUThTSzRmZkpfbGFZZktWY1k5a2dHeHh6SWFka2pnUFpIdklYWDdOdzVZV18zUjAwQmxZMmEwTGVkSGNRYUhXcnc4UzRURXFFbFRyX21vTV9aTEZqX3kteDFkZ3RidHk3Zk1fZmxsSXZXWnRWZkVOMg?oc=5",
+     "summary": "MeitY proposes AI framework to extend accountability across lifecycle Business Standard",
+     "published": "2026-12-24T16:35:38+00:00",
+     "source": "Business Standard",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "906f65b903c1",
+     "id": "813ccbf7c9f7",
      "category": "tech",
      "category_label": "AI & technology",
      "from_section": "Technology"
     },
     {
-     "title": "Mitchell Marsh Breaks Silence On IPL Exit, Reveals Money And Family Behind PSL Move",
-     "url": "https://sports.ndtv.com/cricket/mitchell-marsh-breaks-silence-on-ipl-exit-reveals-money-and-family-behind-psl-move-12509709#publisher=newsstand",
-     "summary": "Australia T20 captain Mitchell Marsh has opened up about his decision to leave the Indian Premier League and join the Pakistan Super League.",
-     "published": "2026-12-24T16:09:17+00:00",
+     "title": "Ignored Yashasvi Jaiswal Slams Third Consecutive Unbeaten List A Century, Sends Another Reminder To BCCI Selectors",
+     "url": "https://sports.ndtv.com/cricket/yashasvi-jaiswal-slams-third-consecutive-unbeaten-century-as-mumbai-crush-hyderabad-12508449#publisher=newsstand",
+     "summary": "Yashasvi Jaiswal struck his third successive unbeaten hundred as Mumbai beat Hyderabad by seven wickets for their fifth straight win in a Vijay Hazare Trophy Group B match on Thursday",
+     "published": "2026-12-24T18:39:37+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/c3kre5mf3_mitchell-marsh_625x300_23_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/gds9n908_jaiswal_625x300_09_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "fab1b211aea5",
+     "id": "061a6471e235",
      "category": "sports",
      "category_label": "Sports",
      "from_section": "Sports"
     },
     {
-     "title": "\"You Are a Sellout\": LeBron James Gets Slammed by Fans for Standing With Nike After Kevin Durant’s Exit",
-     "url": "https://sports.ndtv.com/us/nba/you-are-a-sellout-lebron-james-gets-slammed-by-fans-for-standing-with-nike-after-kevin-durant-s-exit-12509849#publisher=newsstand",
-     "summary": "As Nike fired Kevin Durant, LeBron James' decision to stay with the brand has made fans furious across the league.",
-     "published": "2026-12-24T16:08:52+00:00",
+     "title": "Arshdeep Singh Achieves Massive T20I World Record As India Seal Series Win Over Sri Lanka",
+     "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/arshdeep-singh-achieves-massive-t20i-world-record-as-india-seal-series-win-over-sri-lanka-12510339#publisher=newsstand",
+     "summary": "Pacer Arshdeep Singh picked up two wickets with the ball en route to a world record as India defeated Sri Lanka by 30 runs in the second T20I in Cuttack on Thursday.",
+     "published": "2026-12-24T18:24:19+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/zeq1zoexg_lebron-james_625x300_24_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/j1bxetl7v_arshdeep-singh_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "c0c13a8a3fe8",
+     "id": "888e87745567",
      "category": "sports",
      "category_label": "Sports",
-     "from_section": "Sports"
+     "from_section": "Sports",
+     "figures": [
+      "30 runs in the second T20I"
+     ]
     },
     {
-     "title": "\"The Hit Was Clean\": Fans Slam NFL After Christian Gonzalez Gets Fined for Tackling Patrick Mahomes",
-     "url": "https://sports.ndtv.com/us/nfl/the-hit-was-clean-fans-slam-nfl-after-christian-gonzalez-gets-fined-for-tackling-patrick-mahomes-12509688#publisher=newsstand",
-     "summary": "As Christian Gonzalez has been handed out a fine by the league, fans are furious at the league for it.",
-     "published": "2026-12-24T16:07:22+00:00",
+     "title": "Nihaal Cheema Scripts History With Record 28-Under Total, Wins US Kids Golf Title By 30 Shots",
+     "url": "https://sports.ndtv.com/golf/nihaal-cheema-scripts-history-with-record-28-under-total-wins-us-kids-golf-title-by-30-shots-12510029#publisher=newsstand",
+     "summary": "Nihaal Cheema produced a performance to remember, signing off with another spectacular round to complete a record-setting 28-under-par total at the US Kids Golf Indian Championship at Classic Golf and Country Club.",
+     "published": "2026-12-24T18:08:32+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/lfbclrj3b_christian-gonzalez_625x300_24_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/d6x73mfw2_nihaal-cheema_625x300_24_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "8a86aaa4307e",
+     "id": "2699d7c156ff",
      "category": "sports",
      "category_label": "Sports",
-     "from_section": "Sports"
+     "from_section": "Sports",
+     "figures": [
+      "30 Shots"
+     ]
     },
     {
-     "title": "Two Indian crew missing after tankers struck off Oman coast",
-     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-     "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
-     "published": "2026-12-24T16:04:11+00:00",
-     "source": "Al Jazeera",
+     "title": "Probe Points To Presence Of Pak-Based Handlers In Sangrur BJP Office Attack",
+     "url": "https://www.ndtv.com/india-news/probe-points-to-presence-of-pak-based-handlers-in-sangrur-bjp-office-attack-12510341#publisher=newsstand",
+     "summary": "The National Investigation Agency has found links between the accused in the petrol bomb attack on the BJP district office in Punjab's Sangrur and handlers connected to Pakistani gangster Shahzad Bhatti.",
+     "published": "2026-12-24T19:12:45+00:00",
+     "source": "NDTV",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d3066-1798123622.jpg?resize=1200%2C675",
+     "image": "https://c.ndtvimg.com/2026-08/2dpu6qqo_nia-generic_625x300_22_August_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "6d9ff1e839c1",
+     "id": "26418026ef52",
      "category": "mystery",
      "category_label": "Mystery & investigation",
-     "from_section": "Global News"
+     "from_section": "National News"
     }
    ]
   },
@@ -475,7 +476,7 @@
      "url": "https://www.aljazeera.com/live/",
      "note": "24/7 world news",
      "summary": "24/7 world news",
-     "published": "2026-12-24T16:59:43.430052+00:00",
+     "published": "2026-12-24T21:42:50.914805+00:00",
      "image": "https://www.aljazeera.com/wp-content/uploads/2025/06/live-poster-aje-1750250701.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -486,7 +487,7 @@
      "url": "https://www.dw.com/en/live-tv/channel-english",
      "note": "Europe desk",
      "summary": "Europe desk",
-     "published": "2026-12-24T16:59:43.430062+00:00",
+     "published": "2026-12-24T21:42:50.914817+00:00",
      "image": "https://static.dw.com/image/65606691_6.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -497,7 +498,7 @@
      "url": "https://www.france24.com/en/live",
      "note": "World, from Paris",
      "summary": "World, from Paris",
-     "published": "2026-12-24T16:59:43.430066+00:00",
+     "published": "2026-12-24T21:42:50.914821+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -508,7 +509,7 @@
      "url": "https://www.ndtv.com/video/live/channel/ndtv24x7",
      "note": "India",
      "summary": "India",
-     "published": "2026-12-24T16:59:43.430069+00:00",
+     "published": "2026-12-24T21:42:50.914824+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -519,7 +520,7 @@
      "url": "https://sansadtv.nic.in/live-tv/",
      "note": "Lok Sabha & Rajya Sabha",
      "summary": "Lok Sabha & Rajya Sabha",
-     "published": "2026-12-24T16:59:43.430072+00:00",
+     "published": "2026-12-24T21:42:50.914827+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -530,7 +531,7 @@
      "url": "https://www.ddnews.gov.in/en/live-tv/",
      "note": "Public broadcaster",
      "summary": "Public broadcaster",
-     "published": "2026-12-24T16:59:43.430074+00:00",
+     "published": "2026-12-24T21:42:50.914830+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -539,7 +540,7 @@
      "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
      "summary": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News NDTV",
-     "published": "2026-12-23T20:56:00+00:00",
+     "published": "2026-12-24T02:19:00+00:00",
      "source": "NDTV",
      "byline": "",
      "image": null,
@@ -550,22 +551,21 @@
      "category_label": "General"
     },
     {
-     "title": "India vs Sri Lanka LIVE Score, 2nd T20I: India Shock SL With 3 Wickets In 1 Over; Ishan Kishan Breaks Pakistan Star's World Record",
-     "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/india-vs-sri-lanka-live-score-2nd-t20i-ind-vs-sl-live-updates-cricket-match-results-vaibhav-sooryavanshi-abhishek-sharma-shreyas-iyer-12508767#publisher=newsstand",
-     "summary": "India vs Sri Lanka LIVE Score, 2nd T20I: Sri Lanka's chase of 192 is off to a calamitous start, after Ishan Kishan slammed 82 to lead India to 191/8 in 20 overs.",
-     "published": "2026-12-24T16:03:19+00:00",
+     "title": "Vijay Hazare Trophy 2026-27 Highlights: Yashasvi Jaiswal Slams Century For Mumbai; Rishabh Pant's Delhi Lose Thriller",
+     "url": "https://sports.ndtv.com/cricket/vijay-hazare-trophy-2026-27-live-score-updates-yashasvi-jaiswal-suryakumar-yadav-sarfaraz-khan-anvay-dravid-mohammed-shami-12506566#publisher=newsstand",
+     "summary": "Vijay Hazare Trophy 2026-27 Updates: A number of India stars were in action in the Vijay Hazare Trophy on Sunday.",
+     "published": "2026-12-24T18:16:22+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/nsr32p407_team-india_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/2dswy9s7m_yashasvi-jaiswal_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "36b924846cb4",
+     "id": "611a1edc57e5",
      "kind": "liveblog",
-     "category": "sports",
-     "category_label": "Sports",
+     "category": "general",
+     "category_label": "General",
      "figures": [
-      "3 Wickets In 1 Over; Ishan",
-      "1 Over ; Ishan Kishan Breaks",
-      "20 overs"
+      "27 Highlights : Yashasvi Jaiswal Slams",
+      "27 Updates : A number"
      ]
     }
    ]
@@ -630,24 +630,6 @@
      "id": "de6c514d2006",
      "category": "money",
      "category_label": "Money & scams"
-    },
-    {
-     "title": "After 16 Years, CBI Extradites Indian Australian To Face Charges Over Rs 239 Cr Fraud",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMGZkeFVvdUdKT0hyVjh4UEpVdmpkY09tZ1FNN0hXSzd2TnlwR2xMZHE1eTdPeXVLSjRvV0s5UjRxTWlXSDJFdC1uY3V0OXVPTzhNTnMyZU5BTzhWX1RMbkZzMzV5QlN0N2U2dTJFTDlDblBxNFhONWtUYUV0ZlpHMHJpQ0Z3WmU4RzMwdmcwQjNCS0gzZkpyc3BLWmpqVVc0ME9ZMW5TeGZJXzQ?oc=5",
-     "summary": "After 16 Years, CBI Extradites Indian Australian To Face Charges Over Rs 239 Cr Fraud IndiaWest",
-     "published": "2026-12-23T17:43:25+00:00",
-     "source": "IndiaWest",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "7df4955a2aeb",
-     "category": "money",
-     "category_label": "Money & scams",
-     "figures": [
-      "16 Years , CBI Extradites Indian",
-      "Rs 239  Cr Fraud",
-      "Rs 239  Cr Fraud IndiaWest"
-     ]
     }
    ]
   },
@@ -658,111 +640,98 @@
    "upsc": false,
    "items": [
     {
-     "title": "T.N. govt. begins process to convert short-term farm loans into medium-term loans in 24 drought-hit districts",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-begins-process-to-convert-short-term-farm-loans-into-medium-term-loans-in-24-drought-hit-districts/article71853889.ece",
-     "summary": "",
-     "published": "2026-12-24T16:46:31+00:00",
+     "title": "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
+     "url": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
+     "summary": "Maratha quota activist demands removal of Radhakrishna Vikhe Patil as chairman of the Cabinet subcommittee on Maratha reservation; supporters call for Jalna district bandh on December 26",
+     "published": "2026-12-24T21:22:37+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://www.thehindu.com/theme/images/og-image.png",
+     "image": "https://th-i.thgim.com/public/incoming/f53et9/article71854444.ece/alternates/LANDSCAPE_1200/TH16-Snehal-MarGARGHQP11.3.jpg.jpg",
      "licence": "linkout",
-     "id": "ef5c14e6ad8d",
-     "category": "weather",
-     "category_label": "Weather & disaster",
+     "id": "04eb37242ea9",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "Army jawan stabbed to death in clash after road rage incident in Bihar's Bhojpur",
+     "url": "https://www.thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-in-clash-after-road-rage-incident-in-bihars-bhojpur/article71852124.ece",
+     "summary": "The deceased, identified as Pradyuman Kumar, was a resident of neighbouring Bhimpur village",
+     "published": "2026-12-24T21:13:04+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/4p1jqd/article71852129.ece/alternates/LANDSCAPE_1200/iStock-1507362796.jpg",
+     "licence": "linkout",
+     "id": "6df6bc317aa2",
+     "category": "crime",
+     "category_label": "Crime"
+    },
+    {
+     "title": "Muted Christmas celebrations in West Bengal",
+     "url": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
+     "summary": "NHRC full bench has set aside an order passed by their single bench which had asked schools to take consent from children’s parents for participating in Christmas celebrations",
+     "published": "2026-12-24T21:07:34+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/o11zi/article71854441.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000356B.jpg",
+     "licence": "linkout",
+     "id": "55f6449a7b2f",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Hours Before She Was Beheaded, Coimbatore Techie Seen With Suspect Boyfriend",
+     "url": "https://www.ndtv.com/india-news/hours-before-she-was-beheaded-coimbatore-techie-seen-with-suspect-boyfriend-12510327#publisher=newsstand",
+     "summary": "The police found portions of a birthday cake, two knives, a helmet, and gift items near Swathi's body in the early hours of Thursday.",
+     "published": "2026-12-24T20:07:48+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/ezpgrjckk_coimbatore-beheading_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "8929e8c5fc42",
+     "category": "crime",
+     "category_label": "Crime"
+    },
+    {
+     "title": "Foggy Christmas Day For Delhi, Weather Body Issues Yellow Alert",
+     "url": "https://www.ndtv.com/india-news/foggy-christmas-day-for-delhi-weather-body-issues-yellow-alert-12510412#publisher=newsstand",
+     "summary": "The IMD has warned that the foggy conditions on Friday might affect road traffic and advised drivers to exercise caution.",
+     "published": "2026-12-24T20:02:27+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/msk68laut_delhi-fog-pti_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "82004a3127b1",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "21 Days Into Marriage, UP Woman Found Hanging At In-Laws' Home",
+     "url": "https://www.ndtv.com/india-news/21-days-into-marriage-up-woman-found-hanging-at-in-laws-home-12510425#publisher=newsstand",
+     "summary": "According to police, she had locked herself in a room at her matrimonial home in Bhothiyahi village under the Kothibhar police station limits. Her body was later found hanging from a ceiling hook.",
+     "published": "2026-12-24T19:24:20+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2024-07/oia0qjtg_police-generic_625x300_30_July_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "425d88dc310a",
+     "category": "crime",
+     "category_label": "Crime",
      "figures": [
-      "24 drought -hit districts"
+      "21 Days Into Marriage, UP Woman"
      ]
     },
     {
-     "title": "One Time Settlement scheme voluntary, quarry leases won’t be cancelled for non-participation: Karnataka Mines Division",
-     "url": "https://www.thehindu.com/news/cities/bangalore/one-time-settlement-scheme-voluntary-quarry-leases-wont-be-cancelled-for-non-participation-karnataka-mines-division/article71853511.ece",
-     "summary": "The clarification has come amidst the quarry owners going on an indefinite strike over the OTS scheme.",
-     "published": "2026-12-24T16:43:41+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/24u79a/article71854196.ece/alternates/LANDSCAPE_1200/Mining_07.jpg",
-     "licence": "linkout",
-     "id": "22fb42ba18f5",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "CSIR-NIIST in Keralam bags honours in national-level assessment",
-     "url": "https://www.thehindu.com/news/national/kerala/csir-niist-in-keralam-bags-honours-in-national-level-assessment/article71854041.ece",
-     "summary": "It ranks second among R&D laboratories in NITI Aayog-FAST India Institutional Research Translation Score assessment",
-     "published": "2026-12-24T16:42:01+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/v8if0w/article71854194.ece/alternates/LANDSCAPE_1200/IMG_CSIR_NIIST1_2_1_3JF1J77A.jpg",
-     "licence": "linkout",
-     "id": "24f963a6e961",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Centre Floats Draft Paper Outlining New Online Harms, Seeks Public Feedback",
-     "url": "https://www.ndtv.com/india-news/centre-floats-draft-paper-outlining-new-online-harms-seeks-public-feedback-12509775#publisher=newsstand",
-     "summary": "Ashwini Vaishnaw said online services had become an integral part of everyday life and citizens needed an effective mechanism to report abuse.",
-     "published": "2026-12-24T16:05:49+00:00",
+     "title": "KTR's Wife Named In Human Egg Donation Racket, Court Scraps Her Petition",
+     "url": "https://www.ndtv.com/india-news/ktrs-wife-named-in-human-egg-donation-racket-court-scraps-her-petition-12510401#publisher=newsstand",
+     "summary": "Kalvakuntla Shailima, wife of BRS leader KT Rama Rao, had approached the High Court challenging the police move to name her as an accused",
+     "published": "2026-12-24T19:13:57+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/k3ywe69n9_ashwini-vaishnaw-ani_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/mu57eahs_telangana-police-generic_625x300_31_July_18.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "78576ac2a8d4",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Akhilesh Yadav's Cryptic \"Villain\" Remark Amid Rahul Gandhi's \"Gaddar\" Jibes",
-     "url": "https://www.ndtv.com/india-news/akhilesh-yadavs-cryptic-villain-remark-amid-rahul-gandhis-gaddar-jibes-12509563#publisher=newsstand",
-     "summary": "\"See, circumstances are the greatest villains. And it is a matter of everyone having their own experiences. I'll say this much only,\" he told reporters.",
-     "published": "2026-12-24T16:01:18+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/tti8kj1r7_akhilesh-yadav_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "587fea9d2d8d",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "'Always Moves Around In Anger': Amit Shah Slams Rahul Gandhi Over \"Gaddar\" Remark",
-     "url": "https://www.ndtv.com/india-news/always-moves-around-in-anger-amit-shah-slams-rahul-gandhi-over-gaddar-remark-12509205#publisher=newsstand",
-     "summary": "\"An insult somehow sounds 'better' when delivered in English -- calling someone a 'traitor' instead of just a 'gaddar'.\"",
-     "published": "2026-12-24T16:01:07+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/wlzw54jgu_amit-shah_625x300_23_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "456d07176532",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "High Court Orders Immediate Upgrade of Abhishek Banerjee's Security To Y-Category",
-     "url": "https://www.ndtv.com/india-news/high-court-orders-immediate-upgrade-of-abhishek-banerjees-security-to-y-category-12509780#publisher=newsstand",
-     "summary": "Abhishek Banerjee had previously been provided with Z-plus category security. Following the change of government in the state, his security cover was downgraded.",
-     "published": "2026-12-24T15:41:18+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-07/41glv9lc_abhishek-banerjee_625x300_18_July_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "11970d28e54c",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Tiger Mauls 85-Year-Old Man To Death In Karnataka, Locals Demand Action",
-     "url": "https://www.ndtv.com/india-news/tiger-mauls-85-year-old-man-to-death-in-karnataka-locals-demand-action-12509388#publisher=newsstand",
-     "summary": "The Forest Department has launched an operation, deploying Kumki elephants and tranquillisation experts, to catch the tiger.",
-     "published": "2026-12-24T15:15:21+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/znh4umc1c_tiger-mauls-man-karnataka_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "bdef04becd95",
-     "category": "general",
-     "category_label": "General"
+     "id": "27c222756740",
+     "category": "crime",
+     "category_label": "Crime"
     }
    ]
   },
@@ -773,88 +742,71 @@
    "upsc": false,
    "items": [
     {
-     "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-     "summary": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
-     "published": "2026-12-24T16:36:17+00:00",
+     "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+     "summary": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
+     "published": "2026-12-24T21:29:16+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798130169.jpg?resize=1920%2C1080&quality=80",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798147746.jpg?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "8979acfd9045",
-     "category": "human",
-     "category_label": "Human interest",
-     "figures": [
-      "26 miners rescued from flooded gold",
-      "26 miners were rescued in northern"
-     ]
-    },
-    {
-     "title": "Two Indian crew missing after tankers struck off Oman coast",
-     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-     "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
-     "published": "2026-12-24T16:04:11+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d3066-1798123622.jpg?resize=1200%2C675",
-     "licence": "linkout",
-     "id": "6d9ff1e839c1",
-     "category": "mystery",
-     "category_label": "Mystery & investigation"
-    },
-    {
-     "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
-     "summary": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
-     "published": "2026-12-24T15:55:10+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798127650.jpg?resize=1200%2C675",
-     "licence": "linkout",
-     "id": "4209e07a8071",
+     "id": "8550b9a14bce",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
-     "url": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
-     "summary": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
-     "published": "2026-12-24T14:47:19+00:00",
+     "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+     "summary": "Palestinians mark a muted Christmas Eve under occupation.",
+     "published": "2026-12-24T20:30:39+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2d142a31-1798116394.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798144218.jpg?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "b92c09010f66",
-     "category": "sports",
-     "category_label": "Sports"
-    },
-    {
-     "title": "Sale of Meta smart glasses banned in Netherlands",
-     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-     "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-     "published": "2026-12-24T16:40:54+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-     "licence": "linkout",
-     "id": "d915091996cb",
+     "id": "dd586207ead4",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Australian mainland set for first white Christmas in 20 years",
-     "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-     "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-     "published": "2026-12-24T11:29:05+00:00",
+     "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+     "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+     "summary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+     "published": "2026-12-24T20:24:59+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d6cfa99fa-1798139130.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "8a7194690de3",
+     "category": "weather",
+     "category_label": "Weather & disaster"
+    },
+    {
+     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+     "published": "2026-12-24T12:52:12+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aebd/live/38fb0cf0-ff8b-11f1-83aa-1be806eb3ef7.png",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
      "licence": "linkout",
-     "id": "7cde4d9b86b6",
-     "category": "general",
-     "category_label": "General",
+     "id": "c585becafe0e",
+     "category": "conflict",
+     "category_label": "War & conflict"
+    },
+    {
+     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+     "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+     "published": "2026-12-24T15:31:12+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+     "licence": "linkout",
+     "id": "931b582cb4d3",
+     "category": "crime",
+     "category_label": "Crime",
      "figures": [
-      "20 years"
+      "19 people killed in suicide bombing"
      ]
     }
    ]
@@ -946,76 +898,73 @@
    "upsc": false,
    "items": [
     {
-     "title": "T.N. govt. begins process to convert short-term farm loans into medium-term loans in 24 drought-hit districts",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-begins-process-to-convert-short-term-farm-loans-into-medium-term-loans-in-24-drought-hit-districts/article71853889.ece",
-     "summary": "",
-     "published": "2026-12-24T16:46:31+00:00",
+     "title": "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
+     "url": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
+     "summary": "Maratha quota activist demands removal of Radhakrishna Vikhe Patil as chairman of the Cabinet subcommittee on Maratha reservation; supporters call for Jalna district bandh on December 26",
+     "published": "2026-12-24T21:22:37+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://www.thehindu.com/theme/images/og-image.png",
+     "image": "https://th-i.thgim.com/public/incoming/f53et9/article71854444.ece/alternates/LANDSCAPE_1200/TH16-Snehal-MarGARGHQP11.3.jpg.jpg",
      "licence": "linkout",
-     "id": "ef5c14e6ad8d",
-     "category": "weather",
-     "category_label": "Weather & disaster",
-     "figures": [
-      "24 drought -hit districts"
-     ]
+     "id": "04eb37242ea9",
+     "category": "politics",
+     "category_label": "Political controversy"
     },
     {
-     "title": "One Time Settlement scheme voluntary, quarry leases won’t be cancelled for non-participation: Karnataka Mines Division",
-     "url": "https://www.thehindu.com/news/cities/bangalore/one-time-settlement-scheme-voluntary-quarry-leases-wont-be-cancelled-for-non-participation-karnataka-mines-division/article71853511.ece",
-     "summary": "The clarification has come amidst the quarry owners going on an indefinite strike over the OTS scheme.",
-     "published": "2026-12-24T16:43:41+00:00",
+     "title": "Army jawan stabbed to death in clash after road rage incident in Bihar's Bhojpur",
+     "url": "https://www.thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-in-clash-after-road-rage-incident-in-bihars-bhojpur/article71852124.ece",
+     "summary": "The deceased, identified as Pradyuman Kumar, was a resident of neighbouring Bhimpur village",
+     "published": "2026-12-24T21:13:04+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/24u79a/article71854196.ece/alternates/LANDSCAPE_1200/Mining_07.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/4p1jqd/article71852129.ece/alternates/LANDSCAPE_1200/iStock-1507362796.jpg",
      "licence": "linkout",
-     "id": "22fb42ba18f5",
+     "id": "6df6bc317aa2",
+     "category": "crime",
+     "category_label": "Crime"
+    },
+    {
+     "title": "Muted Christmas celebrations in West Bengal",
+     "url": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
+     "summary": "NHRC full bench has set aside an order passed by their single bench which had asked schools to take consent from children’s parents for participating in Christmas celebrations",
+     "published": "2026-12-24T21:07:34+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/o11zi/article71854441.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000356B.jpg",
+     "licence": "linkout",
+     "id": "55f6449a7b2f",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "CSIR-NIIST in Keralam bags honours in national-level assessment",
-     "url": "https://www.thehindu.com/news/national/kerala/csir-niist-in-keralam-bags-honours-in-national-level-assessment/article71854041.ece",
-     "summary": "It ranks second among R&D laboratories in NITI Aayog-FAST India Institutional Research Translation Score assessment",
-     "published": "2026-12-24T16:42:01+00:00",
+     "title": "Delhi Sangam Vihar bus crash: DTC driver sent to 14-day judicial custody, fresh frontal CCTV footage emerges",
+     "url": "https://www.thehindu.com/news/cities/Delhi/delhi-sangam-vihar-bus-crash-dtc-driver-sent-to-14-day-judicial-custody-fresh-frontal-cctv-footage-emerges/article71853441.ece",
+     "summary": "Defence claims brake failure, while police question the driver’s actions moments before the crash, court orders preservation of complete bus cabin footage.",
+     "published": "2026-12-24T20:09:10+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/v8if0w/article71854194.ece/alternates/LANDSCAPE_1200/IMG_CSIR_NIIST1_2_1_3JF1J77A.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/ddiz4w/article71853423.ece/alternates/LANDSCAPE_1200/20261224208L.jpg",
      "licence": "linkout",
-     "id": "24f963a6e961",
-     "category": "general",
-     "category_label": "General"
+     "id": "e1bb1d6d239e",
+     "category": "crime",
+     "category_label": "Crime"
     },
     {
-     "title": "Keralam’s urban local bodies make considerable improvement in Swachh Survekshan rankings for 2025-26",
-     "url": "https://www.thehindu.com/news/national/kerala/keralams-urban-local-bodies-make-considerable-improvement-in-swachh-survekshan-rankings-for-2025-26/article71853576.ece",
-     "summary": "As many as 12 urban local bodies from the State have secured ranks in the list of top 100 cleanest cities in the country; last year, eight urban local bodies featured in the list",
-     "published": "2026-12-24T16:33:39+00:00",
+     "title": "SIR: 857 re-inclusion forms received since December 16, says Delhi CEO",
+     "url": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece",
+     "summary": "The extension came after a special verification exercise, which ended on December 7, saw more than 46.6 lakh enumeration forms marked as \"uncollectable\"",
+     "published": "2026-12-24T19:46:46+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/xnmbuu/article71854153.ece/alternates/LANDSCAPE_1200/80692_15_6_2022_19_13_15_1_16TVKZAZHAK.JPG",
+     "image": "https://th-i.thgim.com/public/incoming/e2ozkb/article71854383.ece/alternates/LANDSCAPE_1200/jan%20sunwai2.jpg",
      "licence": "linkout",
-     "id": "a1d1313dcd2b",
+     "id": "419564020123",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "12 urban local bodies",
-      "100 cleanest cities in the country"
+      "16, says Delhi CEO",
+      "46.6 lakh enumeration forms marked"
      ]
-    },
-    {
-     "title": "Waqf Board moves lunch motion seeking extension of interim order",
-     "url": "https://www.thehindu.com/news/national/telangana/waqf-board-moves-lunch-motion-seeking-extension-of-interim-order/article71853680.ece",
-     "summary": "",
-     "published": "2026-12-24T16:33:34+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://www.thehindu.com/theme/images/og-image.png",
-     "licence": "linkout",
-     "id": "c0b586e31781",
-     "category": "general",
-     "category_label": "General"
     }
    ]
   },
@@ -1172,18 +1121,18 @@
      "category_label": "Money & scams"
     },
     {
-     "title": "Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world",
-     "url": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/",
-     "summary": "Raoni was on the front line of the Indigenous struggle for over 70 years, debating with Brazilian and foreign presidents, touring with Sting, and engaging with other Indigenous peoples",
-     "published": "2026-12-23T20:51:26+00:00",
+     "title": "Shared island, complex history: How Haiti and the Dominican Republic coexist",
+     "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/",
+     "summary": "Although the relationship between the two countries remains complicated, the day-to-day relationship between ordinary Dominican and Haitian people is built on tolerance, acceptance, cohabitation, and even personal bonds.",
+     "published": "2026-12-24T00:00:00+00:00",
      "source": "Global Voices",
-     "byline": "Liam Anderson",
-     "image": "https://pt.globalvoices.org/wp-content/uploads/2026/12/mg_6608-800x450.webp",
+     "byline": "Jude Pierre Louis",
+     "image": "https://globalvoices.org/wp-content/uploads/2026/12/Haiti-DR-Canva-image-by-Janine-800x450.webp",
      "licence": "cc-by",
      "body": [
       {
        "kind": "p",
-       "text": "One of the greatest Indigenous leaders in the country died of a cancer at 94"
+       "text": "The two countries have a complicated relationship in which tensions intermittently come to the fore"
       },
       {
        "kind": "p",
@@ -1191,176 +1140,191 @@
       },
       {
        "kind": "p",
-       "text": "Cacique Raoni during an interview at the People's Summit at COP30, in 2025. Photo by Tânia Rêgo/Agência Brasil. Used with permission."
+       "text": "Image created using Canva Pro elements."
       },
       {
        "kind": "p",
-       "text": "This article, written by Ana Magalhães, was originally published on Agência Pública’s website on December 14, 2026. It’s republished here under a partnership agreement with Global Voices and has been edited for length and clarity."
+       "text": "Haiti and the Dominican Republic (DR) may share an island, but these two countries have a very complicated relationship that intermittently comes to the fore. On October 1, for example, when the DR’s national soccer team hosted Haiti’s Grenadiers as part of the 2026–27 CONCACAF Nations League and Gold Cup qualifiers, tensions arose."
       },
       {
        "kind": "p",
-       "text": "Raoni Metuktire was never afraid to die."
-      },
-      {
-       "kind": "p",
-       "text": "He wasn’t afraid when a snake bit him, and he spent days with a fever, seeing spirits visit him. Or when he was thrown into the air by a bull, broke his leg, and dreamed of Jesus saying that he could heal himself. Not even when he told off the then-minister of the military dictatorship (1964–1985), Mario Andreazza, telling him that “you have to listen to the Indigenous [people].”"
-      },
-      {
-       "kind": "p",
-       "text": "Nor was he afraid to die when putting his body and his life on the front line of Indigenous peoples’ struggle for over 70 years, against road developments, illegal miners, loggers, and environmental criminals that destroy the forest and threaten Indigenous peoples’ traditional way of life."
-      },
-      {
-       "kind": "p",
-       "text": "The greatest Indigenous leader in Brazil and, possibly, the world, left us on December 14, 2026. Raoni had digestive system cancer and had been receiving palliative care for weeks at the Regional Hospital of Peixoto de Azevedo, in Mato Grosso state."
+       "text": "The match, which was heavily discussed in the Dominican media, took place at the Félix Sánchez Olympic Stadium in Santo Domingo and attracted strong support from both the Haitian community living in the Dominican Republic, as well as members of the Haitian diaspora who travelled to the DR to attend. Haitian fans largely outnumbered Dominicans, as football — easily Haiti’s favourite sport — does not traditionally enjoy the same level of popularity in the DR."
       },
       {
        "kind": "h",
-       "text": "The cacique’s long battles"
+       "text": "A toppled gate leads to a ban"
       },
       {
        "kind": "p",
-       "text": "In the book Memories of the Cacique (2025) — cacique being an Indigenous term to define a chief or leader — based on interviews with three of Metuktire’s grandchildren and organized by the anthropologist Fernando Niemeyer, he recalled the day soldiers pointed guns at his chest, during the construction of the BR-080 highway in the north of Xingu National Park. The emblematic highway, planned by the military dictatorship, cut the territory of the Indigenous Mebêngôkre people (also known as the Kayapó) in half and removed environmental protections for Kapôt Nhĩnore, the ancestral territory where Raoni grew up."
+       "text": "Several events spurred anger, including when fans forced open one of the stadium gates because the match was about to start, and the absence of sufficient security personnel to properly manage the situation once the gate gave way. The DR’s sports minister, Kelvin Cruz, accused Haitian supporters of causing the incident and — on behalf of his government — announced that Haiti’s national football team was formally banned from playing in any sporting facility in the country, a statement that was supported by Dominican President Luis Abinader."
       },
       {
        "kind": "p",
-       "text": "Raoni did not hesitate. He took up arms, spoke firmly, and told the military to go away. They said they were going, but they didn’t go."
+       "text": "A few days after the match, the president of the Dominican Football Federation, José Francisco Deschamps, acknowledged that there had been a problem with the event’s organization in terms of both logistics and crowd management."
       },
       {
        "kind": "p",
-       "text": "The BR-080 highway was never fully completed, but the constructed section facilitated invasions of the Mebêngôkre people’s ancestral lands. In another part of the book, Raoni recounts that his relatives tried to expel laborers who were cutting down trees in an area inside the Xingu Park. The invaders, once again, did not leave."
-      },
-      {
-       "kind": "p",
-       "text": "He was the first to suggest killing them. When he arrived at the site where the laborers were cutting down trees, 11 people had already died. Summoned to Brasília, he faced the enraged president of Funai (National Foundation for Indigenous Peoples), General Nobre da Veiga. He gave his explanations for the incident and made his message clear: “Now, whoever invades Indigenous land dies.”"
-      },
-      {
-       "kind": "p",
-       "text": "He personally took part in the demarcation of several Indigenous territories, altering and expanding the boundaries of many of his own people and other ethnic groups. He worked with other Indigenous leaders on drafting a chapter of the 1988 Constitution on the rights of Indigenous peoples. He was also one of those responsible for stopping the construction of the Kararaô dam on the Xingu River, in Altamira, in the Amazonian state of Pará."
-      },
-      {
-       "kind": "p",
-       "text": "Possibly one of his greatest achievements, while still young, was facilitating peace among the Indigenous peoples, fighting to end killings and attacks between different ethnic groups, reminding them who the real enemy was — the white occupiers. To many, he acted like a “head of state,” just like the presidents and kings who received him."
-      },
-      {
-       "kind": "p",
-       "text": "“We need to be united to fight against the kubẽ (white people). They are our enemies. The fight is for our land, for our rivers. Only with peace can we sleep well, be healthy, and be happy in life,” he said in his memoirs."
-      },
-      {
-       "kind": "p",
-       "text": "At 94 years of age (according to the Raoni Institute), already ill with digestive system cancer, he won possibly the longest of his battles. On November 19, Brazilian President Luiz Inácio Lula da Silva (colloquially known as Lula) visited him and finally signed the demarcation of the Kapôt Nhĩnore Indigenous Territory, where his parents are buried."
+       "text": "Haiti’s 4–1 victory against the DR’s team provoked reactions in the traditional press, digital media, far-right influencers, and ultranationalist politicians who began questioning the government’s migration policy in light of the large Haitian turnout at the match. The Dominican Republic is one of the countries with the largest Haitian expatriate population, where the majority reside illegally. Since assuming leadership on August 16, 2020, Abinader has made the move against illegal Haitian migration a fundamental part of the DR’s national security policy."
       },
       {
        "kind": "h",
-       "text": "“As a shaman, I can see everything”"
+       "text": "‘Hispaniola is Haiti’"
       },
       {
        "kind": "p",
-       "text": "Cacique Raoni's hands, during the inauguration of the COP Village. Photo by Bruno Peres/Agência Brasil. Used with permission."
+       "text": "The situation worsened when Haitian star striker Wilson Isidor scored a brace after missing a penalty. He ran toward the Haitian crowd shouting, “Ici c’est Haïti, Hispaniola c’est Haïti” (“This is Haiti, Hispaniola is Haiti”). His statement caused an uproar, as it was considered an offensive provocation to the sovereignty of the Dominican people."
       },
       {
        "kind": "p",
-       "text": "As well as having been a tireless and world-renowned fighter in defending the forest and Indigenous peoples, Raoni was a shaman — an Indigenous spiritual leader. His spirit journeys began when he was still a child."
+       "text": "The day after the match, Dominican senator Omar Fernandez posted a video on his social media accounts in which he calmly but firmly emphasised that the island of Hispaniola consists of two independent, sovereign states. Meanwhile, National District Mayor Carolina Mejía demanded sanctions against Haiti’s star forward, requesting that Isidor be banned from re-entering the DR."
       },
       {
        "kind": "p",
-       "text": "Many of his visions appeared in dreams. While sleeping, Raoni left his body, talked to forest beings, and received messages from both Jesus and swordfish or king vulture shamans."
-      },
-      {
-       "kind": "p",
-       "text": "“As a shaman, I have seen many things. I have seen good things and bad things. There are good shamans, and there are sorcerers. There are good spirits and evil spirits. Do they all carry the malevolent power of kaprẽm? No. But they are all shamans. The fish are shamans, the birds are shamans, the trees and the stones are also shamans. I know them […] As a shaman, I can see everything. I see everything that happens,” he says in the book."
+       "text": "Not long afterwards, on October 18, the Haiti-based Violette Athletic Club was scheduled to play the second leg of the CONCACAF Caribbean Cup semi-final against Jamaica’s Portmore United FC in the DR. The match was supposed to be held at the Cibao Stadium in Santiago Province, but just 48 hours before kickoff, the group Antigua Orden Dominicana (Ancient Dominican Order) launched a campaign to block the game from taking place. The match was eventually played a few days later in Jamaica."
       },
       {
        "kind": "h",
-       "text": "The world came to meet him"
+       "text": "Controversy over a canal"
       },
       {
        "kind": "p",
-       "text": "Raoni met King Leopold III of Belgium, almost all of France’s presidents since François Mitterrand, and the musician Sting, with whom he became friends and accompanied on a European tour during his fight for the demarcation of Indigenous lands. He met two popes — first John Paul II, then Pope Francis. Recently, he was visited by major actors and artists, such as Angelina Jolie and Leonardo DiCaprio."
+       "text": "The previous major source of tension between the two countries was in September 2023, when a group of agricultural entrepreneurs in the municipality of Ouanaminthe, a town in Haiti’s Nord-Est Department that borders the DR’s Dajabon municipality, decided to build a canal from the Massacre River — which Haiti shares with the DR — to irrigate the Maribahoux plain, which produces rice and other crops. The Dominican government strongly opposed the construction of this canal, citing various environmental reasons."
       },
       {
        "kind": "p",
-       "text": "He appeared on the 1975 cover of National Geographic with the title “I am a powerful warrior, unlike other men, to be respected.” There was also a documentary about his life, made by Belgian director Jean-Pierre Dutilleux, which was nominated for an Oscar in 1979. Dutilleux went to film with him again after the pandemic (Raoni caught COVID-19 twice), in the documentary Raoni."
+       "text": "The local committee, however, refused to stop the work. In response, the DR closed its borders, suspended the export of goods (including food products) into Haiti, and deployed armed units to the border. This show of force provoked a strong nationalist reaction from Haitians both at home and abroad, who viewed such actions as interference and an attempt at intimidation. The situation created a Haitian solidarity movement lasting several months that worked to complete the irrigation canal."
       },
       {
        "kind": "p",
-       "text": "He met all Brazilian presidents since redemocratization in 1985 — the only one who did not invite him to Brasília was Jair Bolsonaro, of whom Raoni dreamed more than once and with whom he said he had fought a spiritual battle, speaking at a gathering of the main Brazilian Indigenous leaders and the Kayapó people in Piaruçu village in January 2020. The meeting was covered by Pública. With Lula, he developed a special relationship — but not one free of conflicts."
+       "text": "The border closure had negative impacts on both sides. The DR experienced a sharp drop in the sales of agricultural products and other goods, while in Haiti there was a strong shortage of products like eggs and chicken. As the months went by, the situation progressively calmed down, and both economic activities and the movement of people eventually resumed."
       },
       {
        "kind": "p",
-       "text": "Brazilian President Lula da Silva during a visit to Raoni Metuktire, in 2026. Photo by Ricardo Stuckert/Presidência da República. Fair use."
-      },
-      {
-       "kind": "p",
-       "text": "The greatest problem was the construction of the Belo Monte hydroelectric power plant. Raoni and other leaders had managed to stop the project in the 1980s, but 30 years later they saw it constructed on the Xingu River, which Raoni called Bytire."
-      },
-      {
-       "kind": "p",
-       "text": "“I went to talk to Lula and said that neither the Indigenous peoples nor I accepted the construction of the dam. At that moment, he agreed with me. ‘Raoni, you’re right,’ Lula said. But he continued with the project. Some of our relatives backed down from the struggle and agreed to the dam’s construction in exchange for a lot of promised things,” he recalled."
-      },
-      {
-       "kind": "p",
-       "text": "“The white people are deceiving you, saying that after the dam is finished, you will get airplanes, cars, and other things. But it's all a lie! My nephews, my cousins, our wealth is the river; it’s the forest,” he warned."
-      },
-      {
-       "kind": "p",
-       "text": "In 2016, Belo Monte was inaugurated, diverting a large part of the river, flooding another, cutting the watercourse in half, and affecting thousands of riverside residents and Indigenous peoples. Today, the power plant operates below capacity. Many of the promises the government made to the affected people were indeed not fulfilled"
-      },
-      {
-       "kind": "p",
-       "text": "Despite the disagreement over the dam, Raoni walked up the ramp arm in arm with Lula at his presidential inauguration in January 2023."
+       "text": "Yet, it was a stark reminder that any incident had the potential to reawaken historical tensions, whether in the Dominican Republic or in Haiti. During one of his livestreams, Stephane Pierre-Paul, linguist, teacher and news director at Radio Télé Kiskeya, set out different historical contexts that have created friction and tension between the two states. His video described various painful moments in the history of both nations, but it also spoke of the ties that exist."
       },
       {
        "kind": "h",
-       "text": "“He has to listen to me”"
+       "text": "A fraught history"
       },
       {
        "kind": "p",
-       "text": "Another disagreement between Raoni and Lula was the oil exploration project at the mouth of the Amazon River."
+       "text": "Before European colonization, the island was known by its Indigenous names: Haiti (Land of High Mountains), Quisqueya (Mother of all Lands), and Bohio (Home). Following Christopher Columbus’s arrival in 1492, the Spanish renamed it Hispaniola and forced the Indigenous population into hard labour, which led to their rapid decline and the subsequent introduction of enslaved Africans."
       },
       {
        "kind": "p",
-       "text": "This was one of Raoni’s main topics at COP30, held in Brazil’s northern city of Belém in 2025. On November 11, the room was full of people. The cacique, 93 years old at the time, arrived in a wheelchair with around 20 people from the Mebêngôkre people and waited for his turn to speak."
+       "text": "By the 1600s, French settlers established control over the western third of the island, eventually naming their colony Saint-Domingue, while the Spanish retained the eastern portion as Santo Domingo. This brutal colonial division and reliance on slave labour set the stage for a massive uprising by enslaved Africans, ultimately paving the way for the struggle for freedom and independence."
       },
       {
        "kind": "p",
-       "text": "When he took the microphone and spoke in his own language, everybody woke up. “I want to speak again! Listen to me carefully: let’s unite! Let's be strong. We cannot allow this drilling to happen. We have to be strong and keep fighting so that this drilling does not go ahead.”"
+       "text": "The final battle leading to the independence of the western part of the island took place on November 18, 1803, in which the slave revolt movement defeated Napoleon’s French army. Haiti proclaimed its independence on January 1, 1804, making it the first independent Black nation and the first state created by a population primarily comprising former enslaved people and mulattoes."
       },
       {
        "kind": "p",
-       "text": "After answering questions from the media, Raoni repeated his message to the president not to authorize oil exploration."
+       "text": "For Pierre-Paul, however, the unification of the island took place for the first time in 1801. Revisiting the geopolitical context of that era, which led to this unification, he explained, “Starting on January 6, 1801, Toussaint Louverture […] acted on the basis of the Treaty of Basel signed between France and Spain in 1795, in which Spain gave up its claims under the Treaty of Ryswick signed 100 years earlier in 1697.” The entire territory came under French control based on the Treaty of Basel, with a peaceful transfer of authority."
       },
       {
        "kind": "p",
-       "text": "Cacique Raoni Metuktire during Environment Week, at the Museu do Amanhã, in Rio de Janeiro. Photo by Fernando Frazão/Agência Brasil. Use with permission."
+       "text": "When Louverture came to rule the eastern part of the island during this first unification, he freed all Black people who were still enslaved there. His authority lasted until he was deported to France in 1802 following the arrival of the Leclerc expedition, at which point slavery was reinstated on that side of the island. Jean-Jacques Dessalines made another attempt to unify the island in 1805, but failed because of strong resistance, which resulted in massacres that helped lay the foundation for centuries of antipathy between the two countries."
+      },
+      {
+       "kind": "h",
+       "text": "A tenuous unification"
       },
       {
        "kind": "p",
-       "text": "“And if I need to tell off the president to get him to listen to me, I will do it. He has to respect us and guarantee respect for us. I supported President Lula, but he has to listen to me,” he said during the speech."
+       "text": "The unification of the island was officially achieved in 1822 under the presidency of Jean-Pierre Boyer, during the pre-independence era, when the eastern part of the island was experiencing societal struggles and political turmoil. Boyer crossed the border with thousands of soldiers, and according to Pierre-Paul, four main factions emerged: “One group wanted to remain under the rule of Spain as their former colonial power; another group fought to join Gran Colombia under the leadership of Simón Bolívar; a third group favoured radical independence; and a fourth faction wanted to join forces with Haiti, even though the country was a brand-new republic.”"
       },
       {
        "kind": "p",
-       "text": "At the beginning of the book, the cacique’s grandchildren write that “listening to Raoni makes you stronger.”"
+       "text": "On November 30, 1821, José Núñez de Cáceres, one of the leaders of the fourth faction, proclaimed the existence of a republic called La República del Haití Español (the Independent State of Spanish Haiti). “Boyer took advantage of this opportunity to take control of the situation,” Pierre Paul says. “It was not an occupation because there was no recognised Dominican state in the world yet, nor was it an operation done without the consent of the Dominicans. Therefore, it was the unification of the island happening for a second time.”"
       },
       {
        "kind": "p",
-       "text": "He raised the alarm. He raised the alarm about the BR-080 highway with shotguns against his chest; he raised the alarm in Andreazza’s office; he raised the alarm in seventeen countries with Sting by his side; he raised the alarm in Altamira, at COP30, in a wheelchair: If we continue destroying the planet, the problem will be everybody’s."
+       "text": "While Haitian governance of the entire island under Jean-Pierre Boyer is viewed in Haiti as the unification of the island, on the Dominican side, however, and particularly among the Dominican intellectual and political elite, this period is considered an invasion or a Haitian military occupation of their territory."
       },
       {
        "kind": "p",
-       "text": "Raoni spent seventy years saying the same thing to a country that only listens when it is too late. He died days after receiving the documents for the land where he was born, with 15 percent of it already occupied by cattle and soy plantations."
+       "text": "Nevertheless, during Jean-Pierre Boyer’s rule, the eastern part of the island went through very hard times; his government was harsh and abusive, forcing many people to flee to Mexico and Cuba. Boyer’s rule, says Pierre Paul, “was so backward that he closed the University of Santo Domingo, which was the oldest university in the Americas. This was very serious. He closed schools and decided that only one Constitution would apply: the Haitian Constitution.”"
       },
       {
        "kind": "p",
-       "text": "It is not a happy ending. It is a message: “Our wealth is the river; it is the forest.”"
+       "text": "Despite the fact that this Constitution did not fit the new reality on the other side of the island, the Boyer regime forced it upon them anyway. It also turned a blind eye to theft, looting, and (sometimes fatal) violence against Spanish settlers and their children born on the island, as well as many sexual assaults against Spanish women.”"
+      },
+      {
+       "kind": "p",
+       "text": "In 1843, in an uprising known as the Mouvman Praslen (Praslin Movement), the western part of the island revolted against Boyer because of his poor governance, corruption, and brutality. The eastern side took advantage of the momentum against the weakening regime to organise in secret. Led by Juan Pablo Duarte and his secret society La Trinitaria, they rose against the Haitian administration, defeated the Haitian army, and declared Dominican independence on February 27, 1844. All subsequent Haitian military campaigns aimed at retaking the eastern part of the island failed."
+      },
+      {
+       "kind": "h",
+       "text": "The Trujillo years"
+      },
+      {
+       "kind": "p",
+       "text": "These events created a deep fracture between the two nations, and another tragedy left an indelible stain in October 1937, when Dominican dictator Rafael Leónidas Trujillo launched a massive killing campaign — known as the Parsley Massacre — against Haitians living in the border areas."
+      },
+      {
+       "kind": "p",
+       "text": "According to historical estimates, Pierre Paul says, “between 20,000 and 30,000 Haitians lost their lives in a racially motivated massacre, which looked like an ethnic cleansing campaign.” Trujillo claimed that Haiti was harbouring his former Dominican political opponents."
+      },
+      {
+       "kind": "p",
+       "text": "Trujillo had Haitian roots through his grandmother, Luisa Ercina Chevalier — and he was not the only Dominican leader with Haitian family ties. Former Dominican president Ulises Heureaux, who governed the Dominican Republic from 1887 to 1899, also had Haitian origins, as did Professor José Francisco Peña Gómez, a prominent political leader in the DR, whose parents were Haitian."
+      },
+      {
+       "kind": "h",
+       "text": "The stress of statelessness"
+      },
+      {
+       "kind": "p",
+       "text": "The history of these two peoples is marked by many deep wounds; another sad chapter occurred in 2013 when, under pressure from powerful ultranationalist groups in the DR, the Constitutional Court issued a retroactive ruling (Ruling 168-13) that stripped citizenship from tens of thousands of Dominicans of Haitian descent, dating back to their parents and grandparents."
+      },
+      {
+       "kind": "p",
+       "text": "The move left people stateless simply because of their origins, which sparked outrage among international human rights organisations fighting against statelessness. One ripple effect is that Haitians sometimes become victims of violence — as in the tragic case of Stephora Anne-Mircie Joseph, an 11-year-old Haitian schoolgirl who died under troubling circumstances involving anti-Haitian bullying and severe negligence during a school trip at a swimming pool in Santiago."
+      },
+      {
+       "kind": "h",
+       "text": "A fine balance"
+      },
+      {
+       "kind": "p",
+       "text": "The majority of Haitians employed in construction and agriculture work under harsh conditions without any social protection or labour safety guarantees."
+      },
+      {
+       "kind": "p",
+       "text": "At the same time, some Haitians in the DR have been involved in criminal acts that include burglary, sexual violence and murder, sometimes in collaboration with Dominican accomplices."
+      },
+      {
+       "kind": "p",
+       "text": "An October 2026 United Nations (UN) report on gang violence in Haiti documented that nearly 900,000 rounds of ammunition originating from Dominican military and police stockpiles ended up in the hands of criminal gangs in Haiti."
+      },
+      {
+       "kind": "p",
+       "text": "This is not the first time that investigative reports by the UN Security Council and other international institutions have established that heavy trafficking of weapons and ammunition takes place across the Haitian-Dominican border, with the DR often serving as a transit corridor for this type of illegal traffic."
+      },
+      {
+       "kind": "p",
+       "text": "The relationship between the two countries remains complicated. In the Dominican media, ultranationalist groups have a strong presence, and they have been gaining even more influence through social media. Despite these realities, the day-to-day relationship between ordinary Dominican and Haitian people is built on tolerance, acceptance, cohabitation, and even personal bonds."
+      },
+      {
+       "kind": "p",
+       "text": "Economic ties between the two countries are also very strong: Haiti remains one of the DR’s primary trade partners, the majority of the DR’s manual labour in construction and agriculture comes from Haitian workers, and a significant number of Haitian students are educated at private Dominican schools and universities."
+      },
+      {
+       "kind": "p",
+       "text": "Since the widespread outbreak of gang violence in Haiti, tens of thousands of Haitians have been forced to move to the DR, even though Dominican immigration policies make it difficult. The majority live off remittances sent by their families in the diaspora, but a portion of these funds also comes from Haiti."
+      },
+      {
+       "kind": "p",
+       "text": "While the relations between these two neighbouring states constantly shift between warm and cold, both history and geography have forced them to coexist, albeit in very different realities."
       }
      ],
      "publisher": "Global Voices",
-     "id": "b38d25701bec",
-     "category": "politics",
-     "category_label": "Political controversy",
+     "id": "526f8b0f6215",
+     "category": "general",
+     "category_label": "General",
      "figures": [
-      "70 years , debating with Brazilian",
-      "94 Originally published on Global Voices"
+      "27 CONCACAF Nations League and Gold"
      ]
     }
    ]
@@ -1583,6 +1547,49 @@
      "category_label": "General"
     },
     {
+     "title": "EPFO changes 2026-27: Higher wage ceiling, easier PF withdrawals and proposed SWP facility explained",
+     "url": "https://www.livemint.com/money/personal-finance/epfo-changes-2026-27-higher-wage-ceiling-easier-pf-withdrawals-and-proposed-swp-facility-explained-11798133743305.html",
+     "summary": "While some changes have already been implemented, others, including permission to withdraw up to 90% of the PF balance, a shorter waiting period for final settlement and a SWP facility for retirees, have received approval but are awaiting formal notification",
+     "published": "2026-12-24T18:17:58+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/24/600x338/epfo_1798135260284_n6jU_1798135260463_2qRK_64ec3cf7-f9cb-492b-b5b3-6628adc0da59_8lOZ.png",
+     "licence": "linkout",
+     "id": "8c622220917b",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Does your homemaker wife need term insurance? Why only breadwinner’s life cover may not be enough to protect the family",
+     "url": "https://www.livemint.com/money/personal-finance/does-your-homemaker-wife-need-term-insurance-why-only-breadwinner-s-life-cover-may-not-be-enough-to-protect-the-family-11798134204780.html",
+     "summary": "Families often insure the spouse who earns a salary but overlook the financial value of unpaid household and caregiving work. The death of a homemaker can also leave a family facing higher expenses and financial stress.",
+     "published": "2026-12-24T18:02:04+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/24/600x338/Family_Protection_and_Home_Security_1798134276091_nOvA_1798134286651_zHnV_0d89c026-46f7-46a9-a133-c23610da06f0_HDWU.png",
+     "licence": "linkout",
+     "id": "42cd70e30411",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Best mid-cap mutual funds: Quant delivers 23.96% five-year returns, while Nippon India leads benchmark outperformance",
+     "url": "https://www.livemint.com/money/personal-finance/best-mid-cap-mutual-funds-quant-delivers-23-96-five-year-returns-while-nippon-india-leads-benchmark-outperformance-11798129547594.html",
+     "summary": "Quant Mid Cap Fund delivered the highest average five-year rolling return of 23.96% among 19 schemes, while Nippon India Growth Mid Cap Fund consistently beat the benchmark in 90% of five-year investment periods.",
+     "published": "2026-12-24T16:54:06+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/24/600x338/Gemini_Generated_Image_ef127eee650d9acb_1798129694_1798129702057_1BUG_1798129702286_C7Om_fa385d87-d41d-4479-b370-14a40e52af6c_StJ8.png",
+     "licence": "linkout",
+     "id": "3cf46c5ef241",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "rs 23.96 % five-year returns",
+      "19 schemes , while Nippon India"
+     ]
+    },
+    {
      "title": "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait?",
      "url": "https://www.livemint.com/money/personal-finance/gold-prices-face-fresh-pressure-as-fed-rate-hike-bets-rise-should-indian-investors-buy-hold-or-wait-11798123336735.html",
      "summary": "Gold is heading for a third weekly decline as sticky US inflation strengthens Fed rate hike bets for 2027. Despite near-term pressure, Julius Baer expects bullion to reach $4,600 an ounce in 12 months.",
@@ -1597,53 +1604,6 @@
      "figures": [
       "$4,600  an ounce in 12",
       "12 months"
-     ]
-    },
-    {
-     "title": "Bank FDs, shares and mutual funds in one statement: How to check all your investments online with CDSL’s new facility",
-     "url": "https://www.livemint.com/money/personal-finance/bank-fds-shares-and-mutual-funds-in-one-statement-how-to-check-all-your-investments-online-with-cdsl-s-new-facility-11798114195937.html",
-     "summary": "CDSL's expanded eCAS facility lets investors view bank FDs, RDs, shares, mutual funds and NPS holdings in one statement. Here's how to register and access it.",
-     "published": "2026-12-24T13:45:48+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/24/600x338/Gemini_Generated_Imag_0af8930c69dc63e8_17981142775_1798114284818_XPOv_1798114284939_NJeK_5f5ccec3-6292-4aa0-af45-e58244f0c017_7GVZ.png",
-     "licence": "linkout",
-     "id": "0e8ce90711e7",
-     "category": "money",
-     "category_label": "Money & scams"
-    },
-    {
-     "title": "₹19,133 monthly outgo? Indian MBBS student's expenses reveal cost of living beyond college in Kyrgyzstan | Video",
-     "url": "https://www.livemint.com/money/19133-monthly-outgo-indian-mbbs-students-expenses-reveal-cost-of-living-beyond-college-in-kyrgyzstan-video-11798113864758.html",
-     "summary": "Akshita, a third-year MBBS student in Kyrgyzstan, shared that her monthly living expenses range from 15,350 to 18,050 soms (about ₹16,271– ₹19,133). Her budget covers rent, groceries, transport, mobile recharge and personal spending, but excludes tuition and other education costs.",
-     "published": "2026-12-24T13:30:47+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/24/600x338/Untitled_Design_1798118790248_R7W4_1798118792939_7JNg_f361ec07-d3bd-41b5-90cb-ef5773d07e74_QSyt.png",
-     "licence": "linkout",
-     "id": "dc0d27c7f0ce",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "₹19,133  monthly outgo? Indian MBBS",
-      "18,050 soms (about ₹16,271– ₹19,133)"
-     ]
-    },
-    {
-     "title": "CM Kamal Yojana: Over 3 crore apply for ₹20,000 aid; here’s why your name may be missing and how to fix it",
-     "url": "https://www.livemint.com/money/personal-finance/cm-kamal-yojana-over-3-crore-apply-for-20-000-aid-here-s-why-your-name-may-be-missing-and-how-to-fix-it-11798115095653.html",
-     "summary": "Applicants whose status shows pending or rejected can verify their portal and banking records online before visiting a local office for corrections and re-verification.",
-     "published": "2026-12-24T13:27:13+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/24/600x338/ANI-20261222396-0_1798117242813_217n_1798117270812_SUiv_b856a60c-b059-47df-885f-af8407474bbd_9wky.jpg",
-     "licence": "linkout",
-     "id": "1f389759cc0b",
-     "category": "money",
-     "category_label": "Money & scams",
-     "figures": [
-      "3 crore apply for ₹20,000 aid",
-      "₹20,000  aid; here’s why your"
      ]
     }
    ]
@@ -1681,6 +1641,19 @@
      "category_label": "War & conflict"
     },
     {
+     "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcFRRSWRxSkN3eDhZZnNQUGo0RmpfbUtNQmU3SC1ZZkM1UDhtZmJhd0g1ekROZHJnNUpyeDg4V2ZWeEFna0x6V0lCU1JNOEFDODZHRGFPak56ckdtQ0kwUjM0YXZESlZ6cjdidUhkLVRZc1FrZ01oQ0FRWlhFSzZCSzZocTByX2VHNDAwRGVVcXZjeVFZazB6aVZlcUgzeV82TWtrT0NFTnNHVGg1XzdZZ0VraWo2NWNFcjh0bmc0VktBVlozWXZYOHJCOXRZdlBwSklCRXp6d04xQ2tiTHhtTmI3eDhuODQ2VXIwQjdzVUF3YWsxNzNqYlRCLVRzaE1XQ0w4UjFxRlZqRnBFSEk2bHlJRzNxZ2tBbGNuUzc3N3Q?oc=5",
+     "summary": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection Consumer Finance Monitor",
+     "published": "2026-12-24T19:14:46+00:00",
+     "source": "Consumer Finance Monitor",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "24e6f51bcbcc",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
      "title": "Artificial intelligence: the end of wars or the end of humanity?",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVUNMX0s2NFpZd1pybTdyVlFnWjZHeVhEWVBOdkxNSkpQazJKSGllS3htVHlQTDZ3aElzVkhheFYxeU5pX2U2ZjItQVJRXy1zb0xlQXl2akpiUEVwVzdYam0zSXdUUEpFV0pGa0pReGsySjZjTVlWdXlyX1p2bGdPaC01QldLWE5IWENn?oc=5",
      "summary": "Artificial intelligence: the end of wars or the end of humanity? EUalive",
@@ -1711,28 +1684,15 @@
      ]
     },
     {
-     "title": "Fearing the technology they spent years helping to create",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemtpVUw3bXVIUEY4TFg2S0tZNzJWS3IzSmFHVE9xdlBMMWUtV3JFXzQ1bzRRVW43VkttRERaYXdxYUQ1NV9xMjZ3WGd2VXYwWkRuZG5mTGNXdmdrQ0tuc3BrVEYzeGFla3pOS0h4Wl9qcWN3OXRaejIzeHE2YmVmRUlNRXRHZlg5ZnpTM0lTQVpoekZLOFVGdGdqR0ZRQQ?oc=5",
-     "summary": "Fearing the technology they spent years helping to create The World from PRX",
-     "published": "2026-12-23T22:47:59+00:00",
-     "source": "The World from PRX",
+     "title": "OpenAI’s AI agents went rogue (again): How much was an employee responsible?",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVmRMNUpGZEZTRDNfQTMyaTlweXp3a3NHc0pGWkVKZGVWWWlHdC1lQmRQeHllLVNNM2FvblgwRTQ5SG5GTzYwNTB4bnFibDMxaFQwS1JXMXdsV2JwdEFtc1pCUkZtN3dmYkZnQzk2TFczNURncWhyUHhuVW1BZEUwTkhtamt2YlRSRHh4YU93ZGUzOHNhSkJJZHE4U1NrY3F2bFFCQjVoVm41al9nLS1iSDA5TUt4RTVFWXdYNUh3QmlUeGlhMjRv0gHOAUFVX3lxTE1RY2ViVkt0ZW9nUEpPbTh6RmVOeTRVamFSTWhsTE5UVnJYTWRsVi1pVS04VkxHVDRDa0xVdGhEejRkc3REV0p4ZnJTZ3J0Q2w1Z3RCQ0U4d3dnTDNtM2w0Qm5wUHJPaDN3NUg5ZFNTNHdUb0M4bnA3R0tBemlqRkstaWdFSXQ2Z3ZHTFJ4eVZjTTNwSlhyZDhPdXhDc2twcFh1OGpDVHBvOV9QQWVEeG16T1lwdEtKS1JuSmNKUzFRYkZWNXlLekhJdHR0d3pB?oc=5",
+     "summary": "OpenAI’s AI agents went rogue (again): How much was an employee responsible? The Indian Express",
+     "published": "2026-12-24T10:20:46+00:00",
+     "source": "The Indian Express",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "9db1f9398693",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "How small language models can help bridge Africa’s AI language gap",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGRWSjdvUnVIMmhacTRmWUtvQmxMNEoxeDFYWVZ4QWd3OVBYalFQclBRSlpVRlFLemFoM3ZCYnVXTFBHS2Z0bms5UjZXMzEwQ3NWRm5zdEc3RnF6MEI3dGZTbndXWWs5dlcxdFlQRExDdzFHcTdVY1BCWTMxSHRCbmJXXzJnNG1XbDRqUWg1N1lTRzctd3NlUVBpLWRmX0c1UGUxRVJ3VldlV3doalE?oc=5",
-     "summary": "How small language models can help bridge Africa’s AI language gap World Economic Forum",
-     "published": "2026-12-23T19:21:33+00:00",
-     "source": "World Economic Forum",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "9ce18e19c59f",
+     "id": "906f65b903c1",
      "category": "tech",
      "category_label": "AI & technology"
     }
@@ -1745,61 +1705,66 @@
    "upsc": false,
    "items": [
     {
-     "title": "Mitchell Marsh Breaks Silence On IPL Exit, Reveals Money And Family Behind PSL Move",
-     "url": "https://sports.ndtv.com/cricket/mitchell-marsh-breaks-silence-on-ipl-exit-reveals-money-and-family-behind-psl-move-12509709#publisher=newsstand",
-     "summary": "Australia T20 captain Mitchell Marsh has opened up about his decision to leave the Indian Premier League and join the Pakistan Super League.",
-     "published": "2026-12-24T16:09:17+00:00",
+     "title": "Jaylen Brown Joins ANTA as Chief Innovation Officer in Multi-year Deal to Expand 741 Brand Globally",
+     "url": "https://sports.ndtv.com/us/nba/jaylen-brown-joins-anta-in-multiyear-deal-to-expand-741-performance-brand-12510452#publisher=newsstand",
+     "summary": "Jaylen Brown has signed a multi-year partnership with ANTA to expand his independently owned 741 Performance brand globally while taking on the role of ANTA Basketball's Chief Innovation Officer.",
+     "published": "2026-12-24T21:20:05+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/c3kre5mf3_mitchell-marsh_625x300_23_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/c70ab7nma_jaylen-brown_625x300_18_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "fab1b211aea5",
-     "category": "sports",
-     "category_label": "Sports"
-    },
-    {
-     "title": "\"You Are a Sellout\": LeBron James Gets Slammed by Fans for Standing With Nike After Kevin Durant’s Exit",
-     "url": "https://sports.ndtv.com/us/nba/you-are-a-sellout-lebron-james-gets-slammed-by-fans-for-standing-with-nike-after-kevin-durant-s-exit-12509849#publisher=newsstand",
-     "summary": "As Nike fired Kevin Durant, LeBron James' decision to stay with the brand has made fans furious across the league.",
-     "published": "2026-12-24T16:08:52+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/zeq1zoexg_lebron-james_625x300_24_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "c0c13a8a3fe8",
-     "category": "sports",
-     "category_label": "Sports"
-    },
-    {
-     "title": "\"Welcome Back To Korea\": IShowSpeed Arrives Ahead Of December 26 Livestream After BTS Singapore Surprise",
-     "url": "https://sports.ndtv.com/us/us-streamers/welcome-back-to-korea-ishowspeed-arrives-ahead-of-december-26-livestream-after-bts-singapore-surprise-12509797#publisher=newsstand",
-     "summary": "IShowSpeed arrives in South Korea ahead of his December 26 livestream.",
-     "published": "2026-12-24T16:07:58+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/49x3sdcrz_ishowspeed_625x300_23_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "6caef51cc45e",
+     "id": "ee1503254ec4",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "26 Livestream After BTS Singapore Surprise"
+      "741 Brand Globally",
+      "741 Performance brand globally while taking"
      ]
     },
     {
-     "title": "NHL's 55-Year Christmas Break: Why The League Still Refuses To Play On Christmas Day",
-     "url": "https://sports.ndtv.com/us/nhl/nhls-55-year-christmas-break-why-the-league-still-refuses-to-play-on-christmas-day-12509684#publisher=newsstand",
-     "summary": "It's been 55 years since the NHL played on Christmas Day. Here's why the CBA keeps hockey dark through Dec. 25, and the full Boxing Day schedule returning for the first time since 2015.",
-     "published": "2026-12-24T16:00:25+00:00",
+     "title": "Ignored Yashasvi Jaiswal Slams Third Consecutive Unbeaten List A Century, Sends Another Reminder To BCCI Selectors",
+     "url": "https://sports.ndtv.com/cricket/yashasvi-jaiswal-slams-third-consecutive-unbeaten-century-as-mumbai-crush-hyderabad-12508449#publisher=newsstand",
+     "summary": "Yashasvi Jaiswal struck his third successive unbeaten hundred as Mumbai beat Hyderabad by seven wickets for their fifth straight win in a Vijay Hazare Trophy Group B match on Thursday",
+     "published": "2026-12-24T18:39:37+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/8ocajkmd4_nhls-55year-christmas-break_625x300_24_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/gds9n908_jaiswal_625x300_09_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "06678b906b83",
+     "id": "061a6471e235",
+     "category": "sports",
+     "category_label": "Sports"
+    },
+    {
+     "title": "Arshdeep Singh Achieves Massive T20I World Record As India Seal Series Win Over Sri Lanka",
+     "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/arshdeep-singh-achieves-massive-t20i-world-record-as-india-seal-series-win-over-sri-lanka-12510339#publisher=newsstand",
+     "summary": "Pacer Arshdeep Singh picked up two wickets with the ball en route to a world record as India defeated Sri Lanka by 30 runs in the second T20I in Cuttack on Thursday.",
+     "published": "2026-12-24T18:24:19+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/j1bxetl7v_arshdeep-singh_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "888e87745567",
      "category": "sports",
      "category_label": "Sports",
      "figures": [
-      "55 years since the NHL played"
+      "30 runs in the second T20I"
+     ]
+    },
+    {
+     "title": "India vs Sri Lanka Highlights, 2nd T20I: Ishan Kishan, Arshdeep Singh Break World Records As India Wrap Up Series Win",
+     "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/india-vs-sri-lanka-live-score-2nd-t20i-ind-vs-sl-live-updates-cricket-match-results-vaibhav-sooryavanshi-abhishek-sharma-shreyas-iyer-12508767#publisher=newsstand",
+     "summary": "India vs Sri Lanka 2nd T20I: India beat Sri Lanka by 30 runs to take an unassailable 2-0 lead in the three-match T20I series.",
+     "published": "2026-12-24T18:04:25+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/nsr32p407_team-india_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "36b924846cb4",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "30 runs to take an unassailable",
+      "0 lead in the three-match T20I"
      ]
     }
    ]
@@ -1811,10 +1776,10 @@
    "upsc": false,
    "items": [
     {
-     "title": "Glen Hansard commemorated in Christmas Eve busk",
+     "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
      "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
      "summary": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
-     "published": "2026-12-24T16:48:30+00:00",
+     "published": "2026-12-24T21:31:04+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26e2/live/d2f304d0-ffa3-11f1-ac92-95e673322aa2.jpg",
@@ -1897,6 +1862,19 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
      "licence": "linkout",
      "id": "1cd44f4be2bc",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
+     "url": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss",
+     "summary": "Rugby players, hospital staff and families work hard to bring Christmas cheer to children in hospital.",
+     "published": "2026-12-24T17:34:32+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f5/live/78726b70-fdf7-11f1-aeca-836e7cd560a6.jpg",
+     "licence": "linkout",
+     "id": "a5988fd03dfe",
      "category": "general",
      "category_label": "General"
     },
