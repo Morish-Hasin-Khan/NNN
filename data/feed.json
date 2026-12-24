@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:49:35.330059+00:00",
+ "generated_at": "2026-12-24T09:37:16.656852+00:00",
  "podcasts_fetched_at": "2026-12-24T02:49:22.416059+00:00",
  "markets": [
   {
@@ -39,7 +39,8 @@
    "value": 101742.0,
    "change": -1133.0,
    "changePct": -1.1,
-   "decimals": 0
+   "decimals": 0,
+   "stale": true
   },
   {
    "key": "silver",
@@ -68,7 +69,8 @@
    "value": 88.39,
    "change": -1.63,
    "changePct": -1.81,
-   "decimals": 2
+   "decimals": 2,
+   "stale": true
   },
   {
    "key": "btc",
@@ -82,16 +84,16 @@
   }
  ],
  "topics": [
-  "Amid Sheikh",
-  "Accused Arrested",
+  "Decapitated Coimbatore",
+  "Keralam Satheesan",
   "Jazeera English",
   "News",
   "Govt",
   "Indian Iran",
-  "National News",
-  "Andhra Pradesh",
-  "SpaceX Starlink",
-  "Trump Somali"
+  "Here Karnataka",
+  "Kerala Companies",
+  "Death Nepal",
+  "Suicide Pakistan"
  ],
  "sections": [
   {
@@ -101,80 +103,81 @@
    "upsc": false,
    "items": [
     {
-     "title": "Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981",
-     "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
-     "summary": "When Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile, she took charge of a faction-ridden Awami League; within days, a mutiny had killed President Ziaur Rahman, paving the way for Ershad, whose rule ended in 1990 under a movement she led jointly with his widow Khaleda Zia",
-     "published": "2026-12-24T02:10:44+00:00",
+     "title": "Decapitated body of woman found in Coimbatore; police suspect ex-boyfriend of murder",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/decapitated-body-of-woman-found-by-the-roadside-in-coimbatore/article71851698.ece",
+     "summary": "Police are searching for the missing head; marks of severe injuries on the hands indicated that the woman had been tortured",
+     "published": "2026-12-24T08:54:22+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/ivz943/article71850345.ece/alternates/LANDSCAPE_1200/HG_670_Mrs_Hasina_Shekh-003.jpg",
+     "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/w8xlpy/article71851984.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-24%20at%2012.49.13.jpeg",
      "licence": "linkout",
-     "id": "eead4059d99b",
-     "also": [
-      {
-       "source": "BBC News",
-       "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-       "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-       "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
-      }
-     ],
+     "id": "b439008998f3",
      "category": "crime",
      "category_label": "Crime",
      "from_section": "National News"
     },
     {
-     "title": "Accused Arrested For Firing Outside Ekta Kapoor's Office Injured In Encounter",
-     "url": "https://www.ndtv.com/india-news/balaji-telefilms-shooting-accused-arrested-for-firing-outside-ekta-kapoors-office-injured-in-encounter-12506539#publisher=newsstand",
-     "summary": "Tushar Khokhariya, 22, who was arrested in Jaipur, was being taken to the Balaji Telefilms office for a spot inspection when he allegedly attacked the police team.",
-     "published": "2026-12-24T02:17:27+00:00",
-     "source": "NDTV",
+     "title": "Keralam CM Satheesan keeping mum on Lakshadweep crisis, says M.V. Govindan",
+     "url": "https://www.thehindu.com/news/national/kerala/keralam-cm-satheesan-keeping-mum-on-lakshadweep-crisis-says-mv-govindan/article71851955.ece",
+     "summary": "CPI(M) State secretary alleges island residents being subjected to ‘one of the greatest racial assaults in its history’. Party organises protest gathering outside Lakshadweep administration office at Beypore in Kozhikode",
+     "published": "2026-12-24T08:47:03+00:00",
+     "source": "The Hindu",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/t9wieajzw_balaji-telefilms-shooting_625x300_24_December_26.jpeg",
+     "image": "https://th-i.thgim.com/public/news/national/kerala/mcsicq/article71852136.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-24%20at%2013.20.48.jpeg",
      "licence": "linkout",
-     "id": "7b8ae757b77c",
+     "id": "cedfd73bee0b",
      "category": "crime",
      "category_label": "Crime",
-     "from_section": "National News"
+     "from_section": "National Hotlines"
     },
     {
-     "title": "Singapore bus driver shot dead by police after dramatic car chase on expressways",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-     "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-     "published": "2026-12-24T02:01:59+00:00",
-     "source": "BBC News",
+     "title": "Suicide attack kills several at funeral in Pakistan",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+     "summary": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
+     "published": "2026-12-24T08:46:50+00:00",
+     "source": "Al Jazeera",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-PAK-2412-1798101963.png?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "71de4d8021d9",
+     "id": "e5bef8caa3c8",
      "category": "crime",
      "category_label": "Crime",
-     "from_section": "Global Hotline",
+     "from_section": "Global News",
      "figures": [
-      "45 vehicles were damaged and 21",
-      "21 people were treated for non-life"
+      "12 people have been killed"
      ]
     },
     {
-     "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-     "summary": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
-     "published": "2026-12-24T02:10:17+00:00",
-     "source": "Al Jazeera",
+     "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+     "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+     "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+     "published": "2026-12-24T08:44:03+00:00",
+     "source": "BBC News",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2c5cd91dc03-1798069465.jpg?resize=1920%2C1440",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
      "licence": "linkout",
-     "id": "811785d70b2e",
-     "also": [
-      {
-       "source": "BBC News",
-       "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
-      }
-     ],
+     "id": "9173797059f2",
      "category": "conflict",
      "category_label": "War & conflict",
      "from_section": "Global News"
+    },
+    {
+     "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+     "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+     "summary": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
+     "published": "2026-12-24T08:25:13+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ad4fdf1658e0-1792343537.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "a2f306590831",
+     "category": "conflict",
+     "category_label": "War & conflict",
+     "from_section": "Global News",
+     "figures": [
+      "7, Ukraine ’s first indigenously produced",
+      "7 missile success as a pivotal"
+     ]
     },
     {
      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
@@ -183,7 +186,7 @@
      "published": "2026-12-23T23:54:02+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
      "licence": "linkout",
      "id": "c585becafe0e",
      "category": "conflict",
@@ -191,125 +194,116 @@
      "from_section": "Global News"
     },
     {
-     "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-     "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-     "published": "2026-12-23T18:43:15+00:00",
-     "source": "BBC News",
+     "title": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha discusses GST Amendment Bills",
+     "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
+     "summary": "Banking Reforms Bill referred to Standing Committee of Finance; Opposition protests over Rahul Gandhi being stopped in Bengal",
+     "published": "2026-12-24T09:19:18+00:00",
+     "source": "The Hindu",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/pz5e1z/article71851931.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000144B.jpg",
      "licence": "linkout",
-     "id": "af5ddbcad48b",
-     "category": "conflict",
-     "category_label": "War & conflict",
+     "id": "3f8a0c1ccc9f",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "from_section": "National News",
+     "figures": [
+      "4 LIVE updates: Lok Sabha discusses"
+     ]
+    },
+    {
+     "title": "Ladakh-Centre talks unlikely till re-constitution of MHA’s committee, with elected CECs as members",
+     "url": "https://www.thehindu.com/news/national/ladakh/ladakh-centre-talks-unlikely-till-re-constitution-of-mhas-committee-with-elected-cecs-as-members/article71852135.ece",
+     "summary": "The Ladakh administration has extended the election of CECs by 15 days after the process could not be completed within two weeks of the results declared on December 6, 2026",
+     "published": "2026-12-24T08:53:06+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/4jl480/article71852152.ece/alternates/LANDSCAPE_1200/25th_peer_GTBGNGB3GN4AD9.3.jpg.jpg",
+     "licence": "linkout",
+     "id": "fb769887c088",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "from_section": "National Hotlines",
+     "figures": [
+      "15 days after the process could"
+     ]
+    },
+    {
+     "title": "South Korean students protest against chief justice’s impeachment",
+     "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+     "summary": "The South Korean president's popularity ratings have fallen in the wake of the impeachment.",
+     "published": "2026-12-24T08:07:24+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2cc63c-1798096444.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "dc2a27544de2",
+     "category": "politics",
+     "category_label": "Political controversy",
      "from_section": "Global News"
     },
     {
-     "title": "School assembly headlines for December 24: Check top India, international, business, sports and education",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOY0dGN1FwNjFHTjllYUdaWjF1bGhOejIzQ2JGT1A1S2VjZzlBR0VWRzl5S3pnblcxQW9JOEN2MTFEQVpWeldUNGM5QUJMMWdkbUFqUXQ0ci1vZG1ha0s3YXFTd3AtRGRXaDFtTHg5TEZmS0g4ck02Mk01R0NCQzgzcHVoSUo2NkhRdzNaYVJSOERwNk12NHoybFk2TWgtQ08tRHowd0ZfZTNzNzlCN0Z1aU1JU2UzS0xnWXVzY0l2WnhUMlhzZmcyVjF1VjdCcVI4UFpzV2Exd1pPVm1iZEJaUVVqdE1IbXpyUDJFWTExbk9uSDMyS2I3RC1HNjk5bmFyeEE0WW1vc0zSAY4CQVVfeXFMTmk3ZUFDVlBVelp2bXB3LXRrLWJkZzIyaVNaSXEyUEQ0WmRHWE0tMld2a1h4VDZUaFJrampUU2NiUnRXM0lnQ1pzNHdabmxMV0NfaTRQODhfR2p4SmFpSkVWX0VZN3RMV2NBWndfYVZyb1JVSURfV2M1UDI1Y21qY3A1cFZlaFJpY3pfXzlhbUwwUnlTeHd6bEIxWWFQVVRQQ0RkUlppNTRiYm5qQlF6MEJfbU5oWmw1a3JISWw1ZldFN0JyeEo3aVprc2NhT2VmQU5FY3QyQWx2NXFSTUJhN1RNaTBmTTBCVUFKV2ZzcXNFT0t2Z2FiVVV3WVVXSkE2cmg5MTNqM2JTSmxoQi1n?oc=5",
-     "summary": "School assembly headlines for December 24: Check top India, international, business, sports and education The Economic Times",
-     "published": "2026-12-23T12:43:08+00:00",
-     "source": "The Economic Times",
+     "title": "Indian-origin businessman facing fraud charges emerges as US-Iran backchannel",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2ZjZFljaFhMTDB3TDA4dEI2MjJyb0JyWDhTOEkxN2M2RHA5WDJYMGN4Y1ZReUM2aDZoZFk5RFA5OG9SUl9kTEZ2YmRiUGNzQVVESndPU19TeEpfUDV6WHgxMlBkMnpSZnNJencxbDFObHRxMWwxdkFMd1NyMmlNakl3UjlDNkhiS0xha1l3UlpaSmZ3T0xVcGNQdHdlT1JkN3c4SUhkdDVKVlRHc3d0RjZwLXlzWTRWM0x5R0lBMUJ4UjjSAcYBQVVfeXFMUE96ZTlPUTRaWktDSXBLQkUtbm10eVlBVUVCRGxmcnBXcllhU2xmQmNCRGtsdGIxbXRxQ2JiaWxXRG4wSlFsVTlPSVI4S3QtLWtONGtFNTVMdExMaWREcUlNRXdkUk15OE45TDB0TWhqZnNqT1Qydmlkd1pYa0dYSWNCMHpsUVVKakNVRlh3N3pGSUlTZ0cxQk5NXzhCNV9nZFIxSWJzMjZfZGFoaFdWWnZkZGxaREozUm5USm9HTEktM2szSFdR?oc=5",
+     "summary": "Indian-origin businessman facing fraud charges emerges as US-Iran backchannel Rediff.com",
+     "published": "2026-12-23T16:16:07+00:00",
+     "source": "Rediff.com",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "1032d849f610",
+     "id": "7c060fd444aa",
      "also": [
       {
-       "source": "India Today",
-       "title": "School assembly news headlines today- December 24: Top national, sports and world news curated for you",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc2xKWHBWXzJtWVdtbk1pRVZPVmNhZEFzWnZpMTBoQ2k2ajc0cjN4WC1QOUJGM2l5b2IzSVNwcTVQbWJDdEdESmtTVWZjWmFtcXBYOXoxTVpYM1JOdmdFaTVWcEdaX1RKSGRKSTQ5dWV4TF9kNnRUQ1AwVWNHckMwOW9UVG9ncllrbndhUnlYVHQ1ZzRSbGtvbURhUTRZSndlMzE1eEozUHd6cEs1MTVGVDkyeHJZQlRLWHczUmN4UHZCZnBITi1McFExajV1VHRzX0twMHJmelBKWkVwSTdENGlEZmg0ejA?oc=5",
-       "summary": "School assembly news headlines today- December 24: Top national, sports and world news curated for you India Today"
+       "source": "IndiaWest",
+       "title": "After 16 Years, CBI Extradites Indian Australian To Face Charges Over Rs 239 Cr Fraud",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMGZkeFVvdUdKT0hyVjh4UEpVdmpkY09tZ1FNN0hXSzd2TnlwR2xMZHE1eTdPeXVLSjRvV0s5UjRxTWlXSDJFdC1uY3V0OXVPTzhNTnMyZU5BTzhWX1RMbkZzMzV5QlN0N2U2dTJFTDlDblBxNFhONWtUYUV0ZlpHMHJpQ0Z3WmU4RzMwdmcwQjNCS0gzZkpyc3BLWmpqVVc0ME9ZMW5TeGZJXzQ?oc=5",
+       "summary": "After 16 Years, CBI Extradites Indian Australian To Face Charges Over Rs 239 Cr Fraud IndiaWest"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Nearly 11,000 Indians face removal proceedings in Canada this year",
+       "url": "https://www.thehindu.com/news/national/nearly-11000-indians-face-removal-proceedings-in-canada-this-year/article71852168.ece",
+       "summary": "The number of Indians removed has risen sharply in recent years, from 1,424 in 2020 to 2,004 in 2024 and 3,779 in 2025"
       }
      ],
-     "category": "politics",
-     "category_label": "Political controversy",
-     "from_section": "National Hotlines"
+     "category": "money",
+     "category_label": "Money & scams",
+     "from_section": "Scandals & Investigations"
     },
     {
-     "title": "331 sanitation workers died during sewer, septic tank cleaning in 5 years: government",
-     "url": "https://www.thehindu.com/news/national/331-sanitation-workers-died-during-sewer-septic-tank-cleaning-in-5-years-government/article71851341.ece",
-     "summary": "In a written reply to a question, Minister of State for Social Justice and Empowerment Ramdas Athawale said 63 such deaths were reported in 2021, 88 in 2022, 70 in 2023, 59 in 2024 and 51 in 2025",
-     "published": "2026-12-24T02:32:21+00:00",
-     "source": "The Hindu",
+     "title": "Nirav Modi's sister Purvi gets pardon in PNB fraud cases: What she told CBI about overseas transactions, fund transfers",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVVBnZWozcE9ySUxGdWg2TkFtdk16SHJydzRGaEVKWmpsSzB4QlhZeFZyQmpCS3JkVlhIT0RncUp5a0pGMkdwRDdzbDFuaUN4UGoxSFhlbDNIMnFzdGpGeUJ6emR0T1RXUVViZEw0QlRuUDZXN2Rqa1Y5b3dVQ2dQOUNGQnVPQ0RWV253cnJwRC1ra2EtRGFqZk9WckhORnhCNDRZcml1dEQ0Z2JZekc4SEY1ODdwX3VBMWhBLThGc0VZMzVhNXFhUU9ZMlZiMkplUkIxR0lYNFZSd3cwcG40LXRYXzE2b2JDNFJBZWxhMGg1aHM1MThUcUF2dmQ2M3JmOWfSAYcCQVVfeXFMTTBjUm00ZFk1ZzZnOW9SbU9VclpHR3YyQ2VTdUlzSkpfUU16dVBOamdMNmVIUUEtUWJEaklCX3l1WWdkNklCTnhmdENCdGt2R3dEN2x1cXFYX2R2c2l1d1ZhaXVtLWZCWXpjYmZzSXJXS2tFSVNnVlBEaDYzMF91clEwZW9JZS0wZFk4azhzM2NTNHI2UEsySkx4M1ZLTnBVTklEQzBvSkNkQWZHa1h1V19KQVhST3VmcWdLbXlKUkF3dENuMXE0alEzR0hyUjc2NUNudTdydW1iWVpzdktIcjB5ME1WdzB0b3JQb0doUEwzV1o0aDkwYVVpV0pxckM1YzcxcWdSZzg?oc=5",
+     "summary": "Nirav Modi's sister Purvi gets pardon in PNB fraud cases: What she told CBI about overseas transactions, fund transfers Livemint",
+     "published": "2026-12-24T03:10:57+00:00",
+     "source": "Livemint",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/6gu523/article71851344.ece/alternates/LANDSCAPE_1200/iStock-1026230060.jpg",
+     "image": null,
      "licence": "linkout",
-     "id": "f0e9805fcae5",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "from_section": "National News",
-     "figures": [
-      "331 sanitation workers died during sewer",
-      "5 years : government",
-      "63 such deaths were reported"
-     ]
+     "id": "c5912842f707",
+     "also": [
+      {
+       "source": "The Economic Times",
+       "title": "Nirav Modi's sister turns approver in two PNB fraud cases after CBI court grants pardon",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTTlYTmpwQ2d1VnkyZnhPdEFpVEVVRTJVYVFieTBETEQ1S0pGeUZ1em1mTUNtd1pwV3pteGZLSGo1V1IyX1NHX0VVOHQ2cmtjbnBOT2E1bzR6X0dwdWw3aEwzWWcxOEx0ampueGxKd0FlX2VycGFBM0MtNmh2UWxyYTBKQ3lZWWUzb3IxNlpVaWNqbl9NM191TmJxZFF5b0hWUzFuZTI1VnFEV2czTW9xbW5rcWZDc1BkWkFZNTBRNXBOQmV4clVoZ1pGVElQY2lyRGQwMzFpZnR0aEJFcEs0b0RvWnVEZ9IB6wFBVV95cUxOUDQwOUpoNzRBRnZkaXh6VEpyZGlVV3c3aF9jbktNZVFvdEZsZE94TjE5Z213OEhCR19Uei0wWU82a1l6TmFYX082VnA3aWMxNUN0S0dBOV8zRDhiTDF4NURzanctZkRxb0VicDREemdydUFOazctZExsMVZSX2dqRnNtdnMySmJ1Q0dvWmlOLUsxT08tUWZGRnZ3UExzcF9PVTBwd2xTVXIwVU5SY1BtaWRUb1liNVJTaDNOUWpZUm9MRGNDcDhQQUNyczVtYzRXZjBfdE5Ga0VfRzNINTZsQkZCNnh4US02RU5z?oc=5",
+       "summary": "Nirav Modi's sister turns approver in two PNB fraud cases after CBI court grants pardon The Economic Times"
+      }
+     ],
+     "category": "money",
+     "category_label": "Money & scams",
+     "from_section": "Scandals & Investigations"
     },
     {
-     "title": "‘External forces’ behind December 15 storming of the Assembly, says Netam",
-     "url": "https://www.thehindu.com/news/national/chhattisgarh/external-forces-behind-december-15-storming-of-the-assembly-says-netam/article71849448.ece",
-     "summary": "Chhattisgarh Agriculture Minister says Sarva Adivasi Samaj, which organised the protest that led to vandalism, could not be considered representative of the entire tribal community in the State",
-     "published": "2026-12-24T02:14:27+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-otherstates/h83vh6/article71850779.ece/alternates/LANDSCAPE_1200/4col_Lead_StoryGDDGVMT8F.3.jpg.jpg",
-     "licence": "linkout",
-     "id": "c1c17b6a90dd",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "from_section": "National News",
-     "figures": [
-      "15 storming of the Assembly"
-     ]
-    },
-    {
-     "title": "Gen Z takes repeat loans faster than Millennials, yet has lower debt and fewer defaults, CIBIL finds",
-     "url": "https://www.livemint.com/money/personal-finance/gen-z-takes-repeat-loans-faster-than-millennials-yet-has-lower-debt-and-fewer-defaults-cibil-finds-11798075304207.html",
-     "summary": "TransUnion CIBIL's December 2026 report reveals that Gen Z borrowers take repeat loans faster than Millennials but carry lower inflation-adjusted debt and record fewer overall defaults. However, higher delinquency in small-ticket personal loans highlights repayment risks.",
-     "published": "2026-12-24T01:55:09+00:00",
+     "title": "No-Cost EMI explained: How it works, hidden costs and what buyers should check before choosing it",
+     "url": "https://www.livemint.com/money/personal-finance/nocost-emi-explained-how-it-works-hidden-costs-and-what-buyers-should-check-before-choosing-it-11798103218187.html",
+     "summary": "No-Cost EMI lets buyers spread payments without a separate interest burden, but lost discounts, processing fees, GST and missed card benefits can increase costs. Here's how it works, its pros and cons, and what consumers should check before opting for it.",
+     "published": "2026-12-24T09:23:32+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/24/600x338/8fb4545d-62d3-42ff-8f0b-d92c159382cd_1798075604901_7Ape_1798075619557_cwJx_a51ec096-3571-4e02-aeb3-82942a7af9f9_vrS2.png",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/24/600x338/No_Cost_EMI_1798104181959_01yz_1798104188134_2FpE_e3950f0c-f773-44c3-b217-8b62ea071d54_aNB4.png",
      "licence": "linkout",
-     "id": "8430f4e87ef4",
+     "id": "1dff906f49bc",
      "category": "money",
      "category_label": "Money & scams",
      "from_section": "Business"
-    },
-    {
-     "title": "Bank holiday today, 24 December Thursday: SBI, HDFC branches shut in 3 states for Christmas Eve – Check reopening date",
-     "url": "https://www.livemint.com/money/personal-finance/bank-holiday-today-24-december-thursday-sbi-hdfc-branches-shut-in-3-states-for-christmas-eve-check-reopening-date-11798073355784.html",
-     "summary": "Bank holiday today: All public and private sector bank branches, including those of SBI, HDFC Bank, ICICI Bank, Axis Bank and PNB, will remain closed in Aizawl (Mizoram), Kohima (Nagaland) and Shillong (Meghalaya) on 24 December on account of Christmas Eve.",
-     "published": "2026-12-24T01:38:19+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/24/600x338/bakssss_1798075622160_dCTJ_1798075629160_SxXL_d730b52b-745a-44cb-931b-493ec6deff33_ajas.png",
-     "licence": "linkout",
-     "id": "1948893d50c1",
-     "category": "money",
-     "category_label": "Money & scams",
-     "from_section": "Business",
-     "figures": [
-      "3 states for Christmas Eve –"
-     ]
-    },
-    {
-     "title": "\"Lost 60% Of Salary\": Rs 24 Crore IPL Star Reveals The Massive Mistake He Once Committed",
-     "url": "https://sports.ndtv.com/ipl-2027/lost-60-per-cent-of-salary-rs-24-crore-ipl-star-sonny-baker-reveals-the-massive-mistake-he-once-committed-insurance-12504901#publisher=newsstand",
-     "summary": "England fast bowler Sonny Baker, who was bought by Delhi Capitals (DC) for Rs 24 crore in the IPL 2027 auction, has taken his insurance extra seriously after a previous mistake.",
-     "published": "2026-12-24T01:20:26+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/4k6kqxfl2_sonny-baker_625x300_23_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "92d367de298d",
-     "category": "money",
-     "category_label": "Money & scams",
-     "from_section": "Sports",
-     "figures": [
-      "Rs 24 Crore IPL Star Reveals",
-      "Rs 24 crore in the IPL 2027"
-     ]
     },
     {
      "title": "Five of Clint Eastwood's essential films and how to watch them",
@@ -357,10 +351,27 @@
      ]
     },
     {
+     "title": "Tracy Beaker star's struggle with perimenopause at 34",
+     "url": "https://www.bbc.co.uk/news/articles/c5n4e0ede7ewo?at_medium=RSS&at_campaign=rss",
+     "summary": "Dani Harmer says an important lesson has been to have the confidence to advocate for herself.",
+     "published": "2026-12-24T06:28:22+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/156f/live/bf460550-f8cc-11f1-9c22-6372077a69e0.jpg",
+     "licence": "linkout",
+     "id": "f18e8cf16bc1",
+     "category": "human",
+     "category_label": "Human interest",
+     "from_section": "Culture",
+     "figures": [
+      "34. Dani Harmer says an important"
+     ]
+    },
+    {
      "title": "I struggle to eat since having cancer - Christmas is daunting",
      "url": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko?at_medium=RSS&at_campaign=rss",
      "summary": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
-     "published": "2026-12-23T23:00:04+00:00",
+     "published": "2026-12-24T06:11:50+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d84e/live/91c610d0-fa15-11f1-a427-531c3da5830f.jpg",
@@ -388,18 +399,21 @@
      ]
     },
     {
-     "title": "A year when Andhra Pradesh battled drought and flooding in the same agricultural hydrological year",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/a-year-when-andhra-pradesh-battled-both-drought-and-flooding-in-the-same-agricultural-hydrological-year/article71848996.ece",
-     "summary": "In 2026, the State witnessed one of the driest spells in the recent El Nino years, due to unequal distribution of rainfall, resulting in abundance for some regions and prolonged dry spells for others",
-     "published": "2026-12-24T02:26:33+00:00",
-     "source": "The Hindu",
+     "title": "Death toll from Nepal flood disaster rises to 4,568",
+     "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+     "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+     "published": "2026-12-24T08:57:40+00:00",
+     "source": "Al Jazeera",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/j74to2/article71849508.ece/alternates/LANDSCAPE_1200/vjkvg-agri%206.JPG",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/AFP__20260831__C6WT7J4__v1__HighRes__NepalDisasterFlood-1788191507.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "92d2ecdc2e71",
+     "id": "bcaa123af59b",
      "category": "weather",
      "category_label": "Weather & disaster",
-     "from_section": "National News"
+     "from_section": "Global News",
+     "figures": [
+      "541 people , including 38 ⁠foreigners"
+     ]
     },
     {
      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
@@ -416,10 +430,38 @@
      "from_section": "Global News"
     },
     {
+     "title": "Before you trust AI with your money advice, check these things",
+     "url": "https://www.livemint.com/money/personal-finance/ai-wealth-management-investment-advice-apps-india-11798080931560.html",
+     "summary": "AI-led platforms promise cheaper, personalized investment advice, but differences in regulation, costs and human oversight matter. Here's what investors should check before signing up.",
+     "published": "2026-12-24T09:01:30+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/24/600x338/towfiqu-barbhuiya-nApaSgkzaxg-unsplash_17980880240_1798088032385_G3pt_1798088032553_6EbX_5b14c812-74e1-4f7a-95ba-92d42432c09d_Zp5F.jpg",
+     "licence": "linkout",
+     "id": "7410e04e35dd",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "Business"
+    },
+    {
+     "title": "IIT Mandi MBA Admission 2027: Applications open for data Science and Artificial Intelligence programme",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZ1plX2NyR0psQUNlVzk1TDJJMThNRlJiUGh4M3NXUzM0N1h0M25IVmZlc19Mc3dORWVZSjNPa21rcTltOG9peGk4eng1TTlUdHpHSGU2ZjdYZzl1d2hVRlR3YzBBZVVldDU2MlhHTmtlbDNOS1dtSzlBWGpHZFRsNzhfU09uWWpudFpTcmFtMXRFQWl1el9ibWN5VENiaWtZNkJubHltMXF1ZmVmWjY4TTlKQml3TDNDd1RmTUtpdnRObmprOWpsbFBOd2ktWUowVFVaSy01Si01bWxERFp4czYxekJhcjA4VHFBT2xPaDhyVmRWY2fSAfsBQVVfeXFMUHctcHBlQnhtRHJ5YWJGWWYzanFZSGZvZTJjSTFTMC1LNFJSRzAtYnBHRGNuLVAzRmRNd2dxNGY2LU5aQ3hGTk9PR21tdjYyUlBBckk2RzVGNzVoWU1hdnI0ZVluZHhHMi1xSmJGdFNyVnROTERIaW1tQk4tS0NDYzhsUGZsdEdaZzJoS0VpMERabFdfaVQwUHhkQUVhYUktX2FqcTN1OXhPYUxTUjBnRzFNU0RFWE11clZmMTMwRVRQYUdhNGRxWjMtdnNzLXV0SWZYLTdqZDl1bWt6UGFUQWc4aGVnX0hvOV9QVDhUWFJabWRTTThvZ2hwV00?oc=5",
+     "summary": "IIT Mandi MBA Admission 2027: Applications open for data Science and Artificial Intelligence programme Education Times",
+     "published": "2026-12-24T06:01:00+00:00",
+     "source": "Education Times",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "e1edec56d4bc",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "Technology"
+    },
+    {
      "title": "US and China agree to extend trade truce by six months",
      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-     "published": "2026-12-24T00:39:29+00:00",
+     "published": "2026-12-24T04:50:47+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
@@ -430,71 +472,32 @@
      "from_section": "Global News"
     },
     {
-     "title": "New York Educators Roundtable Raises Alarms About AI",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVF9hYzJ2eW1wWm9SaVkwR0tLSlRqa3N1QUdsNllibHNIZkctRDVXdFNLeGRPS2RVN2FlOEJwR0VHQTVzX21FQ2JGa0liUTMzT3dqZUZnR3JOT2k4ekVvNE91ck82WTFieTFXcURpQUk2UkVYbVI3SnJycG54QnRwLWxMZllDbkY4MW81dTN6b0hHemtqUUE?oc=5",
-     "summary": "New York Educators Roundtable Raises Alarms About AI GovTech",
-     "published": "2026-12-23T19:31:38+00:00",
-     "source": "GovTech",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "726fde30c739",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Technology"
-    },
-    {
-     "title": "How small language models can help bridge Africa’s AI language gap",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGRWSjdvUnVIMmhacTRmWUtvQmxMNEoxeDFYWVZ4QWd3OVBYalFQclBRSlpVRlFLemFoM3ZCYnVXTFBHS2Z0bms5UjZXMzEwQ3NWRm5zdEc3RnF6MEI3dGZTbndXWWs5dlcxdFlQRExDdzFHcTdVY1BCWTMxSHRCbmJXXzJnNG1XbDRqUWg1N1lTRzctd3NlUVBpLWRmX0c1UGUxRVJ3VldlV3doalE?oc=5",
-     "summary": "How small language models can help bridge Africa’s AI language gap World Economic Forum",
-     "published": "2026-12-23T19:21:33+00:00",
-     "source": "World Economic Forum",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "9ce18e19c59f",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Technology"
-    },
-    {
-     "title": "\"Double Standards\": Multan Sultans Owner Gohar Shah Slams ECB Over IPL-PSL Player Rules",
-     "url": "https://sports.ndtv.com/cricket/double-standards-multan-sultans-owner-gohar-shah-slams-ecb-over-ipl-psl-player-rules-12500781#publisher=newsstand",
-     "summary": "Multan Sultans owner Gohar Shah has praised Cricket Australia over their cooperative nature and has criticised the ECB over their double standards and approach towards English players participating in overseas T20 leagues.",
-     "published": "2026-12-24T02:24:43+00:00",
+     "title": "Sol Ruca Sets Her Sights On Reclaiming The WWE Women's Intercontinental Gold",
+     "url": "https://sports.ndtv.com/us/wwe/sol-ruca-sets-her-sights-on-reclaiming-the-wwe-womens-intercontinental-gold-12507575#publisher=newsstand",
+     "summary": "Former WWE Women's Intercontinental Champion Sol Ruca has joined Lyra Valkyria and Lola Vice in the January 11 ladder match on RAW. The three stars will compete for the vacant championship in Chicago after IYO SKY was forced to relinquish her title.",
+     "published": "2026-12-24T07:45:18+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/u15qphc_-harry-brook-fastest-fifty_625x300_21_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/gi53nxhtp_sol-ruca_625x300_24_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "dc6f11b0abbb",
+     "id": "2bc097bc5f75",
      "category": "sports",
      "category_label": "Sports",
-     "from_section": "Sports"
+     "from_section": "Sports",
+     "figures": [
+      "11 ladder match on RAW"
+     ]
     },
     {
-     "title": "Paris Olympics Doubles Gold Medalist John Peers To Retire From Tennis After Australian Open",
-     "url": "https://sports.ndtv.com/tennis/paris-olympics-doubles-gold-medalist-john-peers-to-retire-from-tennis-after-australian-open-12506412#publisher=newsstand",
-     "summary": "Olympic doubles gold medalist John Peers says he plans to retire following the Australian Open after making one last attempt to add to his four Grand Slam doubles tennis titles.",
-     "published": "2026-12-24T02:13:38+00:00",
+     "title": "After Match-Winning Spell vs Sri Lanka, Axar Patel Gets Backing For ODI World Cup Spot",
+     "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/after-match-winning-spell-vs-sri-lanka-axar-patel-gets-backing-for-odi-world-cup-spot-12502818#publisher=newsstand",
+     "summary": "Former India opener Aakash Chopra's remarks came after Axar's match-winning performance against Sri Lanka in the opening T20I, claiming four wickets to earn the Player of the Match award despite having missed India's preceding ODI assignments.",
+     "published": "2026-12-24T07:37:25+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/egykxmv4n_cs_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/b844d69px_axar-patel-afp_625x300_23_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "ca73eba8114d",
-     "category": "sports",
-     "category_label": "Sports",
-     "from_section": "Sports"
-    },
-    {
-     "title": "Cole Palmer Hit By A Home Burglary During Chelsea's Match Against Aston Villa",
-     "url": "https://sports.ndtv.com/football/cole-palmer-hit-by-a-home-burglary-during-chelsea-s-match-against-aston-villa-12506107#publisher=newsstand",
-     "summary": "Chelsea star Cole Palmer's house was broken into during his team's Premier League home game against Aston Villa this week.",
-     "published": "2026-12-24T01:59:29+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/hps4lpv5u_cole-palmer_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "7de46f57b003",
+     "id": "e0e6c1a0c980",
      "category": "sports",
      "category_label": "Sports",
      "from_section": "Sports"
@@ -527,7 +530,7 @@
      "url": "https://www.aljazeera.com/live/",
      "note": "24/7 world news",
      "summary": "24/7 world news",
-     "published": "2026-12-24T02:49:22.415652+00:00",
+     "published": "2026-12-24T09:36:57.995101+00:00",
      "image": "https://www.aljazeera.com/wp-content/uploads/2025/06/live-poster-aje-1750250701.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -538,7 +541,7 @@
      "url": "https://www.dw.com/en/live-tv/channel-english",
      "note": "Europe desk",
      "summary": "Europe desk",
-     "published": "2026-12-24T02:49:22.415664+00:00",
+     "published": "2026-12-24T09:36:57.995124+00:00",
      "image": "https://static.dw.com/image/65606691_6.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -549,7 +552,7 @@
      "url": "https://www.france24.com/en/live",
      "note": "World, from Paris",
      "summary": "World, from Paris",
-     "published": "2026-12-24T02:49:22.415668+00:00",
+     "published": "2026-12-24T09:36:57.995127+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -560,7 +563,7 @@
      "url": "https://www.ndtv.com/video/live/channel/ndtv24x7",
      "note": "India",
      "summary": "India",
-     "published": "2026-12-24T02:49:22.415671+00:00",
+     "published": "2026-12-24T09:36:57.995130+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -571,7 +574,7 @@
      "url": "https://sansadtv.nic.in/live-tv/",
      "note": "Lok Sabha & Rajya Sabha",
      "summary": "Lok Sabha & Rajya Sabha",
-     "published": "2026-12-24T02:49:22.415674+00:00",
+     "published": "2026-12-24T09:36:57.995133+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -582,10 +585,42 @@
      "url": "https://www.ddnews.gov.in/en/live-tv/",
      "note": "Public broadcaster",
      "summary": "Public broadcaster",
-     "published": "2026-12-24T02:49:22.415676+00:00",
+     "published": "2026-12-24T09:36:57.995135+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
+    },
+    {
+     "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
+     "summary": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News NDTV",
+     "published": "2026-12-24T05:02:02+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "94b7155dc077",
+     "kind": "liveblog",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Vijay Hazare Trophy 2026-27 LIVE: Rishabh Pant Hits Half-Century; Sunrisers Hyderabad Star Slams Ton",
+     "url": "https://sports.ndtv.com/cricket/vijay-hazare-trophy-2026-27-live-score-updates-yashasvi-jaiswal-suryakumar-yadav-sarfaraz-khan-anvay-dravid-mohammed-shami-12506566#publisher=newsstand",
+     "summary": "Vijay Hazare Trophy 2026-27 Live Score Updates: A number of stars like Suryakumar Yadav, Mohammed Shami and Sarfaraz Khan are in action in the Vijay Hazare Trophy matches on Thursday.",
+     "published": "2026-12-24T07:35:56+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/puxx1bgct_rishabh-pant-getty_625x300_19_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "611a1edc57e5",
+     "kind": "liveblog",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "27 LIVE : Rishabh Pant Hits",
+      "27 Live Score Updates: A number"
+     ]
     }
    ]
   },
@@ -618,6 +653,54 @@
      "image": null,
      "licence": "linkout",
      "id": "7c060fd444aa",
+     "also": [
+      {
+       "source": "IndiaWest",
+       "title": "After 16 Years, CBI Extradites Indian Australian To Face Charges Over Rs 239 Cr Fraud",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMGZkeFVvdUdKT0hyVjh4UEpVdmpkY09tZ1FNN0hXSzd2TnlwR2xMZHE1eTdPeXVLSjRvV0s5UjRxTWlXSDJFdC1uY3V0OXVPTzhNTnMyZU5BTzhWX1RMbkZzMzV5QlN0N2U2dTJFTDlDblBxNFhONWtUYUV0ZlpHMHJpQ0Z3WmU4RzMwdmcwQjNCS0gzZkpyc3BLWmpqVVc0ME9ZMW5TeGZJXzQ?oc=5",
+       "summary": "After 16 Years, CBI Extradites Indian Australian To Face Charges Over Rs 239 Cr Fraud IndiaWest"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Nearly 11,000 Indians face removal proceedings in Canada this year",
+       "url": "https://www.thehindu.com/news/national/nearly-11000-indians-face-removal-proceedings-in-canada-this-year/article71852168.ece",
+       "summary": "The number of Indians removed has risen sharply in recent years, from 1,424 in 2020 to 2,004 in 2024 and 3,779 in 2025"
+      }
+     ],
+     "category": "money",
+     "category_label": "Money & scams"
+    },
+    {
+     "title": "Nirav Modi's sister Purvi gets pardon in PNB fraud cases: What she told CBI about overseas transactions, fund transfers",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVVBnZWozcE9ySUxGdWg2TkFtdk16SHJydzRGaEVKWmpsSzB4QlhZeFZyQmpCS3JkVlhIT0RncUp5a0pGMkdwRDdzbDFuaUN4UGoxSFhlbDNIMnFzdGpGeUJ6emR0T1RXUVViZEw0QlRuUDZXN2Rqa1Y5b3dVQ2dQOUNGQnVPQ0RWV253cnJwRC1ra2EtRGFqZk9WckhORnhCNDRZcml1dEQ0Z2JZekc4SEY1ODdwX3VBMWhBLThGc0VZMzVhNXFhUU9ZMlZiMkplUkIxR0lYNFZSd3cwcG40LXRYXzE2b2JDNFJBZWxhMGg1aHM1MThUcUF2dmQ2M3JmOWfSAYcCQVVfeXFMTTBjUm00ZFk1ZzZnOW9SbU9VclpHR3YyQ2VTdUlzSkpfUU16dVBOamdMNmVIUUEtUWJEaklCX3l1WWdkNklCTnhmdENCdGt2R3dEN2x1cXFYX2R2c2l1d1ZhaXVtLWZCWXpjYmZzSXJXS2tFSVNnVlBEaDYzMF91clEwZW9JZS0wZFk4azhzM2NTNHI2UEsySkx4M1ZLTnBVTklEQzBvSkNkQWZHa1h1V19KQVhST3VmcWdLbXlKUkF3dENuMXE0alEzR0hyUjc2NUNudTdydW1iWVpzdktIcjB5ME1WdzB0b3JQb0doUEwzV1o0aDkwYVVpV0pxckM1YzcxcWdSZzg?oc=5",
+     "summary": "Nirav Modi's sister Purvi gets pardon in PNB fraud cases: What she told CBI about overseas transactions, fund transfers Livemint",
+     "published": "2026-12-24T03:10:57+00:00",
+     "source": "Livemint",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "c5912842f707",
+     "also": [
+      {
+       "source": "The Economic Times",
+       "title": "Nirav Modi's sister turns approver in two PNB fraud cases after CBI court grants pardon",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTTlYTmpwQ2d1VnkyZnhPdEFpVEVVRTJVYVFieTBETEQ1S0pGeUZ1em1mTUNtd1pwV3pteGZLSGo1V1IyX1NHX0VVOHQ2cmtjbnBOT2E1bzR6X0dwdWw3aEwzWWcxOEx0ampueGxKd0FlX2VycGFBM0MtNmh2UWxyYTBKQ3lZWWUzb3IxNlpVaWNqbl9NM191TmJxZFF5b0hWUzFuZTI1VnFEV2czTW9xbW5rcWZDc1BkWkFZNTBRNXBOQmV4clVoZ1pGVElQY2lyRGQwMzFpZnR0aEJFcEs0b0RvWnVEZ9IB6wFBVV95cUxOUDQwOUpoNzRBRnZkaXh6VEpyZGlVV3c3aF9jbktNZVFvdEZsZE94TjE5Z213OEhCR19Uei0wWU82a1l6TmFYX082VnA3aWMxNUN0S0dBOV8zRDhiTDF4NURzanctZkRxb0VicDREemdydUFOazctZExsMVZSX2dqRnNtdnMySmJ1Q0dvWmlOLUsxT08tUWZGRnZ3UExzcF9PVTBwd2xTVXIwVU5SY1BtaWRUb1liNVJTaDNOUWpZUm9MRGNDcDhQQUNyczVtYzRXZjBfdE5Ga0VfRzNINTZsQkZCNnh4US02RU5z?oc=5",
+       "summary": "Nirav Modi's sister turns approver in two PNB fraud cases after CBI court grants pardon The Economic Times"
+      }
+     ],
+     "category": "money",
+     "category_label": "Money & scams"
+    },
+    {
+     "title": "India: Father becomes younger than his own son on paper in alleged age fraud",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT2RUSGJjbExNMnplay1pTjkxQ3NwMXRmeFU1XzlMUlBOZElidG1zVU9QWmp0bFdZZjdPMDgxMEVVcVpVaDJpYklVdjJhcWJvVEktNmJrSFpHelVhSjktbkdZSm1nTC1QSkFZeE56U0RBdHMxdV95SnFEWXJnT0tGa24xVkJwUklEYzhrQnZOcE1zNG12ZzRiUGhrNXJ5RkI5S1B3ZEtwdmpCMG5hZWxBX25qWWRRR3NkS1BSNThtZkdmNG_SAdgBQVVfeXFMTWg2V2tEc2ZHUWJTTVQxSW95WFIwOHdNQUNFQVdpclo1d2JhRThrSlFJaTNDbmdvMlNLZEt4amxVSkJ6cmRkSEU4NUVoS1RlTWY5M0xIX3NWbkd3R0doaHNWM1lqdVNta1ZsNV9OR2hIUlRfOXlRTjd1TkRqZDY0M09BQ3pyUmFNeGRpdE9qVEwtQk55Z1c3U25MbUlPNjdacEVEenl0X3hzbTR3cG1PUjFuSjlpQ3l6cGNmNTN6TVItNzRuWTkyQ3hHZllFZ2k1UThSNXpPVUpG?oc=5",
+     "summary": "India: Father becomes younger than his own son on paper in alleged age fraud Gulf News",
+     "published": "2026-12-24T04:35:34+00:00",
+     "source": "Gulf News",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "de6c514d2006",
      "category": "money",
      "category_label": "Money & scams"
     },
@@ -635,9 +718,9 @@
      "category_label": "Money & scams"
     },
     {
-     "title": "CBI Extradites Rishi Levi in Rs 239 Crore Fraud Case",
+     "title": "After 16 Years, CBI Extradites Indian Australian To Face Charges Over Rs 239 Cr Fraud",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMGZkeFVvdUdKT0hyVjh4UEpVdmpkY09tZ1FNN0hXSzd2TnlwR2xMZHE1eTdPeXVLSjRvV0s5UjRxTWlXSDJFdC1uY3V0OXVPTzhNTnMyZU5BTzhWX1RMbkZzMzV5QlN0N2U2dTJFTDlDblBxNFhONWtUYUV0ZlpHMHJpQ0Z3WmU4RzMwdmcwQjNCS0gzZkpyc3BLWmpqVVc0ME9ZMW5TeGZJXzQ?oc=5",
-     "summary": "CBI Extradites Rishi Levi in Rs 239 Crore Fraud Case IndiaWest",
+     "summary": "After 16 Years, CBI Extradites Indian Australian To Face Charges Over Rs 239 Cr Fraud IndiaWest",
      "published": "2026-12-23T17:43:25+00:00",
      "source": "IndiaWest",
      "byline": "",
@@ -647,24 +730,9 @@
      "category": "money",
      "category_label": "Money & scams",
      "figures": [
-      "Rs 239 Crore Fraud Case",
-      "Rs 239 Crore Fraud Case IndiaWest"
-     ]
-    },
-    {
-     "title": "Uttar Pradesh poll body refutes claims of fake Form 6 voter applications amid fraud allegations - India Today",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMTlKc3N3Z2ZjcmZmeFhBaGpXQTlsdG9tenpablpfbTlkTmNUSWZ4X05SOHBYLWtfMUtiZEJmQkdVdnN6YjdHdDhjd19IbWRpX3dhajFDUzRoelpmSEt4WkF0UUVEOEpiWHBtWVNSbEVNcWJKV2NxTHlNb0JKMUcxdkpMVFJyMVl1VmZEaktoWHFXX25LSkhVT3hTZjFHbUN6UzVXd05pU3FkT3ZWTV9pNmsycnRIZEkwSm5kakx4TU1laEloaVpLLTNwMzJJWW5SSmpDSDdSYm1IUkRUMWZQNNIB5gFBVV95cUxQQVowSHIyWm1ydFBUODZLRFVMS2FYSDAwaGVmRzNYOHc5TVFTMmJIMFJ4dFZmLTJ6cEdobUtPT3MxZzByTTI3ZllKdHpid3N0dzBxbjRtcGF3VFFzNTdleXdIeFlCZENzeHExSXl4LVVka2thTi1rV0I4NkNoYjlNS1E3b1Nzc0ZpQkptcWJiRzZ1UDRrQkd2RXQ5WmV0MFQ1WllGT2xRM1R6N0I2akZTbUxQSGxFNE13Rk1aMFVKaERCcDZvWWp6ZVhVY01ZMzMxTFBEblhWMm5XZGU3eU1jcmdwVW9UUQ?oc=5",
-     "summary": "Uttar Pradesh poll body refutes claims of fake Form 6 voter applications amid fraud allegations - India Today India Today",
-     "published": "2026-12-23T05:01:56+00:00",
-     "source": "India Today",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "fb62d8aa2aed",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "figures": [
-      "6 voter applications amid fraud allegations"
+      "16 Years , CBI Extradites Indian",
+      "Rs 239  Cr Fraud",
+      "Rs 239  Cr Fraud IndiaWest"
      ]
     }
    ]
@@ -676,117 +744,139 @@
    "upsc": false,
    "items": [
     {
-     "title": "331 sanitation workers died during sewer, septic tank cleaning in 5 years: government",
-     "url": "https://www.thehindu.com/news/national/331-sanitation-workers-died-during-sewer-septic-tank-cleaning-in-5-years-government/article71851341.ece",
-     "summary": "In a written reply to a question, Minister of State for Social Justice and Empowerment Ramdas Athawale said 63 such deaths were reported in 2021, 88 in 2022, 70 in 2023, 59 in 2024 and 51 in 2025",
-     "published": "2026-12-24T02:32:21+00:00",
+     "title": "Here are the big stories from Karnataka today",
+     "url": "https://www.thehindu.com/newsletter/karnataka-today/here-are-the-big-stories-from-karnataka-today/article71851840.ece",
+     "summary": "Welcome to the Karnataka Today newsletter, your guide from The Hindu on the major news stories to follow today. Curated and written by Dhiraj Shetty.",
+     "published": "2026-12-24T09:23:43+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/6gu523/article71851344.ece/alternates/LANDSCAPE_1200/iStock-1026230060.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/vfeoln/article71851622.ece/alternates/LANDSCAPE_1200/CAROY_24-8-2013_19-55-41_AYODHYA13.JPG",
      "licence": "linkout",
-     "id": "f0e9805fcae5",
+     "id": "59d656e95d50",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Kerala HC dismisses plea against permitting visually challenged student to use computer during Companies Secretary exam",
+     "url": "https://www.thehindu.com/news/national/kerala/kerala-hc-dismisses-plea-against-permitting-visually-challenged-student-to-use-computer-during-companies-secretary-exam/article71852024.ece",
+     "summary": "Institute of Company Secretaries India moved the court. Division Bench holds that since the exam has been held and the interim direction by Single Judge complied with, there was no need for it to interfere in the matter",
+     "published": "2026-12-24T09:21:25+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/news/national/kerala/j78275/article71852183.ece/alternates/LANDSCAPE_1200/Kerala%20HC%20%20%20-%20R%20K%20Nithin.jpg",
+     "licence": "linkout",
+     "id": "76530f27fe24",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha discusses GST Amendment Bills",
+     "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
+     "summary": "Banking Reforms Bill referred to Standing Committee of Finance; Opposition protests over Rahul Gandhi being stopped in Bengal",
+     "published": "2026-12-24T09:19:18+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/pz5e1z/article71851931.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000144B.jpg",
+     "licence": "linkout",
+     "id": "3f8a0c1ccc9f",
      "category": "politics",
      "category_label": "Political controversy",
      "figures": [
-      "331 sanitation workers died during sewer",
-      "5 years : government",
-      "63 such deaths were reported"
+      "4 LIVE updates: Lok Sabha discusses"
      ]
     },
     {
-     "title": "A year when Andhra Pradesh battled drought and flooding in the same agricultural hydrological year",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/a-year-when-andhra-pradesh-battled-both-drought-and-flooding-in-the-same-agricultural-hydrological-year/article71848996.ece",
-     "summary": "In 2026, the State witnessed one of the driest spells in the recent El Nino years, due to unequal distribution of rainfall, resulting in abundance for some regions and prolonged dry spells for others",
-     "published": "2026-12-24T02:26:33+00:00",
+     "title": "Nearly 11,000 Indians face removal proceedings in Canada this year",
+     "url": "https://www.thehindu.com/news/national/nearly-11000-indians-face-removal-proceedings-in-canada-this-year/article71852168.ece",
+     "summary": "The number of Indians removed has risen sharply in recent years, from 1,424 in 2020 to 2,004 in 2024 and 3,779 in 2025",
+     "published": "2026-12-24T09:14:44+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/j74to2/article71849508.ece/alternates/LANDSCAPE_1200/vjkvg-agri%206.JPG",
+     "image": "https://th-i.thgim.com/public/incoming/lamai4/article71852184.ece/alternates/LANDSCAPE_1200/iStock-1093161848.jpg",
      "licence": "linkout",
-     "id": "92d2ecdc2e71",
-     "category": "weather",
-     "category_label": "Weather & disaster"
-    },
-    {
-     "title": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
-     "url": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece",
-     "summary": "The Nubra Valley, around 160 km away from Leh, is known for mesmerising sand dunes, exotic vegetables and breathtaking Nubra river and attracted 4.91 lakh tourists between January and October this year.",
-     "published": "2026-12-24T02:20:53+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/757x21/article71850360.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000293B.jpg",
-     "licence": "linkout",
-     "id": "51c70d63045c",
-     "also": [
-      {
-       "source": "NDTV",
-       "title": "Skip Leh's Long Drive? Ladakh's 2nd Airport Plan For Nubra Valley",
-       "url": "https://www.ndtv.com/india-news/skip-lehs-long-drive-ladakhs-2nd-airport-plan-for-nubra-valley-12506527#publisher=newsstand",
-       "summary": "The nearly 120-km journey from Leh to Diskit takes around four to five hours and passes through Khardung La, one of the world's highest motorable mountain passes."
-      }
-     ],
+     "id": "b10134116309",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "160 km away from Leh, is",
-      "4.91 lakh tourists between January"
+      "11,000 Indians face removal proceedings"
      ]
     },
     {
-     "title": "Skip Leh's Long Drive? Ladakh's 2nd Airport Plan For Nubra Valley",
-     "url": "https://www.ndtv.com/india-news/skip-lehs-long-drive-ladakhs-2nd-airport-plan-for-nubra-valley-12506527#publisher=newsstand",
-     "summary": "The nearly 120-km journey from Leh to Diskit takes around four to five hours and passes through Khardung La, one of the world's highest motorable mountain passes.",
-     "published": "2026-12-24T02:12:01+00:00",
+     "title": "Murder Accused On The Run For Over 1 Year, Calcutta High Court Calls Him 'Mr India'",
+     "url": "https://www.ndtv.com/india-news/murder-accused-prashanta-barman-on-the-run-for-over-1-year-calcutta-high-court-calls-him-mr-india-of-anil-kapoor-film-12507622#publisher=newsstand",
+     "summary": "The suspended BDO, Prashanta Barman, is the main accused in the murder of a gold trader, whose body was recovered from a canal-side area near Kolkata on October 29 last year.",
+     "published": "2026-12-24T08:03:48+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2022-04/0l3gmk5g_nubra-valley_625x300_29_April_22.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/dewley5du_prashanta-barman_625x300_24_December_26.jpeg",
      "licence": "linkout",
-     "id": "211751ab5539",
+     "id": "20fe943095d4",
+     "category": "crime",
+     "category_label": "Crime",
+     "figures": [
+      "1 Year , Calcutta High Court",
+      "29 last year"
+     ]
+    },
+    {
+     "title": "Mohammed Shami's Political Spell: Can He Help RLD Swing Muslim Votes?",
+     "url": "https://www.ndtv.com/india-news/up-elections-2027-mohammed-shamis-political-spell-can-he-help-rld-swing-muslim-votes-jayant-chaudhry-pm-modi-western-up-12507625#publisher=newsstand",
+     "summary": "For the RLD, bringing a Muslim icon from the region into its fold makes for attractive political optics after its separation from the Samajwadi Party in 2024",
+     "published": "2026-12-24T08:02:06+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/6g31krolb_shami_625x300_24_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "4020ebeb421a",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "Gujarat Police Staffer, Middleman Arrested For Accepting 5 Lakh Bribe",
-     "url": "https://www.ndtv.com/india-news/gujarat-police-official-middleman-arrested-for-accepting-5-lakh-bribe-12506491#publisher=newsstand",
-     "summary": "The illegal gratification was allegedly demanded to refrain from adding an attempt-to-murder charge and initiating preventive detention proceedings under the Prevention of Anti-Social Activities (PASA) Act against a citizen.",
-     "published": "2026-12-24T01:48:42+00:00",
+     "title": "Telangana Stares At Summer Water, Power Crisis, Seeks Rs 30,000 Crore Aid",
+     "url": "https://www.ndtv.com/india-news/telangana-stares-at-summer-water-power-crisis-el-nino-seeks-rs-30-000-crore-aid-from-centre-12507583#publisher=newsstand",
+     "summary": "Lower water availability has cut hydel generation, while rising temperatures and consumption are pushing up electricity needs in Telangana.",
+     "published": "2026-12-24T07:53:46+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/0m8eliats_gujarat-cop-arrested_625x300_24_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/7akzqx2ne_telangana-summer_625x300_24_December_26.jpeg",
      "licence": "linkout",
-     "id": "c019bd4f4f30",
-     "category": "crime",
-     "category_label": "Crime",
+     "id": "8cfdf8dac64d",
+     "category": "money",
+     "category_label": "Money & scams",
      "figures": [
-      "5 Lakh Bribe"
+      "Rs 30,000 Crore Aid"
      ]
     },
     {
-     "title": "Dense Fog Blankets Delhi-NCR, Airlines Say Flight Ops May Be Hit",
-     "url": "https://www.ndtv.com/india-news/dense-fog-blankets-delhi-ncr-airlines-say-flight-ops-may-be-hit-12506462#publisher=newsstand",
-     "summary": "IndiGo and Air India acknowledged that low visibility due to dense fog in Delhi is impacting flight operations, resulting in changes to flight schedules.",
-     "published": "2026-12-24T01:27:40+00:00",
+     "title": "Chandigarh University Engineering Student Secures Rs 48 Lakh Job Offer Before Graduation",
+     "url": "https://www.ndtv.com/education/chandigarh-university-engineering-student-secures-rs-48-lakh-job-offer-before-graduation-12507601#publisher=newsstand",
+     "summary": "The Chandigarh University said Arora's achievement underscored its focus on hands-on learning, research-driven thinking, and industry readiness.",
+     "published": "2026-12-24T07:50:19+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/7tacqs514_fog_625x300_24_December_26.jpeg",
+     "image": "https://c.ndtvimg.com/2026-12/vfbvcqfi9_daksh-arora_625x300_24_December_26.jpeg",
      "licence": "linkout",
-     "id": "fda295f14fdf",
+     "id": "e771e9db405a",
      "category": "general",
-     "category_label": "General"
+     "category_label": "General",
+     "figures": [
+      "Rs 48 Lakh Job Offer Before Graduation"
+     ]
     },
     {
-     "title": "Bengal Mine Blast: Firm Director, General Manager Among 10 Accused Arrested",
-     "url": "https://www.ndtv.com/india-news/west-bengal-chinakuri-coal-mine-blast-firm-director-general-manager-among-10-accused-arrested-12506152#publisher=newsstand",
-     "summary": "Alok Agarwal, director of Innovative Mining Projects Private Limited, and its general manager Soumen Chatterjee, both named as accused in the FIR, were arrested on Wednesday, the CMO said in a post on X.",
-     "published": "2026-12-24T01:09:13+00:00",
+     "title": "Allahabad High Court Overturns Order Cancelling 3 UPPSC Exams",
+     "url": "https://www.ndtv.com/education/allahabad-high-court-overturns-order-cancelling-3-uppsc-exams-12507581#publisher=newsstand",
+     "summary": "A single-judge bench had ordered a complete redo of the recruitment process, including preparation of fresh preliminary examination results, followed by a fresh written examination and interviews.",
+     "published": "2026-12-24T07:45:39+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/01fnr10u4_alok-agarwal_625x300_24_December_26.jpeg",
+     "image": "https://c.ndtvimg.com/2026-08/h0gfd9pg_allahabad-high-court_625x300_07_August_26.jpg",
      "licence": "linkout",
-     "id": "9720ffcebf43",
-     "category": "crime",
-     "category_label": "Crime",
+     "id": "e66404d19120",
+     "category": "general",
+     "category_label": "General",
      "figures": [
-      "10 Accused Arrested"
+      "3 UPPSC Exams"
      ]
     }
    ]
@@ -798,91 +888,69 @@
    "upsc": false,
    "items": [
     {
-     "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-     "summary": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
-     "published": "2026-12-24T02:10:17+00:00",
+     "title": "Death toll from Nepal flood disaster rises to 4,568",
+     "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+     "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+     "published": "2026-12-24T08:57:40+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2c5cd91dc03-1798069465.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/AFP__20260831__C6WT7J4__v1__HighRes__NepalDisasterFlood-1788191507.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "811785d70b2e",
-     "also": [
-      {
-       "source": "BBC News",
-       "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
-      }
-     ],
-     "category": "conflict",
-     "category_label": "War & conflict"
-    },
-    {
-     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-     "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-     "summary": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
-     "published": "2026-12-24T01:12:41+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c452f-1798063407.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "d15e94afcbd2",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-     "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
-     "published": "2026-12-24T00:40:39+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798072758.jpg?resize=1620%2C1080&quality=80",
-     "licence": "linkout",
-     "id": "341a9ba8ee67",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "US and China extend trade truce by 6 months, Trump administration says",
-     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-     "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
-     "published": "2026-12-24T00:30:20+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-23T220223Z_133756511_RC29PNACKYK4_RTRMADP_3_USA-CHINA-1798070894.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "b851bbaa2a37",
-     "also": [
-      {
-       "source": "BBC News",
-       "title": "US and China agree to extend trade truce by six months",
-       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-       "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-      }
-     ],
-     "category": "general",
-     "category_label": "General",
+     "id": "bcaa123af59b",
+     "category": "weather",
+     "category_label": "Weather & disaster",
      "figures": [
-      "6 months , Trump administration"
+      "541 people , including 38 ⁠foreigners"
      ]
     },
     {
-     "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-     "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-     "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
-     "published": "2026-12-24T00:01:20+00:00",
+     "title": "Suicide attack kills several at funeral in Pakistan",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+     "summary": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
+     "published": "2026-12-24T08:46:50+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T045954Z_1326400545_RC2QCPAKBZHR_RTRMADP_3_MALAYSIA-POLITICS-1798065493_a26479-1798070331.jpg?resize=1200%2C630&quality=80",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-PAK-2412-1798101963.png?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "5f8cf9bce19d",
-     "category": "politics",
-     "category_label": "Political controversy"
+     "id": "e5bef8caa3c8",
+     "category": "crime",
+     "category_label": "Crime",
+     "figures": [
+      "12 people have been killed"
+     ]
     },
     {
-     "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+     "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+     "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+     "summary": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
+     "published": "2026-12-24T08:25:13+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ad4fdf1658e0-1792343537.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "a2f306590831",
+     "category": "conflict",
+     "category_label": "War & conflict",
+     "figures": [
+      "7, Ukraine ’s first indigenously produced",
+      "7 missile success as a pivotal"
+     ]
+    },
+    {
+     "title": "Church vandalised ahead of Christmas in Syria",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+     "summary": "Church vandalised ahead of Christmas in Syria",
+     "published": "2026-12-24T08:22:59+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798100568.jpg?resize=1920%2C1080&quality=80",
+     "licence": "linkout",
+     "id": "60316449c55b",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
      "published": "2026-12-23T19:55:03+00:00",
@@ -903,10 +971,26 @@
    "upsc": false,
    "items": [
     {
-     "title": "Singapore bus driver shot dead by police after dramatic car chase on expressways",
+     "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+     "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+     "published": "2026-12-24T03:20:17+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+     "licence": "linkout",
+     "id": "fc78e5816415",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "$700 m settlement"
+     ]
+    },
+    {
+     "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-     "published": "2026-12-24T02:01:59+00:00",
+     "published": "2026-12-24T04:06:39+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
@@ -957,19 +1041,6 @@
      "id": "7e597994c8bc",
      "category": "general",
      "category_label": "General"
-    },
-    {
-     "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-     "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-     "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-     "published": "2026-12-23T08:04:26+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
-     "licence": "linkout",
-     "id": "a73fc226345f",
-     "category": "general",
-     "category_label": "General"
     }
    ]
   },
@@ -980,105 +1051,75 @@
    "upsc": false,
    "items": [
     {
-     "title": "331 sanitation workers died during sewer, septic tank cleaning in 5 years: government",
-     "url": "https://www.thehindu.com/news/national/331-sanitation-workers-died-during-sewer-septic-tank-cleaning-in-5-years-government/article71851341.ece",
-     "summary": "In a written reply to a question, Minister of State for Social Justice and Empowerment Ramdas Athawale said 63 such deaths were reported in 2021, 88 in 2022, 70 in 2023, 59 in 2024 and 51 in 2025",
-     "published": "2026-12-24T02:32:21+00:00",
+     "title": "Here are the big stories from Karnataka today",
+     "url": "https://www.thehindu.com/newsletter/karnataka-today/here-are-the-big-stories-from-karnataka-today/article71851840.ece",
+     "summary": "Welcome to the Karnataka Today newsletter, your guide from The Hindu on the major news stories to follow today. Curated and written by Dhiraj Shetty.",
+     "published": "2026-12-24T09:23:43+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/6gu523/article71851344.ece/alternates/LANDSCAPE_1200/iStock-1026230060.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/vfeoln/article71851622.ece/alternates/LANDSCAPE_1200/CAROY_24-8-2013_19-55-41_AYODHYA13.JPG",
      "licence": "linkout",
-     "id": "f0e9805fcae5",
+     "id": "59d656e95d50",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Kerala HC dismisses plea against permitting visually challenged student to use computer during Companies Secretary exam",
+     "url": "https://www.thehindu.com/news/national/kerala/kerala-hc-dismisses-plea-against-permitting-visually-challenged-student-to-use-computer-during-companies-secretary-exam/article71852024.ece",
+     "summary": "Institute of Company Secretaries India moved the court. Division Bench holds that since the exam has been held and the interim direction by Single Judge complied with, there was no need for it to interfere in the matter",
+     "published": "2026-12-24T09:21:25+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/news/national/kerala/j78275/article71852183.ece/alternates/LANDSCAPE_1200/Kerala%20HC%20%20%20-%20R%20K%20Nithin.jpg",
+     "licence": "linkout",
+     "id": "76530f27fe24",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha discusses GST Amendment Bills",
+     "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
+     "summary": "Banking Reforms Bill referred to Standing Committee of Finance; Opposition protests over Rahul Gandhi being stopped in Bengal",
+     "published": "2026-12-24T09:19:18+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/pz5e1z/article71851931.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000144B.jpg",
+     "licence": "linkout",
+     "id": "3f8a0c1ccc9f",
      "category": "politics",
      "category_label": "Political controversy",
      "figures": [
-      "331 sanitation workers died during sewer",
-      "5 years : government",
-      "63 such deaths were reported"
+      "4 LIVE updates: Lok Sabha discusses"
      ]
     },
     {
-     "title": "A year when Andhra Pradesh battled drought and flooding in the same agricultural hydrological year",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/a-year-when-andhra-pradesh-battled-both-drought-and-flooding-in-the-same-agricultural-hydrological-year/article71848996.ece",
-     "summary": "In 2026, the State witnessed one of the driest spells in the recent El Nino years, due to unequal distribution of rainfall, resulting in abundance for some regions and prolonged dry spells for others",
-     "published": "2026-12-24T02:26:33+00:00",
+     "title": "DSC examinations in Kurnool from December 26 at nine centres for 19,812 candidates",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/dsc-examinations-in-kurnool-from-december-26-at-nine-centres-for-19812-candidates/article71852076.ece",
+     "summary": "The tests to fill 404 teacher posts will be held in two sessions a day for 14 days",
+     "published": "2026-12-24T08:43:42+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/j74to2/article71849508.ece/alternates/LANDSCAPE_1200/vjkvg-agri%206.JPG",
+     "image": "https://th-i.thgim.com/public/incoming/yxxpid/article71357011.ece/alternates/LANDSCAPE_1200/vjkvg-group_2.JPG",
      "licence": "linkout",
-     "id": "92d2ecdc2e71",
-     "category": "weather",
-     "category_label": "Weather & disaster"
-    },
-    {
-     "title": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
-     "url": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece",
-     "summary": "The Nubra Valley, around 160 km away from Leh, is known for mesmerising sand dunes, exotic vegetables and breathtaking Nubra river and attracted 4.91 lakh tourists between January and October this year.",
-     "published": "2026-12-24T02:20:53+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/757x21/article71850360.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000293B.jpg",
-     "licence": "linkout",
-     "id": "51c70d63045c",
+     "id": "f5139d597ec7",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "160 km away from Leh, is",
-      "4.91 lakh tourists between January"
+      "19,812 candidates",
+      "404 teacher posts will be held",
+      "14 days"
      ]
     },
     {
-     "title": "Alleged sexual assault of student: Kerala High Court denies pre-arrest bail to teacher",
-     "url": "https://www.thehindu.com/news/national/kerala/alleged-sexual-assault-of-student-kerala-high-court-denies-pre-arrest-bail-to-teacher/article71850064.ece",
-     "summary": "Granting bail could lead to witness tampering, says court",
-     "published": "2026-12-24T02:01:32+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/z5qm86/article71850350.ece/alternates/LANDSCAPE_1200/Kerala-HC-hopesGHBGTNHEA.3.jpg.jpg",
-     "licence": "linkout",
-     "id": "25608f35e650",
-     "category": "crime",
-     "category_label": "Crime"
-    },
-    {
-     "title": "Congress leader Kamal Kishore murder case: key shooter held",
-     "url": "https://www.thehindu.com/news/national/punjab/punjab-congress-leaders-murder-main-accused-held-after-encounter-police-claim-son-was-real-target/article71849186.ece",
-     "summary": "Earlier, six people, including two juvenile shooters, were apprehended in connection with the murder",
-     "published": "2026-12-24T01:52:53+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/9h0fw5/article71849228.ece/alternates/LANDSCAPE_1200/20261217565L.jpg",
-     "licence": "linkout",
-     "id": "2208c6c52aa0",
-     "category": "crime",
-     "category_label": "Crime"
-    },
-    {
-     "title": "Flydubai Captain 'HERO' Smit Machchhar meets PM Modi along with family",
-     "url": "https://www.thehindu.com/news/national/flydubai-captain-hero-smit-machchhar-meets-pm-modi-along-with-family/article71851281.ece",
-     "summary": "Soon after the incident at the end of September, PM Modi had spoken to Smit Machchhar over the phone on October 2, when he was still in a hospital undergoing treatment",
-     "published": "2026-12-24T01:48:03+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/jmytqq/article71851293.ece/alternates/LANDSCAPE_1200/20261223667L.jpg",
-     "licence": "linkout",
-     "id": "a148efb5f6ee",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "2, when he was still"
-     ]
-    },
-    {
-     "title": "School assembly news headlines today- December 24: Top national, sports and world news curated for you",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc2xKWHBWXzJtWVdtbk1pRVZPVmNhZEFzWnZpMTBoQ2k2ajc0cjN4WC1QOUJGM2l5b2IzSVNwcTVQbWJDdEdESmtTVWZjWmFtcXBYOXoxTVpYM1JOdmdFaTVWcEdaX1RKSGRKSTQ5dWV4TF9kNnRUQ1AwVWNHckMwOW9UVG9ncllrbndhUnlYVHQ1ZzRSbGtvbURhUTRZSndlMzE1eEozUHd6cEs1MTVGVDkyeHJZQlRLWHczUmN4UHZCZnBITi1McFExajV1VHRzX0twMHJmelBKWkVwSTdENGlEZmg0ejA?oc=5",
-     "summary": "School assembly news headlines today- December 24: Top national, sports and world news curated for you India Today",
-     "published": "2026-12-23T11:31:08+00:00",
-     "source": "India Today",
+     "title": "School assembly headlines for December 24: Check top India, international, business, sports and education",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOY0dGN1FwNjFHTjllYUdaWjF1bGhOejIzQ2JGT1A1S2VjZzlBR0VWRzl5S3pnblcxQW9JOEN2MTFEQVpWeldUNGM5QUJMMWdkbUFqUXQ0ci1vZG1ha0s3YXFTd3AtRGRXaDFtTHg5TEZmS0g4ck02Mk01R0NCQzgzcHVoSUo2NkhRdzNaYVJSOERwNk12NHoybFk2TWgtQ08tRHowd0ZfZTNzNzlCN0Z1aU1JU2UzS0xnWXVzY0l2WnhUMlhzZmcyVjF1VjdCcVI4UFpzV2Exd1pPVm1iZEJaUVVqdE1IbXpyUDJFWTExbk9uSDMyS2I3RC1HNjk5bmFyeEE0WW1vc0zSAY4CQVVfeXFMTmk3ZUFDVlBVelp2bXB3LXRrLWJkZzIyaVNaSXEyUEQ0WmRHWE0tMld2a1h4VDZUaFJrampUU2NiUnRXM0lnQ1pzNHdabmxMV0NfaTRQODhfR2p4SmFpSkVWX0VZN3RMV2NBWndfYVZyb1JVSURfV2M1UDI1Y21qY3A1cFZlaFJpY3pfXzlhbUwwUnlTeHd6bEIxWWFQVVRQQ0RkUlppNTRiYm5qQlF6MEJfbU5oWmw1a3JISWw1ZldFN0JyeEo3aVprc2NhT2VmQU5FY3QyQWx2NXFSTUJhN1RNaTBmTTBCVUFKV2ZzcXNFT0t2Z2FiVVV3WVVXSkE2cmg5MTNqM2JTSmxoQi1n?oc=5",
+     "summary": "School assembly headlines for December 24: Check top India, international, business, sports and education The Economic Times",
+     "published": "2026-12-23T12:43:08+00:00",
+     "source": "The Economic Times",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "98ea30fa2c21",
+     "id": "1032d849f610",
      "category": "politics",
      "category_label": "Political controversy"
     }
@@ -1091,10 +1132,67 @@
    "upsc": true,
    "items": [
     {
+     "title": "Government Stock - Auction Results: Cut-off",
+     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64249",
+     "summary": "",
+     "published": "2026-12-24T00:00:00+00:00",
+     "source": "Reserve Bank of India",
+     "image": "https://rbi.org.in/images/Twitter_New.png",
+     "licence": "linkout",
+     "id": "9409f12fe363",
+     "upsc": {
+      "papers": [
+       "GS-II — Governance"
+      ],
+      "terms": [],
+      "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
+     },
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Result of Underwriting Auction conducted on December 24, 2026",
+     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64248",
+     "summary": "",
+     "published": "2026-12-24T00:00:00+00:00",
+     "source": "Reserve Bank of India",
+     "image": "https://rbi.org.in/images/Twitter_New.png",
+     "licence": "linkout",
+     "id": "d31c62bc54ac",
+     "upsc": {
+      "papers": [
+       "GS-II — Governance"
+      ],
+      "terms": [],
+      "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
+     },
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Money Market Operations as on December 23, 2026",
+     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64247",
+     "summary": "",
+     "published": "2026-12-24T00:00:00+00:00",
+     "source": "Reserve Bank of India",
+     "image": "https://rbi.org.in/images/Twitter_New.png",
+     "licence": "linkout",
+     "id": "c641e8f83b63",
+     "upsc": {
+      "papers": [
+       "GS-II — Governance"
+      ],
+      "terms": [],
+      "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
+     },
+     "category": "money",
+     "category_label": "Money & scams"
+    },
+    {
      "title": "Treasury Bills: Full Auction Result",
      "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64246",
      "summary": "",
-     "published": "2026-12-23T00:00:00+00:00",
+     "published": "2026-12-24T00:00:00+00:00",
      "source": "Reserve Bank of India",
      "image": "https://rbi.org.in/images/Twitter_New.png",
      "licence": "linkout",
@@ -1113,7 +1211,7 @@
      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
      "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64245",
      "summary": "",
-     "published": "2026-12-23T00:00:00+00:00",
+     "published": "2026-12-24T00:00:00+00:00",
      "source": "Reserve Bank of India",
      "image": "https://rbi.org.in/images/Twitter_New.png",
      "licence": "linkout",
@@ -1127,75 +1225,8 @@
      },
      "category": "politics",
      "category_label": "Political controversy"
-    },
-    {
-     "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
-     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64244",
-     "summary": "",
-     "published": "2026-12-23T00:00:00+00:00",
-     "source": "Reserve Bank of India",
-     "image": "https://rbi.org.in/images/Twitter_New.png",
-     "licence": "linkout",
-     "id": "48c239c6bebb",
-     "upsc": {
-      "papers": [
-       "GS-III — Economy"
-      ],
-      "terms": [
-       "VRR"
-      ],
-      "prompt": "Note the what, the who-issues-it and the date — GS-III answers score on specifics, not adjectives."
-     },
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 24, 2026",
-     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64243",
-     "summary": "",
-     "published": "2026-12-23T00:00:00+00:00",
-     "source": "Reserve Bank of India",
-     "image": "https://rbi.org.in/images/Twitter_New.png",
-     "licence": "linkout",
-     "id": "e73cf58dab4f",
-     "upsc": {
-      "papers": [
-       "GS-II — Governance"
-      ],
-      "terms": [],
-      "prompt": "Note the what, the who-issues-it and the date — GS-II answers score on specifics, not adjectives."
-     },
-     "category": "money",
-     "category_label": "Money & scams",
-     "figures": [
-      "₹33,000 crore on December 24, 2026"
-     ]
-    },
-    {
-     "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
-     "url": "https://rbi.org.in/BS_PressReleaseDisplay.aspx?prid=64242",
-     "summary": "",
-     "published": "2026-12-23T00:00:00+00:00",
-     "source": "Reserve Bank of India",
-     "image": "https://rbi.org.in/images/Twitter_New.png",
-     "licence": "linkout",
-     "id": "4b7a7b34ff08",
-     "upsc": {
-      "papers": [
-       "GS-III — Economy"
-      ],
-      "terms": [
-       "RBI",
-       "VRR",
-       "LAF"
-      ],
-      "prompt": "Note the what, the who-issues-it and the date — GS-III answers score on specifics, not adjectives."
-     },
-     "category": "general",
-     "category_label": "General"
     }
-   ],
-   "stale": true
+   ]
   },
   {
    "id": "editorial",
@@ -1434,150 +1465,6 @@
       "70 years , debating with Brazilian",
       "94 Originally published on Global Voices"
      ]
-    },
-    {
-     "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
-     "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
-     "summary": "When Nigerians do not upload their own pictures or content, someone else may end up telling the story, or nobody will. The internet does not wait.",
-     "published": "2026-12-23T08:06:07+00:00",
-     "source": "Global Voices",
-     "byline": "Guest Contributor",
-     "image": "https://globalvoices.org/wp-content/uploads/2026/12/Skywater-800x450.webp",
-     "licence": "cc-by",
-     "body": [
-      {
-       "kind": "p",
-       "text": "The Wikimedia User Group Nigeria is the Nigerian group of volunteers who curate content on Wikipedia and its sister websites."
-      },
-      {
-       "kind": "p",
-       "text": "Originally published on Global Voices"
-      },
-      {
-       "kind": "p",
-       "text": "A view of the Lagos city sky. Image by Ernestblinqz via Wikimedia Commons (CC BY-SA 4.0)."
-      },
-      {
-       "kind": "p",
-       "text": "This post by Fatima Zahra Yahaya is part of Global Voices’ December 2026 Spotlight series, “Digital communities.” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights, will explore the multiverse of digital communities — starting with our own. You can support this coverage by donating here."
-      },
-      {
-       "kind": "p",
-       "text": "A photo of the Court of Appeal in Lagos sits on Wikimedia Commons, a website where anyone can share photos that can be used for free. A volunteer called King ChristLike took the photo and uploaded it in November 2024 for a photo contest. Anyone can use it, as long as they give him credit. In November 2026, Global Voices used it in a story about justice in Nigeria."
-      },
-      {
-       "kind": "p",
-       "text": "Behind that one photo is a movement few people ever think about — a group of volunteers who are working to put Nigeria on the internet, one picture at a time."
-      },
-      {
-       "kind": "p",
-       "text": "Those looking for a clear, free-to-use photo of a place in Nigeria online will often struggle. After all, the internet only remembers what people take the time to upload, and Africa is significantly underrepresented online. This is especially true for non-urban areas."
-      },
-      {
-       "kind": "p",
-       "text": "In Lagos, this is a real problem. At a webinar covered by The Guardian, a local news outlet in Nigeria, a leader of Wikimedia User Group Nigeria spoke about issues facing the state’s tourism sites. He said Lagos has over 160 sites, and that over 70 percent need more media attention. The reason is simple. Many sites get little attention, so fewer people know they exist."
-      },
-      {
-       "kind": "h",
-       "text": "Who is fixing it?"
-      },
-      {
-       "kind": "p",
-       "text": "Wikipedia, one of the world’s most visited websites, is a free online encyclopedia that anyone can edit and contribute to. The Wikimedia Foundation is the organization behind Wikipedia and its sister projects, including Wikimedia Commons, Wikidata, and Wiktionary."
-      },
-      {
-       "kind": "p",
-       "text": "When a photographer uploads a photo to Wikimedia Commons, it becomes available under a free license. In simple words, it means anyone can copy it, share it, and change it. There is one rule: they must give the photographer credit. For the Court of Appeal photo, that rule is written on its Commons page. This allows schools, newspapers, researchers, or students to use high-quality photos without paying for them."
-      },
-      {
-       "kind": "p",
-       "text": "While the foundation provides the technical and organizational infrastructure, individual volunteers and affiliated organizations, such as Wikimedia chapters, thematic organizations, and user groups, write and curate the content on these platforms. The Wikimedia User Group Nigeria is the Nigerian group of volunteers who curate content on Wikipedia and its sister websites."
-      },
-      {
-       "kind": "p",
-       "text": "Together with the Lagos State Government, they are running a project to document and preserve the state’s heritage sites, culture, and festivals online. According to the project page, it was the first time a state government in Nigeria, and in Africa, placed a Wikipedia expert inside its tourism ministry."
-      },
-      {
-       "kind": "p",
-       "text": "A photowalk in Badagry, Nigeria, on February 8, 2025, where Wikimedia Nigeria photographers documented the identified tourist sites in Badagry as part of the photo contest. Image via Wikimedia Commons’ user Ridzaina. License CC BY-SA 4.0."
-      },
-      {
-       "kind": "p",
-       "text": "The plan has three parts: first, hold photo contests, so people are encouraged to take good pictures of tourist spots; second, host edit-a-thons, where volunteers meet to edit and improve Wikipedia pages; third, set up plaques at the sites with a link to the Wikipedia page, so a visitor can read the story right there. The Guardian also reported that the project launched a writing contest for journalists, with prizes for the best three published stories."
-      },
-      {
-       "kind": "p",
-       "text": "The Court of Appeal photo came from one of these contests. Its Commons page says it was uploaded as part of the Wiki Imagine Lagos Photography Contest."
-      },
-      {
-       "kind": "h",
-       "text": "Beyond Lagos"
-      },
-      {
-       "kind": "p",
-       "text": "It’s not just Lagos that is benefiting from the Wikipedia partnership."
-      },
-      {
-       "kind": "p",
-       "text": "In March 2026, the Igala Wikimedia Community joined Wiki Loves Africa, an annual contest where Africans share photos, videos, and sounds of their own culture for free on Wikimedia Commons. They held a Zoom training on March 13, teaching people about the Wikimedia Foundation and its mission. The next day, they held a meetup at Enspire Hub in Maitama, Abuja. They taught people how to open an account on Wikimedia Commons, take good photos, and upload them. By the end, they had uploaded more than 230 photographs and audio files to Commons."
-      },
-      {
-       "kind": "p",
-       "text": "At the end of the campaign, the organizers awarded prizes to the best photos, according to a Wikimedia blog post. The winning photos show rituals and everyday life in Nigeria. These are things that could easily go undocumented. Now anyone in the world can see them, learn about them, and use them for free."
-      },
-      {
-       "kind": "p",
-       "text": "The second-place winner of the WLA 2026 Igala community photo contest. People selling at Mararaba Market in Abuja. Image from Wikimedia Commons’ user CalebTokula6. License CC BY-SA 4.0."
-      },
-      {
-       "kind": "h",
-       "text": "Challenges the Wikimedia Nigeria community faces"
-      },
-      {
-       "kind": "p",
-       "text": "The work is not perfect. Most of these contributors are volunteers who give their time and effort without compensation. With a free license, the photographer doesn’t receive payment but gets credit each time someone uses the photo. Contests and training days also depend on people who have a phone, data, and free time. That means some places and people may still be left out."
-      },
-      {
-       "kind": "p",
-       "text": "But the challenges go beyond taking pictures. Keeping volunteers involved over time is another difficulty. People may join a project and attend training, but keeping their interest over the years takes constant effort. In its grant plan, Wikimedia Nigeria says volunteer retention is one of the major challenges facing its community, and that it will design incentives to encourage members."
-      },
-      {
-       "kind": "p",
-       "text": "There is also the challenge of skills. Knowing how to take a photograph is only one part of the work. A Wikimedia community post on Wiki Loves Africa says many new participants struggle with photo editing and copyright rules, and that safety issues and gender stereotypes can keep women away. The Yoruba Wikimedians User Group says new contributors often drop out early because of limited guidance, low confidence, and unfamiliarity with community rules."
-      },
-      {
-       "kind": "p",
-       "text": "Resources and teamwork are a problem too. At an anniversary event reported by ThisDay, the president of Wikimedia Nigeria’s Anambra network named participation, continuity, resources, documentation, volunteer retention, and coordination among the challenges the network faces."
-      },
-      {
-       "kind": "p",
-       "text": "Despite all these challenges, some volunteers continue to do this work because when Nigerians do not upload their own pictures or content, someone else may end up telling the story, or nobody will. The internet does not wait."
-      },
-      {
-       "kind": "p",
-       "text": "The 1st prize winner of the Wiki Loves Africa overall photo contest 2026. Photo titled “Devotion in Prayer” by Ebrahim Kandel (Egypt). License CC BY-SA 4.0. This contest is one of Wiki Loves Africa’s many strategies to keep volunteers engaged."
-      },
-      {
-       "kind": "h",
-       "text": "What could come next?"
-      },
-      {
-       "kind": "p",
-       "text": "The Lagos project offers a model for how the government and volunteers can work together. Other states, schools, universities, and libraries can do the same. They can run a photo day, teach students how to upload to Commons, and plan contests for their own heritage sites. A training day can be as simple as a Zoom call, like the one the Igala group held."
-      },
-      {
-       "kind": "p",
-       "text": "Anyone in Nigeria with a phone and some free time can join. Whether it’s a court building, a market, a street, a festival — a clear photo shared for free, with credit, adds one more piece of Nigeria to the internet."
-      },
-      {
-       "kind": "p",
-       "text": "The Court of Appeal photo is proof. One volunteer took one picture. Later, it helped tell a story about justice. That is what a digital community does. It builds something small that others can use."
-      }
-     ],
-     "publisher": "Global Voices",
-     "id": "3a6a09ec26f1",
-     "category": "human",
-     "category_label": "Human interest"
     }
    ]
   },
@@ -1747,20 +1634,12 @@
      "title": "US and China agree to extend trade truce by six months",
      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-     "published": "2026-12-24T00:39:29+00:00",
+     "published": "2026-12-24T04:50:47+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
      "licence": "linkout",
      "id": "46d73c7ec340",
-     "also": [
-      {
-       "source": "Al Jazeera",
-       "title": "US and China extend trade truce by 6 months, Trump administration says",
-       "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-       "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027."
-      }
-     ],
      "category": "tech",
      "category_label": "AI & technology"
     },
@@ -1776,6 +1655,22 @@
      "id": "ffc880ae83ad",
      "category": "money",
      "category_label": "Money & scams"
+    },
+    {
+     "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+     "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+     "published": "2026-12-24T03:20:17+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+     "licence": "linkout",
+     "id": "fc78e5816415",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "$700 m settlement"
+     ]
     },
     {
      "title": "Why new US chip controls will be all but impossible to enforce",
@@ -1804,72 +1699,52 @@
      "category_label": "AI & technology"
     },
     {
-     "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-     "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-     "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-     "published": "2026-12-23T03:03:02+00:00",
-     "source": "BBC News",
+     "title": "ICICI Life India Leaders Advantage Fund launched for NRIs: GIFT City route, dollar investments, NFO date and more",
+     "url": "https://www.livemint.com/money/personal-finance/icici-life-india-leaders-advantage-fund-launched-for-nris-gift-city-route-dollar-investments-nfo-date-and-more-11798103275223.html",
+     "summary": "ICICI Life Insurance has launched a dollar-denominated India Leaders Advantage Fund for NRIs through GIFT City. Offered under its Global Wealth Accelerator ULIP, the fund invests in over 160 large- and mid-cap Indian companies across 11 sectors.&nbsp;",
+     "published": "2026-12-24T09:29:04+00:00",
+     "source": "Mint",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/24/600x338/ICICI_Life_NRI_Fu_GIFT_City_Route_1798104005952_aVtu_1798104015189_ZtA6_8eb2c135-f14a-4ef9-aa34-97893910c3a6_3Rh4.png",
      "licence": "linkout",
-     "id": "de12a778f5c0",
-     "category": "celebrity",
-     "category_label": "Celebrity",
+     "id": "366f2a39907d",
+     "category": "general",
+     "category_label": "General",
      "figures": [
-      "$10bn for first time since"
+      "160 large - and mid-cap Indian",
+      "11 sectors"
      ]
     },
     {
-     "title": "Demonetisation cash deposits: ITAT Pune grants ₹5 lakh relief but sustains ₹35.96 lakh addition over unexplained funds",
-     "url": "https://www.livemint.com/money/personal-finance/demonetisation-cash-deposits-itat-pune-grants-5-lakh-relief-but-sustains-35-96-lakh-addition-over-unexplained-funds-11797963945355.html",
-     "summary": "The ITAT Pune has granted ₹5 lakh relief in a demonetisation cash deposit case but sustained a ₹35.96 lakh addition under Section 69A. The ruling highlights why earlier bank withdrawals alone may not explain subsequent cash deposits.",
-     "published": "2026-12-24T01:00:20+00:00",
+     "title": "Santa rally without stock picking: How index mutual funds and ETFs delivered returns during these days over last 10 yrs",
+     "url": "https://www.livemint.com/money/personal-finance/santa-rally-without-stock-picking-how-index-mutual-funds-and-etfs-delivered-returns-during-these-days-over-last-10-yrs-11798098063512.html",
+     "summary": "Axis Capital's 10-year analysis shows that small-cap and mid-cap indices outperformed the Nifty 50 during the 23 December-5 January Santa Claus Rally window. Metals and real estate led sectoral indices, offering insights for investors tracking passive mutual funds and ETFs.",
+     "published": "2026-12-24T08:59:22+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/22/600x338/legal_1797964242418_oBbi_1797964242525_DO2C_495fea3b-ecc6-4a9e-a6c2-0a27510a77d5_0riS.jpg",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/24/600x338/Santa_Claus_Rally__Festive_Market_Growth_179810232_1798102354010_TEL8_1798102354176_Kzk6_c3b877d5-b8c6-45bc-a5f2-2212d05aaa9b_htFe.png",
      "licence": "linkout",
-     "id": "98ada316f143",
+     "id": "92747cb3ba23",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "50 during the 23 December-5 January"
+     ]
+    },
+    {
+     "title": "CM Kamal Yojana: Which documents are required to get ₹20,000 — Is Aadhaar-bank account linking mandatory? Know here",
+     "url": "https://www.livemint.com/money/cm-kamal-yojana-which-documents-are-required-to-get-rs-20-000-is-aadhaar-bank-account-linking-mandatory-know-here-11798101603885.html",
+     "summary": "CM Kamal Yojana: With no specific registration deadline announced yet, eligible women can continue to apply for the CM-Kamal Yojana scheme. Here's the full list of important documents that one must not forget while applying for the scheme:",
+     "published": "2026-12-24T08:54:12+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/24/600x338/CM_Kamal_Yojana_Aadhaar_Bank_Linkage_1798102288887_Jves_1798102293665_zenf_cbb69f4d-c53c-431b-8f96-3581dc89eed4_6wld.png",
+     "licence": "linkout",
+     "id": "dccac5672fff",
      "category": "money",
      "category_label": "Money & scams",
      "figures": [
-      "₹5 lakh relief but sustains ₹35",
-      "₹35.96 lakh addition over unexplained funds",
-      "₹5 lakh relief in a demonetisation",
-      "₹35.96 lakh addition under Section 69A"
-     ]
-    },
-    {
-     "title": "CM Kamal Yojana: Got the first ₹10,000? Check what women must do to get the second instalment for eligible women in UP",
-     "url": "https://www.livemint.com/money/personal-finance/cm-kamal-yojana-got-the-first-10-000-check-what-women-must-do-to-get-the-second-instalment-for-eligible-women-in-up-11798046026943.html",
-     "summary": "Women who received the first ₹10,000 under UP's CM Kamal Yojana must select an income-generating activity and complete relevant skill training to qualify for the second ₹10,000 instalment.",
-     "published": "2026-12-23T18:02:49+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/23/600x338/w_1798046338627_yi0M_1798046342035_FeMc_dc869c97-ea17-41b3-8f7d-e72eb21583e3_K7AC.png",
-     "licence": "linkout",
-     "id": "d1c70839dd46",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "₹10,000 ? Check what women",
-      "₹10,000  under UP's CM Kamal",
-      "₹10,000  instalment"
-     ]
-    },
-    {
-     "title": "Relief for merchants? UPI MDR rollout for transactions above ₹2,000 put on hold; no fresh date announced yet",
-     "url": "https://www.livemint.com/money/relief-for-merchants-upi-mdr-rollout-for-transactions-above-rs-2-000-put-on-hold-no-fresh-date-announced-yet-11798046480519.html",
-     "summary": "The government has deferred the planned Merchant Discount Rate framework for some UPI transactions and has not set a new implementation date. The proposal would charge merchants for certain high-value transactions, while keeping personal payments and specified small-merchant transactions exempt.",
-     "published": "2026-12-23T17:31:26+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/23/600x338/upi_1798046778336_iYv0_1798046778567_TgtX_d739eece-c537-47d5-9cb7-576e493dcbad_TZIp.png",
-     "licence": "linkout",
-     "id": "0258bed1751d",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "₹2,000  put on hold; no"
+      "₹20,000  — Is Aadhaar-bank account"
      ]
     }
    ]
@@ -1887,17 +1762,9 @@
      "published": "2026-12-23T23:54:02+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
      "licence": "linkout",
      "id": "c585becafe0e",
-     "also": [
-      {
-       "source": "Al Jazeera",
-       "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-       "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-       "summary": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service."
-      }
-     ],
      "category": "conflict",
      "category_label": "War & conflict"
     },
@@ -1928,6 +1795,19 @@
      "category_label": "AI & technology"
     },
     {
+     "title": "How small language models can help bridge Africa’s AI language gap",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGRWSjdvUnVIMmhacTRmWUtvQmxMNEoxeDFYWVZ4QWd3OVBYalFQclBRSlpVRlFLemFoM3ZCYnVXTFBHS2Z0bms5UjZXMzEwQ3NWRm5zdEc3RnF6MEI3dGZTbndXWWs5dlcxdFlQRExDdzFHcTdVY1BCWTMxSHRCbmJXXzJnNG1XbDRqUWg1N1lTRzctd3NlUVBpLWRmX0c1UGUxRVJ3VldlV3doalE?oc=5",
+     "summary": "How small language models can help bridge Africa’s AI language gap World Economic Forum",
+     "published": "2026-12-23T19:21:33+00:00",
+     "source": "World Economic Forum",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "9ce18e19c59f",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
      "title": "Fearing the technology they spent years helping to create",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemtpVUw3bXVIUEY4TFg2S0tZNzJWS3IzSmFHVE9xdlBMMWUtV3JFXzQ1bzRRVW43VkttRERaYXdxYUQ1NV9xMjZ3WGd2VXYwWkRuZG5mTGNXdmdrQ0tuc3BrVEYzeGFla3pOS0h4Wl9qcWN3OXRaejIzeHE2YmVmRUlNRXRHZlg5ZnpTM0lTQVpoekZLOFVGdGdqR0ZRQQ?oc=5",
      "summary": "Fearing the technology they spent years helping to create The World from PRX",
@@ -1941,6 +1821,19 @@
      "category_label": "General"
     },
     {
+     "title": "'Models surpass humans': Sam Altman seeks federal agency to regulate AI",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTG9Lb1NIVGlPNVlQV1VFbExlUEZxUXQzVkFLbzlHcUk4cHJrQkR1bmlyQmhHbEVPd1dOUTVEQkN4VEtDUXp1NHZURnBfT1cwWjI3UkszamdtQ2t0VlhpeDRoeEtqNzFwdVg5bUlmZHJ3VmtmdmVLbkZCb19DVzhqc01xdENuSEY1TGxBMVJNZFRyejFYSFpQc3A0T0tvS2pNMHVxVUlHMjhOV0ZidjJNSUYyQ3k2WnNYekFFTlpReDQwOUlzS29xZS1QWV9MeTlBZWxsVnRRZnA2Y1h6c2JRekdjbF9kWTk5OHE5NmhZWHZaa0Fz0gH6AUFVX3lxTE8xM3MzVFpGNTVXNmdtU0JNNWtKY2x1VzRzNjhxVGZIczNHVWVwaVBsS250TEtZeUkzMU9YT2dhQ2NvSWd3RlFBdTd3ZWRvcVVrR3N3R1BPT0xFWjU3elZFdE5TNVhhMjVBU083TG5XVzZvWW9wRUFHSVFScXE0TTlYczhVeEZWemJXbDNvazNWbU9VYWhPQWVDXzFoUzREOFpTaFU2a0RyNGlCaWMtZXlXd0RXU1ZuOHg0WE5ZYXlmVThrRDBKREtENnpmSWRudVhiOVkwdUdPc1V0QkMzXzFqRy15bmlueHJoMmp0eUxyb1pTVGpHbTdwOEE?oc=5",
+     "summary": "'Models surpass humans': Sam Altman seeks federal agency to regulate AI Business Standard",
+     "published": "2026-12-24T04:02:42+00:00",
+     "source": "Business Standard",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "01b85d522367",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
      "title": "Artificial intelligence and the value of thinking for oneself",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTndYZEFXUzExN3liQlhkaG53bFdUOEVnSmlfREpmWDBSUzM2ZDc4S3hLd256RE5XM21iajMyQjNpRmFYLVQtYjBLbUdKM1FTM3N1VVFGUzA0V2EwR2gxNFBQbUdkRXhwcmxDRjJxRUhSbWdzaTVySEo5UE5NaHdWMXlzcGFjc1dEWWQ4VjZqOWI0VEpnbVVtdg?oc=5",
      "summary": "Artificial intelligence and the value of thinking for oneself Latinoamérica 21",
@@ -1952,22 +1845,6 @@
      "id": "d9b81034cfa5",
      "category": "tech",
      "category_label": "AI & technology"
-    },
-    {
-     "title": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVBGVm94VWx0SGx4NUoxWE1NT0NoWWpDVE85OVZjbTJpaDdNSDE3dl9uNkMzUGQzWExKcHJlaU5nclFlcWZudzZYeXptdHdHcTc3TWxhSWJnSHJFZHFjdHNkYlVycFhib3k1dzVKVjBpOXZuaHBLZmtUV3g2Qnl0elkySkxWZy1abUgtdER5a3JIYXpRYlZCdw?oc=5",
-     "summary": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026 Nasdaq",
-     "published": "2026-12-23T12:00:00+00:00",
-     "source": "Nasdaq",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "b10e6583940c",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "figures": [
-      "5 Artificial Intelligence ETFs that Have"
-     ]
     }
    ]
   },
@@ -1978,54 +1855,60 @@
    "upsc": false,
    "items": [
     {
-     "title": "\"Double Standards\": Multan Sultans Owner Gohar Shah Slams ECB Over IPL-PSL Player Rules",
-     "url": "https://sports.ndtv.com/cricket/double-standards-multan-sultans-owner-gohar-shah-slams-ecb-over-ipl-psl-player-rules-12500781#publisher=newsstand",
-     "summary": "Multan Sultans owner Gohar Shah has praised Cricket Australia over their cooperative nature and has criticised the ECB over their double standards and approach towards English players participating in overseas T20 leagues.",
-     "published": "2026-12-24T02:24:43+00:00",
+     "title": "Bayley Fuels AEW Rumors After Sharing Training Video With Top AEW Star",
+     "url": "https://sports.ndtv.com/us/wwe/bayley-fuels-aew-rumors-after-sharing-training-video-with-top-aew-star-12507558#publisher=newsstand",
+     "summary": "WWE Superstar Bayley has sparked fresh speculation about a potential jump to AEW after sharing a training clip featuring AEW star Kris Statlander and Shayna Baszler on December 23, just days after trademarking her old ring name.",
+     "published": "2026-12-24T07:45:22+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/u15qphc_-harry-brook-fastest-fifty_625x300_21_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/7wlj9u21p_bayley-net-worth-in-2026-wwe-contract-and-free-agency_625x300_05_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "dc6f11b0abbb",
-     "category": "sports",
-     "category_label": "Sports"
+     "id": "87b6949d2613",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "23, just days after trademarking her"
+     ]
     },
     {
-     "title": "Paris Olympics Doubles Gold Medalist John Peers To Retire From Tennis After Australian Open",
-     "url": "https://sports.ndtv.com/tennis/paris-olympics-doubles-gold-medalist-john-peers-to-retire-from-tennis-after-australian-open-12506412#publisher=newsstand",
-     "summary": "Olympic doubles gold medalist John Peers says he plans to retire following the Australian Open after making one last attempt to add to his four Grand Slam doubles tennis titles.",
-     "published": "2026-12-24T02:13:38+00:00",
+     "title": "Sol Ruca Sets Her Sights On Reclaiming The WWE Women's Intercontinental Gold",
+     "url": "https://sports.ndtv.com/us/wwe/sol-ruca-sets-her-sights-on-reclaiming-the-wwe-womens-intercontinental-gold-12507575#publisher=newsstand",
+     "summary": "Former WWE Women's Intercontinental Champion Sol Ruca has joined Lyra Valkyria and Lola Vice in the January 11 ladder match on RAW. The three stars will compete for the vacant championship in Chicago after IYO SKY was forced to relinquish her title.",
+     "published": "2026-12-24T07:45:18+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/egykxmv4n_cs_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/gi53nxhtp_sol-ruca_625x300_24_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "ca73eba8114d",
+     "id": "2bc097bc5f75",
      "category": "sports",
-     "category_label": "Sports"
+     "category_label": "Sports",
+     "figures": [
+      "11 ladder match on RAW"
+     ]
     },
     {
-     "title": "Cristiano Ronaldo Scores 992nd Career Goal, Labelled \"Best In The World\"",
-     "url": "https://sports.ndtv.com/football/cristiano-ronaldo-scores-992nd-career-goal-labelled-best-in-the-world-12506516#publisher=newsstand",
-     "summary": "Cristiano Ronaldo scored his 992nd career goal as Al Nassr lifted the Saudi Super Cup title.",
-     "published": "2026-12-24T02:10:30+00:00",
+     "title": "AEW Ready To Offer Huge Money For Bayley As Her Former WWE Champion’s Contract Expires Within Weeks",
+     "url": "https://sports.ndtv.com/us/wwe/aew-ready-to-offer-huge-money-for-bayley-as-her-former-wwe-champion-s-contract-expires-within-weeks-12507458#publisher=newsstand",
+     "summary": "AEW is reportedly prepared to offer Bayley a lucrative contract with major plans for Revolution 2027 if she leaves WWE. However, WWE is actively negotiating to keep the former Women's Champion before her current deal expires within weeks.",
+     "published": "2026-12-24T07:38:12+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/85ypiwm5b_cristiano-ronaldo-afp_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/6kk55v18y_bayley_625x300_10_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "eda219436cf7",
+     "id": "461ccccb9637",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "\"There Should Never Have Been Any\": Harsha Bhogle On Shreyas Iyer Getting ODI Captaincy vs Zimbabwe",
-     "url": "https://sports.ndtv.com/cricket/harsha-bhogle-lauds-selectors-after-shreyas-iyer-named-india-captain-for-zimbabwe-odis-12503430#publisher=newsstand",
-     "summary": "India's squad for the upcoming three-match ODI series against Zimbabwe was announced on Wednesday, with Shreyas Iyer named captain.",
-     "published": "2026-12-24T01:16:35+00:00",
+     "title": "Mercedes Mone Challenges AEW Rivals Ahead Of the Revolution 2027 Stadium Show",
+     "url": "https://sports.ndtv.com/us/wwe/mercedes-mone-challenges-aew-rivals-ahead-of-the-revolution-2027-stadium-show-12507495#publisher=newsstand",
+     "summary": "Mercedes Mone has laid out her plans for AEW Revolution 2027 at SoFi Stadium. The Women's World Champion wants to main event the show as rumors continue to swirl about a possible AEW move for her longtime friend and WWE star Bayley.",
+     "published": "2026-12-24T07:38:09+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/33objzewi_shreyas-iyer-afp_625x300_24_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/zuqk3syhh_mercedes-mone_625x300_05_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "d61787e55656",
+     "id": "514d262d0ffe",
      "category": "general",
      "category_label": "General"
     }
@@ -2038,85 +1921,46 @@
    "upsc": false,
    "items": [
     {
-     "title": "Five of Clint Eastwood's essential films and how to watch them",
-     "url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss",
-     "summary": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.",
-     "published": "2026-12-23T17:53:00+00:00",
+     "title": "How a small audio drama studio is landing big names",
+     "url": "https://www.bbc.co.uk/news/articles/cmlydqkk7gdko?at_medium=RSS&at_campaign=rss",
+     "summary": "Miriam Margolyes, Tom Baker and Alfred Molina are among the stars behind the mic at the Luton studio.",
+     "published": "2026-12-24T06:46:25+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9308/live/942787d0-fef4-11f1-b2da-2b3f653cd9b4.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab78/live/b7979360-ff65-11f1-b462-6bbda1ac84cb.jpg",
      "licence": "linkout",
-     "id": "38d51d732b88",
-     "category": "celebrity",
-     "category_label": "Celebrity"
+     "id": "5d4706fdb765",
+     "category": "general",
+     "category_label": "General"
     },
     {
-     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-     "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-     "published": "2026-12-23T16:02:19+00:00",
+     "title": "Oh yes it is! Panto proving a lifeline for theatres",
+     "url": "https://www.bbc.co.uk/news/articles/cm0ev3nd7qqgo?at_medium=RSS&at_campaign=rss",
+     "summary": "Every boo and cheer, and every ticket sold, gives support throughout the year, theatres tell the BBC.",
+     "published": "2026-12-24T06:24:36+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7999/live/feddcb50-fae1-11f1-9a3b-5d1eca5dc5f4.jpg",
      "licence": "linkout",
-     "id": "9acd6ed2620f",
-     "category": "celebrity",
-     "category_label": "Celebrity",
+     "id": "f9c3fd6375f8",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Tracy Beaker star's struggle with perimenopause at 34",
+     "url": "https://www.bbc.co.uk/news/articles/c5n4e0ede7ewo?at_medium=RSS&at_campaign=rss",
+     "summary": "Dani Harmer says an important lesson has been to have the confidence to advocate for herself.",
+     "published": "2026-12-24T06:28:22+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/156f/live/bf460550-f8cc-11f1-9c22-6372077a69e0.jpg",
+     "licence": "linkout",
+     "id": "f18e8cf16bc1",
+     "category": "human",
+     "category_label": "Human interest",
      "figures": [
-      "96. Arnold Schwarzenegger is among"
+      "34. Dani Harmer says an important"
      ]
-    },
-    {
-     "title": "Charli XCX denies 'hurtful' claims she ripped off another artist",
-     "url": "https://www.bbc.co.uk/news/articles/cqpvv2wezz1po?at_medium=RSS&at_campaign=rss",
-     "summary": "Sky Ferreira has accused the Brat singer of not crediting her properly on the Wuthering Heights album.",
-     "published": "2026-12-23T16:36:54+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/be34/live/eeff8660-fee7-11f1-b9c5-a5d8fb8034de.jpg",
-     "licence": "linkout",
-     "id": "3b067dffecbd",
-     "category": "celebrity",
-     "category_label": "Celebrity"
-    },
-    {
-     "title": "BBC appeals to UN against Iran after being called 'military target'",
-     "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
-     "summary": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
-     "published": "2026-12-23T20:17:22+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg",
-     "licence": "linkout",
-     "id": "f7858d30593c",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
-     "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
-     "summary": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
-     "published": "2026-12-23T05:21:15+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae51/live/b2cb4150-fe80-11f1-903c-8ff8f294da8d.jpg",
-     "licence": "linkout",
-     "id": "bf5a763fa9b1",
-     "category": "celebrity",
-     "category_label": "Celebrity"
-    },
-    {
-     "title": "Lily Collins hints Emily in Paris could return after final series",
-     "url": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o?at_medium=RSS&at_campaign=rss",
-     "summary": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.",
-     "published": "2026-12-23T04:06:40+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3be1/live/488bdf10-fdff-11f1-b16b-6d56b4275ee4.png",
-     "licence": "linkout",
-     "id": "230b654c830c",
-     "category": "general",
-     "category_label": "General"
     }
    ]
   },
@@ -2143,7 +1987,7 @@
      "title": "I struggle to eat since having cancer - Christmas is daunting",
      "url": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko?at_medium=RSS&at_campaign=rss",
      "summary": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
-     "published": "2026-12-23T23:00:04+00:00",
+     "published": "2026-12-24T06:11:50+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d84e/live/91c610d0-fa15-11f1-a427-531c3da5830f.jpg",
@@ -2164,19 +2008,6 @@
      "id": "1ae90c3ae650",
      "category": "politics",
      "category_label": "Political controversy"
-    },
-    {
-     "title": "We dreamed of a baby this Christmas - but I'll be leaving a wrapped blanket under the tree",
-     "url": "https://www.bbc.co.uk/news/articles/crvg2x24j1y1o?at_medium=RSS&at_campaign=rss",
-     "summary": "Kacey Lukins says her dream of having a baby this year was \"ripped away\" by her eighth miscarriage.",
-     "published": "2026-12-23T06:32:54+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0946/live/7962d4f0-feb2-11f1-83aa-1be806eb3ef7.jpg",
-     "licence": "linkout",
-     "id": "44c2f26e7586",
-     "category": "general",
-     "category_label": "General"
     }
    ]
   }
