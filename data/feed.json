@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:58:44.833570+00:00",
+ "generated_at": "2026-12-26T00:50:03.106293+00:00",
  "podcasts_fetched_at": "2026-12-24T02:49:22.416059+00:00",
  "markets": [
   {
@@ -79,19 +79,20 @@
    "value": 49362.0,
    "change": 4377.0,
    "changePct": 9.73,
-   "decimals": 0
+   "decimals": 0,
+   "stale": true
   }
  ],
  "topics": [
   "Haryana Panchkula",
-  "South African",
+  "Shot Dead",
   "Jazeera English",
   "News",
   "Indian",
-  "Mehbooba Kashmir",
-  "Energy Efficiency",
-  "Ukrainians Christmas",
-  "Trump Iran",
+  "Uttam Komatireddy",
+  "Congress Haryana",
+  "King Charles",
+  "Iran Yemen",
   "Sheikh Hasina"
  ],
  "sections": [
@@ -124,119 +125,122 @@
      "from_section": "Scandals & Investigations"
     },
     {
-     "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-     "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-     "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-     "published": "2026-12-25T19:26:38+00:00",
-     "source": "BBC News",
+     "title": "Man Shot Dead In Patna, Probe Underway",
+     "url": "https://www.ndtv.com/india-news/man-shot-dead-in-patna-probe-underway-12513517#publisher=newsstand",
+     "summary": "SP Prakash added that preliminary information suggests a previous dispute and that the individuals involved in the dispute may have carried out the attack.",
+     "published": "2026-12-25T23:02:56+00:00",
+     "source": "NDTV",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+     "image": "https://c.ndtvimg.com/2025-07/6ccdr44k_patna-police_625x300_19_July_25.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "387062d5072c",
+     "id": "d246b84707cc",
      "category": "crime",
      "category_label": "Crime",
-     "from_section": "Global News",
+     "from_section": "National News"
+    },
+    {
+     "title": "UP Man Kills Wife Over Affair Suspicion, Then Son Who Witnessed Murder",
+     "url": "https://www.ndtv.com/india-news/up-man-kills-wife-over-affair-suspicion-then-kills-son-who-witnessed-murder-12513471#publisher=newsstand",
+     "summary": "According to police, the bodies were discovered on Thursday morning, with the post-mortem reports indicating that both the woman and child died due to strangulation.",
+     "published": "2026-12-25T21:49:14+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2024-07/oia0qjtg_police-generic_625x300_30_July_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "15ce7057f870",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "National News"
+    },
+    {
+     "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+     "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+     "published": "2026-12-26T00:00:00+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6L2__v1__HighRes__YemenSaudiIsranUsIsraelWar-1-1798235455.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "b5c8d942cae8",
+     "category": "conflict",
+     "category_label": "War & conflict",
+     "from_section": "Global News"
+    },
+    {
+     "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+     "published": "2026-12-25T23:21:36+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+     "licence": "linkout",
+     "id": "c89fbb4aa13f",
+     "category": "conflict",
+     "category_label": "War & conflict",
+     "from_section": "Global News"
+    },
+    {
+     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+     "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+     "published": "2026-12-25T16:09:00+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
+     "licence": "linkout",
+     "id": "cb09c09c5035",
+     "category": "conflict",
+     "category_label": "War & conflict",
+     "from_section": "Global News"
+    },
+    {
+     "title": "NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy",
+     "url": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
+     "summary": "Irrigation Minister Uttam Kumar Reddy expressed satisfaction over the Centre’s approval for its expansion into a six-lane, access-controlled highway of the 226.30-km stretch of National Highway-65 at a total capital cost of ₹ 10,287.08 crore",
+     "published": "2026-12-26T00:40:44+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/news/national/telangana/uufj1t/article71857223.ece/alternates/LANDSCAPE_1200/Manmohan%20.jpeg",
+     "licence": "linkout",
+     "id": "f0583edbe68a",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "from_section": "National News",
      "figures": [
-      "33, found dead in Johannesburg"
+      "₹ 10,287.08 crore"
      ]
     },
     {
-     "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
-     "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-     "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
-     "published": "2026-12-25T19:12:43+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ebaf0-1798224624.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "38e0dc42be5c",
-     "category": "crime",
-     "category_label": "Crime",
-     "from_section": "Global News"
-    },
-    {
-     "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-     "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-     "published": "2026-12-25T20:18:38+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798229693.jpg?resize=1920%2C1080&quality=80",
-     "licence": "linkout",
-     "id": "15ff652b47f2",
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "from_section": "Global News"
-    },
-    {
-     "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-     "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-     "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-     "published": "2026-12-25T20:12:52+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2de5ac44b5d-1798170028.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "f24a7744e4a7",
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "from_section": "Global News"
-    },
-    {
-     "title": "Israeli strikes leave widespread destruction across Gaza",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-     "summary": "Israeli strikes leave widespread destruction across Gaza",
-     "published": "2026-12-25T19:15:44+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/gaza-horizontal-thumb-1798226942.jpg?resize=1920%2C1080&quality=80",
-     "licence": "linkout",
-     "id": "0b071b09790c",
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "from_section": "Global News"
-    },
-    {
-     "title": "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
-     "summary": "The former Chief Minister criticised the Centre over what she described as the \"sacrifice\" of Jammu and Kashmir's horticulture sector for geopolitical gains",
-     "published": "2026-12-25T19:32:15+00:00",
+     "title": "Congress takes organisation beyond block level in Haryana for the first time",
+     "url": "https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece",
+     "summary": "Explaining the new organisational arrangement, Rao Narender Singh told The Hindu that a “mandal” would comprise around 10 to 15 booths, with a “mandal” president appointed for each such unit",
+     "published": "2026-12-26T00:11:02+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/1nxt16/article71855876.ece/alternates/LANDSCAPE_1200/20261219231L.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/oa93yh/article71858311.ece/alternates/LANDSCAPE_1200/Screenshot%202026-03-13%20230500.png",
      "licence": "linkout",
-     "id": "c138016c2f6d",
+     "id": "0d5d5a980afb",
      "category": "politics",
      "category_label": "Political controversy",
-     "from_section": "National News"
+     "from_section": "National News",
+     "figures": [
+      "15 booths , with a “mandal”"
+     ]
     },
     {
-     "title": "511 new buses of Rajasthan Roadways flagged off in Jaipur",
-     "url": "https://www.thehindu.com/news/national/rajasthan/511-new-buses-of-rajasthan-roadways-flagged-off-in-jaipur/article71856671.ece",
-     "summary": "The Chief Minister said the AC sleeper buses, introduced for the first time, would make long-distance journey more comfortable",
-     "published": "2026-12-25T19:20:12+00:00",
-     "source": "The Hindu",
+     "title": "Pro-unification parties agree to form Northern Cyprus government",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+     "summary": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+     "published": "2026-12-25T23:50:58+00:00",
+     "source": "Al Jazeera",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/yji9r6/article71857435.ece/alternates/LANDSCAPE_1200/20261225087L.jpg",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2eeed18b38-1798237905.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "382e39fb7923",
+     "id": "827300df60d8",
      "category": "politics",
      "category_label": "Political controversy",
-     "from_section": "National News"
-    },
-    {
-     "title": "Union Minister J.P. Nadda recalls former Prime Minister Atal Bihari Vajpayee’s close association with Bengaluru",
-     "url": "https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece",
-     "summary": "The veteran leader had written several poems inside the prison, he noted.",
-     "published": "2026-12-25T19:10:48+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/6ykz16/article71857429.ece/alternates/LANDSCAPE_1200/Vajpayee.jpg",
-     "licence": "linkout",
-     "id": "565e7d0be9b9",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "from_section": "National Hotlines"
+     "from_section": "Global News"
     },
     {
      "title": "Indian-Origin CEO Charged In $5.9 Million H-1B Visa, Loan Fraud",
@@ -264,38 +268,46 @@
      ]
     },
     {
-     "title": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
-     "url": "https://www.livemint.com/money/personal-finance/fraud-prevention-rbi-brings-10-digital-payment-circulars-under-one-regulatory-framework-fastag-upi-qr-codes-covered-11798213898650.html",
-     "summary": "The consolidated framework covers several aspects of digital payments, including transaction limits for offline payments and UPI Lite, credit facilities through UPI, FASTag interoperability, QR code standardisation, fraud reporting and customer protection",
-     "published": "2026-12-25T17:17:53+00:00",
-     "source": "Mint",
+     "title": "Dwyane Wade Shares Glimpses of Christmas Snow Adventure With Family",
+     "url": "https://sports.ndtv.com/us/nba/dwyane-wade-shares-glimpses-of-familys-christmas-snow-adventure-12513334#publisher=newsstand",
+     "summary": "Dwyane Wade shared pictures and videos from a family Christmas outing at a snow-themed attraction, where the former Miami Heat star joined in on the fun.",
+     "published": "2026-12-25T21:34:40+00:00",
+     "source": "NDTV Sports",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/25/600x338/rbiupi_1798214390314_GKSl_1798214412337_iRRU_f1992e48-42e7-4a76-a3be-2be1230ebc69_vSMu.jpg",
+     "image": "https://c.ndtvimg.com/2026-11/r9hsn77vi_dwyane-wade_625x300_27_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "fe8df2d7ef80",
+     "id": "51053cc623ea",
      "category": "money",
      "category_label": "Money & scams",
-     "from_section": "Business",
-     "figures": [
-      "10 digital payment circulars under one"
-     ]
+     "from_section": "Sports"
     },
     {
-     "title": "Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put ₹9,300 crore plan on hold? What did CM say?",
-     "url": "https://www.livemint.com/money/punjab-and-haryana-hc-stays-bhagwant-manns-cash-scheme-why-did-court-put-9-300-crore-plan-on-hold-what-did-cm-say-11798202254200.html",
-     "summary": "The Punjab and Haryana High Court has stayed two Punjab government initiatives until the next hearing: a monthly assistance scheme for women and a video contest promoting it. Here's why.",
-     "published": "2026-12-25T13:32:02+00:00",
-     "source": "Mint",
+     "title": "Andre Iguodala Recalls George Karl’s Controversial Strategy Against Stephen Curry",
+     "url": "https://sports.ndtv.com/us/nba/andre-iguodala-recalls-george-karl-s-controversial-strategy-against-stephen-curry-12513313#publisher=newsstand",
+     "summary": "Andre Iguodala has recalled Denver’s physical approach against Stephen Curry and Klay Thompson during the 2013 playoffs under George Karl.",
+     "published": "2026-12-25T21:33:37+00:00",
+     "source": "NDTV Sports",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/25/600x338/Untitled_Design_1798205425746_pQqB_1798205429395_XK2d_1ce23a0b-74c7-45fb-8634-6a64080fd020_A3gt.png",
+     "image": "https://c.ndtvimg.com/2026-12/57suajnqm_stephen-curry_625x300_24_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "2da185d8048f",
+     "id": "766ad6d89a46",
      "category": "money",
      "category_label": "Money & scams",
-     "from_section": "Business",
-     "figures": [
-      "₹9,300 crore plan on hold? What"
-     ]
+     "from_section": "Sports"
+    },
+    {
+     "title": "German voice actors who fear being dubbed out of existence by AI",
+     "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+     "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+     "published": "2026-12-26T00:15:05+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+     "licence": "linkout",
+     "id": "6541381428d1",
+     "category": "celebrity",
+     "category_label": "Celebrity",
+     "from_section": "Technology"
     },
     {
      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
@@ -312,24 +324,10 @@
      "from_section": "Culture"
     },
     {
-     "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
-     "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
-     "summary": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
-     "published": "2026-12-24T21:31:04+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26e2/live/d2f304d0-ffa3-11f1-ac92-95e673322aa2.jpg",
-     "licence": "linkout",
-     "id": "bcb932ecac67",
-     "category": "celebrity",
-     "category_label": "Celebrity",
-     "from_section": "Culture"
-    },
-    {
-     "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-     "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-     "published": "2026-12-25T17:30:13+00:00",
+     "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+     "published": "2026-12-25T21:15:05+00:00",
      "source": "BBC News",
      "byline": "",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
@@ -339,21 +337,34 @@
      "category_label": "Weather & disaster",
      "from_section": "Global News",
      "figures": [
-      "200,000 without power and travel disrupted",
-      "1,800 flights are delayed and 360",
-      "360 others cancelled so far"
+      "2,700 flights have been delayed",
+      "400 cancelled so far"
      ]
     },
     {
-     "title": "The King has said artificial intelligence has the potential for “tremendous good and also for great harm” in his annual Christmas address.🎄 #NewsForYou",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXRmMHFnZFo5M1VUNDdmamhKQnp4UjVPY3pGVHJKaWZMdEhlVVBUNDFadjhVVnNqM3JmdmZPczlKMEZ0alV1SDcxZmQ2NE9ISF8wUXJZM1BIdHpJTHJDXzN2dEh5eVpUVndkdEJNaGVoWVExRDBTZ2RtR3c4WjZiMkFaT0VYY2ptOEZWTDloTG1SQkotYjlLNmpIZ1Y1bm9GZTljS2hkdnAybk5WWkFock9VMlpGeGhoRmhQMVNMRm5qREpJQkhGX054RVJ3cDhJSTdEOVJGLXVUUWhobENiWEp6dVY?oc=5",
-     "summary": "The King has said artificial intelligence has the potential for “tremendous good and also for great harm” in his annual Christmas address.🎄 #NewsForYou Facebook",
-     "published": "2026-12-25T15:10:49+00:00",
-     "source": "Facebook",
+     "title": "AI Disaster Deadlines",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+     "summary": "Four powerful people put a date on an AI disaster, all within two weeks.",
+     "published": "2026-12-25T23:31:32+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798241469.jpg?resize=1920%2C1080&quality=80",
+     "licence": "linkout",
+     "id": "cad7b98529b5",
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "Global News"
+    },
+    {
+     "title": "Pope Leo XIV warns of AI risks in Christmas Day message",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5",
+     "summary": "Pope Leo XIV warns of AI risks in Christmas Day message Mashable",
+     "published": "2026-12-25T19:52:55+00:00",
+     "source": "Mashable",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "a81117097fb5",
+     "id": "9c60c96cd37a",
      "category": "tech",
      "category_label": "AI & technology",
      "from_section": "Technology"
@@ -373,18 +384,22 @@
      "from_section": "Technology"
     },
     {
-     "title": "Artificial Intelligence in Pediatric Dentistry: Diagnostic Applications, Treatment Planning, and Emerging Technologies",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNkVQVnQ1RldLd3NfdkVmaWhLRGtITXZiSl81bVAzMVNWRnJhc05lRkVJampJeUw5X0k5dmZfZ3h2aVFHeTJFbjRTVV96VmpoMmc5dmk4cWtIYW82NjVjaXZWb056RzFHRzdRUnZ2SllMajZJanlTbXhGMVdfSkhoU3ktQy1ydy1kU3dFMDJkOVhFRV8zN3R4SHF4bjZzdmdMeVlJUzRQMEpVR01yZTRaNG94SjVJUjZ6UXFPdmV2WktaN0t0eUZOdHdVVFlBTDVnWndtdUxWZ3lwYzNYWmZpaUZZZ2NrZGdpUXc?oc=5",
-     "summary": "Artificial Intelligence in Pediatric Dentistry: Diagnostic Applications, Treatment Planning, and Emerging Technologies Cureus",
-     "published": "2026-12-25T11:03:56+00:00",
-     "source": "Cureus",
+     "title": "Former New York Knicks Coach Greg Brittenham Dies At 67 After Cancer Battle",
+     "url": "https://sports.ndtv.com/us/nba/former-new-york-knicks-coach-greg-brittenham-dies-at-67-after-cancer-battle-12513382#publisher=newsstand",
+     "summary": "Former Knicks assistant coach Greg Brittenham has died at 67 after a seven-year cancer battle, leaving behind a 20-year legacy with the New York team.",
+     "published": "2026-12-25T21:31:50+00:00",
+     "source": "NDTV Sports",
      "byline": "",
-     "image": null,
+     "image": "https://c.ndtvimg.com/2026-12/h07dg0ys2_greg-brittenham_625x300_26_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "28a7669435e0",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Technology"
+     "id": "dde634c8bcc5",
+     "category": "sports",
+     "category_label": "Sports",
+     "from_section": "Sports",
+     "figures": [
+      "67 After Cancer Battle",
+      "67 after a seven-year cancer battle"
+     ]
     },
     {
      "title": "RCB Star Shreyanka Patil Shatters World Record, Scripts Cricket History After 5 Sixes In 5 Balls",
@@ -402,37 +417,6 @@
      "figures": [
       "5 Sixes In 5 Balls"
      ]
-    },
-    {
-     "title": "Controversial Pakistan Wicketkeeper Zulqarnain Haider Retires, Signs Coaching Deal In Saudi Arabia",
-     "url": "https://sports.ndtv.com/cricket/controversial-pakistan-wicketkeeper-zulqarnain-haider-retires-signs-coaching-deal-in-saudi-arabia-12512510#publisher=newsstand",
-     "summary": "Nearly 11 years after playing his last competitive match in Pakistan's domestic circuit, former wicketkeeper-batter Zulqarnain Haider on Friday announced his retirement from all forms of cricket.",
-     "published": "2026-12-25T16:38:07+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/c7czmejrs_zulqarnain-haider_625x300_25_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "7bbd8150983a",
-     "category": "sports",
-     "category_label": "Sports",
-     "from_section": "Sports",
-     "figures": [
-      "11 years after playing his last"
-     ]
-    },
-    {
-     "title": "World Cup Winner Picks Gautam Gambhir Over MS Dhoni As Best Captain: \"Main Toh Bhakt Hun\"",
-     "url": "https://sports.ndtv.com/cricket/world-cup-winner-picks-gautam-gambhir-over-ms-dhoni-as-best-captain-main-toh-bhakt-hun-12513108#publisher=newsstand",
-     "summary": "The bowler played 192 IPL matches and picked up an equal number of wickets.",
-     "published": "2026-12-25T16:24:59+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/rejgduma6_ms-dhoni-gautam-gambhir_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "121d5840d4d1",
-     "category": "sports",
-     "category_label": "Sports",
-     "from_section": "Sports"
     },
     {
      "title": "Govt to amend law, empower NIA to probe rail sabotage",
@@ -462,7 +446,7 @@
      "url": "https://www.aljazeera.com/live/",
      "note": "24/7 world news",
      "summary": "24/7 world news",
-     "published": "2026-12-25T20:58:33.504107+00:00",
+     "published": "2026-12-26T00:49:49.866300+00:00",
      "image": "https://www.aljazeera.com/wp-content/uploads/2025/06/live-poster-aje-1750250701.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -473,7 +457,7 @@
      "url": "https://www.dw.com/en/live-tv/channel-english",
      "note": "Europe desk",
      "summary": "Europe desk",
-     "published": "2026-12-25T20:58:33.504123+00:00",
+     "published": "2026-12-26T00:49:49.866316+00:00",
      "image": "https://static.dw.com/image/65606691_6.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -484,7 +468,7 @@
      "url": "https://www.france24.com/en/live",
      "note": "World, from Paris",
      "summary": "World, from Paris",
-     "published": "2026-12-25T20:58:33.504127+00:00",
+     "published": "2026-12-26T00:49:49.866320+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -495,7 +479,7 @@
      "url": "https://www.ndtv.com/video/live/channel/ndtv24x7",
      "note": "India",
      "summary": "India",
-     "published": "2026-12-25T20:58:33.504130+00:00",
+     "published": "2026-12-26T00:49:49.866323+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -506,7 +490,7 @@
      "url": "https://sansadtv.nic.in/live-tv/",
      "note": "Lok Sabha & Rajya Sabha",
      "summary": "Lok Sabha & Rajya Sabha",
-     "published": "2026-12-25T20:58:33.504133+00:00",
+     "published": "2026-12-26T00:49:49.866327+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -517,7 +501,7 @@
      "url": "https://www.ddnews.gov.in/en/live-tv/",
      "note": "Public broadcaster",
      "summary": "Public broadcaster",
-     "published": "2026-12-25T20:58:33.504136+00:00",
+     "published": "2026-12-26T00:49:49.866330+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -526,7 +510,7 @@
      "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
      "summary": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News NDTV",
-     "published": "2026-12-25T12:34:00+00:00",
+     "published": "2026-12-25T23:22:14+00:00",
      "source": "NDTV",
      "byline": "",
      "image": null,
@@ -631,6 +615,64 @@
    "upsc": false,
    "items": [
     {
+     "title": "NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy",
+     "url": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
+     "summary": "Irrigation Minister Uttam Kumar Reddy expressed satisfaction over the Centre’s approval for its expansion into a six-lane, access-controlled highway of the 226.30-km stretch of National Highway-65 at a total capital cost of ₹ 10,287.08 crore",
+     "published": "2026-12-26T00:40:44+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/news/national/telangana/uufj1t/article71857223.ece/alternates/LANDSCAPE_1200/Manmohan%20.jpeg",
+     "licence": "linkout",
+     "id": "f0583edbe68a",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "figures": [
+      "₹ 10,287.08 crore"
+     ]
+    },
+    {
+     "title": "Congress takes organisation beyond block level in Haryana for the first time",
+     "url": "https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece",
+     "summary": "Explaining the new organisational arrangement, Rao Narender Singh told The Hindu that a “mandal” would comprise around 10 to 15 booths, with a “mandal” president appointed for each such unit",
+     "published": "2026-12-26T00:11:02+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/oa93yh/article71858311.ece/alternates/LANDSCAPE_1200/Screenshot%202026-03-13%20230500.png",
+     "licence": "linkout",
+     "id": "0d5d5a980afb",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "figures": [
+      "15 booths , with a “mandal”"
+     ]
+    },
+    {
+     "title": "India, Nepal committed to taking ties to new heights: Modi",
+     "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+     "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+     "published": "2026-12-25T20:46:47+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/nfohmj/article71854439.ece/alternates/LANDSCAPE_1200/India_Nepal_7_939.jpg",
+     "licence": "linkout",
+     "id": "3f6c451e21eb",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
+     "summary": "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24",
+     "published": "2026-12-25T19:51:22+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/r2i7bm/article71857439.ece/alternates/LANDSCAPE_1200/18-KASHMIR%20BELIEF%20RAMADAN-SGR-20-02-2026.JPG",
+     "licence": "linkout",
+     "id": "dff59d6ac605",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
      "title": "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
      "summary": "The former Chief Minister criticised the Centre over what she described as the \"sacrifice\" of Jammu and Kashmir's horticulture sector for geopolitical gains",
@@ -640,6 +682,220 @@
      "image": "https://th-i.thgim.com/public/incoming/1nxt16/article71855876.ece/alternates/LANDSCAPE_1200/20261219231L.jpg",
      "licence": "linkout",
      "id": "c138016c2f6d",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "Red Alert Issued For Heavy Snowfall In Himachal's Lahaul-Spiti, Kinnaur",
+     "url": "https://www.ndtv.com/india-news/red-alert-issued-for-heavy-snowfall-in-himachals-lahaul-spiti-kinnaur-12513423#publisher=newsstand",
+     "summary": "People have also been urged to take the weather warning seriously and follow the directions issued by the authorities in case of any emergency.",
+     "published": "2026-12-25T19:24:38+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2021-10/7o8ln6v_himachal-pradesh-snawfall-dhankhar-village-of-lahaulspiti-districtani-_625x300_18_October_21.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "439e6ddd70e3",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "4 Burnt To Death As Rajasthan Roadways Bus Drags Car, Hits Transformer",
+     "url": "https://www.ndtv.com/india-news/4-charred-to-death-as-rajasthan-roadways-bus-drags-car-hits-transformer-12513384#publisher=newsstand",
+     "summary": "According to reports, three of those who died have been identified as Subhadra, her son Divyansh, and Suman. All three were in the car and were reportedly residents of Mathura.",
+     "published": "2026-12-25T18:56:04+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/9tvro7b6m_jaipur-accident-pti_625x300_26_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "f8c2715bba1c",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "4 Burnt To Death As Rajasthan"
+     ]
+    },
+    {
+     "title": "After Bengal Mine Blast, Chinakuri Workers Stare At Another Existential Crisis",
+     "url": "https://www.ndtv.com/india-news/in-bengal-mine-blast-workers-who-survive-face-another-existential-threat-12501096#publisher=newsstand",
+     "summary": "The surviving workers are haunted by a single, pressing concern: if the company's operations cease or if mining under this project does not resume, how will they provide for their families?",
+     "published": "2026-12-25T18:54:06+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/5h1hnghc5_mohan_625x300_22_December_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "0c872867abd6",
+     "category": "general",
+     "category_label": "General"
+    }
+   ]
+  },
+  {
+   "id": "global-news",
+   "eyebrow": "05 — Beyond borders",
+   "title": "Global News",
+   "upsc": false,
+   "items": [
+    {
+     "title": "King Charles warns of technology’s potential for harm in Christmas message",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+     "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+     "published": "2026-12-26T00:19:26+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798244334.jpg?resize=1920%2C1080&quality=80",
+     "licence": "linkout",
+     "id": "251268dbdc4d",
+     "also": [
+      {
+       "source": "Mashable",
+       "title": "Pope Leo XIV warns of AI risks in Christmas Day message",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5",
+       "summary": "Pope Leo XIV warns of AI risks in Christmas Day message Mashable"
+      }
+     ],
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+     "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+     "published": "2026-12-26T00:00:00+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6L2__v1__HighRes__YemenSaudiIsranUsIsraelWar-1-1798235455.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "b5c8d942cae8",
+     "category": "conflict",
+     "category_label": "War & conflict"
+    },
+    {
+     "title": "Pro-unification parties agree to form Northern Cyprus government",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+     "summary": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+     "published": "2026-12-25T23:50:58+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2eeed18b38-1798237905.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "827300df60d8",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+     "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+     "summary": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+     "published": "2026-12-25T23:08:46+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2ee3f6aa-1798235126.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "c1b412e484f3",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "China warns of global economic chaos over US chip law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+     "published": "2026-12-25T14:01:20+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+     "licence": "linkout",
+     "id": "90aff02431b9",
+     "category": "conflict",
+     "category_label": "War & conflict"
+    },
+    {
+     "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+     "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+     "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+     "published": "2026-12-25T19:26:38+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+     "licence": "linkout",
+     "id": "387062d5072c",
+     "category": "crime",
+     "category_label": "Crime",
+     "figures": [
+      "33, found dead in Johannesburg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "global-hotline",
+   "eyebrow": "06 — Essential global read",
+   "title": "Global Hotline",
+   "upsc": false,
+   "items": [
+    {
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+     "published": "2026-12-24T12:46:02+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
+     "licence": "linkout",
+     "id": "6a30f94fa2b8",
+     "category": "general",
+     "category_label": "General"
+    }
+   ],
+   "stale": true
+  },
+  {
+   "id": "national-hotlines",
+   "eyebrow": "07 — Essential national read",
+   "title": "National Hotlines",
+   "upsc": false,
+   "items": [
+    {
+     "title": "NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy",
+     "url": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
+     "summary": "Irrigation Minister Uttam Kumar Reddy expressed satisfaction over the Centre’s approval for its expansion into a six-lane, access-controlled highway of the 226.30-km stretch of National Highway-65 at a total capital cost of ₹ 10,287.08 crore",
+     "published": "2026-12-26T00:40:44+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/news/national/telangana/uufj1t/article71857223.ece/alternates/LANDSCAPE_1200/Manmohan%20.jpeg",
+     "licence": "linkout",
+     "id": "f0583edbe68a",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "figures": [
+      "₹ 10,287.08 crore"
+     ]
+    },
+    {
+     "title": "Congress takes organisation beyond block level in Haryana for the first time",
+     "url": "https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece",
+     "summary": "Explaining the new organisational arrangement, Rao Narender Singh told The Hindu that a “mandal” would comprise around 10 to 15 booths, with a “mandal” president appointed for each such unit",
+     "published": "2026-12-26T00:11:02+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/oa93yh/article71858311.ece/alternates/LANDSCAPE_1200/Screenshot%202026-03-13%20230500.png",
+     "licence": "linkout",
+     "id": "0d5d5a980afb",
+     "category": "politics",
+     "category_label": "Political controversy",
+     "figures": [
+      "15 booths , with a “mandal”"
+     ]
+    },
+    {
+     "title": "India, Nepal committed to taking ties to new heights: Modi",
+     "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+     "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+     "published": "2026-12-25T20:46:47+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/nfohmj/article71854439.ece/alternates/LANDSCAPE_1200/India_Nepal_7_939.jpg",
+     "licence": "linkout",
+     "id": "3f6c451e21eb",
      "category": "politics",
      "category_label": "Political controversy"
     },
@@ -688,272 +944,6 @@
       "1.24 lakh applications for 2,721 posts",
       "2,721 posts ; candidates can download"
      ]
-    },
-    {
-     "title": "Devotee surge at Tirumala stretches waiting time for darshan up to 48 hours",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
-     "summary": "Vaikuntam Queue Complexes and Narayanadri Sheds remain full, darshan queue line stretches nearly 5 km; TTD suspends VIP break darshan from December 27 to 29; Alipiri security point-cum-checkpost closed for two hours",
-     "published": "2026-12-25T19:17:03+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/plqklh/article71857044.ece/alternates/LANDSCAPE_1200/10215_25_12_2026_20_31_27_1_IMG_20261225_WA0061.JPG",
-     "licence": "linkout",
-     "id": "bd0170746ea3",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "48 hours",
-      "5 km ; TTD suspends VIP"
-     ]
-    },
-    {
-     "title": "Red Alert Issued For Heavy Snowfall In Himachal's Lahaul-Spiti, Kinnaur",
-     "url": "https://www.ndtv.com/india-news/red-alert-issued-for-heavy-snowfall-in-himachals-lahaul-spiti-kinnaur-12513423#publisher=newsstand",
-     "summary": "People have also been urged to take the weather warning seriously and follow the directions issued by the authorities in case of any emergency.",
-     "published": "2026-12-25T19:24:38+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2021-10/7o8ln6v_himachal-pradesh-snawfall-dhankhar-village-of-lahaulspiti-districtani-_625x300_18_October_21.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "439e6ddd70e3",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "4 Burnt To Death As Rajasthan Roadways Bus Drags Car, Hits Transformer",
-     "url": "https://www.ndtv.com/india-news/4-charred-to-death-as-rajasthan-roadways-bus-drags-car-hits-transformer-12513384#publisher=newsstand",
-     "summary": "According to reports, three of those who died have been identified as Subhadra, her son Divyansh, and Suman. All three were in the car and were reportedly residents of Mathura.",
-     "published": "2026-12-25T18:56:04+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/9tvro7b6m_jaipur-accident-pti_625x300_26_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "f8c2715bba1c",
-     "category": "general",
-     "category_label": "General",
-     "figures": [
-      "4 Burnt To Death As Rajasthan"
-     ]
-    },
-    {
-     "title": "After Bengal Mine Blast, Chinakuri Workers Stare At Another Existential Crisis",
-     "url": "https://www.ndtv.com/india-news/in-bengal-mine-blast-workers-who-survive-face-another-existential-threat-12501096#publisher=newsstand",
-     "summary": "The surviving workers are haunted by a single, pressing concern: if the company's operations cease or if mining under this project does not resume, how will they provide for their families?",
-     "published": "2026-12-25T18:54:06+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/5h1hnghc5_mohan_625x300_22_December_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "0c872867abd6",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Cleaner Drags Woman Into Toilet, Sexually Assaults Her On Unchahar Express",
-     "url": "https://www.ndtv.com/india-news/cleaner-drags-woman-into-moving-trains-toilet-sexually-assaults-her-12513074#publisher=newsstand",
-     "summary": "When the train arrived at Ghaziabad, the Government Railway Police (GRP) took the accused into custody.",
-     "published": "2026-12-25T18:52:11+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://i.ndtvimg.com/i/2016-01/indian-trains_650x400_61454066874.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "099833af93b5",
-     "category": "crime",
-     "category_label": "Crime"
-    },
-    {
-     "title": "On Congress' First List Of Candidates, Old Guard And Dynasties Rule, Turncoats Cash In",
-     "url": "https://www.ndtv.com/india-news/old-guard-rules-turncoats-cash-in-political-dynasties-get-a-boost-big-guns-left-waiting-12513388#publisher=newsstand",
-     "summary": "While several prominent leaders have been accommodated, the list also reveals that the party has chosen to keep some of its biggest political decisions for a later round.",
-     "published": "2026-12-25T18:43:53+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/do83qrfnu_sukhpal-singh-khaira-and-rana-gurjeet-are-prominent-leaders-from-the-doaba-region_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "c63fffbe37fa",
-     "category": "general",
-     "category_label": "General"
-    }
-   ]
-  },
-  {
-   "id": "global-news",
-   "eyebrow": "05 — Beyond borders",
-   "title": "Global News",
-   "upsc": false,
-   "items": [
-    {
-     "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-     "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-     "published": "2026-12-25T20:18:38+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798229693.jpg?resize=1920%2C1080&quality=80",
-     "licence": "linkout",
-     "id": "15ff652b47f2",
-     "category": "conflict",
-     "category_label": "War & conflict"
-    },
-    {
-     "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-     "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-     "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-     "published": "2026-12-25T20:12:52+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2de5ac44b5d-1798170028.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "f24a7744e4a7",
-     "category": "conflict",
-     "category_label": "War & conflict"
-    },
-    {
-     "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-     "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
-     "published": "2026-12-25T19:45:43+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798227785.jpg?resize=1920%2C1080&quality=80",
-     "licence": "linkout",
-     "id": "d577fd875f09",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-     "summary": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
-     "published": "2026-12-25T13:03:48+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg",
-     "licence": "linkout",
-     "id": "e83c15990146",
-     "category": "conflict",
-     "category_label": "War & conflict"
-    },
-    {
-     "title": "China warns of global economic chaos over US chip law",
-     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-     "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-     "published": "2026-12-25T14:01:20+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-     "licence": "linkout",
-     "id": "90aff02431b9",
-     "category": "conflict",
-     "category_label": "War & conflict"
-    },
-    {
-     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-     "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-     "published": "2026-12-25T16:09:00+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
-     "licence": "linkout",
-     "id": "cb09c09c5035",
-     "category": "conflict",
-     "category_label": "War & conflict"
-    }
-   ]
-  },
-  {
-   "id": "global-hotline",
-   "eyebrow": "06 — Essential global read",
-   "title": "Global Hotline",
-   "upsc": false,
-   "items": [
-    {
-     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-     "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-     "published": "2026-12-24T12:46:02+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
-     "licence": "linkout",
-     "id": "6a30f94fa2b8",
-     "category": "general",
-     "category_label": "General"
-    }
-   ],
-   "stale": true
-  },
-  {
-   "id": "national-hotlines",
-   "eyebrow": "07 — Essential national read",
-   "title": "National Hotlines",
-   "upsc": false,
-   "items": [
-    {
-     "title": "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
-     "summary": "The former Chief Minister criticised the Centre over what she described as the \"sacrifice\" of Jammu and Kashmir's horticulture sector for geopolitical gains",
-     "published": "2026-12-25T19:32:15+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/1nxt16/article71855876.ece/alternates/LANDSCAPE_1200/20261219231L.jpg",
-     "licence": "linkout",
-     "id": "c138016c2f6d",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
-     "summary": "With a combined capacity of 4 MW/16 MWh, these projects aim to demonstrate practical applications of battery energy storage in improving distribution network efficiency, supporting peak demand and replacing diesel-based temporary power generation",
-     "published": "2026-12-25T19:22:16+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/e7mlpc/article71856863.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-25%20at%207.07.08%20PM.jpeg",
-     "licence": "linkout",
-     "id": "155eab0a4675",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "511 new buses of Rajasthan Roadways flagged off in Jaipur",
-     "url": "https://www.thehindu.com/news/national/rajasthan/511-new-buses-of-rajasthan-roadways-flagged-off-in-jaipur/article71856671.ece",
-     "summary": "The Chief Minister said the AC sleeper buses, introduced for the first time, would make long-distance journey more comfortable",
-     "published": "2026-12-25T19:20:12+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/yji9r6/article71857435.ece/alternates/LANDSCAPE_1200/20261225087L.jpg",
-     "licence": "linkout",
-     "id": "382e39fb7923",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "Officials from various districts in Karnataka camping in Bengaluru unauthorisedly for transfers or deputations",
-     "url": "https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece",
-     "summary": "The officials are travelling to the Vidhana Soudha and Vikasa Soudha seeking favours without informing their headquarters or availing leaves, thus affecting governance; CM warns of disciplinary action against them",
-     "published": "2026-12-25T19:12:20+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/hsxwt3/article71857431.ece/alternates/LANDSCAPE_1200/Vidhana_Soudha_09.jpg",
-     "licence": "linkout",
-     "id": "8ce7a4c90296",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "JD(S) leader H.D. Kumaraswamy accepts Karnataka Chief Minister D.K. Shivakumar’s challenge to contest from Kanakapura, dares him to try contesting from elsewhere",
-     "url": "https://www.thehindu.com/news/national/karnataka/jds-leader-hd-kumaraswamy-accepts-karnataka-chief-minister-dk-shivakumars-challenge-to-contest-from-kanakapura-dares-him-to-try-contesting-from-elsewhere/article71857188.ece",
-     "summary": "‘If I don’t accept a challenge, how can I call myself Deve Gowda’s son?’ H.D. Kumarswamy, while addressing a milk producers’ convention organised by the Tumakuru Milk Union at Benche Gate in Sira of Tumakuru district.",
-     "published": "2026-12-25T19:07:44+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/nl0wt0/article71857424.ece/alternates/LANDSCAPE_1200/Budget-answers-GS8FH6OQG.3.jpg.jpg",
-     "licence": "linkout",
-     "id": "3ccf77a0129f",
-     "category": "politics",
-     "category_label": "Political controversy"
     },
     {
      "title": "School Assembly News Today, December 25, 2026: Top Headlines, Thought & Word of the Day",
@@ -1074,7 +1064,8 @@
      "category": "general",
      "category_label": "General"
     }
-   ]
+   ],
+   "stale": true
   },
   {
    "id": "editorial",
@@ -1287,6 +1278,19 @@
    "upsc": false,
    "items": [
     {
+     "title": "China warns of global economic chaos over US chip law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+     "published": "2026-12-25T14:01:20+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+     "licence": "linkout",
+     "id": "90aff02431b9",
+     "category": "conflict",
+     "category_label": "War & conflict"
+    },
+    {
      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
      "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
@@ -1326,6 +1330,22 @@
      "category_label": "Political controversy"
     },
     {
+     "title": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
+     "url": "https://www.livemint.com/money/personal-finance/fraud-prevention-rbi-brings-10-digital-payment-circulars-under-one-regulatory-framework-fastag-upi-qr-codes-covered-11798213898650.html",
+     "summary": "The consolidated framework covers several aspects of digital payments, including transaction limits for offline payments and UPI Lite, credit facilities through UPI, FASTag interoperability, QR code standardisation, fraud reporting and customer protection",
+     "published": "2026-12-25T17:17:53+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/25/600x338/rbiupi_1798214390314_GKSl_1798214412337_iRRU_f1992e48-42e7-4a76-a3be-2be1230ebc69_vSMu.jpg",
+     "licence": "linkout",
+     "id": "fe8df2d7ef80",
+     "category": "money",
+     "category_label": "Money & scams",
+     "figures": [
+      "10 digital payment circulars under one"
+     ]
+    },
+    {
      "title": "Big relief for employers and trusts: EPFO extends provident fund amnesty scheme by 6 months — check new last date",
      "url": "https://www.livemint.com/money/personal-finance/big-relief-for-employers-and-trusts-epfo-extends-provident-fund-amnesty-scheme-by-6-months-check-new-last-date-11798209924196.html",
      "summary": "The extension is expected to benefit establishments that manage employees' retirement savings through private PF trusts but have not obtained the mandatory exemption notification under the Employees' Provident Funds and Miscellaneous Provisions Act.",
@@ -1359,6 +1379,22 @@
       "₹6 lakh a month—still invests ₹7",
       "₹7.8 lakh"
      ]
+    },
+    {
+     "title": "Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put ₹9,300 crore plan on hold? What did CM say?",
+     "url": "https://www.livemint.com/money/punjab-and-haryana-hc-stays-bhagwant-manns-cash-scheme-why-did-court-put-9-300-crore-plan-on-hold-what-did-cm-say-11798202254200.html",
+     "summary": "The Punjab and Haryana High Court has stayed two Punjab government initiatives until the next hearing: a monthly assistance scheme for women and a video contest promoting it. Here's why.",
+     "published": "2026-12-25T13:32:02+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/25/600x338/Untitled_Design_1798205425746_pQqB_1798205429395_XK2d_1ce23a0b-74c7-45fb-8634-6a64080fd020_A3gt.png",
+     "licence": "linkout",
+     "id": "2da185d8048f",
+     "category": "money",
+     "category_label": "Money & scams",
+     "figures": [
+      "₹9,300 crore plan on hold? What"
+     ]
     }
    ]
   },
@@ -1368,6 +1404,19 @@
    "title": "Technology",
    "upsc": false,
    "items": [
+    {
+     "title": "German voice actors who fear being dubbed out of existence by AI",
+     "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+     "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+     "published": "2026-12-26T00:15:05+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+     "licence": "linkout",
+     "id": "6541381428d1",
+     "category": "celebrity",
+     "category_label": "Celebrity"
+    },
     {
      "title": "China warns of global economic chaos over US chip law",
      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -1395,28 +1444,15 @@
      "category_label": "AI & technology"
     },
     {
-     "title": "Domain expertise key to AI-led business transformation: Anand Mahindra",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMDVsdHpLWUl5WjlPTHd6cVhqSld2dkJvcFplMlliTTc2NzFUS0dPbXR3WEdJaGpRSDB2S3JTeFdnQl9wZjNrR0xLaF9tNU1JeDMyenRkYzFpbk5tZmhMTWs3MWhXMTloS2JJLVE2SHNwVExiVmJtMTJlYzlJcWNyenlHS0JEWS1GMXJWdUUyd2NDazllQWF4c3BLbzM1ZUh4RnFtSl9oM2ZpaWZLaWxiQUVFa2Z1ZVU3MHdvUXJpamhZeklSLWVSdUlyQmYxSkl5aFY5eWlySGJmMUV4N0JZa1VMX2Z0WlZJWTRJbDVpY9IB9AFBVV95cUxNWlg5RVZKTUtHQklwbVRVUmFha0FzbElOQ3lQTWlLNGZ0NzNIRjZ3bGxsbjNtSDY1OTVCVFc3VnY1QTU1T0VwSnZJamVlRTlGWTRyUjBrc1pRY21XTFVqaVBRWEFlN2Exa0F4WV9uazhHal9OY09mMHZpdm1ncVpyeWRrWmEtTFM0d240MV9OemlXcjUtMVVMRmZlYXB5aW9wUHdQWDBzVWNQX0JuSEdLVldMdzVja3psbVVwemtwaERVYVNUSG1DZkFJcTdEMzlnd2JJcnpNT0FrcmppOFpkX1V4Y21EMEtHR1N1cm9nQkh2UjAy?oc=5",
-     "summary": "Domain expertise key to AI-led business transformation: Anand Mahindra Business Standard",
-     "published": "2026-12-25T11:35:50+00:00",
-     "source": "Business Standard",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "3ca86a4457d4",
-     "category": "tech",
-     "category_label": "AI & technology"
-    },
-    {
-     "title": "AI is embedding intelligence and efficiency into the IT operations landscape at lower costs",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjNxU29jVVZJLU1wbzFzQ19pYVdHdFpiVUQtdVhnT2lMam9kWFFBMFFZd0RTX3F3dmQ3T0pNX2J4VS1TMUxjcUN3VUxBeDdKQ3NpQmc0eFo0SkRmVlJ3MmpNTTBPV244SHBHbEk4c1g4ODJaQWNIQzlRaUt5aG9GcTZXY0pJOXJDTXR5QUZONkVnTDhla3pOXzg4RnJfNkFUX3RzbFRLM21RYlhCaEY1TUwwakVTOFg3QlpabVJleTA2SHMzanZWUHNHV3Q?oc=5",
-     "summary": "AI is embedding intelligence and efficiency into the IT operations landscape at lower costs CIO",
-     "published": "2026-12-25T08:46:03+00:00",
+     "title": "Making AI intelligence a collective effort",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMHc5eFp0RGJvSTR2dUxjd2FIRVk5MmZEV2tNLS1jX2lCc0tDNHkwaHJvYnRYbFRGdmp1djA4S1EwODlaN1FBTUtFQk5Eb19mdU1mTTJQWmFuX2xjMzItS1dIR1l4bGRUY0l3YzFvbzJ4c0dlZktOR1o1cUl1S0pqcHN4TS1CcVZDZGY4?oc=5",
+     "summary": "Making AI intelligence a collective effort CIO",
+     "published": "2026-12-25T10:02:01+00:00",
      "source": "CIO",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "b029e41200fc",
+     "id": "455713e94811",
      "category": "tech",
      "category_label": "AI & technology"
     },
@@ -1442,65 +1478,60 @@
    "upsc": false,
    "items": [
     {
-     "title": "RCB Star Shreyanka Patil Shatters World Record, Scripts Cricket History After 5 Sixes In 5 Balls",
-     "url": "https://sports.ndtv.com/cricket/rcb-star-shreyanka-patil-slams-5-sixes-in-5-balls-makes-womens-cricket-history-in-indias-elite-tournament-31-runs-in-over-12512437#publisher=newsstand",
-     "summary": "India, RCB and Karnataka all-rounder Shreyanka Patil put up a batting show in the Senior Women's One-Day Trophy match against Tripura as she slammed five sixes off five balls in an epic 124-run knock at the Sawai Mansingh Stadium on Friday.",
-     "published": "2026-12-25T18:38:47+00:00",
+     "title": "Dwyane Wade Shares Glimpses of Christmas Snow Adventure With Family",
+     "url": "https://sports.ndtv.com/us/nba/dwyane-wade-shares-glimpses-of-familys-christmas-snow-adventure-12513334#publisher=newsstand",
+     "summary": "Dwyane Wade shared pictures and videos from a family Christmas outing at a snow-themed attraction, where the former Miami Heat star joined in on the fun.",
+     "published": "2026-12-25T21:34:40+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/mkrzwghh9_shreyanka-patil_625x300_25_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-11/r9hsn77vi_dwyane-wade_625x300_27_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "3428a16fcc9c",
-     "category": "sports",
-     "category_label": "Sports",
-     "figures": [
-      "5 Sixes In 5 Balls"
-     ]
+     "id": "51053cc623ea",
+     "category": "money",
+     "category_label": "Money & scams"
     },
     {
-     "title": "India Has Made A Good Start In Building Sailing Culture: Sanjeev Sanyal",
-     "url": "https://sports.ndtv.com/sailing/india-has-made-a-good-start-in-building-sailing-culture-sanjeev-sanyal-12513376#publisher=newsstand",
-     "summary": "Sustained events such as the Ocean Gold Cup could help build a sailing culture in India within five to 10 years, Sanjeev Sanyal, member of the Prime Minister's Economic Advisory Council, has said.",
-     "published": "2026-12-25T18:31:36+00:00",
+     "title": "\"Nepotism at Its Finest\": Bronny James Faces Fresh Criticism Ahead of Christmas Day Clash Against His Father",
+     "url": "https://sports.ndtv.com/us/nba/nepotism-at-its-finest-bronny-james-faces-fresh-criticism-ahead-of-christmas-day-clash-against-his-father-12513318#publisher=newsstand",
+     "summary": "As LeBron James gears up to face his oldest son, Bronny James, it seems many are not happy with the way its shaping up.",
+     "published": "2026-12-25T21:34:10+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-11/4oel21cc_sailing_625x300_24_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/vs9gkw3vf_lebron-james_625x300_25_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "407bdf18f194",
-     "category": "politics",
-     "category_label": "Political controversy",
-     "figures": [
-      "10 years , Sanjeev Sanyal, member"
-     ]
-    },
-    {
-     "title": "MS Dhoni Turns Santa Claus For Christmas, Celebrates With Wife Sakshi And Daughter Ziva",
-     "url": "https://sports.ndtv.com/cricket/ms-dhoni-turns-santa-claus-for-christmas-celebrates-with-wife-sakshi-and-daughter-ziva-12512876#publisher=newsstand",
-     "summary": "Former India captain MS Dhoni dressed up as Santa Claus and celebrated Christmas with his family and friends on Friday.",
-     "published": "2026-12-25T16:44:33+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/l591gkrqw_ms-dhoni_625x300_25_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "d04395b91dad",
+     "id": "49d02a90806a",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "8 Wickets For 9 Runs: Ex-RCB Star Enters Cricket History Books With Astonishing Spell In Elite Tournament",
-     "url": "https://sports.ndtv.com/cricket/8-wickets-for-9-runs-ex-rcb-star-shraddha-pokharkar-enters-cricket-history-books-with-astonishing-spell-in-elite-tournament-12513051#publisher=newsstand",
-     "summary": "Indian left-arm pacer Shraddha Pokharkar wrote her name in the cricket history books as she picked up a remarkable eight-wicket haul on Friday.",
-     "published": "2026-12-25T16:04:03+00:00",
+     "title": "Andre Iguodala Recalls George Karl’s Controversial Strategy Against Stephen Curry",
+     "url": "https://sports.ndtv.com/us/nba/andre-iguodala-recalls-george-karl-s-controversial-strategy-against-stephen-curry-12513313#publisher=newsstand",
+     "summary": "Andre Iguodala has recalled Denver’s physical approach against Stephen Curry and Klay Thompson during the 2013 playoffs under George Karl.",
+     "published": "2026-12-25T21:33:37+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/sue60yup4_shraddha-pokharkar_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/57suajnqm_stephen-curry_625x300_24_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "9b09f1163019",
-     "category": "sports",
-     "category_label": "Sports",
+     "id": "766ad6d89a46",
+     "category": "money",
+     "category_label": "Money & scams"
+    },
+    {
+     "title": "LeBron James Lets His Christmas Day Numbers Do the Talking in Latest Instagram Post",
+     "url": "https://sports.ndtv.com/us/nba/lebron-james-lets-his-christmas-day-numbers-do-the-talking-in-latest-instagram-post-12513441#publisher=newsstand",
+     "summary": "LeBron James celebrated his Christmas Day NBA legacy on Instagram, highlighting his 21 appearances, 525 points, 11 wins and all-time rankings across multiple statistical categories",
+     "published": "2026-12-25T21:32:56+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-12/zzqiaxa9s_lebron-james-nike-partnership-faced-uncertainty_625x300_23_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "76542aae3a56",
+     "category": "general",
+     "category_label": "General",
      "figures": [
-      "8 Wickets For 9 Runs: Ex-RCB",
-      "9 Runs : Ex-RCB Star Enters"
+      "21 appearances , 525 points, 11",
+      "525 points , 11 wins",
+      "11 wins and all-time rankings across"
      ]
     }
    ]
@@ -1525,6 +1556,19 @@
      "category_label": "Celebrity"
     },
     {
+     "title": "Strictly Come Dancing crowns its Christmas champions",
+     "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
+     "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+     "published": "2026-12-25T18:38:38+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg",
+     "licence": "linkout",
+     "id": "b3eb95c587c6",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
      "title": "Harry Potter fans and critics give their verdicts on new TV show",
      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
@@ -1538,15 +1582,15 @@
      "category_label": "General"
     },
     {
-     "title": "Strictly Come Dancing crowns its Christmas champions",
-     "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
-     "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
-     "published": "2026-12-25T18:38:38+00:00",
+     "title": "Bruce Willis' wife calls for US dementia registry",
+     "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+     "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+     "published": "2026-12-25T21:01:04+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
      "licence": "linkout",
-     "id": "b3eb95c587c6",
+     "id": "48a9a46cccc8",
      "category": "general",
      "category_label": "General"
     }
@@ -1558,32 +1602,6 @@
    "title": "Health & Science",
    "upsc": false,
    "items": [
-    {
-     "title": "What it's like to work the Christmas shift - by those on the NHS front line",
-     "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
-     "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
-     "published": "2026-12-25T00:06:55+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44d9/live/e3e56c70-fa2a-11f1-89f2-4ff09550d950.jpg",
-     "licence": "linkout",
-     "id": "144c849b753e",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-     "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
-     "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
-     "published": "2026-12-24T22:28:24+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg",
-     "licence": "linkout",
-     "id": "971151a76ec2",
-     "category": "general",
-     "category_label": "General"
-    },
     {
      "title": "Ex-HGV driver makes support hub for couriers 'who keep Christmas moving'",
      "url": "https://www.bbc.co.uk/news/articles/cjqll31npxkvo?at_medium=RSS&at_campaign=rss",
