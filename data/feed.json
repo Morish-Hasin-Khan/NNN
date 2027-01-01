@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:57:15.932157+00:00",
+ "generated_at": "2027-01-01T10:31:43.906115+00:00",
  "podcasts_fetched_at": "2026-12-30T15:30:28.243186+00:00",
  "markets": [
   {
@@ -9,7 +9,8 @@
    "value": 82115.24,
    "change": -63.96,
    "changePct": -0.08,
-   "decimals": 2
+   "decimals": 2,
+   "stale": true
   },
   {
    "key": "nifty",
@@ -18,7 +19,8 @@
    "value": 25309.9,
    "change": 29.5,
    "changePct": 0.12,
-   "decimals": 2
+   "decimals": 2,
+   "stale": true
   },
   {
    "key": "banknifty",
@@ -27,7 +29,8 @@
    "value": 62959.55,
    "change": -17.55,
    "changePct": -0.03,
-   "decimals": 2
+   "decimals": 2,
+   "stale": true
   },
   {
    "key": "gold",
@@ -36,7 +39,8 @@
    "value": 100386.0,
    "change": -397.0,
    "changePct": -0.39,
-   "decimals": 0
+   "decimals": 0,
+   "stale": true
   },
   {
    "key": "silver",
@@ -45,7 +49,8 @@
    "value": 118989.0,
    "change": 2761.0,
    "changePct": 2.38,
-   "decimals": 0
+   "decimals": 0,
+   "stale": true
   },
   {
    "key": "usdinr",
@@ -64,30 +69,30 @@
    "value": 90.26,
    "change": 0.11,
    "changePct": 0.12,
-   "decimals": 2
+   "decimals": 2,
+   "stale": true
   },
   {
    "key": "btc",
    "label": "BITCOIN",
    "unit": "$",
-   "value": 48494.0,
-   "change": -804.0,
-   "changePct": -1.63,
-   "decimals": 0,
-   "stale": true
+   "value": 49413.0,
+   "change": 448.0,
+   "changePct": 0.92,
+   "decimals": 0
   }
  ],
  "topics": [
-  "LIVE Avalanche",
-  "Crackdown Drug",
+  "Randy Orton",
+  "Snow Families",
   "Jazeera English",
   "News",
-  "Govt Revanth",
-  "Gujarat Tests",
-  "Firing Bollywood",
-  "USTR Greer",
-  "Trump Cold",
-  "Trump"
+  "India News",
+  "January Banks",
+  "Vaishnodevi",
+  "Haryana Governor",
+  "Year Berlin",
+  "Groundbreaking"
  ],
  "sections": [
   {
@@ -97,120 +102,101 @@
    "upsc": false,
    "items": [
     {
-     "title": "J&K avalanche LIVE updates: Avalanche warning sounded for 12 J&K districts",
+     "title": "Randy Orton's Hotel Incident Got Two Former WWE Stars Arrested",
+     "url": "https://sports.ndtv.com/us/wwe/randy-ortons-hotel-incident-got-two-former-wwe-stars-arrested-12537959#publisher=newsstand",
+     "summary": "Trevor Murdoch has revealed how a confrontation involving Randy Orton during a WWE tour in Belfast ended with him and Lance Cade being arrested. The former tag team champion also recalled Arn Anderson's unforgettable phone call.",
+     "published": "2027-01-01T09:36:09+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/bifywb3vf_randy-orton_625x300_27_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "a4d479afde9e",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "Sports"
+    },
+    {
+     "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+     "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+     "summary": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
+     "published": "2027-01-01T08:43:39+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP27001218431083-1798792520.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "14ebb02ef723",
+     "category": "crime",
+     "category_label": "Crime",
+     "from_section": "Global News"
+    },
+    {
+     "title": "J&K avalanche LIVE updates: Government, Army didn't know about avalanches for three days, says CM Abdullah",
      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-     "summary": "At least 31 people were killed and 25 others were reported missing after avalanches buried the snowbound, high-altitude Gund Gul Sheikh village in north Kashmir’s Bandipora",
-     "published": "2027-01-01T02:27:52+00:00",
+     "summary": "Army airlifts 75 people from avalanche-hit Gurez sector; 107 rescued",
+     "published": "2027-01-01T10:13:28+00:00",
      "source": "The Hindu",
      "byline": "",
      "image": "https://th-i.thgim.com/public/incoming/65b2u6/article71878843.ece/alternates/LANDSCAPE_1200/TH31-Peerzada-UGR8H0NCQK.3.jpg.jpg",
      "licence": "linkout",
      "id": "9c1981aa7190",
-     "category": "crime",
-     "category_label": "Crime",
-     "from_section": "National News",
+     "category": "conflict",
+     "category_label": "War & conflict",
+     "from_section": "National Hotlines",
      "figures": [
-      "31 people were killed and 25",
-      "25 others were reported missing"
+      "75 people from avalanche-hit Gurez sector",
+      "107 rescued"
      ]
     },
     {
-     "title": "Crackdown On Drug Mafia In J&K, Properties Worth Rs 4.47 Crore Seized",
-     "url": "https://www.ndtv.com/india-news/crackdown-on-drug-mafia-in-j-k-properties-worth-rs-4-47-crore-seized-12536546#publisher=newsstand",
-     "summary": "During sustained investigation and proceedings under the NDPS Act, police meticulously traced properties acquired through proceeds of illicit drug trafficking.",
-     "published": "2026-12-31T21:14:28+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2027-01/94s2aayll_samba-police_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "cc3ff69b5068",
-     "category": "crime",
-     "category_label": "Crime",
-     "from_section": "National News",
-     "figures": [
-      "Rs 4.47 Crore Seized"
-     ]
-    },
-    {
-     "title": "Pakistan Says 45 Militants, 23 Soldiers Killed In Two Separate Clashes",
-     "url": "https://www.ndtv.com/india-news/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes-12536366#publisher=newsstand",
-     "summary": "Pakistan's military said on Thursday that 45 militants were killed in two separate clashes in its southwestern Balochistan province and northwestern Khyber Pakhtunkhwa province.",
-     "published": "2026-12-31T19:52:33+00:00",
-     "source": "NDTV",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/tqlnmw08s_afghanistan-targets-pakistan_625x300_24_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "f450107a09c4",
-     "category": "crime",
-     "category_label": "Crime",
-     "from_section": "National News",
-     "figures": [
-      "45 Militants , 23 Soldiers Killed",
-      "23 Soldiers Killed In Two Separate",
-      "45 militants were killed in two"
-     ]
-    },
-    {
-     "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-     "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
-     "published": "2027-01-01T02:18:25+00:00",
+     "title": "Israeli attacks in Gaza kill 14, including two children",
+     "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+     "summary": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
+     "published": "2027-01-01T08:36:29+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b36f88d19e0f-1798764685.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b376524-1798792484.jpg?resize=1920%2C1440",
      "licence": "linkout",
-     "id": "7719453b97bd",
+     "id": "c0d55c4f25e9",
      "category": "conflict",
      "category_label": "War & conflict",
-     "from_section": "Global News"
+     "from_section": "Global News",
+     "figures": [
+      "14, including two children"
+     ]
     },
     {
-     "title": "European leaders address war, economic challenges in New Year messages",
-     "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-     "summary": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
-     "published": "2027-01-01T01:05:39+00:00",
+     "title": "From Havana: Cuba on edge amid fears of another US attack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+     "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+     "published": "2027-01-01T08:12:45+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6aea00ec-1793720556.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798790741.jpg?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "63975b2fbf23",
+     "id": "c70c9daf18e9",
      "category": "conflict",
      "category_label": "War & conflict",
      "from_section": "Global News"
     },
     {
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-     "published": "2026-12-31T23:49:15+00:00",
-     "source": "BBC News",
+     "title": "New Year protests erupt in Berlin over house evictions",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+     "summary": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
+     "published": "2027-01-01T09:57:56+00:00",
+     "source": "Al Jazeera",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/WIDE-THUMB-BERLIN-0101-1798797426.png?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "f98e7f950aef",
-     "category": "conflict",
-     "category_label": "War & conflict",
-     "from_section": "Global News"
-    },
-    {
-     "title": "USTR Greer lists trade deal with India among concrete wins in 2026",
-     "url": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece",
-     "summary": "Prime Minister Narendra Modi and Mr. Trump announced the substantial conclusion of the interim bilateral trade agreement negotiations on the sidelines of the G20 summit in Miami on December 14",
-     "published": "2027-01-01T02:34:27+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/z09q0a/article71878864.ece/alternates/LANDSCAPE_1200/2026-12-15T001628Z_660521661_RC2X7PA0MY5O_RTRMADP_3_G20-SUMMIT.JPG",
-     "licence": "linkout",
-     "id": "feaf8b0e2264",
+     "id": "1fd0178ce697",
      "category": "politics",
      "category_label": "Political controversy",
-     "from_section": "National News"
+     "from_section": "Global News"
     },
     {
-     "title": "Jammu & Kashmir Avalanche Updates: PM Modi Speaks To Omar Abdullah, Lt Governors Amid Crisis",
+     "title": "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 42",
      "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
      "summary": "Jammu & Kashmir Avalanche Updates: Chief Minister Omar Abdullah's Office, in a post on X, said he is \"closely monitoring\" the situation and that coordination teams are on the ground to facilitate rescue operations.",
-     "published": "2027-01-01T02:03:26+00:00",
+     "published": "2027-01-01T09:30:31+00:00",
      "source": "NDTV",
      "byline": "",
      "image": "https://c.ndtvimg.com/2026-12/s6owok9ba_jammu-and-kashmir-avalanche_625x300_31_December_26.jpeg",
@@ -218,157 +204,173 @@
      "id": "500cfa779169",
      "category": "politics",
      "category_label": "Political controversy",
-     "from_section": "National News"
+     "from_section": "National News",
+     "figures": [
+      "42. Jammu & Kashmir Avalanche Updates"
+     ]
     },
     {
-     "title": "At least 60 dead after avalanche buries Kashmir village",
-     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-     "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-     "published": "2027-01-01T01:43:18+00:00",
-     "source": "BBC News",
+     "title": "Himachal Liquor Shop Told To Pay Rs 12,500 For Overcharging Customer Rs 120 On Beer",
+     "url": "https://www.ndtv.com/india-news/himachal-liquor-shop-told-to-pay-rs-12-500-for-overcharging-customer-rs-120-on-beer-12538007#publisher=newsstand",
+     "summary": "A Himachal Pradesh consumer commission has ordered a liquor shop to refund Rs 120 to a customer charged extra for three beer bottles. The shop must also pay Rs 12,500 for unfair trade practices and refusing to issue a bill.",
+     "published": "2027-01-01T09:06:06+00:00",
+     "source": "NDTV",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+     "image": "https://c.ndtvimg.com/2027-01/u2f6753fm_himachal-liquor-shop-told-to-pay-rs-12500-for-overcharging-customer-rs-120-on-beer_625x300_01_January_27.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "e044c17659b4",
+     "id": "aadf5d671992",
      "category": "politics",
      "category_label": "Political controversy",
-     "from_section": "Global News",
+     "from_section": "National News",
      "figures": [
-      "60 dead after avalanche buries Kashmir"
+      "Rs 12,500  For Overcharging Customer Rs",
+      "Rs 120  On Beer",
+      "Rs 120  to a customer charged",
+      "Rs 12,500  for unfair trade practices"
      ]
     },
     {
-     "title": "New Year gold rates: Tanishq vs Malabar vs Kalyan vs Joyalukkas; check 22k gold prices in your city on 1 January 2027",
-     "url": "https://www.livemint.com/money/personal-finance/new-year-gold-rates-tanishq-vs-malabar-vs-kalyan-vs-joyalukkas-check-22k-gold-prices-in-your-city-on-1-january-2027-11798766567103.html",
-     "summary": "Gold rate today: 22k gold prices vary across leading jewellery retailers on New Year's Day, 1 January, with Tanishq quoting ₹1,16,000 per 10 grams. Check the latest rates from Malabar Gold &amp; Diamonds, Kalyan Jewellers and Joyalukkas across major Indian cities.",
-     "published": "2027-01-01T02:29:36+00:00",
-     "source": "Mint",
+     "title": "Vaishnodevi shrine records highest pilgrim footfall in 14 years; 96.6 lakh devotees visit in 2026",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/vaishnodevi-shrine-records-highest-pilgrim-footfall-in-14-years-966-lakh-devotees-visit-in-2026/article71879848.ece",
+     "summary": "The annual footfall is the highest since 2012, when 1.04 crore devotees visited the shrine. The pilgrimage had recorded 1.01 crore visitors in 2011, the data said",
+     "published": "2027-01-01T10:25:38+00:00",
+     "source": "The Hindu",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2027/01/01/600x338/New_Year_Gold_Rates_2027_1798769733538_XM3c_1798769737663_jo7K_022dfdac-a772-475a-9633-8ed19feac553_Nrap.png",
+     "image": "https://th-i.thgim.com/public/incoming/crzv4j/article71879855.ece/alternates/LANDSCAPE_1200/PTI01_01_2027_000228B.jpg",
      "licence": "linkout",
-     "id": "48d0091502fc",
+     "id": "2c55b210e7b3",
      "category": "money",
      "category_label": "Money & scams",
-     "from_section": "Business",
+     "from_section": "National News",
      "figures": [
-      "₹1,16,000  per 10 grams"
+      "14 years ; 96",
+      "96.6 lakh devotees visit in 2026",
+      "1.04 crore devotees visited the shrine",
+      "1.01 crore visitors in 2011"
      ]
     },
     {
-     "title": "Trump announces 15 percent tariff on copper imports to US",
-     "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-     "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
-     "published": "2027-01-01T01:41:26+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26349842324456-1798766216.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "189cef34bf93",
-     "category": "money",
-     "category_label": "Money & scams",
-     "from_section": "Global News",
-     "figures": [
-      "15 percent tariff on copper imports",
-      "30 percent in January 2028"
-     ]
-    },
-    {
-     "title": "KVP interest rate January-March 2027: 7.5% return retained; check when your investment will double and maturity period",
-     "url": "https://www.livemint.com/money/personal-finance/kvp-interest-rate-january-march-2027-government-keeps-7-5-unchanged-know-when-your-money-will-double-11798766460505.html",
-     "summary": "The government has retained the Kisan Vikas Patra interest rate at 7.5% for January-March 2027. Find out when your investment doubles, the maturity period, tax implications and key features of the government-backed savings scheme.",
-     "published": "2027-01-01T01:36:41+00:00",
+     "title": "Free delivery trap: Why adding one more item hurts your bank balance far more than paying the fee and closing the app",
+     "url": "https://www.livemint.com/money/free-delivery-trap-why-adding-one-more-item-hurts-your-bank-balance-far-more-than-paying-the-fee-and-closing-the-app-11798795634106.html",
+     "summary": "Adding unnecessary items to reach a free-delivery threshold can cost more than paying the delivery fee. Check how it affects your bank balance.&nbsp;",
+     "published": "2027-01-01T09:33:27+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2027/01/01/600x338/453ba5ff-55fb-4dbb-ab12-59236533fa43_1798767117150_0Atl_1798767126316_H5B0_394a1208-a719-49a4-a705-887a8d25ed9b_kSbt.png",
+     "image": "https://www.livemint.com/lm-img/img/2027/01/01/600x338/Blinkit_1798795973386_Y3aM_1798795981732_Nyzg_c4947b67-234d-42dc-b3cd-6c42c2a63013_nyvF.jpg",
      "licence": "linkout",
-     "id": "1c34c1f9d9f4",
+     "id": "7bdb2ae0cb8b",
      "category": "money",
      "category_label": "Money & scams",
      "from_section": "Business"
     },
     {
-     "title": "Firing incidents, extortion and death threats put Bollywood’s security under spotlight in 2026",
-     "url": "https://www.thehindu.com/news/national/maharashtra/firing-incidents-extortion-and-death-threats-put-bollywoods-security-under-spotlight-in-2026/article71877713.ece",
-     "summary": "From attacks targeting Rohit Shetty, Tiger Shroff and Ekta Kapoor’s Balaji Telefilms to extortion demands against prominent actors, the year saw several incidents allegedly linked to the Lawrence Bishnoi syndicate",
-     "published": "2027-01-01T02:43:46+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/n32omy/article71878860.ece/alternates/LANDSCAPE_1200/TH28-Yohaan-MumGUNGNMEM1.3.jpg.jpg",
-     "licence": "linkout",
-     "id": "84f60c7b7a7d",
-     "category": "celebrity",
-     "category_label": "Celebrity",
-     "from_section": "National News"
-    },
-    {
-     "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-     "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-     "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-     "published": "2026-12-31T17:09:13+00:00",
+     "title": "Energy bills rise for millions as price cap jumps by 26%",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+     "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+     "published": "2027-01-01T09:24:42+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
      "licence": "linkout",
-     "id": "917879f5e614",
-     "category": "celebrity",
-     "category_label": "Celebrity",
-     "from_section": "Culture",
+     "id": "ade397af5f39",
+     "category": "money",
+     "category_label": "Money & scams",
+     "from_section": "Business",
      "figures": [
-      "6 character 's resemblance to him"
+      "20 million homes will get",
+      "£100  payment"
      ]
     },
     {
-     "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
-     "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
-     "summary": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
-     "published": "2026-12-31T06:03:37+00:00",
+     "title": "8th Pay Commission: Will HRA be linked to DA? Check basic salary calculator for Level 9, Level 10 government employees",
+     "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-hra-be-linked-to-da-check-basic-salary-calculator-for-level-9-level-10-government-employees-11798794389529.html",
+     "summary": "8th Pay Commission latest news: Employee associations have sought HRA rates and demanded to link HRA to DA. This would mean that HRA could increase whenever the government revises DA. Check 8th Pay Commission salary calculator under various fitment factor for Level 9 and 10 employees.",
+     "published": "2027-01-01T09:31:32+00:00",
+     "source": "Mint",
+     "byline": "",
+     "image": "https://www.livemint.com/lm-img/img/2027/01/01/600x338/8th_pay_commission_hra_da_1798795858327_ARDn_1798795864045_2iio_ed375195-de7f-4fc3-ae74-10aff19fc665_JOLv.jpg",
+     "licence": "linkout",
+     "id": "9f3d42e33496",
+     "category": "celebrity",
+     "category_label": "Celebrity",
+     "from_section": "Business",
+     "figures": [
+      "9, Level 10 government employees",
+      "10 employees"
+     ]
+    },
+    {
+     "title": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore?",
+     "url": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
+     "summary": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
+     "published": "2027-01-01T09:22:34+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8375/live/de621a60-0451-11f2-b858-7d969661e661.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a0c/live/89193430-c301-11f1-9955-5d2e13ff2bea.jpg",
      "licence": "linkout",
-     "id": "1454993a5e4a",
+     "id": "e9e2694a8d6d",
      "category": "celebrity",
      "category_label": "Celebrity",
      "from_section": "Culture"
     },
     {
-     "title": "Nigeria recalls UN ambassador over Cuba remarks",
-     "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-     "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
-     "published": "2027-01-01T01:34:18+00:00",
-     "source": "Al Jazeera",
+     "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+     "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+     "published": "2027-01-01T01:08:55+00:00",
+     "source": "BBC News",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b36f7c4-1798764484.jpg?resize=1920%2C1440",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
      "licence": "linkout",
-     "id": "f3b31d0d0f1d",
-     "category": "human",
-     "category_label": "Human interest",
-     "from_section": "Global News"
+     "id": "5860664b91dc",
+     "category": "celebrity",
+     "category_label": "Celebrity",
+     "from_section": "Culture"
     },
     {
-     "title": "Over 65 Dead, Many Missing As Massive Avalanche Buries Village In J&K's Gurez",
-     "url": "https://www.ndtv.com/india-news/over-60-feared-buried-under-massive-avalanche-in-j-ks-gurez-village-12533983#publisher=newsstand",
-     "summary": "The avalanche has buried Gund Gul Sheikh village in Gurez near the Line of Control in Jammu and Kashmir. It is not clear when exactly did the avalanche hit the village.",
-     "published": "2027-01-01T02:01:54+00:00",
-     "source": "NDTV",
+     "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+     "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+     "published": "2027-01-01T10:06:43+00:00",
+     "source": "BBC News",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/79bu42d29_massive-avalanche-hits-jks-gurez_650x400_31_December_26.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
      "licence": "linkout",
-     "id": "fe43fc23368c",
-     "also": [
-      {
-       "source": "BBC News",
-       "title": "At least 60 dead after avalanche buries Kashmir village",
-       "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-       "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
-      }
-     ],
+     "id": "e044c17659b4",
+     "category": "human",
+     "category_label": "Human interest",
+     "from_section": "Global News",
+     "figures": [
+      "40 dead and dozens missing"
+     ]
+    },
+    {
+     "title": "Closed community hub premises could be sold",
+     "url": "https://www.bbc.co.uk/news/articles/ckx22wp10z0jo?at_medium=RSS&at_campaign=rss",
+     "summary": "Administrators explore options for the sale and future use of Romney Marsh Community Hub in Kent.",
+     "published": "2027-01-01T07:04:26+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1634/live/70ca3440-0502-11f2-b979-8da7a3a83feb.png",
+     "licence": "linkout",
+     "id": "fe6bc6b7d62b",
+     "category": "human",
+     "category_label": "Human interest",
+     "from_section": "Health & Science"
+    },
+    {
+     "title": "J&K govt orders probe as video of avalanche-hit village residents asking for snow barriers surfaces | India News",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMEtrUGVVVG9PYzh5MUZqNVh6TnhDYWJxa2hHS3FnakI5X0lESWVkbVJGa21EWXhYdEQxZ2w5R28tWGhzSjRWeU1oOXRKYjlTTlliS0gyRmxZaFFvNkRCTWE3VlhZdE9BQ0hFLXVxQ0p6dmE3YXFlUnAtZjJNUThXUVRqVDVoa2xENmowRGRPQTQ2alFtWE4tY3BTWDZ6TmxGUHZCSGNlSEt5MWxNNTdPRnl2LVUzamZNOG1naktJZjVoMXpLc1FTUl9sQXZiVWtKcDJYZlEyN0ZEVlRNWjBCLTc3S0pjdGpkR1pEOVhGMmhSVE3SAfgBQVVfeXFMT1NjSUVhMldZMHAyUlJnUTBDd01xV1hVV3FZR2tPY3dacS1Kd1lnR3Frc2VTVU9IbFZJd3U2N2NLaXV3WWZXbU03Nk1Pc0RQb1MwRkl5dUZhWDVlRmg0RkJIdzRCSlh0MXJGM2swVGZCQmtfUzF5RExPUldQX3g4dlNjd3hHZTJOejNtNHY3V0xRUnNYUlp5emJtOExOdWJqVGZ0ZGJmN2VXZERsZDhzMDdidkM3d21rR2lMMElyZTk3R1V6eTJmaHhvWWNRMGdWOERBOTU4aWhDUnNXbXhHUkN5QVVUWVVHRHBla2RlNElRT2RTVWpVSkI?oc=5",
+     "summary": "J&K govt orders probe as video of avalanche-hit village residents asking for snow barriers surfaces | India News Hindustan Times",
+     "published": "2027-01-01T08:41:32+00:00",
+     "source": "Hindustan Times",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "5e6c6839ddd6",
      "category": "weather",
      "category_label": "Weather & disaster",
-     "from_section": "National News",
-     "figures": [
-      "65 Dead , Many Missing"
-     ]
+     "from_section": "Scandals & Investigations"
     },
     {
      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
@@ -385,119 +387,68 @@
      "from_section": "Global News"
     },
     {
-     "title": "December avalanches unusual for J&K’s Gurez; 65% of past incidents occurred in February–March: Expert",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/december-avalanches-unusual-for-gurez-with-65incidents-reported-in-feb-march-in-past-prof-romshoo/article71877589.ece",
-     "summary": "He said Gurez and adjoining areas have historically been vulnerable to snow avalanches owing to their peculiar topography, steep slopes and heavy winter snow",
-     "published": "2027-01-01T02:25:38+00:00",
-     "source": "The Hindu",
+     "title": "Caste in the age of Artificial Intelligence: Can technology escape social hierarchies?",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR256OXB5dEhhMDFRazkzR3k1T20zS09fTnBMVlN0OE9UX29xalljOV90dWFoT2hnYmtWTzNJMEZEVkhablp4MXJZSVZzY09DR3VlOGE3R1F1X1JmZE5EbUtJUzdQanpXS05DcHlIYkdpUHhYeEMyZzctZXZuVEtTQS1xX24xeXpQQVd3RnFUQ29GNGlQQ3VNWTNfbVZoVTBEX0ZRTDMzTGJseUtDaWlWU1oxTklkUURfMFFj?oc=5",
+     "summary": "Caste in the age of Artificial Intelligence: Can technology escape social hierarchies? The South First",
+     "published": "2027-01-01T07:06:54+00:00",
+     "source": "The South First",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/m8foj6/article71878848.ece/alternates/LANDSCAPE_1200/TH31-Peerzada-UGR8H0NCQK.3.jpg.jpg",
+     "image": null,
      "licence": "linkout",
-     "id": "ed847886cb66",
-     "category": "weather",
-     "category_label": "Weather & disaster",
+     "id": "8c2978d9c451",
+     "also": [
+      {
+       "source": "وكالة الأنباء السعودية",
+       "title": "Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85TUdrUURlcEVMX2QxUnNueHBDMXl2dzlZcEdIQWV2MXZ0ZjU4d0lYSmtKQmt3UGJ3V2Rkdi02LUx2My04elgzYmtn?oc=5",
+       "summary": "Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology وكالة الأنباء السعودية"
+      }
+     ],
+     "category": "tech",
+     "category_label": "AI & technology",
+     "from_section": "Technology"
+    },
+    {
+     "title": "AI, Nuclear Energy: Gautam Adani Outlines 5 Big Bets For India's Future",
+     "url": "https://www.ndtv.com/india-news/ai-nuclear-energy-gautam-adani-outlines-5-big-bets-for-indias-future-12538008#publisher=newsstand",
+     "summary": "Identifying energy, infrastructure and intelligence as the new currency of national power, Gautam Adani highlighted India's opportunity to emerge as a global force in industries that will shape the coming decades.",
+     "published": "2027-01-01T09:25:04+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-08/kkr1ea4c_gautam-adani_625x300_31_August_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "8a2f4c1c3ab8",
+     "category": "tech",
+     "category_label": "AI & technology",
      "from_section": "National News"
     },
     {
-     "title": "Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85TUdrUURlcEVMX2QxUnNueHBDMXl2dzlZcEdIQWV2MXZ0ZjU4d0lYSmtKQmt3UGJ3V2Rkdi02LUx2My04elgzYmtn?oc=5",
-     "summary": "Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology وكالة الأنباء السعودية",
-     "published": "2026-12-31T16:33:11+00:00",
-     "source": "وكالة الأنباء السعودية",
+     "title": "AI could transform cybersecurity; online world will 'never be the same again': Ashwini Vaishnaw",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZjE3TVJXMmtyc1RobjdfeHJVYkJLcGVwR2J6RWFFNWQ3SWRjZ1VqTUE5SV9JQkh6clhjZmI1QlFsSklZd0xlbFl6YmJWMi1YMzVCVE5nM3hYMGI2SC0yZHBhdzNZc1lVOFh1RmxDTGJnajZGRG01ZGJ6SUNGWHh4S3c1dnpxSWhlbThHTVlCU1NBbzJUOG1PdHpBeE1HSFZxWHFkcXhVeHROWXBGQ2YtM0Zfcm05MGNYNXRHYUtYZGotOFJpZ3JHRkRjZlRVdnRTSmNDTdIB2gFBVV95cUxQMnNEZnRTLTUwTTU4UkU3dmlNaWdrTnNaYWpYTkEtazhBbGg1bTNiTDFkR2poRGVuUXl3VWNzcjJHd0hTYUotZDhTTkxfNWFkbVlUSGU5YWFhbzlxQ2U5M29KQkt3dkw1cUNGYklyMmVDSkotclAwcWlfRHV2Q05DaHhON3oxbXpUakNGc0JTaXhrZy1FdlJyeUkxdXVLUlppalB4LTZlR0w4R21lZnFTLWZQeTh6aHhwcDh1VjJUamFDYVp3aEJaU3FRekU5M3pLYUllSi04T3ZJZw?oc=5",
+     "summary": "AI could transform cybersecurity; online world will 'never be the same again': Ashwini Vaishnaw Vartha Bharati",
+     "published": "2027-01-01T08:57:24+00:00",
+     "source": "Vartha Bharati",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "522bc3ca0039",
+     "id": "41c03018be29",
      "category": "tech",
      "category_label": "AI & technology",
      "from_section": "Technology"
     },
     {
-     "title": "Artificial intelligence prominent in 2027 New Year Honours",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1JuY0RLMGo0MkVhcWFhaFVhckRCOVdHNmtaeEI5YWREQlBSakk4RFFfaHVwMEZ4LXZEaE9VbEJKelhIbGhQNm9CNzBQMGpyTkZIVUtMckFEeGEzU1JSWlFZQVphcVMwTHVsS3d6clhndWlTZDRVSzI2RW5uMHktYUxfMm1Mbi1ESWRNUUN4Q25sM1FDU05PWFN1VTRTdEJQM1pWTWVyOA?oc=5",
-     "summary": "Artificial intelligence prominent in 2027 New Year Honours Computer Weekly",
-     "published": "2026-12-31T16:31:43+00:00",
-     "source": "Computer Weekly",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "0f1d7bacbf68",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Technology"
-    },
-    {
-     "title": "China: Artificial intelligence should not be monopolised by a handful of countries",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUlp1bUVNYjBNWjBLWFBrWGhkZnBFNDlERi1tY3labEVUTzE5VGJkM1FzM0t1ZGRhUlktUmhpbXBiZDMyamd3NTlDY0RmYTBsOV9uUGk5Z0FjVU9fUjRsdEV3bzdXNUNfMnZ6bFdDSlAyeEE1bkdyaUdCeXZ6RVliNUx3Wmk3VkY5YkVPTFJPVEthbldydHFaaHJGbUZzX0FZak1rNlVEMkVPNnMyUlBCaXVn?oc=5",
-     "summary": "China: Artificial intelligence should not be monopolised by a handful of countries TodayPress.tv",
-     "published": "2026-12-31T11:51:00+00:00",
-     "source": "TodayPress.tv",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "661ac8d67df7",
-     "category": "tech",
-     "category_label": "AI & technology",
-     "from_section": "Technology"
-    },
-    {
-     "title": "Arsenal's Max Dowman Signs First Professional Deal",
-     "url": "https://sports.ndtv.com/english-premier-league/arsenals-dowman-signs-first-professional-deal-12536130#publisher=newsstand",
-     "summary": "Max Dowman celebrated his 17th birthday on Thursday by signing his first professional contract with Premier League champions Arsenal.",
-     "published": "2027-01-01T02:47:33+00:00",
+     "title": "Virat Kohli, VVS Laxman Arrive In Kolkata As India Gear Up For ODIs vs Zimbabwe",
+     "url": "https://sports.ndtv.com/cricket/kohli-laxman-arrive-in-kolkata-as-india-gear-up-for-odis-against-zimbabwe-12537912#publisher=newsstand",
+     "summary": "Star batter Virat Kohli and stand-in head coach V.V.S. Laxman were among the members of the Indian contingent who reached the city on Friday, two days before the opening game of their three-match ODI series against Zimbabwe takes place at the Eden Gardens.",
+     "published": "2027-01-01T09:29:04+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2027-01/gm2u697xp_max-dowman_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2027-01/lv560skq3_virat-kohli_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "29b04aae3907",
+     "id": "ec870adf79dd",
      "category": "sports",
      "category_label": "Sports",
      "from_section": "Sports"
-    },
-    {
-     "title": "'Someone Else Had To Take Pressure': R Ashwin Delivers Brutal Verdict On Rishabh Pant",
-     "url": "https://sports.ndtv.com/cricket/someone-else-had-to-take-pressure-r-ashwin-delivers-brutal-verdict-on-rishabh-pant-12534417#publisher=newsstand",
-     "summary": "Former Indian cricket team spinner R Ashwin criticised Rishabh Pant's tendency to play risky shots and said that the wicket-keeper batter needs to keep the match situation in mind.",
-     "published": "2027-01-01T02:43:43+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/puxx1bgct_rishabh-pant-getty_625x300_19_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "d4b43de06a8c",
-     "category": "sports",
-     "category_label": "Sports",
-     "from_section": "Sports"
-    },
-    {
-     "title": "Daniel Farke Signs New Contract With High-Flying Leeds",
-     "url": "https://sports.ndtv.com/english-premier-league/farke-signs-new-contract-with-high-flying-leeds-12535717#publisher=newsstand",
-     "summary": "Leeds manager Daniel Farke has been rewarded with a new contract that keeps him at the Premier League club until the end of the 2028/29 season.",
-     "published": "2027-01-01T02:38:12+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2027-01/92zoxjuh1_daniel-farke_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "ee74622f1eaa",
-     "category": "sports",
-     "category_label": "Sports",
-     "from_section": "Sports",
-     "figures": [
-      "29 season"
-     ]
-    },
-    {
-     "title": "Govt to order judicial inquiry into illegal oocyte collection racket: Revanth Reddy | India News",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaDMxdEh6MDFNNUZwWFh1TE42ekxRZnpMbGhlVE81XzBTQlJnU1hxSHNOTGxETGh6OXpRVC04amwteXZzSnh1OHYzeG05VXM4WEZWMVJHcmRtY1E2LVFZWGRnTmNUOW40MF9aTVRtMmJUWXJ1c3cxZ01FTWxLTWFoR28xNHBELWwwa0Vuel9SN3JzMzRnaHA1blBNNDdUb2RZUXBMRlpobVhjZGFRckMxQmVJaXN4ajlqbjFsSU1CekMtNDJYb2lkV1o3UmRiZzJ1dDl2TGhCdDdTaEpKMUHSAeMBQVVfeXFMTjIzZ05VZGdMSzMyOWpuQUNzQk0xSjJCVnM1MTduODhJLVpGY3JYY2xvYXRzdnhIbGxqSlg5UEdmR19BakZnQjZJZTJlRFV6c1BwNXFIMC1Nc1lHdWVNbUh3ZEJ4aW15ZFJhY1ZYbDBMN3Y1WmFTV0dIRS1aMEdTS0Vwb0pjN0xJTmVHYlZ4YXR4QkN0WDdWRFZBZWFnSjJQLW1xVnBta1EteFRUWThnakI2TDZIYk81Wjk1RnQzaUljV1JKTDB1MTlOMzF5ZjB3YkNhRVdnZW5JZlFJMUplbWNac1E?oc=5",
-     "summary": "Govt to order judicial inquiry into illegal oocyte collection racket: Revanth Reddy | India News Hindustan Times",
-     "published": "2026-12-31T05:35:14+00:00",
-     "source": "Hindustan Times",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "d3666d1176f9",
-     "category": "mystery",
-     "category_label": "Mystery & investigation",
-     "from_section": "Scandals & Investigations"
     }
    ]
   },
@@ -513,7 +464,7 @@
      "url": "https://www.aljazeera.com/live/",
      "note": "24/7 world news",
      "summary": "24/7 world news",
-     "published": "2027-01-01T02:57:12.350164+00:00",
+     "published": "2027-01-01T10:31:30.852341+00:00",
      "image": "https://www.aljazeera.com/wp-content/uploads/2025/06/live-poster-aje-1750250701.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -524,7 +475,7 @@
      "url": "https://www.dw.com/en/live-tv/channel-english",
      "note": "Europe desk",
      "summary": "Europe desk",
-     "published": "2027-01-01T02:57:12.350176+00:00",
+     "published": "2027-01-01T10:31:30.852353+00:00",
      "image": "https://static.dw.com/image/65606691_6.jpg",
      "licence": "linkout",
      "kind": "stream"
@@ -535,7 +486,7 @@
      "url": "https://www.france24.com/en/live",
      "note": "World, from Paris",
      "summary": "World, from Paris",
-     "published": "2027-01-01T02:57:12.350181+00:00",
+     "published": "2027-01-01T10:31:30.852359+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -546,7 +497,7 @@
      "url": "https://www.ndtv.com/video/live/channel/ndtv24x7",
      "note": "India",
      "summary": "India",
-     "published": "2027-01-01T02:57:12.350184+00:00",
+     "published": "2027-01-01T10:31:30.852363+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -557,7 +508,7 @@
      "url": "https://sansadtv.nic.in/live-tv/",
      "note": "Lok Sabha & Rajya Sabha",
      "summary": "Lok Sabha & Rajya Sabha",
-     "published": "2027-01-01T02:57:12.350187+00:00",
+     "published": "2027-01-01T10:31:30.852367+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
@@ -568,10 +519,24 @@
      "url": "https://www.ddnews.gov.in/en/live-tv/",
      "note": "Public broadcaster",
      "summary": "Public broadcaster",
-     "published": "2027-01-01T02:57:12.350190+00:00",
+     "published": "2027-01-01T10:31:30.852371+00:00",
      "image": null,
      "licence": "linkout",
      "kind": "stream"
+    },
+    {
+     "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
+     "summary": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News NDTV",
+     "published": "2026-12-31T21:53:00+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "94b7155dc077",
+     "kind": "liveblog",
+     "category": "general",
+     "category_label": "General"
     }
    ]
   },
@@ -582,30 +547,34 @@
    "upsc": false,
    "items": [
     {
-     "title": "Govt to order judicial inquiry into illegal oocyte collection racket: Revanth Reddy | India News",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaDMxdEh6MDFNNUZwWFh1TE42ekxRZnpMbGhlVE81XzBTQlJnU1hxSHNOTGxETGh6OXpRVC04amwteXZzSnh1OHYzeG05VXM4WEZWMVJHcmRtY1E2LVFZWGRnTmNUOW40MF9aTVRtMmJUWXJ1c3cxZ01FTWxLTWFoR28xNHBELWwwa0Vuel9SN3JzMzRnaHA1blBNNDdUb2RZUXBMRlpobVhjZGFRckMxQmVJaXN4ajlqbjFsSU1CekMtNDJYb2lkV1o3UmRiZzJ1dDl2TGhCdDdTaEpKMUHSAeMBQVVfeXFMTjIzZ05VZGdMSzMyOWpuQUNzQk0xSjJCVnM1MTduODhJLVpGY3JYY2xvYXRzdnhIbGxqSlg5UEdmR19BakZnQjZJZTJlRFV6c1BwNXFIMC1Nc1lHdWVNbUh3ZEJ4aW15ZFJhY1ZYbDBMN3Y1WmFTV0dIRS1aMEdTS0Vwb0pjN0xJTmVHYlZ4YXR4QkN0WDdWRFZBZWFnSjJQLW1xVnBta1EteFRUWThnakI2TDZIYk81Wjk1RnQzaUljV1JKTDB1MTlOMzF5ZjB3YkNhRVdnZW5JZlFJMUplbWNac1E?oc=5",
-     "summary": "Govt to order judicial inquiry into illegal oocyte collection racket: Revanth Reddy | India News Hindustan Times",
-     "published": "2026-12-31T05:35:14+00:00",
+     "title": "J&K govt orders probe as video of avalanche-hit village residents asking for snow barriers surfaces | India News",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMEtrUGVVVG9PYzh5MUZqNVh6TnhDYWJxa2hHS3FnakI5X0lESWVkbVJGa21EWXhYdEQxZ2w5R28tWGhzSjRWeU1oOXRKYjlTTlliS0gyRmxZaFFvNkRCTWE3VlhZdE9BQ0hFLXVxQ0p6dmE3YXFlUnAtZjJNUThXUVRqVDVoa2xENmowRGRPQTQ2alFtWE4tY3BTWDZ6TmxGUHZCSGNlSEt5MWxNNTdPRnl2LVUzamZNOG1naktJZjVoMXpLc1FTUl9sQXZiVWtKcDJYZlEyN0ZEVlRNWjBCLTc3S0pjdGpkR1pEOVhGMmhSVE3SAfgBQVVfeXFMT1NjSUVhMldZMHAyUlJnUTBDd01xV1hVV3FZR2tPY3dacS1Kd1lnR3Frc2VTVU9IbFZJd3U2N2NLaXV3WWZXbU03Nk1Pc0RQb1MwRkl5dUZhWDVlRmg0RkJIdzRCSlh0MXJGM2swVGZCQmtfUzF5RExPUldQX3g4dlNjd3hHZTJOejNtNHY3V0xRUnNYUlp5emJtOExOdWJqVGZ0ZGJmN2VXZERsZDhzMDdidkM3d21rR2lMMElyZTk3R1V6eTJmaHhvWWNRMGdWOERBOTU4aWhDUnNXbXhHUkN5QVVUWVVHRHBla2RlNElRT2RTVWpVSkI?oc=5",
+     "summary": "J&K govt orders probe as video of avalanche-hit village residents asking for snow barriers surfaces | India News Hindustan Times",
+     "published": "2027-01-01T08:41:32+00:00",
      "source": "Hindustan Times",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "d3666d1176f9",
-     "category": "mystery",
-     "category_label": "Mystery & investigation"
+     "id": "5e6c6839ddd6",
+     "category": "weather",
+     "category_label": "Weather & disaster"
     },
     {
-     "title": "Gujarat teen given chemotherapy at govt hospital. Tests reveal he never had cancer",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ3pRNXVUYkJEN1VoMGlJZDlUUzVEbUFqOWxBb2tlYW1IVGFpRE5JdkFTYVNnRzVvVDFxcVYxUnczWG5jcHJtYk9oLWtON3JEcDhwZlBlckNzS28xRFBhbnhqSC01Y2hKOGJscWlBa2xpc1RDV01tSmdBUjlwYlYyNzlnMkpJZjl5aGY0RC1Vcm1xN29xWHJhQ1d6YkgtU3F5Qmh0bDlGcnh0YWxqZHpJb0FxZ1VkWmN3VjhCX2FmOUlYNWYwQ0JkVEFIWHFPNkRMWE9URl8yRDhfZXhSZlVKREtHTm9QOTZkYXfSAe8BQVVfeXFMTlBOWnAtTk93VW14QlB6Zzdndkl4U1FaNlJIN2swcHlRMnFxdkNQcXNQVUQ4cUhBS0J2SlgweTRXVG0xOHVoMFZpRnZwTkRRUEM0RnhpTXBLUXV4c3hTMGtORWFudUk2Yk5ETG55ZjhmcUNOSDRtb1lHVjVEZjBybzRzNXdHU1c4RTZPQ2RuMldSTWdiUVU4WFQtQVFUaG5tMk9rWUxNYU9YMnZvUVVlYWplZE9lNVRwZEl4U2NuX2NoNm1nUGhkZUFSZmYxb3RHR18tSkVwb211aGkxdUN4YlN1RnNSamZ3RTRXdGRLRU0?oc=5",
-     "summary": "Gujarat teen given chemotherapy at govt hospital. Tests reveal he never had cancer India Today",
-     "published": "2026-12-31T04:51:53+00:00",
-     "source": "India Today",
+     "title": "5 new financial rules from January 1, 2027: Banks may stop SMS alerts for transactions of Rs 500 and belo",
+     "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxOajMzNGtwQ1RWYjBNRXRNTDdZWFFBUXJDendza0VhS21NRWJYZXhxeTZiQ0tuNXU2SjNsV1JVV0FxZW5pZXc1YWlieVlKTTgwdHpOakFKZkdaaFp2akMxYTkxNFNnaXYwbDRyVFNTQkdZZUNsR1NtRXBYWG9yVi1saHFFa2pLWW4xODdoSUtGRzJaSm9xaDhaY2FWT2dBV2pIdlB4YVpWVXRDRUpjb2s4WVNCaW5BdHBlQzM1ZFNpVkhxdmR6QXdLZWxZY3FEUnpaTmdsa3g0Vm8yWlFLZ1BhdmN6eWdWSXF1MHNrMG1lWFNOcUpBckRna3NCWkk0NERrd0hYMW93blBLSEphb3ZvaXNObWQ2WndrTUVxMFlxalZSb1MtbHJhSEREZkRlcDQ1MHhLN3hOQVI0WUYxNVBPX1REQUtTanBzeDc0ZHBqY1YyZzdPeTA2ZFc4QS1iMlNfZmJFdXBqYjQxTHUwbE5PMEhDVG1sNy1QUDhTc1AzM0I0WTJrSXE4SnZnYUM1MjZKbkhSRTQtclo1SWl2b1VpMGh1dHRuelVrRkxCWlNhek9jOFBGdDVEVGQwTndyUG1GM3dNTkdJelRtT2JPZnhfT05SdUFZS1nSAdwDQVVfeXFMTW1HU1lDUldYZWV3VEhiVmduRlJkZzlaZEFnNW9vRTh5YTJBRUxvOGpZTUNmdXYzSXpROHdtV2Nvclh3U05DOXdEd0dIN2J2b3lKTVI3MU5ZeGJFMlhmUmdsRHdnRWtjY0NaSGJHWDM1a2s4Z2FOOUlOZEY5d1JYdEhRQnRnNzQ4OFFmQTdaenFxaWt0ZTlWcDBlYkU5NDNvT2NFb3JTQTlfZjdid3FWNmpkNjFtX1c1V3E3TFVEOVpmVlZzTWdIcUt0WlFiYlAwLUVrUlFmS1N0eVdab0tRT3hQM0I4UFN4TnFXTExWWmI3SnFWNEpwZWhVYzZpaU5URy0wYWNRM0o4TV9fZm1Ibnd0ejlZVjhLMWxQX3NTb1JaT2N3SDhsRWpMQnVsRlFZeDVNMVhoUWFkZ3k4emNxRUJWRjhXU1BBZlk2cEVqbTYtWnFNanA2WV84NU5zREFpdndBZUVzbVd4Wmktc09HcFFkbGJ1bmY1b2RMd2dldzhFbWduMXVMdldUeEFBb0xEaTh0dlM0MUp6eU5lUlc0a01ySEE0OFRab0E5a0tPdUtwM0pXWUZnT0pYaXpNcndTYU43eS1HSzdxUWE0eW42LXJNS2lCZmxhQTRzc3g?oc=5",
+     "summary": "5 new financial rules from January 1, 2027: Banks may stop SMS alerts for transactions of Rs 500 and belo The Times of India",
+     "published": "2027-01-01T06:36:00+00:00",
+     "source": "The Times of India",
      "byline": "",
      "image": null,
      "licence": "linkout",
-     "id": "cad423b18fd6",
+     "id": "9bcd13874bf3",
      "category": "general",
-     "category_label": "General"
+     "category_label": "General",
+     "figures": [
+      "Rs 500  and belo",
+      "Rs 500  and belo The Times"
+     ]
     },
     {
      "title": "J&K ACB registers 72 corruption cases in 2026, secures 15 convictions",
@@ -647,82 +616,104 @@
    "upsc": false,
    "items": [
     {
-     "title": "Firing incidents, extortion and death threats put Bollywood’s security under spotlight in 2026",
-     "url": "https://www.thehindu.com/news/national/maharashtra/firing-incidents-extortion-and-death-threats-put-bollywoods-security-under-spotlight-in-2026/article71877713.ece",
-     "summary": "From attacks targeting Rohit Shetty, Tiger Shroff and Ekta Kapoor’s Balaji Telefilms to extortion demands against prominent actors, the year saw several incidents allegedly linked to the Lawrence Bishnoi syndicate",
-     "published": "2027-01-01T02:43:46+00:00",
+     "title": "Vaishnodevi shrine records highest pilgrim footfall in 14 years; 96.6 lakh devotees visit in 2026",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/vaishnodevi-shrine-records-highest-pilgrim-footfall-in-14-years-966-lakh-devotees-visit-in-2026/article71879848.ece",
+     "summary": "The annual footfall is the highest since 2012, when 1.04 crore devotees visited the shrine. The pilgrimage had recorded 1.01 crore visitors in 2011, the data said",
+     "published": "2027-01-01T10:25:38+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/n32omy/article71878860.ece/alternates/LANDSCAPE_1200/TH28-Yohaan-MumGUNGNMEM1.3.jpg.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/crzv4j/article71879855.ece/alternates/LANDSCAPE_1200/PTI01_01_2027_000228B.jpg",
      "licence": "linkout",
-     "id": "84f60c7b7a7d",
-     "category": "celebrity",
-     "category_label": "Celebrity"
-    },
-    {
-     "title": "USTR Greer lists trade deal with India among concrete wins in 2026",
-     "url": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece",
-     "summary": "Prime Minister Narendra Modi and Mr. Trump announced the substantial conclusion of the interim bilateral trade agreement negotiations on the sidelines of the G20 summit in Miami on December 14",
-     "published": "2027-01-01T02:34:27+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/z09q0a/article71878864.ece/alternates/LANDSCAPE_1200/2026-12-15T001628Z_660521661_RC2X7PA0MY5O_RTRMADP_3_G20-SUMMIT.JPG",
-     "licence": "linkout",
-     "id": "feaf8b0e2264",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "J&K avalanche LIVE updates: Avalanche warning sounded for 12 J&K districts",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-     "summary": "At least 31 people were killed and 25 others were reported missing after avalanches buried the snowbound, high-altitude Gund Gul Sheikh village in north Kashmir’s Bandipora",
-     "published": "2027-01-01T02:27:52+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/65b2u6/article71878843.ece/alternates/LANDSCAPE_1200/TH31-Peerzada-UGR8H0NCQK.3.jpg.jpg",
-     "licence": "linkout",
-     "id": "9c1981aa7190",
-     "category": "crime",
-     "category_label": "Crime",
+     "id": "2c55b210e7b3",
+     "category": "money",
+     "category_label": "Money & scams",
      "figures": [
-      "31 people were killed and 25",
-      "25 others were reported missing"
+      "14 years ; 96",
+      "96.6 lakh devotees visit in 2026",
+      "1.04 crore devotees visited the shrine",
+      "1.01 crore visitors in 2011"
      ]
     },
     {
-     "title": "Maharashtra Census 2027: self-registration from January 10, enumerator visits from January 25",
-     "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-census-2027-self-registration-from-january-10-enumerator-visits-from-january-25/article71875943.ece",
-     "summary": "For families that do not use self-enumeration, enumerators will collect information during visits at homes, Dr. Nirupama Dange, Director of Census Operations for Maharashtra, said",
-     "published": "2027-01-01T02:00:44+00:00",
+     "title": "Haryana Governor removed from office",
+     "url": "https://www.thehindu.com/news/national/haryana/gulab-chand-kataria-appointed-to-discharge-duties-of-haryana-governor/article71876057.ece",
+     "summary": "Ashim Kumar Ghosh was appointed in July 2025 and his removal is one of its kind under the BJP-led government; Gulab Chand Kataria given additional charge of the State",
+     "published": "2027-01-01T10:25:25+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/8guqny/article71878006.ece/alternates/LANDSCAPE_1200/TH18-Vijaita-InGKQGDNNTC.3.jpg.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/5fp04n/article71877087.ece/alternates/LANDSCAPE_1200/HaTbjIObIAApK99.jpg",
      "licence": "linkout",
-     "id": "05caf3103c16",
+     "id": "fd2c35df9646",
      "category": "general",
-     "category_label": "General",
-     "figures": [
-      "10, enumerator visits from January 25"
-     ]
+     "category_label": "General"
     },
     {
-     "title": "IIMC Announces PhD Admissions For 2026-27 Academic Session; 22 Seats Available, Apply By February 10",
-     "url": "https://www.ndtv.com/education/iimc-announces-phd-admissions-for-2026-27-academic-session-22-seats-available-apply-by-february-10-12536823#publisher=newsstand",
-     "summary": "This year, the institute will offer admission for a total of 22 seats under its PhD programme, out of these 18 are reserved for full-time candidates and four are reserved for part-time candidates.",
-     "published": "2027-01-01T01:46:42+00:00",
+     "title": "Shailima’s plea: Telangana HC issues notices to government, to pronounce orders on January 5",
+     "url": "https://www.thehindu.com/news/national/telangana/shailimas-plea-telangana-hc-issues-notices-to-government-to-pronounce-orders-on-january-5/article71877518.ece",
+     "summary": "",
+     "published": "2027-01-01T10:18:48+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/it58ze/article71879833.ece/alternates/LANDSCAPE_1200/HC-direction-toG6OGVDAQA.3.jpg.jpg",
+     "licence": "linkout",
+     "id": "1e8a0d5b3e2d",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Registrations open for 10th edition of ‘Pariksha Pe Charcha’ 2027; deadline Jan 23",
+     "url": "https://www.thehindu.com/news/national/registrations-open-for-10th-edition-of-pariksha-pe-charcha-2027-deadline-jan-23/article71879824.ece",
+     "summary": "The Ministry of Education said participants would be selected from among those taking part in the online MCQ competition, with efforts to ensure representation from diverse regions and backgrounds",
+     "published": "2027-01-01T10:16:46+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/37g74o/article71879832.ece/alternates/LANDSCAPE_1200/20260206052L.jpg",
+     "licence": "linkout",
+     "id": "1e173a9381b8",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Pilgrim from Tamil Nadu dies as heavy rush continues at Sabarimala",
+     "url": "https://www.thehindu.com/news/national/kerala/pilgrim-from-tamil-nadu-dies-as-heavy-rush-continues-at-sabarimala/article71879703.ece",
+     "summary": "Authorities said crowd control measures have been stepped up at Pampa in view of the increase in the number of devotees",
+     "published": "2027-01-01T10:16:36+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/incoming/36zd93/article71879794.ece/alternates/LANDSCAPE_1200/PTI12_31_2026_000197B.jpg",
+     "licence": "linkout",
+     "id": "5c4123c40cf6",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Stanford University Offers Fully Funded Summer Fellowship 2027, Apply By February 1",
+     "url": "https://www.ndtv.com/education/stanford-university-summer-fellowship-2027-eligibility-benefits-stipend-application-deadline-12537998#publisher=newsstand",
+     "summary": "Stanford University Summer Fellowship 2027: The University encourages applications from first-generation and/or low-income students, as well as those studying at institutions where access to research opportunities and graduate school preparation is limited.",
+     "published": "2027-01-01T09:15:24+00:00",
      "source": "NDTV",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2027-01/tdn5vpdif_iimc_625x300_01_January_27.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2027-01/5kj0xpo33_stanford-university-summer-fellowship-2027_625x300_01_January_27.jpeg",
      "licence": "linkout",
-     "id": "64160cc1e3fe",
+     "id": "c02404f927b6",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "27 Academic Session; 22 Seats Available",
-      "22 Seats Available, Apply By February",
-      "10. This year, the institute will",
-      "22 seats under its PhD programme"
+      "1. Stanford University Summer Fellowship 2027"
      ]
+    },
+    {
+     "title": "RMS Common Entrance Test 2026 Answer Key Released; Raise Objections By January 2",
+     "url": "https://www.ndtv.com/education/rms-cet-2026-answer-key-released-raise-objections-by-january-2-12537968#publisher=newsstand",
+     "summary": "The decision of the subject experts on the challenges shall be final. No further communication in this regard will be entertained.",
+     "published": "2027-01-01T09:00:55+00:00",
+     "source": "NDTV",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2027-01/6xpwashpp_rms-cet_625x300_01_January_27.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "f78e03512a59",
+     "category": "general",
+     "category_label": "General"
     }
    ]
   },
@@ -733,60 +724,69 @@
    "upsc": false,
    "items": [
     {
-     "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-     "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
-     "published": "2027-01-01T02:18:25+00:00",
+     "title": "New Year protests erupt in Berlin over house evictions",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+     "summary": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
+     "published": "2027-01-01T09:57:56+00:00",
      "source": "Al Jazeera",
      "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b36f88d19e0f-1798764685.jpg?resize=1920%2C1440",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/WIDE-THUMB-BERLIN-0101-1798797426.png?resize=1920%2C1080&quality=80",
      "licence": "linkout",
-     "id": "7719453b97bd",
+     "id": "1fd0178ce697",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+     "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+     "summary": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
+     "published": "2027-01-01T09:41:06+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b377414ae8cd-1798796308.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "23e0e31f7032",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+     "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+     "summary": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
+     "published": "2027-01-01T08:43:39+00:00",
+     "source": "Al Jazeera",
+     "byline": "",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP27001218431083-1798792520.jpg?resize=1920%2C1440",
+     "licence": "linkout",
+     "id": "14ebb02ef723",
+     "category": "crime",
+     "category_label": "Crime"
+    },
+    {
+     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+     "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+     "published": "2027-01-01T06:13:43+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+     "licence": "linkout",
+     "id": "0f7c6d1f6b9f",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+     "published": "2027-01-01T04:10:27+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+     "licence": "linkout",
+     "id": "f98e7f950aef",
      "category": "conflict",
      "category_label": "War & conflict"
-    },
-    {
-     "title": "Trump announces 15 percent tariff on copper imports to US",
-     "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-     "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
-     "published": "2027-01-01T01:41:26+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26349842324456-1798766216.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "189cef34bf93",
-     "category": "money",
-     "category_label": "Money & scams",
-     "figures": [
-      "15 percent tariff on copper imports",
-      "30 percent in January 2028"
-     ]
-    },
-    {
-     "title": "Nigeria recalls UN ambassador over Cuba remarks",
-     "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-     "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
-     "published": "2027-01-01T01:34:18+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b36f7c4-1798764484.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "f3b31d0d0f1d",
-     "category": "human",
-     "category_label": "Human interest"
-    },
-    {
-     "title": "Betting on the Cuba strike: What we know",
-     "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-     "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
-     "published": "2027-01-01T00:58:06+00:00",
-     "source": "Al Jazeera",
-     "byline": "",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33d4fea986-1798558974.jpg?resize=1920%2C1440",
-     "licence": "linkout",
-     "id": "32b2aa975a82",
-     "category": "money",
-     "category_label": "Money & scams"
     },
     {
      "title": "'The toughest year for Cubans' - BBC reports from Havana",
@@ -800,19 +800,6 @@
      "id": "4a6f35264814",
      "category": "general",
      "category_label": "General"
-    },
-    {
-     "title": "Trump says US working to get stranded Americans out of Cuba",
-     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-     "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-     "published": "2026-12-31T21:46:27+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
-     "licence": "linkout",
-     "id": "3ccf670547e9",
-     "category": "politics",
-     "category_label": "Political controversy"
     }
    ]
   },
@@ -823,27 +810,19 @@
    "upsc": false,
    "items": [
     {
-     "title": "At least 60 dead after avalanche buries Kashmir village",
+     "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-     "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-     "published": "2027-01-01T01:43:18+00:00",
+     "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+     "published": "2027-01-01T10:06:43+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
      "licence": "linkout",
      "id": "e044c17659b4",
-     "also": [
-      {
-       "source": "NDTV",
-       "title": "Over 65 Dead, Many Missing As Massive Avalanche Buries Village In J&K's Gurez",
-       "url": "https://www.ndtv.com/india-news/over-60-feared-buried-under-massive-avalanche-in-j-ks-gurez-village-12533983#publisher=newsstand",
-       "summary": "The avalanche has buried Gund Gul Sheikh village in Gurez near the Line of Control in Jammu and Kashmir. It is not clear when exactly did the avalanche hit the village."
-      }
-     ],
-     "category": "politics",
-     "category_label": "Political controversy",
+     "category": "human",
+     "category_label": "Human interest",
      "figures": [
-      "60 dead after avalanche buries Kashmir"
+      "40 dead and dozens missing"
      ]
     },
     {
@@ -868,101 +847,73 @@
    "upsc": false,
    "items": [
     {
-     "title": "Firing incidents, extortion and death threats put Bollywood’s security under spotlight in 2026",
-     "url": "https://www.thehindu.com/news/national/maharashtra/firing-incidents-extortion-and-death-threats-put-bollywoods-security-under-spotlight-in-2026/article71877713.ece",
-     "summary": "From attacks targeting Rohit Shetty, Tiger Shroff and Ekta Kapoor’s Balaji Telefilms to extortion demands against prominent actors, the year saw several incidents allegedly linked to the Lawrence Bishnoi syndicate",
-     "published": "2027-01-01T02:43:46+00:00",
+     "title": "Vaishnodevi shrine records highest pilgrim footfall in 14 years; 96.6 lakh devotees visit in 2026",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/vaishnodevi-shrine-records-highest-pilgrim-footfall-in-14-years-966-lakh-devotees-visit-in-2026/article71879848.ece",
+     "summary": "The annual footfall is the highest since 2012, when 1.04 crore devotees visited the shrine. The pilgrimage had recorded 1.01 crore visitors in 2011, the data said",
+     "published": "2027-01-01T10:25:38+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/n32omy/article71878860.ece/alternates/LANDSCAPE_1200/TH28-Yohaan-MumGUNGNMEM1.3.jpg.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/crzv4j/article71879855.ece/alternates/LANDSCAPE_1200/PTI01_01_2027_000228B.jpg",
      "licence": "linkout",
-     "id": "84f60c7b7a7d",
-     "category": "celebrity",
-     "category_label": "Celebrity"
-    },
-    {
-     "title": "USTR Greer lists trade deal with India among concrete wins in 2026",
-     "url": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece",
-     "summary": "Prime Minister Narendra Modi and Mr. Trump announced the substantial conclusion of the interim bilateral trade agreement negotiations on the sidelines of the G20 summit in Miami on December 14",
-     "published": "2027-01-01T02:34:27+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/z09q0a/article71878864.ece/alternates/LANDSCAPE_1200/2026-12-15T001628Z_660521661_RC2X7PA0MY5O_RTRMADP_3_G20-SUMMIT.JPG",
-     "licence": "linkout",
-     "id": "feaf8b0e2264",
-     "category": "politics",
-     "category_label": "Political controversy"
-    },
-    {
-     "title": "J&K avalanche LIVE updates: Avalanche warning sounded for 12 J&K districts",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-     "summary": "At least 31 people were killed and 25 others were reported missing after avalanches buried the snowbound, high-altitude Gund Gul Sheikh village in north Kashmir’s Bandipora",
-     "published": "2027-01-01T02:27:52+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/65b2u6/article71878843.ece/alternates/LANDSCAPE_1200/TH31-Peerzada-UGR8H0NCQK.3.jpg.jpg",
-     "licence": "linkout",
-     "id": "9c1981aa7190",
-     "category": "crime",
-     "category_label": "Crime",
-     "figures": [
-      "31 people were killed and 25",
-      "25 others were reported missing"
-     ]
-    },
-    {
-     "title": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
-     "url": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece",
-     "summary": "A significant number of Keralites are affected by lifestyle diseases. C. Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments",
-     "published": "2027-01-01T01:42:33+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/6r1dzv/article71877742.ece/alternates/LANDSCAPE_1200/SL_lifestyle%201.jpg",
-     "licence": "linkout",
-     "id": "10a23393cdbf",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Over 7,000 youths provided jobs in NTR District in 2026",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/over-7000-youths-provided-jobs-in-ntr-district-in-2026/article71877132.ece",
-     "summary": "NTR District stands fourth in State Domestic Product, with a per capita income of ₹3,50,987 crore, while it occupies third place in Gross District Domestic Product, says Collector Lakshmisha",
-     "published": "2027-01-01T01:32:54+00:00",
-     "source": "The Hindu",
-     "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/10dvit/article71877488.ece/alternates/LANDSCAPE_1200/10215_31_12_2026_20_15_38_1_IMG_20261230_WA0039.JPG",
-     "licence": "linkout",
-     "id": "82f86f429ec3",
+     "id": "2c55b210e7b3",
      "category": "money",
      "category_label": "Money & scams",
      "figures": [
-      "7,000 youths provided jobs in NTR",
-      "₹3,50,987 crore , while it occupies"
+      "14 years ; 96",
+      "96.6 lakh devotees visit in 2026",
+      "1.04 crore devotees visited the shrine",
+      "1.01 crore visitors in 2011"
      ]
     },
     {
-     "title": "In Visakhapatnam, unchecked effluents and plastic waste threatening the food chain",
-     "url": "https://www.thehindu.com/news/cities/Visakhapatnam/in-visakhapatnam-unchecked-effluents-and-plastic-waste-threatening-the-food-chain/article71877820.ece",
-     "summary": "From municipal sewage outlets at Varun Beach to the gills and livers of locally caught sardines and mackerel, “synthetic chemicals” and microplastics are turning up in Visakhapatnam’s seawater, beach sand, and everyday seafood. Experts warn that the city’s unchecked effluents and plastic waste are creating a hidden health risk, reports Paul Nicodemus",
-     "published": "2027-01-01T01:14:27+00:00",
+     "title": "Haryana Governor removed from office",
+     "url": "https://www.thehindu.com/news/national/haryana/gulab-chand-kataria-appointed-to-discharge-duties-of-haryana-governor/article71876057.ece",
+     "summary": "Ashim Kumar Ghosh was appointed in July 2025 and his removal is one of its kind under the BJP-led government; Gulab Chand Kataria given additional charge of the State",
+     "published": "2027-01-01T10:25:25+00:00",
      "source": "The Hindu",
      "byline": "",
-     "image": "https://th-i.thgim.com/public/incoming/ig8e0e/article71877833.ece/alternates/LANDSCAPE_1200/00000005Drain.jpg",
+     "image": "https://th-i.thgim.com/public/incoming/5fp04n/article71877087.ece/alternates/LANDSCAPE_1200/HaTbjIObIAApK99.jpg",
      "licence": "linkout",
-     "id": "e14f52e023ff",
+     "id": "fd2c35df9646",
      "category": "general",
      "category_label": "General"
     },
     {
-     "title": "India News Highlights, 31 December 2026: Delhi Metro extends services till 1 am on New Year’s Eve",
-     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQUUpPMU1Fczh5NjBlSEdxRG1iZk5QOVEtRmw5Zm1yNEdneHd6OUJQSVQ3cFI1TmNidjYwclVIXzRHcnNjbVRuelNmUlJkWkJHaTlub1VTOUxkZ0o0c3ZxNkJzVGhkZ3dRTS1rUG0wSXhaZjB6MzVLVEdwLW5JWWdlQ3J1SHRka3lGYlhXdW9ZQmRiV2c4SkJVU1ZaM2k4bjd6akdlbkpQRWV0RS1iTEJGVkhsVlVjTkQ0NnVia3ZIWlVWRGdXSmVtSTJHWTVDY2Z0a3lWMHdJNUl0Wi1IeGpydDdWS3RkVHBZbzcydmNjejd0UHdaS2pVMERDbEwzZFZSMmFpVzM1TUh1S3MtX1c1bFV2TDFueF9qQ2EtM21fZ19SdUMyWXdRNWpGQmtHaGxrNmJxbDRR?oc=5",
-     "summary": "India News Highlights, 31 December 2026: Delhi Metro extends services till 1 am on New Year’s Eve The Indian Express",
-     "published": "2026-12-31T14:32:10+00:00",
-     "source": "The Indian Express",
+     "title": "Shailima’s plea: Telangana HC issues notices to government, to pronounce orders on January 5",
+     "url": "https://www.thehindu.com/news/national/telangana/shailimas-plea-telangana-hc-issues-notices-to-government-to-pronounce-orders-on-january-5/article71877518.ece",
+     "summary": "",
+     "published": "2027-01-01T10:18:48+00:00",
+     "source": "The Hindu",
      "byline": "",
-     "image": null,
+     "image": "https://th-i.thgim.com/public/incoming/it58ze/article71879833.ece/alternates/LANDSCAPE_1200/HC-direction-toG6OGVDAQA.3.jpg.jpg",
      "licence": "linkout",
-     "id": "f1526c4edbdf",
+     "id": "1e8a0d5b3e2d",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Oocyte case | BRS terms lookout notice served on KTR’s wife Shailima as “judicial overreach”",
+     "url": "https://www.thehindu.com/news/national/telangana/oocyte-case-brs-terms-lookout-notice-served-on-ktrs-wife-shailima-as-judicial-overreach/article71879680.ece",
+     "summary": "",
+     "published": "2027-01-01T10:11:30+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/news/cities/Hyderabad/mpkf9x/article71879806.ece/alternates/LANDSCAPE_1200/Image%20-%202027-01-01T153600.991.jpeg",
+     "licence": "linkout",
+     "id": "d9cb3661ff95",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "Major fire breaks out at three-storey building in Kochi; firefighter injured",
+     "url": "https://www.thehindu.com/news/national/kerala/major-fire-breaks-out-at-three-storey-building-in-kochi-firefighter-injured/article71878990.ece",
+     "summary": "A car and two two-wheelers parked near the commercial building gutted",
+     "published": "2027-01-01T10:11:10+00:00",
+     "source": "The Hindu",
+     "byline": "",
+     "image": "https://th-i.thgim.com/public/news/national/kerala/gjkm28/article71879009.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%2008.08.35.jpeg",
+     "licence": "linkout",
+     "id": "08315da064b2",
      "category": "general",
      "category_label": "General"
     },
@@ -1141,6 +1092,222 @@
      "category_label": "Money & scams"
     },
     {
+     "title": "Women in North Macedonia demand justice as femicides expose institutional failures",
+     "url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures/",
+     "summary": "After seven femicides in 2026, a protest movement in North Macedonia demands justice, accountability and stronger protections against gender-based violence. But as demonstrations grow, controversial amendments proposed by ruling-party lawmakers have derailed legislative reforms.",
+     "published": "2027-01-01T08:04:41+00:00",
+     "source": "Global Voices",
+     "byline": "Kristina Hadzi-Vasileva",
+     "image": "https://globalvoices.org/wp-content/uploads/2026/12/20261108_122509-800x450.jpg",
+     "licence": "cc-by",
+     "body": [
+      {
+       "kind": "p",
+       "text": "A wave of femicides has sparked protests, while legal protections become a battleground over gender rights"
+      },
+      {
+       "kind": "p",
+       "text": "Originally published on Global Voices"
+      },
+      {
+       "kind": "p",
+       "text": "“We will not disappear” banner in front of the Parliament in Skopje at the November 8, 2026 protest against gender-based violence. Photo by Global Voices. CC BY 3.0."
+      },
+      {
+       "kind": "p",
+       "text": "“We will not disappear! We will not disappear! We will not disappear!”"
+      },
+      {
+       "kind": "p",
+       "text": "This is the chant resonating from the streets in Skopje, North Macedonia, on November 25, 2026, as hundreds protested against gender-based violence and lack of justice for victims. The protest was organized by the informal women’s solidarity network Nitu edna povekje (Not One More) and joined by many activists, survivors, and angry citizens."
+      },
+      {
+       "kind": "p",
+       "text": "Demonstrators were outraged because in the first 11 months of 2026, seven femicides occurred within the country of 1.8 million people, an increase compared to six femicides the previous year. The public was not just angry that seven women were killed — it was the brutality of the murders. In one case, a 17-year-old girl was burned, with the perpetrator committing suicide afterward, and in another, a young mother, Ivana, jumped from a balcony together with her 6-year-old daughter, Katja, to escape violence from her partner."
+      },
+      {
+       "kind": "p",
+       "text": "Two additional cases of brutal gender-based violence further stirred public rage."
+      },
+      {
+       "kind": "p",
+       "text": "“We will not disappear” banner in front of the Ministry of Justice in Skopje at the November 8, 2026, protest against gender-based violence. Photo by Global Voices. CC BY 3.0."
+      },
+      {
+       "kind": "p",
+       "text": "On November 10, 2026, a 21-year-old woman from Bitola was assaulted by her partner at his home. He strangled her, covered her mouth and nose, and repeatedly punched and slapped her. In her statement, she reported that she had been subjected to continuous physical and psychological abuse and death threats for approximately a year and a half. The perpetrator was brought to the police station but then escaped through an open window. After five days, he turned himself in and was detained. Yet, once the trial began, the court allowed him to be transferred to house arrest."
+      },
+      {
+       "kind": "p",
+       "text": "Five days later, on November 15, 2026, a young woman from Ohrid was brutally beaten unconscious and thrown out of a vehicle onto the street by her partner. The case provoked strong public reactions and protests because of the court’s initial decision to allow the suspect to remain at liberty pending trial. As a result, the first-ever peaceful protest took place in Ohrid. Authorities overturned the decision under intense public pressure, and the perpetrator was detained. However, on December 22, the Court granted him house arrest, which his family celebrated by posting photos of a house party, as his lawyer posted the song “We Are the Champions” by Queen."
+      },
+      {
+       "kind": "p",
+       "text": "The trials for both cases are ongoing."
+      },
+      {
+       "kind": "p",
+       "text": "Each incident is being prosecuted as a bodily injury offense rather than attempted murder, raising concern among women's rights groups. In the first case, the offense has been classified as bodily injury in the context of domestic violence, which carries a more severe statutory penalty of six months to three years’ imprisonment, compared with ordinary bodily injury, for which a fine may be imposed."
+      },
+      {
+       "kind": "p",
+       "text": "Both November cases have been further marred by a series of troubling developments that raise concerns about institutional integrity, secondary victimization, and potential judicial interference. These include alleged pressure on the victims’ families to withdraw their complaints, counter-complaints filed by the alleged perpetrators against the victims, and the police summoning the mother of one of the victims for an “informative interview” after she spoke publicly at a protest. Particularly concerning are allegations that the family of one of the accused, reportedly with close ties to the ruling political party and members occupying senior institutional positions, sought to influence medical professionals to alter the victim’s medical records to downplay the severity of her injuries."
+      },
+      {
+       "kind": "h",
+       "text": "Six demands and political backlash"
+      },
+      {
+       "kind": "p",
+       "text": "Protestors offered the government six demands to strengthen protections for women and hold perpetrators accountable, with a deadline of December 10. The requests included:"
+      },
+      {
+       "kind": "p",
+       "text": "Urgent adoption of legislative amendments to strengthen protection against violence, particularly amendments to the Law on the Prevention of and Protection from Violence against Women and Domestic Violence, which have been sitting in parliament since August."
+      },
+      {
+       "kind": "p",
+       "text": "Effective coordination between the police, social protection services, the judiciary, and all other institutions responsible for prevention and protection."
+      },
+      {
+       "kind": "p",
+       "text": "An allocation of 200 million Macedonian denars (roughly USD 3,473,800) in the 2027 State Budget for the protection and support of victims of violence."
+      },
+      {
+       "kind": "p",
+       "text": "More transparency in parliamentary oversight hearings on gender-based violence."
+      },
+      {
+       "kind": "p",
+       "text": "The withdrawal of all regressive amendments to the laws on primary and secondary education (which mainly focused on taking out the terms gender and gender identity), textbooks, and all other relevant educational tools and programs"
+      },
+      {
+       "kind": "p",
+       "text": "And the immediate establishment of individual and institutional accountability for all unresolved cases of femicide."
+      },
+      {
+       "kind": "p",
+       "text": "As the deadline grew closer, it became clear that parliament had no intention of acting on the requests. As the December 10 protest played out, three female ruling party MPs submitted 11 new amendments to the Law on the Prevention of and Protection from Violence against Women and Domestic Violence and scheduled a parliamentary hearing session for the following day."
+      },
+      {
+       "kind": "p",
+       "text": "Protest against gender-based violence in front of the Ministry of Education and Science in Skopje, November 8, 2026. Photo by Global Voices. CC BY 3.0."
+      },
+      {
+       "kind": "p",
+       "text": "The next day, online media outlet TRN.mk revealed that in the weeks preceding the parliamentary discussion of the long-awaited legislative reforms, the anti-gender association Roditelski Front (Parents’ Front), which is closely connected to the Macedonian Orthodox Church, intensified its lobbying efforts, releasing open letters to senior political representatives and demanding revisions to the proposed legislation. On December 10, several of the organization’s demands were incorporated into 11 amendments submitted by MPs from the ruling VMRO-DPMNE. The proposals sought to remove references to gender-based violence; introduce undefined ideological eligibility criteria for professionals working with victims; and exempt certain expressions of parental religious, moral, and traditional beliefs from the definition of violence."
+      },
+      {
+       "kind": "p",
+       "text": "The controversy ultimately led to a heated parliamentary public hearing and ended with the opposition withdrawing the legislative proposal. As a result, legislation intended to strengthen the protection of victims became another battleground in the country’s anti-gender campaign, leaving urgently needed reforms unadopted."
+      },
+      {
+       "kind": "p",
+       "text": "These developments mark a deeply troubling shift, as victims of violence have effectively become casualties of the anti-gender movement’s ideological agenda. At a time when women are demanding greater safety, accountability and effective institutional protection, anti-gender actors are seeking to eradicate the concept of gender from the legislative framework. Yet it is precisely the gender-based approach that enables institutions to recognize violence against women for what it is: a manifestation of unequal power relations, systemic discrimination, and deeply entrenched social inequalities, rather than a series of isolated incidents. Additionally, there is strong potential for abusive conduct under the guise of morality, parental discipline, religion, and tradition to be legitimized."
+      },
+      {
+       "kind": "p",
+       "text": "Another opposition party member of parliament, Monika Zajkova from the Liberal Democratic Party (LDP), also, for the third time, submitted a separate bill proposing the introduction of electronic monitoring bracelets for people suspected of violence who are subject to restraining orders. The devices would allow police to monitor their movements and detect possible violations of orders prohibiting them from approaching victims. The bill was not passed."
+      },
+      {
+       "kind": "p",
+       "text": "The proposed amendments to North Macedonia’s Law on the Prevention of and Protection from Violence against Women and Domestic Violence deepened public divisions, with governing and opposition parties repeatedly trading accusations in public."
+      },
+      {
+       "kind": "p",
+       "text": "The dispute also reached the European Parliament, where Swedish MEP Abir Al-Sahlani called for an urgent response to the 11 amendments during a December 14 plenary session. She argued that the proposals would undermine women’s rights and shield perpetrators of violence, and stressed that North Macedonia, as an EU candidate country, must ensure effective protection for women. She urged the President of the European Parliament to contact the Speaker of North Macedonia’s Parliament and called on the European People’s Party (EPP) to investigate the actions of VMRO-DPMNE, an associate member of the EPP."
+      },
+      {
+       "kind": "p",
+       "text": "On December 19, a government spokesperson, who is also leading the ruling party’s women’s caucus, announced that VMRO-DPMNE would initiate a new parliamentary procedure for legislation on domestic violence. She also disputed the opposition’s reasons for withdrawing its earlier proposal."
+      },
+      {
+       "kind": "p",
+       "text": "On December 20, the Not One More initiative held its second women's plenum in Skopje. Activists continued criticizing the amendments, expressing concern that renewed proceedings could reintroduce the disputed provisions."
+      },
+      {
+       "kind": "h",
+       "text": "A rising trend of violence"
+      },
+      {
+       "kind": "p",
+       "text": "Amid such turmoil in the country, the violence continues, with cases being reported daily. According to the official information submitted by the Ministry of Interior (MoI) to Parliament, gender-based and domestic violence in the Republic of North Macedonia has recorded an alarming increase, both in the number and seriousness of reported cases."
+      },
+      {
+       "kind": "p",
+       "text": "Protesters set up a mock gravestone reading “2017-2026 Here lie the bodies of 59 women victims of the institutions…” in front of the Ministry of Interior (MOI) in Skopje on November 25, 2026. Photo by Global Voices. CC BY 3.0."
+      },
+      {
+       "kind": "p",
+       "text": "Data from the MoI indicate that 4,745 reports of domestic violence by women (criminal offenses, misdemeanors and complaints combined) have been filed, with approximately 967 criminal complaints filed in the first ten months of 2025."
+      },
+      {
+       "kind": "p",
+       "text": "Between January and October 2026, the MoI registered 1,897 incidents related to domestic violence (an increase of over 70 percent compared with the previous year). A total of 1,450 criminal complaints were filed for 1,489 criminal offenses, and detention was ordered for 163 perpetrators. According to the MoI’s nine-month figures, over 80 percent of victims of criminal offenses are women, and over 92 percent of reported perpetrators are men."
+      },
+      {
+       "kind": "p",
+       "text": "The Ministry of Social Policy, Demography and Youth, according to its published report for January–September 2025, obtained through the Centers for Social Work, recorded 1,290 newly reported victims of domestic violence in total, 672 perpetrators in total and 817 proposed temporary protection measures submitted by Centers for Social Work to the courts as well as 642 temporary protection measures imposed by the courts. There is no publicly available data for 2026 yet."
+      },
+      {
+       "kind": "p",
+       "text": "November 8, 2026 protest against gender-based violence. Photo by Global Voices. CC BY 3.0."
+      },
+      {
+       "kind": "p",
+       "text": "According to joint data with the judicial authorities for the first ten months of 2026, a 270 percent increase in detention orders was recorded: 163 detention orders were issued for persons suspected of domestic violence, compared with 44 in 2025. In addition, courts imposed 167 urgent and precautionary measures (removal of the perpetrator from the home and restraining orders)."
+      },
+      {
+       "kind": "p",
+       "text": "The Centers for Social Work, which are at the bedrock of victims’ protection (together with the police), also fall short in providing support for women victims. They face an acute shortage of professional staff (psychologists, social workers, and lawyers) and insufficient premises. Existing shelters cover only 37 percent of actual needs. In several cases, CSWs failed to develop individual safety plans for victims or monitor compliance with temporary protection measures."
+      },
+      {
+       "kind": "p",
+       "text": "Despite the increased reporting of violence, a large number of women still feel reluctant to report the attacks and deal with the process. State Audit Office and the Ombudsman confirm that the protection mechanism suffers from chronic systemic shortcomings. There is still a lack of professional risk assessment upon initial contact with the victim. The women are met with distrust, and the police officers often treat reports as “disrupted family relationships” or complaints and advise the women to go home and calm down. They are especially reluctant to remove the perpetrator from the home despite the fact that the 2023 amendments to the Criminal Code (CC) allow this possibility."
+      },
+      {
+       "kind": "p",
+       "text": "The Centers for Social Work, also one of the key links in the chain of victims’ protection and support, often let women down as they treat coercive control and repeated threats as private family disputes, underestimate the risk of escalating violence, and fail to help women access timely protection and specialist support."
+      },
+      {
+       "kind": "p",
+       "text": "“We won't give up. Not one more!” banner at November 25, 2026 protest against gender-based violence. Photo by Global Voices. CC BY 3.0."
+      },
+      {
+       "kind": "p",
+       "text": "A GREVIO report on North Macedonia from 2023 notes that the authorities need to focus their efforts on promoting change in the social and cultural patterns of citizens, including eradicating harmful traditional beliefs that contribute to women being perceived as inferior to men and therefore being subjected to violence. It also shows that such traditional views prevail among those who are supposed to protect survivors, leading to insufficient institutional responses to women’s reports of violence."
+      },
+      {
+       "kind": "p",
+       "text": "Proceedings before prosecutors’ offices and courts are slow, with one to three years often passing between the report and the final judgment. During this period, victims are exposed to a high risk of revictimization, and some perpetrators repeat the offense or escape law enforcement authorities. Moreover, courts still do not maintain unified electronic records of judgments concerning femicide and domestic violence."
+      },
+      {
+       "kind": "p",
+       "text": "Sentencing in domestic violence cases is often lenient. Courts often impose minimum or suspended sentences for serious bodily injury, while an estimated 70–80 percent of bodily injury cases in the context of domestic violence reportedly result in suspended sentences or fines. Threats to safety and breaches of restraining orders likewise tend to draw suspended sentences, judicial warnings, or token fines."
+      },
+      {
+       "kind": "p",
+       "text": "“How many women need to die so you start caring?” November 25, 2026, protest against gender-based violence in Skopje. Photo by Global Voices. CC BY 3.0."
+      },
+      {
+       "kind": "p",
+       "text": "Adding to the controversy, on December 10, International Human Rights Day, the Ministry of Interior, in cooperation with the International Police Association, launched a song and music video entitled “Crveno” (Red), performed by Lina Pejovska, as part of a campaign to raise awareness of domestic and gender-based violence. What was intended as a prevention initiative instead provoked widespread public outrage, particularly among the families of victims. The video contained scenes that the family of Ivana and her daughter Katja recognized as an apparent reconstruction of their tragedy (in this case with a happy ending), prompting them to publicly condemn the use of their suffering and demand the video’s immediate withdrawal. On December 12, the Ministry removed the video from its official channels, distancing itself from its content by stating that the artists had been granted full creative freedom."
+      },
+      {
+       "kind": "p",
+       "text": "The controversy represents yet another disturbing example of the lack of a gender-sensitive, victim-centered and trauma-informed institutional approach to addressing violence against women."
+      },
+      {
+       "kind": "p",
+       "text": "Taken together, these developments raise fundamental questions about institutions’ ability and willingness to ensure impartial proceedings, protect victims and their families from intimidation and retaliation, and uphold the principle that no individual is above the law, regardless of political connections or institutional influence."
+      }
+     ],
+     "publisher": "Global Voices",
+     "id": "f1ea7780d299",
+     "category": "politics",
+     "category_label": "Political controversy"
+    },
+    {
      "title": "Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
      "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
      "summary": "This interview with Narendra Raj Prasai, a prominent Nepali writer, biographer, literary critic, and cultural organiser, explores why preserving Nepal’s literary heritage and promoting its international recognition are important.",
@@ -1251,98 +1418,6 @@
       "96 books and published more than",
       "850 articles , often documenting"
      ]
-    },
-    {
-     "title": "An uneasy calm inside the Cuban city of Matanzas after US attack",
-     "url": "https://globalvoices.org/2026/12/31/an-uneasy-calm-inside-the-cuban-city-of-matanzas-after-us-attack/",
-     "summary": "From quiet streets to hastily organized demonstrations, Matanzas offers a glimpse of Cuban society confronting the aftermath of a U.S. military attack",
-     "published": "2026-12-31T06:09:33+00:00",
-     "source": "Global Voices",
-     "byline": "Periodismo de Barrio",
-     "image": "https://globalvoices.org/wp-content/uploads/2026/12/Escenario-montado-en-la-Plaza-de-la-Vigia-952x600-1-800x450.webp",
-     "licence": "cc-by",
-     "body": [
-      {
-       "kind": "p",
-       "text": "Behind revolutionary slogans, a city navigates fear, silence, and uncertainty"
-      },
-      {
-       "kind": "p",
-       "text": "Originally published on Global Voices"
-      },
-      {
-       "kind": "p",
-       "text": "A small stage was set up in Plaza el Vigía for the rally's speakers. Photo by Lien Villavicencio Cabrera for Periodismo de Barrio. Used with permission."
-      },
-      {
-       "kind": "p",
-       "text": "This article written by Lien Villavicencio Cabrera was first published in Spanish in Periodismo de Barrio on December 29, 2026. A translated and edited version is being republished on Global Voices under a content partnership agreement."
-      },
-      {
-       "kind": "p",
-       "text": "Editor's note: This article is a snapshot of a moment in the city of Matanzas in northern Cuba, 102 km east of the Cuban capital Havana, a day after the US bombed the island nation."
-      },
-      {
-       "kind": "p",
-       "text": "At 9:00 a.m. in the city of Matanzas, people talk about the bombs that were dropped on the Port of Havana this December 28. The streets are full of cars, motorcycles, and buses; people walk hurriedly, but not because they fear the bombs. They are more afraid of the bad weather than of what the United States has just done."
-      },
-      {
-       "kind": "p",
-       "text": "Liberty Park, where the provincial government and Communist Party headquarters are located, is surrounded by police patrol cars. Police officers and plainclothes agents speak in hushed voices and look suspiciously at everyone who crosses their path. An apparent calm hangs over the city. Everyone knows what is happening. Many insist that there will be an American intervention that will bring an end to the Castro regime; others don't believe anything more will happen beyond what took place yesterday. The conga lines in the streets of Miami reflect a happiness that does not exist here, that we do not share."
-      },
-      {
-       "kind": "p",
-       "text": "Emblematic building in Matanzas, Cuba. Photo by Lien Villavicencio Cabrera for Periodismo de Barrio. Used with permission."
-      },
-      {
-       "kind": "p",
-       "text": "Around 9:00 a.m., the Facebook account of the Faustino Pérez Provincial Clinical-Surgical Hospital issues a call to the “people of Matanzas” to gather at La Vigía Square at 1:00 p.m. to “express their rejection of the United States military attack against Cuba and reaffirm their commitment to sovereignty and peace.”"
-      },
-      {
-       "kind": "p",
-       "text": "I have never seen a political event so well organized. “Everything has been thought through here,” says one woman. “If something happens, they'll take us to the shelters.”"
-      },
-      {
-       "kind": "p",
-       "text": "A group of people at the march organized by the Cuban government in front of the Sauto Theater. Photo by Lien Villavicencio Cabrera for Periodismo de Barrio. Used with permission."
-      },
-      {
-       "kind": "p",
-       "text": "“But, girl, how are we supposed to get to the shelters when there isn't enough transportation for all these people?” another woman replies."
-      },
-      {
-       "kind": "p",
-       "text": "At 12:51 p.m., the music starts."
-      },
-      {
-       "kind": "p",
-       "text": "Paper flags, uniforms in different shades of green, police patrol cars, and a few elderly people arrive at the scene. The event begins around 2:00 p.m."
-      },
-      {
-       "kind": "p",
-       "text": "“Long live the Revolution!”, “Down with the blockade!”, “We people of Matanzas stand for Homeland or Death!” they shout from the stage."
-      },
-      {
-       "kind": "p",
-       "text": "A woman repeats the “Homeland or Death” slogans. Photo by Lien Villavicencio Cabrera for Periodismo de Barrio. Used with permission."
-      },
-      {
-       "kind": "p",
-       "text": "The crowd watches solemnly, their faces expressionless. A few small groups respond to the slogans and raise their arms, but they are not the majority. The event is brief. Many people hug one another and take photos before quickly leaving."
-      },
-      {
-       "kind": "p",
-       "text": "In less than ten minutes, a group of men takes down the flags. The square is empty again."
-      },
-      {
-       "kind": "p",
-       "text": "Elderly people spending time in a city park the day after the U.S attack. Photo by Lien Villavicencio Cabrera for Periodismo de Barrio. Used with permission."
-      }
-     ],
-     "publisher": "Global Voices",
-     "id": "48e5ab8271a3",
-     "category": "general",
-     "category_label": "General"
     }
    ]
   },
@@ -1501,6 +1576,36 @@
    "upsc": false,
    "items": [
     {
+     "title": "Energy bills rise for millions as price cap jumps by 26%",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+     "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+     "published": "2027-01-01T09:24:42+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
+     "licence": "linkout",
+     "id": "ade397af5f39",
+     "category": "money",
+     "category_label": "Money & scams",
+     "figures": [
+      "20 million homes will get",
+      "£100  payment"
+     ]
+    },
+    {
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+     "published": "2027-01-01T04:10:27+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+     "licence": "linkout",
+     "id": "f98e7f950aef",
+     "category": "conflict",
+     "category_label": "War & conflict"
+    },
+    {
      "title": "Why has the US banned Chinese cars?",
      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
@@ -1527,89 +1632,50 @@
      "category_label": "General"
     },
     {
-     "title": "Household energy bills forecast to fall in spring - but by just 1%",
-     "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-     "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-     "published": "2026-12-31T09:21:59+00:00",
-     "source": "BBC News",
+     "title": "January 2027 income tax calendar: Check key deadlines for TDS, TCS payments, tax certificates, FAST-DS scheme and more",
+     "url": "https://www.livemint.com/money/personal-finance/january-2027-income-tax-calendar-check-key-deadlines-for-tds-tcs-payments-tax-certificates-fast-ds-scheme-and-more-11798787500218.html",
+     "summary": "January 2027 brings key income tax deadlines, including TDS or TCS deposits, issuance of tax certificates, quarterly TDS return filing and the extended 31 January deadline for eligible taxpayers to disclose specified foreign assets or income under FAST-DS Scheme.",
+     "published": "2027-01-01T09:21:56+00:00",
+     "source": "Mint",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
+     "image": "https://www.livemint.com/lm-img/img/2027/01/01/600x338/January_2027_Tax_Deadline_Calendar_1798794011441_nvXd_1798794017964_lxTT_ed4e7862-cb72-43ca-b753-213c0342c1ff_u31t.png",
      "licence": "linkout",
-     "id": "a4067c87fb63",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Trump signs legislation to ban Chinese cars from US market",
-     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-     "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-     "published": "2026-12-31T07:20:23+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
-     "licence": "linkout",
-     "id": "4cde75a1bd59",
+     "id": "61872432e4bd",
      "category": "money",
      "category_label": "Money & scams"
     },
     {
-     "title": "Bet365 boss gets £276m payout but profits fall",
-     "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-     "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-     "published": "2026-12-31T08:11:04+00:00",
-     "source": "BBC News",
+     "title": "Emergency fund in 2027: Should you save for 3, 6 or 12 months of household expenses? Experts explain",
+     "url": "https://www.livemint.com/money/personal-finance/emergency-fund-in-2027-should-you-save-for-3-6-or-12-months-of-household-expenses-experts-explain-11798752220395.html",
+     "summary": "How much emergency fund should you save in 2027? Financial experts explain whether saving three, six or 12 months of household expenses is sufficient, depending on income stability, family responsibilities, debt commitments and financial security.",
+     "published": "2027-01-01T09:17:08+00:00",
+     "source": "Mint",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/31/600x338/83ce5795-9bb8-4f33-baa6-b993805e88dd_1798752345957_tjQm_1798752349573_yG2m_672ef8ce-ff4b-4698-86dc-621eb5180422_Hjwr.png",
      "licence": "linkout",
-     "id": "46e6efb3c1ab",
+     "id": "13e71274ca60",
      "category": "general",
      "category_label": "General",
      "figures": [
-      "£276 m payout but profits"
+      "12 months of household expenses? Experts",
+      "12 months of household expenses is"
      ]
     },
     {
-     "title": "Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list",
-     "url": "https://www.livemint.com/money/personal-finance/are-sbi-hdfc-icici-and-pnb-branches-closed-across-india-on-new-years-day-1-january-2027-check-rbi-bank-holiday-list-11798763768977.html",
-     "summary": "Bank holiday on 1 January 2027: All public and private sector bank branches, including those of SBI, HDFC Bank, ICICI Bank, Axis Bank and PNB, will remain closed in Aizawl, Chennai, Gangtok, Imphal, Itanagar, Kohima, Kolkata, and Shillong on account of New Year's Day.",
-     "published": "2027-01-01T01:13:37+00:00",
+     "title": "CM Kamal Yojana Status Check 2026: How to track application, check ₹10,000 payment, eligibility, documents — Full guide",
+     "url": "https://www.livemint.com/money/cm-kamal-yojana-status-check-2026-how-to-track-application-check-10-000-payment-eligibility-documents-full-guide-11798793635216.html",
+     "summary": "CM Kamal Yojana Status Check 2026: Here's your full guide on how to check application status online, track ₹10,000 first instalment, check eligibility, required documents and more.",
+     "published": "2027-01-01T08:59:47+00:00",
      "source": "Mint",
      "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2027/01/01/600x338/ba_1798765243830_GBoi_1798765249428_Ezeq_444cbcfa-db3a-48ec-b3b7-6031fe3c620d_dRFR.png",
+     "image": "https://www.livemint.com/lm-img/img/2027/01/01/600x338/CM_Kamal_Yojana_1797923043227_SjsS_1797923049113_J_1798793779191_2hbJ_1798793779312_PbWz_1609d72b-a7fb-47cc-9d72-debe4e19000a_QiMi.png",
      "licence": "linkout",
-     "id": "fe1c63971661",
-     "category": "money",
-     "category_label": "Money & scams"
-    },
-    {
-     "title": "Paytm Payments Bank's Atal Pension Yojana registration cancelled: What existing subscribers should know",
-     "url": "https://www.livemint.com/money/paytm-payments-banks-atal-pension-yojana-registration-cancelled-what-existing-subscribers-should-know-11798740543596.html",
-     "summary": "PFRDA’s decision follows the Reserve Bank of India’s (RBI) move to cancel Paytm Payments Bank’s banking licence on April 24, 2026. Before the licence cancellation, the central bank had barred the lender from accepting fresh deposits, credits and top-ups in customer accounts from early 2024.",
-     "published": "2026-12-31T18:27:55+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/31/600x338/Paytm_APY_Registration_Cancelled_1798741270168_N3yC_1798741274272_DAjP_e74db668-8a97-4fb8-a251-13a59f5af5da_hCBq.jpg",
-     "licence": "linkout",
-     "id": "22daebc3fa15",
-     "category": "money",
-     "category_label": "Money & scams"
-    },
-    {
-     "title": "Short-term capital gains tax: Can you claim a ₹25,000 Section 87A rebate? What the latest ITAT ruling says",
-     "url": "https://www.livemint.com/money/personal-finance/shortterm-capital-gains-tax-can-you-claim-a-25-000-section-87a-rebate-what-the-latest-itat-ruling-says-11798737953808.html",
-     "summary": "ITAT has allowed a taxpayer's ₹25,000 Section 87A rebate claim on short-term capital gains for AY 2024-25. Here's what the ruling means for equity investors and taxpayers who were denied the rebate.",
-     "published": "2026-12-31T18:07:16+00:00",
-     "source": "Mint",
-     "byline": "",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/31/600x338/Gemini_Generated_Image_0087e0289c03191_17987381118_1798738119263_4Kjo_1798738119399_bnhc_7af87cc9-c943-460e-aa0f-be826c8a2588_ssFF.png",
-     "licence": "linkout",
-     "id": "14823306c8a3",
-     "category": "money",
-     "category_label": "Money & scams",
+     "id": "3266d03a2b26",
+     "category": "general",
+     "category_label": "General",
      "figures": [
-      "₹25,000  Section 87A rebate? What",
-      "₹25,000  Section 87A rebate claim",
-      "25. Here 's what the ruling"
+      "₹10,000  payment, eligibility, documents —",
+      "₹10,000  first instalment, check eligibility"
      ]
     }
    ]
@@ -1621,17 +1687,51 @@
    "upsc": false,
    "items": [
     {
-     "title": "Trump signs legislation to ban Chinese cars from US market",
-     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-     "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-     "published": "2026-12-31T07:20:23+00:00",
-     "source": "BBC News",
+     "title": "Caste in the age of Artificial Intelligence: Can technology escape social hierarchies?",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR256OXB5dEhhMDFRazkzR3k1T20zS09fTnBMVlN0OE9UX29xalljOV90dWFoT2hnYmtWTzNJMEZEVkhablp4MXJZSVZzY09DR3VlOGE3R1F1X1JmZE5EbUtJUzdQanpXS05DcHlIYkdpUHhYeEMyZzctZXZuVEtTQS1xX24xeXpQQVd3RnFUQ29GNGlQQ3VNWTNfbVZoVTBEX0ZRTDMzTGJseUtDaWlWU1oxTklkUURfMFFj?oc=5",
+     "summary": "Caste in the age of Artificial Intelligence: Can technology escape social hierarchies? The South First",
+     "published": "2027-01-01T07:06:54+00:00",
+     "source": "The South First",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+     "image": null,
      "licence": "linkout",
-     "id": "4cde75a1bd59",
-     "category": "money",
-     "category_label": "Money & scams"
+     "id": "8c2978d9c451",
+     "also": [
+      {
+       "source": "وكالة الأنباء السعودية",
+       "title": "Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85TUdrUURlcEVMX2QxUnNueHBDMXl2dzlZcEdIQWV2MXZ0ZjU4d0lYSmtKQmt3UGJ3V2Rkdi02LUx2My04elgzYmtn?oc=5",
+       "summary": "Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology وكالة الأنباء السعودية"
+      }
+     ],
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
+     "title": "Does India Need a Dedicated Law to Regulate Artificial Intelligence?",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM3BRLUlNUjhkT2l4T3lCWm9TV2hBUkNWLU43ZXVYbExXM05WZV9TNlpZRTkzNnFYSXBGZTZQeUtCT2RGOVdnRnY4dEZkMVkwM1NJSVRpejZHQnljaVpBckI2U2xwZW93UktmYVhCSUllUWo2VjlzWjVtQ21yV2FmZF80dE1PcnF1Rk15dTE2ekd2Vk1YT1lPekh6MU1vWTg?oc=5",
+     "summary": "Does India Need a Dedicated Law to Regulate Artificial Intelligence? DD India",
+     "published": "2027-01-01T06:12:00+00:00",
+     "source": "DD India",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "181efa0536b0",
+     "category": "tech",
+     "category_label": "AI & technology"
+    },
+    {
+     "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBscll1TzJqanVPRVdNTWE4ZkMtRHhRWFc2U0hUQ0d4R2tjcWo3NEthQm1xRmRyU0stNUtwY3R6TnBNeHlmTk40R3daUjdwWG03dENEZDlCWmQzOWZoQVZfRXgwTHkzUEFJWXVTTzFZUWtNbjNVeC1xR2dxaXhCZ2p5cDhjemFLVzRGVDdrRVVpMVdnYVJ4S29QZjl5akhBRk84SHNiOVNTWnZ5X1hJdGxYOXRkLVJn?oc=5",
+     "summary": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill Bloomberg",
+     "published": "2027-01-01T07:47:00+00:00",
+     "source": "Bloomberg",
+     "byline": "",
+     "image": null,
+     "licence": "linkout",
+     "id": "f21ca2148898",
+     "category": "politics",
+     "category_label": "Political controversy"
     },
     {
      "title": "Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology",
@@ -1645,45 +1745,6 @@
      "id": "522bc3ca0039",
      "category": "tech",
      "category_label": "AI & technology"
-    },
-    {
-     "title": "Artificial intelligence prominent in 2027 New Year Honours",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1JuY0RLMGo0MkVhcWFhaFVhckRCOVdHNmtaeEI5YWREQlBSakk4RFFfaHVwMEZ4LXZEaE9VbEJKelhIbGhQNm9CNzBQMGpyTkZIVUtMckFEeGEzU1JSWlFZQVphcVMwTHVsS3d6clhndWlTZDRVSzI2RW5uMHktYUxfMm1Mbi1ESWRNUUN4Q25sM1FDU05PWFN1VTRTdEJQM1pWTWVyOA?oc=5",
-     "summary": "Artificial intelligence prominent in 2027 New Year Honours Computer Weekly",
-     "published": "2026-12-31T16:31:43+00:00",
-     "source": "Computer Weekly",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "0f1d7bacbf68",
-     "category": "tech",
-     "category_label": "AI & technology"
-    },
-    {
-     "title": "Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUliN25majdYVWFSeHVXMUE1TEtVMGIxcm1jdmhId2hzYmxTUzZaRzU5N0o2b0VsVTFzYW5nVXBiWHpkaUZoNjR6N19rZHdwQTY4a2hrS01zdm9UTERDLXFiT3drbFlGcHczMmxsYmRZdkRYNkNCNDFaRGJRSHcwQ0YxbDEzQUdCeDA2NUhWQVd5ZmM2dzg5VlRKTW9QUk03bV9HN3doXzA5b0ctWVpGZ3NGTWRPQzJ2bEtMdlhPMUpZbXM?oc=5",
-     "summary": "Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence Politics Today",
-     "published": "2026-12-31T07:15:00+00:00",
-     "source": "Politics Today",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "3641462b2025",
-     "category": "tech",
-     "category_label": "AI & technology"
-    },
-    {
-     "title": "AI and jobs in 2027: What Microsoft, OpenAI and Nvidia chiefs predict",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ2xQY3p1NFdwMzJOTHF5dDNzcWNZdXhNUXhjS1BwZktHcUxYOC0wbmNsckZ5NUd5cERVZTQteDVjNlQ1QmxLZGRxTVloSlpldEZWVE9qZ0s1VzREMEtIVkUza1VaRFlnNWswUEZFc2FlTHNJaHF3MV95VFo4dzBNa2NKT0s4bmh5LWhITHl4Uk1reXlLU3FiSDd3UjAyVnB3WUkxcEJkaXdUQWcyaHJheHp2a3g3TUtxbVllVUtmSXFGNVRfby1PX2FsUWN4alZVYlRRWWlSekQzc0ZocFRmc1lVSnZZMTlXYjBMSNIB8gFBVV95cUxOS1ozX3V4eDlJYkFDTldGZ1VtaVVOUEppX0F5dERzS013d0d0TnlKNVhqTFNjamNiUG5Qc1BHd2E2cTdwaGFkcWUxQWVSMTVFU2pJTlYxRFNENng0aGJ2aHB2eUF2aDR6OW0wOXZFcThTS0MzeFVUeGxVaE5JQ2Fubm5zSDBMbUlSbTFtOFpZRm5EZVdCbmJ3TTg3RFJzYXRkZ0ZnRk10X2t6cWJWYThRT2hnaTROOFEwSW5yUEVnTXJ3ME14UjlMcFVxNEVuejVCR2c5bTRwVWRyYzh6OVZ0c09qc19FWnpNM2twZV82eG9xUQ?oc=5",
-     "summary": "AI and jobs in 2027: What Microsoft, OpenAI and Nvidia chiefs predict Business Standard",
-     "published": "2026-12-31T09:45:31+00:00",
-     "source": "Business Standard",
-     "byline": "",
-     "image": null,
-     "licence": "linkout",
-     "id": "7668856d8d77",
-     "category": "tech",
-     "category_label": "AI & technology"
     }
    ]
   },
@@ -1694,85 +1755,59 @@
    "upsc": false,
    "items": [
     {
-     "title": "Arsenal's Max Dowman Signs First Professional Deal",
-     "url": "https://sports.ndtv.com/english-premier-league/arsenals-dowman-signs-first-professional-deal-12536130#publisher=newsstand",
-     "summary": "Max Dowman celebrated his 17th birthday on Thursday by signing his first professional contract with Premier League champions Arsenal.",
-     "published": "2027-01-01T02:47:33+00:00",
+     "title": "NFL Power Rankings: Can Jameis Winston Turn New York Giants' Unexpected Opportunity Into NFC East Title?",
+     "url": "https://sports.ndtv.com/us/nfl/nfl-power-rankings-can-jameis-winston-turn-new-york-giants-unexpected-opportunity-into-nfc-east-title-12538168#publisher=newsstand",
+     "summary": "The New York Giants are approaching a crucial finish with the NFC East crown within reach. Jameis Winston now has an unexpected opportunity to guide the team through its final challenges following J.J. McCarthy's injury.",
+     "published": "2027-01-01T10:02:28+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2027-01/gm2u697xp_max-dowman_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2027-01/5srcihx8y_new-york-giants_625x300_01_January_27.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "29b04aae3907",
-     "category": "sports",
-     "category_label": "Sports"
+     "id": "5ee7238026a1",
+     "category": "general",
+     "category_label": "General"
     },
     {
-     "title": "'Someone Else Had To Take Pressure': R Ashwin Delivers Brutal Verdict On Rishabh Pant",
-     "url": "https://sports.ndtv.com/cricket/someone-else-had-to-take-pressure-r-ashwin-delivers-brutal-verdict-on-rishabh-pant-12534417#publisher=newsstand",
-     "summary": "Former Indian cricket team spinner R Ashwin criticised Rishabh Pant's tendency to play risky shots and said that the wicket-keeper batter needs to keep the match situation in mind.",
-     "published": "2027-01-01T02:43:43+00:00",
+     "title": "WWE Ready To Make \"Very Best Effort\" To Re-Sign Bayley Amid Strong AEW Interest",
+     "url": "https://sports.ndtv.com/us/wwe/wwe-ready-to-make-very-best-effort-to-re-sign-bayley-amid-strong-aew-interest-12538176#publisher=newsstand",
+     "summary": "Bayley reportedly has strong support inside WWE as her contract nears its end, with the company expected to push for a new deal. Here is what her backstage standing and AEW's reported interest could mean for her next move as 2027 begins in WWE.",
+     "published": "2027-01-01T10:01:56+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/puxx1bgct_rishabh-pant-getty_625x300_19_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2026-12/6kk55v18y_bayley_625x300_10_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "d4b43de06a8c",
-     "category": "sports",
-     "category_label": "Sports"
+     "id": "647101532a68",
+     "category": "general",
+     "category_label": "General"
     },
     {
-     "title": "Daniel Farke Signs New Contract With High-Flying Leeds",
-     "url": "https://sports.ndtv.com/english-premier-league/farke-signs-new-contract-with-high-flying-leeds-12535717#publisher=newsstand",
-     "summary": "Leeds manager Daniel Farke has been rewarded with a new contract that keeps him at the Premier League club until the end of the 2028/29 season.",
-     "published": "2027-01-01T02:38:12+00:00",
+     "title": "\"Kohli, Kohli\" Chants Fill The Air As Virat Arrives In Kolkata Ahead Of Zimbabwe ODI",
+     "url": "https://sports.ndtv.com/cricket/kohli-kohli-chants-fill-the-air-as-virat-arrives-in-kolkata-ahead-of-zimbabwe-odi-12538167#publisher=newsstand",
+     "summary": "India's batting legend Virat Kohli arrived in Kolkata on Friday for the first ODI against Zimbabwe.",
+     "published": "2027-01-01T09:54:08+00:00",
      "source": "NDTV Sports",
      "byline": "",
-     "image": "https://c.ndtvimg.com/2027-01/92zoxjuh1_daniel-farke_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "image": "https://c.ndtvimg.com/2027-01/mw8sskzol_virat-kohli-ani_625x300_01_January_27.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
      "licence": "linkout",
-     "id": "ee74622f1eaa",
-     "category": "sports",
-     "category_label": "Sports",
+     "id": "3cdbb293fa02",
+     "category": "general",
+     "category_label": "General"
+    },
+    {
+     "title": "StableRonaldo Completes 72 Hours Alone In A White Room And Walks Out With A Strange Question",
+     "url": "https://sports.ndtv.com/us/us-streamers/stableronaldo-completes-72-hours-alone-in-a-white-room-and-walks-out-with-a-strange-question-12538033#publisher=newsstand",
+     "summary": "StableRonaldo completed 72 hours alone in a white room with no phone, no screens and no clock, walking out right as the New Year's countdown ended. His first question showed just how lost he was. Here is what happened.",
+     "published": "2027-01-01T09:35:58+00:00",
+     "source": "NDTV Sports",
+     "byline": "",
+     "image": "https://c.ndtvimg.com/2026-11/nfdfp8o4_stable-ronaldo_625x300_26_November_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "licence": "linkout",
+     "id": "b4b07eaa40a5",
+     "category": "general",
+     "category_label": "General",
      "figures": [
-      "29 season"
+      "72 Hours Alone In A White"
      ]
-    },
-    {
-     "title": "Refreshed Iga Swiatek Eyeing 'Childhood Dream' Career Grand Slam In Australia",
-     "url": "https://sports.ndtv.com/tennis/refreshed-swiatek-eyeing-childhood-dream-career-grand-slam-in-australia-12536782#publisher=newsstand",
-     "summary": "Iga Swiatek says it is her \"childhood dream\" to win a career Grand Slam, but the Polish star is not putting pressure on herself ahead of this month's Australian Open.",
-     "published": "2027-01-01T02:23:58+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2027-01/fvwsju8v5_iga-swiatek-getty_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "09af4d7d7ced",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "Indian Cricket Team's Schedule For 2027: From Border-Gavaskar Trophy To World Cup",
-     "url": "https://sports.ndtv.com/cricket/indian-cricket-teams-schedule-for-2027-from-border-gavaskar-trophy-to-cricket-world-cup-12535181#publisher=newsstand",
-     "summary": "India will begin their year with a three-match ODI series against Zimbabwe before they host Australia.",
-     "published": "2027-01-01T02:10:54+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/xzb3p6o9z_india-x-bcci_625x300_27_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "ed2835717abb",
-     "category": "sports",
-     "category_label": "Sports"
-    },
-    {
-     "title": "400-Plus Total In India vs Zimbabwe ODI? Eden Gardens Curator Makes Big Pitch Revelation",
-     "url": "https://sports.ndtv.com/cricket/400-plus-total-in-india-vs-zimbabwe-odi-eden-gardens-curator-makes-big-pitch-revelation-12536010#publisher=newsstand",
-     "summary": "The match at Eden Gardens will be the iconic venue's 99th senior men's international fixture and its first ODI since 2023.",
-     "published": "2027-01-01T01:39:33+00:00",
-     "source": "NDTV Sports",
-     "byline": "",
-     "image": "https://c.ndtvimg.com/2026-12/kmbqbq1gd_rohit-sharma-virat-kohli-x-bcci_625x300_13_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "licence": "linkout",
-     "id": "e0fd2fa4fc1c",
-     "category": "general",
-     "category_label": "General"
     }
    ]
   },
@@ -1782,6 +1817,35 @@
    "title": "Culture",
    "upsc": false,
    "items": [
+    {
+     "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+     "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+     "summary": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+     "published": "2027-01-01T02:07:11+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9509/live/bf008420-053e-11f2-857b-116d6e26972c.jpg",
+     "licence": "linkout",
+     "id": "53ca75697fc5",
+     "category": "general",
+     "category_label": "General",
+     "figures": [
+      "23 contestants also include a political"
+     ]
+    },
+    {
+     "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+     "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+     "published": "2027-01-01T01:08:55+00:00",
+     "source": "BBC News",
+     "byline": "",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+     "licence": "linkout",
+     "id": "5860664b91dc",
+     "category": "celebrity",
+     "category_label": "Celebrity"
+    },
     {
      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
@@ -1812,19 +1876,6 @@
      "category_label": "General"
     },
     {
-     "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
-     "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
-     "summary": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
-     "published": "2026-12-31T06:03:37+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8375/live/de621a60-0451-11f2-b858-7d969661e661.jpg",
-     "licence": "linkout",
-     "id": "1454993a5e4a",
-     "category": "celebrity",
-     "category_label": "Celebrity"
-    },
-    {
      "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
      "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
      "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
@@ -1839,19 +1890,6 @@
      "figures": [
       "£150."
      ]
-    },
-    {
-     "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-     "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-     "published": "2026-12-31T10:26:02+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg",
-     "licence": "linkout",
-     "id": "97525aedf290",
-     "category": "crime",
-     "category_label": "Crime"
     }
    ]
   },
@@ -1904,28 +1942,15 @@
      "category_label": "General"
     },
     {
-     "title": "'Dehumanising' - Blood cancer patients isolate for weeks with just a commode",
-     "url": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o?at_medium=RSS&at_campaign=rss",
-     "summary": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.",
-     "published": "2026-12-31T06:08:22+00:00",
+     "title": "Competing in Miss Universe was 'life-changing'",
+     "url": "https://www.bbc.co.uk/news/articles/cmvgg80nzdwyo?at_medium=RSS&at_campaign=rss",
+     "summary": "Angela Aumonier, who represents Great Britain, says the experience has given her a stronger voice.",
+     "published": "2027-01-01T07:42:39+00:00",
      "source": "BBC News",
      "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc6b/live/f2f38660-fad5-11f1-9a3b-5d1eca5dc5f4.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cf8/live/19eb0700-0537-11f2-99bc-6bc8f8b395ce.jpg",
      "licence": "linkout",
-     "id": "67e88d84fce7",
-     "category": "general",
-     "category_label": "General"
-    },
-    {
-     "title": "MBE for campaigner who got menopause on curriculum",
-     "url": "https://www.bbc.co.uk/news/articles/cr899y9vvx8zo?at_medium=RSS&at_campaign=rss",
-     "summary": "Diane Danzebrink pushes for change since experiencing the \"woeful\" lack of information on menopause.",
-     "published": "2026-12-31T06:31:45+00:00",
-     "source": "BBC News",
-     "byline": "",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11aa/live/087904b0-0445-11f2-b2f2-99ab563de293.jpg",
-     "licence": "linkout",
-     "id": "f415461bda94",
+     "id": "a8b803f1d32e",
      "category": "general",
      "category_label": "General"
     }
